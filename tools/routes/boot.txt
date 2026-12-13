@@ -1,0 +1,4 @@
+# Cold boot to the first memory-card message box, then dismiss it with cross (a yes/no box follows).
+1200 -
+6 cross
+300 -
