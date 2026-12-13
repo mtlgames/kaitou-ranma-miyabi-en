@@ -1,6 +1,6 @@
 # Kaitou Ranma Miyabi (PS1) English translation
 
-Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`; `$SKILL` = the directory holding its SKILL.md, `python tools/skill.py` prints it). Read it before ROM, text or QA work. One-time after clone: `git config core.hooksPath tools/hooks`.
+Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.json; other agents: `~/.claude/plugins/marketplaces/retro-translation/skills/translate-retro-game/SKILL.md`; the skill directory is what `python tools/skill.py` prints). Read it before ROM, text or QA work. One-time after clone: `git config core.hooksPath tools/hooks`.
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py`        -> build/kaitou_ranma_miyabi_en.cue (checks the dump against `rom.sha1` first; build.py arrives in phase 3)
