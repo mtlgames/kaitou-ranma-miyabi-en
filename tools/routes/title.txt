@@ -1,0 +1,10 @@
+# Cold boot to the title screen: dismiss "no data", answer "no" to loading clear data, watch the logos.
+1200 -
+6 cross
+300 -
+6 right
+60 -
+6 circle
+900 -
+6 start
+600 -

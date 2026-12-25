@@ -15,4 +15,5 @@ All of D1-D8 came from the owner's standing answers for unattended runs (harness
 | D5 | 2026-12-13 | Graphics text left in Japanese | none (default), list | Translate all of it (titles, menus, banners, cards); keep the original Japanese logo only if it has no official English version. |
 | D6 | 2026-12-13 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints, report at the end. |
 | D7 | 2026-12-13 | Existing saves / memory cards / savestates | user supplies, none | None provided; build the debug tool as usual. |
-| D8 | 2026-12-13 | Review agent for independent reviews | this agent, other | `claude` (harness setting; wins over anything else here). Git identity already set; don't change it. |
+| D8 | 2026-12-13 | Review agent for independent reviews | this agent, other | Replaced by D9. `claude` (harness setting). Git identity already set; don't change it. |
+| D9 | 2026-12-25 | Review agent for independent reviews | - | `antigravity:gemini-4-neon-high` (harness setting; wins over anything else here). |

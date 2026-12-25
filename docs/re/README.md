@@ -1,7 +1,7 @@
 # Reverse-engineering notes
 
-One file per subsystem (text engine, pointers, compression, font, graphics). Mark every finding with how far it is
-proven, so a later session doesn't build on a guess:
+One file per subsystem. Mark every finding with how far it is proven, so a later session doesn't build on a
+guess:
 
 - **verified** - and how: a decoded known string, a corrupt-and-boot test, a breakpoint hit on the drawing path, a
   passing roundtrip test. Name the test or savestate.
@@ -12,4 +12,8 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| <text.md> | <encoding, control codes, pointer tables> | <verified / partly guessed> |
+| [text.md](text.md) | encoding, control codes, script VM, other text ranges, BIOS font, free space | scripts verified; EXE/MG/GRAPH pointer layouts and size limits open |
+| [archives.md](archives.md) | disc files, FAR archives, both LZ formats | verified |
+| [graphics.md](graphics.md), graphics.tsv | text drawn as graphics | surveyed by eye |
+
+Earlier English patches: none found (one web search, 2026-12-25, English and Japanese title); names follow D2.
