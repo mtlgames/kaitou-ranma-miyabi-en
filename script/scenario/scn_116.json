@@ -1,0 +1,162 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 116,
+ "size": 1412,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:116:000",
+   "off": "0xae",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nやあ、若菜。茶と、団子を/N二つもらえるかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:001",
+   "off": "0xfc",
+   "max": 252,
+   "speaker": "大河内若菜",
+   "box": "dialogue",
+   "jp": "#2＜大河内若菜＞#0/Nあ、うえさ……新之助さま。/Nはーい、/N今すぐお持ちしまーす。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:002",
+   "off": "0x15a",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nそれで、忠祐。/N奴らの動きは/Nつかめてきたのか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:003",
+   "off": "0x1ac",
+   "max": 252,
+   "speaker": "大岡忠祐",
+   "box": "dialogue",
+   "jp": "#2＜大岡忠祐＞#0/N町奉行としても全力を/N挙げて捜査しておりますが。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:004",
+   "off": "0x1fc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "やはり、狙いは信長の「魔剣」/Nかと……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:005",
+   "off": "0x232",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nそうか、やはりな。/N奴らがどのような理由でアレを/N欲しているのかは知らぬが。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:006",
+   "off": "0x2a0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "この国の幾多の動乱の裏に/N現れる魔剣……巳鎚。/N信長が使ったあの剣の存在を/N知る者がいるとはな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:007",
+   "off": "0x30e",
+   "max": 252,
+   "speaker": "大岡忠祐",
+   "box": "dialogue",
+   "jp": "#2＜大岡忠祐＞#0/N何にしても、ご注意下さい。/Nきっと、奴らは魔剣のありかに/N気づくはずです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:008",
+   "off": "0x378",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今までのように剣術大会など/N城内で開くことはおやめ下さい。/Nわざわざ危険を呼び込むような/Nことはないと思います。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:009",
+   "off": "0x3f6",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nうむむ、わかっておる。/N忠祐、だんだんしゃべり方が/Nじいに似てきたぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:010",
+   "off": "0x45e",
+   "max": 252,
+   "speaker": "大岡忠祐",
+   "box": "dialogue",
+   "jp": "#2＜大岡忠祐＞#0/N上様が、心配事を/N増やすからです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:011",
+   "off": "0x4a0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "武芸奨励もよろしいですが……/N聞いておられますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:012",
+   "off": "0x4e0",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nはははっ、心配するな忠祐。/Nそのあたりはちゃんと考えて/Nいるさ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:116:013",
+   "off": "0x542",
+   "max": 252,
+   "speaker": "大岡忠祐",
+   "box": "dialogue",
+   "jp": "#2＜大岡忠祐＞#0/Nだとよろしいのですが……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

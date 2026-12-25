@@ -1,0 +1,173 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 137,
+ "size": 1264,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:137:000",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "め組の仁平",
+   "box": "dialogue",
+   "jp": "#2＜め組の仁平＞#0/N御免ください。/N若様いらっしゃいますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:001",
+   "off": "0x128",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこんにちは、仁平さん。/Nどうなさいました？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:002",
+   "off": "0x16c",
+   "max": 252,
+   "speaker": "め組の仁平",
+   "box": "dialogue",
+   "jp": "#2＜め組の仁平＞#0/N最近、この麻布界隈で連続して/N強盗事件が発生しましてね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:003",
+   "off": "0x1be",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "組の人間を総動員して、深夜の/N巡回をして、住人を安心させよ/Nうとしているんですがね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:004",
+   "off": "0x218",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それでも、まだ安心して眠れな/Nいって、言うんですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:005",
+   "off": "0x252",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そこで新十郎さんに、しばらく/N夜の巡回をお願いしたいんです/Nよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:006",
+   "off": "0x298",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N僕がですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:007",
+   "off": "0x2be",
+   "max": 252,
+   "speaker": "め組の仁平",
+   "box": "dialogue",
+   "jp": "#2＜め組の仁平＞#0/Nだって、若様は鉄舟斎様の/Nご子息ではありませんか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:008",
+   "off": "0x30a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "強盗を捕まえなくたっていいん/Nです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:009",
+   "off": "0x334",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "鉄舟斎様のご子息である若様が/N夜回りをしてくれているという/Nだけで、/Nみんな、安心しますから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:010",
+   "off": "0x39c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/Nでも、あんまり期待されても。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:011",
+   "off": "0x3da",
+   "max": 252,
+   "speaker": "め組の仁平",
+   "box": "dialogue",
+   "jp": "#2＜め組の仁平＞#0/Nめ組の人間も巡回していますん/Nで心配ありませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:012",
+   "off": "0x426",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "きっと、強盗だって出てきやせ/Nんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:013",
+   "off": "0x450",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "みんなを安心させるためですか/Nら、よろしくお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:137:014",
+   "off": "0x492",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nわかりました。/N僕で良ければ、/Nお手伝いいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

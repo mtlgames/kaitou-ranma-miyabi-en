@@ -1,0 +1,162 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 305,
+ "size": 1632,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:305:000",
+   "off": "0x1cc",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nいらっしゃいませ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:001",
+   "off": "0x210",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nもう、ご用はありませんか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:002",
+   "off": "0x262",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nはい、/Nどれにいたしましょう/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:003",
+   "off": "0x2e4",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nこれにいたしますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:004",
+   "off": "0x332",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nありがとうこざいます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:005",
+   "off": "0x362",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nお金が足りませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:006",
+   "off": "0x3be",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/N道具置き場がいっぱいですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:007",
+   "off": "0x3f4",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nどれを引き取りましょうか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:008",
+   "off": "0x476",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nこちらでよろしいですね？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:009",
+   "off": "0x4c0",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nありがとうございました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:010",
+   "off": "0x534",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/N人手は足りておりますので、/N結構です。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:011",
+   "off": "0x574",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nもう他に仕事はありませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:012",
+   "off": "0x5b4",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nお仕事ですか？/Nそれでは、/Nこれをお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:305:013",
+   "off": "0x60c",
+   "max": 252,
+   "speaker": "西洋堂",
+   "box": "dialogue",
+   "jp": "#2＜西洋堂＞#0/Nよろしくお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

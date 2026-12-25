@@ -1,0 +1,96 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 158,
+ "size": 820,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:158:000",
+   "off": "0xa0",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/N失礼しますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:158:001",
+   "off": "0xd8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nむ、無尽堂さん…。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:158:002",
+   "off": "0x104",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nわかっていらっしゃいますね。/N本日中に荷物を持って出ていっ/Nてください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:158:003",
+   "off": "0x162",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N無尽堂さん、/Nそこを何とか‥‥。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:158:004",
+   "off": "0x19c",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/N見苦しいですよ、新十郎さん。/Nあなたも武士の子なら、潔く、/Nあきらめたらどうですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:158:005",
+   "off": "0x206",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "なにも命までいただこうという/Nのではないのですから、裸一貫/Nからやり直せばいいではないで/Nすか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:158:006",
+   "off": "0x26c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それが若さというものですよ。/Nはっはっはっはっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:158:007",
+   "off": "0x2a2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nとほほほっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

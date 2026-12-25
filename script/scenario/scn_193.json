@@ -1,0 +1,261 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 193,
+ "size": 2260,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:193:000",
+   "off": "0xf4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nふふっ、おたふく風邪とはね。/Nお子様だな、小春は……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:001",
+   "off": "0x14c",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nあっ！　し、新十郎っ、/N来ちゃだめっ！/Nこっち見るな！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:002",
+   "off": "0x19e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nなんで？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:003",
+   "off": "0x1c8",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N大人にうつると死ぬこともある/Nのよ……って、/N紗奈さんが言ってたもん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:004",
+   "off": "0x22a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N平気だよ。/Nおたふく風邪は/N小さいころやったから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:005",
+   "off": "0x27e",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nあ、そ、そうなんだ。でもさ、/Nお薬はそこに置いといてくれれ/Nばいいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:006",
+   "off": "0x2e0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nだから、平気なんだってば。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:007",
+   "off": "0x31c",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nあ～ん、/Nあたしが平気じゃないの！/N見ちゃだめっ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:008",
+   "off": "0x36a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうはっ……、こりゃまた/N派手にふくれたなあ……/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:009",
+   "off": "0x3d0",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nこらっ、笑うな！/Nもう、乙女心がわかんないん/Nだから、新十郎は！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:010",
+   "off": "0x432",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "choice",
+   "jp": "#3＜楯岡新十郎＞#0/Nふふふっ、/N「怒ると、よけい酷くなるぞ」/N「ふくれた顔も可愛いよ。」&060",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:011",
+   "off": "0x4da",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N言ったわね～！/N覚えてなさいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:012",
+   "off": "0x51a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0治ったら、/Nただじゃおかないんだから！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:013",
+   "off": "0x54c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N（やぶへびだ……）/Nげ、元気出たみたいだね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:014",
+   "off": "0x59a",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nまあね。怒ったおかげでね。/N稽古が楽しみねぇ、新十郎？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:015",
+   "off": "0x5ec",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそっ、そうだね……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:016",
+   "off": "0x65e",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nふ、ふんだ。調子のいいこと、/N言わないでよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:017",
+   "off": "0x6a6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N本当に可愛いよ。/N（こうでも言わないと、/Nおさまらないもんな）/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:018",
+   "off": "0x746",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nほんとに、ほんと？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:019",
+   "off": "0x774",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:020",
+   "off": "0x79c",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nなら、治らないほうがいいな。/N新十郎があたしを可愛いなんて/N言ったの初めてだもん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:021",
+   "off": "0x80a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそんなことないって。/N元気な小春のほうが、/N今よりもっと可愛いよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:193:022",
+   "off": "0x86e",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nなんか、元気でてきた。/Nよ～し、パッパッと、/N治しちゃうからね！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

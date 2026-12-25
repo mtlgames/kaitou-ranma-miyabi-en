@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 302,
+ "size": 1226,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:302:000",
+   "off": "0x1c4",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/N何か用か？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:302:001",
+   "off": "0x1fa",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/N早く、帰れ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:302:002",
+   "off": "0x23a",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/Nどれが欲しいんだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:302:003",
+   "off": "0x2b0",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/Nこれでいいんだな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:302:004",
+   "off": "0x2fa",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/Nふん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:302:005",
+   "off": "0x318",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/N何か足らんのではないか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:302:006",
+   "off": "0x376",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/N道具置き場がいっぱいだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:302:007",
+   "off": "0x3c0",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/N仕事だと…。/N助けなど、必要ないわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:302:008",
+   "off": "0x3fc",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/Nもうないぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:302:009",
+   "off": "0x42a",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/Nそうか。/Nならば、こき使ってやるぞ。/N覚悟はいいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:302:010",
+   "off": "0x484",
+   "max": 252,
+   "speaker": "虎徹",
+   "box": "dialogue",
+   "jp": "#2＜虎徹＞#0/N頼んだぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 232,
+ "size": 1116,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:232:000",
+   "off": "0x8a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうわあ、すごいや！/N見たこともない御馳走が、/Nこんなに……？！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:001",
+   "off": "0xe6",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nどんどん食べて、先生。/N餃子、焼売、春巻……まだまだ/Nいろいろ作るからね！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:002",
+   "off": "0x144",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nみんな中国の料理か……、/Nもぐもぐ……うーん、うまい！/Nこりゃ、料理屋が開けるよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:003",
+   "off": "0x1b0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0驚いたな、麗琳に/Nこんな才能があったとは……。/Nきっと、/Nいいお嫁さんになれるね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:004",
+   "off": "0x20e",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nえへへ、そお？/Nじゃ、次はいよいよ、/N特製の中華饅頭を……熱っ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:005",
+   "off": "0x262",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nだ、大丈夫かい？！/N火傷しなかった？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:006",
+   "off": "0x2a4",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nへーき、へーき。/Nはい、ふかふかのお饅頭、/N熱いうちに食べてね！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:007",
+   "off": "0x2f8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうわっ、５個も？/Nた、食べ切れるかな……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:008",
+   "off": "0x340",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N食べて！/N先生、ほめてくれたでしょ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:009",
+   "off": "0x37c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0麗琳の得意料理、/N全部食べてもらうんだもん！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:010",
+   "off": "0x3b0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nええっ、まだ作るの？/Nこれって……もしかして？/N満漢全席ってやつ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:232:011",
+   "off": "0x410",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nそうよ、/Nまだまだ続くからね！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

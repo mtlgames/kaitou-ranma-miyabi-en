@@ -1,0 +1,151 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 25,
+ "size": 1652,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:025:000",
+   "off": "0x10e",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nそうか。そうだろうな……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:001",
+   "off": "0x1cc",
+   "max": 252,
+   "speaker": "大岡忠祐",
+   "box": "dialogue",
+   "jp": "#2＜大岡忠祐＞#0/Nはっ、不明朗な金の流れが/N修兵塾には認められます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:002",
+   "off": "0x21e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0あと、例の放火犯と盗賊団/Nですが出現位置と風姿が/N酷似しています。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:003",
+   "off": "0x270",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0こいつらは、/Nまず同一犯でしょう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:004",
+   "off": "0x2a2",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/N放火と連続強盗か……。/N火盗あらため方の長谷川が/N黙ってはおるまいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:005",
+   "off": "0x30a",
+   "max": 252,
+   "speaker": "大岡忠祐",
+   "box": "dialogue",
+   "jp": "#2＜大岡忠祐＞#0/Nあとひとつ、/N要望がございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:006",
+   "off": "0x3ca",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/N何だ、忠祐。お前が俺に/N要望などめずらしいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:007",
+   "off": "0x41a",
+   "max": 252,
+   "speaker": "大岡忠祐",
+   "box": "dialogue",
+   "jp": "#2＜大岡忠祐＞#0/N上様のお庭番の行動が/N目立ちすぎます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:008",
+   "off": "0x460",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0奉行所の与力達も、お庭番を/N盗賊団と間違える始末です。/Nもうすこしおとなしく/Nさせてはもらえませんか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:009",
+   "off": "0x4d6",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nはっはっはっ。すまんすまん、/Nおとなしくするように/N俺から言っておく。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:010",
+   "off": "0x53e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0な、雪芽殿？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:011",
+   "off": "0x5da",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nはい、/N何かおっしゃいました？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:025:012",
+   "off": "0x61a",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nはっはっはっはっはっ。/Nいや、なんでもない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

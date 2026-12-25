@@ -1,0 +1,272 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 234,
+ "size": 2250,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:234:000",
+   "off": "0xb4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N風邪、ひどくなったって？/N大丈夫かい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:001",
+   "off": "0x13c",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nあ、新十郎先生！/Nコホン、コホッ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:002",
+   "off": "0x17e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0へ、へーきだよ。/Nちょっと熱が出ただけね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:003",
+   "off": "0x1b4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N紗奈さんが、/N風邪だから安静にしてなさい/Nって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:004",
+   "off": "0x202",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0子供がかかると、/N危ない病気なんだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:005",
+   "off": "0x238",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N心配しないで、先生。/N麗琳、熱、ないよ。/Nほんとだよ……！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:006",
+   "off": "0x28a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nふふっ、怪しいもんだ。/Nどれどれ……？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:007",
+   "off": "0x2ce",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ほーらみろ、/Nこんな熱いじゃないか……！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:008",
+   "off": "0x306",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nだ、だめよ、先生！/Nそんなことしたら、/N風邪がうつってしまうよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:009",
+   "off": "0x364",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "choice",
+   "jp": "#3＜楯岡新十郎＞#0/N大丈夫、/N「人にうつすと早く直るよ」/N「風邪なんかうつらないさ」&060",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:010",
+   "off": "0x448",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N恥ずかし……でも、/Nひんやりして気持ちいいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:011",
+   "off": "0x492",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0先生、/N人にうつすと早く治るの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:012",
+   "off": "0x4be",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N日本では、そう言われてるね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:013",
+   "off": "0x4f8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0でも、風邪をひいたら/N薬を飲んで眠るのが/N一番だよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:014",
+   "off": "0x57c",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nわかったよ。麗琳、薬、飲む。/Nでも先生、もう少しだけ/Nこうしてて。いいでしょ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:015",
+   "off": "0x5e2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nやれやれ、/N本当にうつっちゃうかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:016",
+   "off": "0x6a4",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nどうしてうつらないの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:017",
+   "off": "0x6d2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそりゃ、鍛えてるからさ。/N常に心身を鍛練してるから、/N風邪なんかひかないの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:018",
+   "off": "0x740",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nそうかあ……。/Nじゃ、麗琳も鍛える。/N稽古するよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:019",
+   "off": "0x78a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nああ、風邪が治ったらね。/N薬を飲んで、/Nゆっくり休むんだぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:020",
+   "off": "0x7e8",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nはーい。/Nでも……先生？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:021",
+   "off": "0x818",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうん？　なんだい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:022",
+   "off": "0x84c",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N美憐が……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:234:023",
+   "off": "0x874",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「新の字はバカだから/N風邪ひかないんだ」/Nって言ってたけど……？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,184 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 191,
+ "size": 1552,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:191:000",
+   "off": "0xb0",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N……はい、どうも。/N料理屋の仕出しって高いのね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:001",
+   "off": "0x100",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0お代は藤城の屋敷に/Nツケといて……/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:002",
+   "off": "0x12e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N小春、なにやってんの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:003",
+   "off": "0x166",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N新十郎！　い、いつの間に！？/Nあのね、違うのよ、これはね、/Nこれは……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:004",
+   "off": "0x1ca",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N料理屋の出前……だよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:005",
+   "off": "0x204",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nだって、だって……/Nお料理、失敗しちゃったんだ/Nもの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:006",
+   "off": "0x256",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nだからって、/N料理屋に頼まなくっても/Nいいんじゃないの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:007",
+   "off": "0x2b0",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nちがうの！　あたしは、新十郎/Nに美味しいものを食べさせて/Nあげたかったの！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:008",
+   "off": "0x316",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそ、それは嬉しいよ。だけど、/N小春の作った失敗作ってのは？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:009",
+   "off": "0x372",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nだめー。ぜ～ったいにマズい/Nもの。砂糖と塩をまちがえたし/N煮物も焦がして……/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:010",
+   "off": "0x3de",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ご飯なんか、水が多すぎて/Nおかゆよ、おかゆ。/Nおまけに……/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:011",
+   "off": "0x424",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N待った！　小春は一生懸命作っ/Nたんだろ。だったら、たとえま/Nずくたって、美味しいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:012",
+   "off": "0x49a",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nな、なに矛盾したこと/N言ってんのよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:013",
+   "off": "0x4de",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0そこまで言うなら、/N一口でも食べてみなさいよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:014",
+   "off": "0x518",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nでは、苦心作をいただきますか/N……うぐっ！　ほ、ほらね、ま/Nずいけど美味しいよ。うぷ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:191:015",
+   "off": "0x590",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nだから駄目って言ったのに！　/Nかっこつけちゃって、/Nもう、新十郎の、馬鹿……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

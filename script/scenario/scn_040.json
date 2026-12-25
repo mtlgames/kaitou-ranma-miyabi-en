@@ -1,0 +1,228 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 40,
+ "size": 2118,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:040:000",
+   "off": "0x11c",
+   "max": 252,
+   "speaker": "町人たち",
+   "box": "dialogue",
+   "jp": "#2＜町人たち＞#0/N火事だあ！/N日本橋の大店から火が出たぞ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:001",
+   "off": "0x160",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうわっ、/N冬でもないのに、最近やけに/N火事が多いな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:002",
+   "off": "0x1f6",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nおっ、新十郎さん。/Nいいところへ来なすった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:003",
+   "off": "0x23c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N辰五郎さん！　大丈夫ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:004",
+   "off": "0x27a",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/N平気だ。うちの若いのが消しに/Nかかってる。けどよ、あれをな/Nんとかしてくんねえかい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:005",
+   "off": "0x2ee",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえ、あれ？！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:006",
+   "off": "0x3b0",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/N火事と喧嘩は江戸の華ってね！/Nめ組のみんな、しっかりやっと/Nくれよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:007",
+   "off": "0x40c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nみ、美憐さん？！/N危ないから降りてください！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:008",
+   "off": "0x456",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nあらやだ、新の字かい？/Nなんであんたがここに……/N用事が済んじゃいないんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:009",
+   "off": "0x4be",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0まだおりるわけには行かないね。/Nでもさ、別に遊びで上った/Nわけじゃないんだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:010",
+   "off": "0x514",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nとても信じらんないなあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:011",
+   "off": "0x54a",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/N付け火かどうか調べてたの！/Nほら、やっぱりだ。火元は/N火の気のない奥座敷だよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:012",
+   "off": "0x5b4",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nなんだって！？　盗賊どもめ、/Nひでえことをしやがるぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:013",
+   "off": "0x600",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあいつらが、また放火を？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:014",
+   "off": "0x636",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nおうよ。連中、あちこちに火を/N点けちゃあ、盗みを働いてやが/Nるんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:015",
+   "off": "0x690",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nただの盗賊じゃないようだね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:016",
+   "off": "0x6ca",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/N新の字もそう思うだろ？/Nだーから、アタイも調べてたん/Nじゃないの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:017",
+   "off": "0x724",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nなんだ、そうだったのか。/N美憐さん、怒ったりしてすみま/Nせんでした。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:018",
+   "off": "0x786",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nやれやれ……ったく、新十郎さ/Nんは呆れたお人よしだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:040:019",
+   "off": "0x7d6",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nふふっ、いいのいいの。/Nそこが新の字のいいとこなの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

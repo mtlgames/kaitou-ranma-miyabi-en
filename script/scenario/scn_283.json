@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 283,
+ "size": 394,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:283:000",
+   "off": "0x52",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あれ？/N珍しいな……。/N境内に人が……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:283:001",
+   "off": "0x80",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "巫女さん……じゃ無いよな。/N修験者みたいな服装だけど、/Nそんな感じでも無いし……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:283:002",
+   "off": "0xd8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "凄いな、辺りが鳥だらけだ。/N何か話し掛けてるみたい/Nだけど……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:283:003",
+   "off": "0x11e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "うかつに近づいてあの鳥たちを/N驚かせちゃうのもなんだから、/N日を改めて来ようっと……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

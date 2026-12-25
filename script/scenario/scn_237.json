@@ -1,0 +1,96 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 237,
+ "size": 830,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:237:000",
+   "off": "0xa4",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生！/Nこれを読んでください！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:237:001",
+   "off": "0xe0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nん？/N手紙？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:237:002",
+   "off": "0x10a",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N絶対に読んでね！！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:237:003",
+   "off": "0x162",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nなになに。/N「明日、浅草の上野公園にある/N運命の木の下で待っています」/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:237:004",
+   "off": "0x1c6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0何なんだ、これは？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:237:005",
+   "off": "0x1ea",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N明日？　う～ん、どうしよう？/N「絶対に行こう」/N「用事があったような……」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:237:006",
+   "off": "0x266",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N絶対に行こう。/Nなんだか胸騒ぎがするんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:237:007",
+   "off": "0x2c4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nごめん、麗琳。/Nその日はどうしても用事が……。/Nあとで謝っておかなきゃな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

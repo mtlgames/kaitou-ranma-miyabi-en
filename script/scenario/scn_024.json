@@ -1,0 +1,206 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 24,
+ "size": 2492,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:024:000",
+   "off": "0x11a",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nして、雪芽。/N調査の進行状況は？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:001",
+   "off": "0x1dc",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/N例の材木問屋、仕入れの流れに/N不自然な点が多すぎますね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:002",
+   "off": "0x236",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0放火のある直前に限って荷が/N港に着いています。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:003",
+   "off": "0x2f4",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nやはりな……。/N千尋、例の道場の件は/Nどうなっている？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:004",
+   "off": "0x3cc",
+   "max": 252,
+   "speaker": "大河内千尋",
+   "box": "dialogue",
+   "jp": "#2＜大河内千尋＞#0/Nなにやら、怪しげな建物を/N四谷界隈に建設中です。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:005",
+   "off": "0x41e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0道場でもなく、城でもなく、/Nまったく謎です。そこに/N怪しげな物を持ち込んでいる/Nのも確認済みです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:006",
+   "off": "0x490",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/N怪しいもの？/N爆薬や大砲のたぐいか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:007",
+   "off": "0x4d6",
+   "max": 252,
+   "speaker": "大河内千尋",
+   "box": "dialogue",
+   "jp": "#2＜大河内千尋＞#0/Nいえ、なにやら邪教で用いる/Nような書物や偶像です。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:008",
+   "off": "0x52a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0南蛮からの物も、/N見受けられました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:009",
+   "off": "0x5de",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nなるほどな、怪しいことは/N怪しいが……/N接点にはならないな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:010",
+   "off": "0x63c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0継続して調査してくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:011",
+   "off": "0x662",
+   "max": 252,
+   "speaker": "大河内千尋",
+   "box": "dialogue",
+   "jp": "#2＜大河内千尋＞#0/Nははっ、上様。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:012",
+   "off": "0x692",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/N若菜……お前は……/Nお前の話はまた今度聞く。/N今日は帰っていいぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:013",
+   "off": "0x776",
+   "max": 252,
+   "speaker": "大河内若菜",
+   "box": "dialogue",
+   "jp": "#2＜大河内若菜＞#0/Nええーっ、せっかく今日は/N新しくかけられたお芝居の/N話をしようと思ったのに。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:014",
+   "off": "0x7e4",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nだから、それはまだ俺も観て/Nおらんのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:015",
+   "off": "0x82e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0話の筋を教えおったら打ち首/Nだからな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:016",
+   "off": "0x864",
+   "max": 252,
+   "speaker": "大河内若菜",
+   "box": "dialogue",
+   "jp": "#2＜大河内若菜＞#0/Nふええええー、つまんなーい。/Nとっても面白いのに、/Nとくにどんでん返しが……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:024:017",
+   "off": "0x954",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nよいよい、下がれ。/Nくれぐれも敵に/N悟られるなよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 170,
+ "size": 16,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:170:000",
+   "off": "0x0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ダミー/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

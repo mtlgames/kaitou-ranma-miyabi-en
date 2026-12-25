@@ -1,0 +1,85 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 278,
+ "size": 692,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:278:000",
+   "off": "0x52",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0楯岡新十郎の名は、/N江戸随一の剣豪として、/N津々浦々にまで知れ渡った。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:278:001",
+   "off": "0xa0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0全国から弟子志願者と挑戦者が/N殺到したが、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:278:002",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0新十郎はよほど気に入った者/N以外、そういう手合いは/N相手にしなかった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:278:003",
+   "off": "0x120",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0そして、修行を続けると同時に/N剣術家がどうあるべきかを/N思索、それを一冊の書に/Nまとめた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:278:004",
+   "off": "0x182",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0その著書を『活人書』という。/N『五輪書』や『葉隠』と並ぶ/Nこの名著は、将軍義宗により/N武士道の教書に指定された。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:278:005",
+   "off": "0x1fa",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0剣豪楯岡新十郎の名は、/N『活人書』と共に/N長く後世に伝えられる/Nことになる……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:278:006",
+   "off": "0x252",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N剣の道は人を斬るに非ず。/N人を活かすが/N真の剣の道なり。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

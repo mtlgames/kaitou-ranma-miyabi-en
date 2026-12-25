@@ -1,0 +1,184 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 106,
+ "size": 1518,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:106:000",
+   "off": "0xac",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nねえ、真壁さん？/Nいるんでしょ、真壁さーん？！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:001",
+   "off": "0x152",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N呼んだかな、小石川殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:002",
+   "off": "0x188",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nやっぱりいましたわね。/Nちょっとお聞きしたいことが/Nありましたの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:003",
+   "off": "0x1ec",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nな、何かな。/N急にあらたまって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:004",
+   "off": "0x22c",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nええ、/N真壁さんの回復具合のこと/Nですわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:005",
+   "off": "0x278",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お体の方はもう完治されている/Nと思いますが……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:006",
+   "off": "0x2b6",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nああ、/N小石川殿の治療のおかげで、/Nもう元通りだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:007",
+   "off": "0x308",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nですけど、記憶の方はさっぱり/N思い出せないんですよね？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:008",
+   "off": "0x360",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nああ、名前以外は……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:009",
+   "off": "0x396",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N本当に、思い出せないんです/Nね？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:010",
+   "off": "0x3d8",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nすまん。こればかりはな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:011",
+   "off": "0x410",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N別に謝る必要はありませんわ。/Nまだ頭の怪我については/N分からないことも多いのです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:012",
+   "off": "0x484",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "真壁さんのお力になれなくて、/N残念です。/Nでも……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:013",
+   "off": "0x4c6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これはわたくしのカンなの/Nですが、最近の真壁さん、/N記憶が戻っているように/N見えることがあるのです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:014",
+   "off": "0x538",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nい、いや。そんなことはない。/N小石川殿の勘違いでは/Nないのかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:106:015",
+   "off": "0x598",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nそうですかあ、/Nでも気になりますわぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

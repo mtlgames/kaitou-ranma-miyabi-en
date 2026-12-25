@@ -35,14 +35,26 @@ A choice is one message: prompt, then `/N`-separated options, ended by `&060`.
 - Scripts load at 0x800F8000 (ip reset, 0x8002A540); largest today 27,116 bytes. What lies above is not
   yet checked: **the size limit is unknown** (phase 5).
 
-## Other text
+## Other text (verified: `tools/extract.py verify`)
 
-| Where | What | State |
+Extracted with `tbl/jp.tbl` (1,970 entries, printable ASCII + every cp932 character used across all 4 sources;
+zero duplicate Unicode mappings, byte-exact roundtrip verified by `tests/test_extract.py`).
+
+| Where | What | Extracted |
 |---|---|---|
-| `SLPS_018.25` 0x800123E4-0x8009C404 | 414 Shift-JIS runs: memory-card messages, item/place names, menus | found by scan; pointer references not yet mapped |
-| `MG.FAR` entries 0-3 | minigame and album menu text, with absolute pointers into an overlay | found by scan |
-| `GRAPH.FAR` entries 25-35 | dojo-management dialogue: u32 offset tables + NUL-terminated strings with `/N` | found by scan; table layout to be mapped in phase 4 |
-| `GRAPH`, `MG0/1/2/9`, `SOUND` other entries | no Shift-JIS text, unpacked entries included | scanned (strings with 2+ kana) |
+| `SLPS_018.25` (12 pools) | save header (`0x800123E4`), memcard (`0x800124DC-0x80012944`), dojo UI (`0x80012BF4-0x80013069`), battle moves (`0x80013974-0x800139A1`), items/events (`0x80013CDC-0x800145DE`), nav/dojo/battle labels, actors, places/items (`0x8009BF6C-0x8009C413`), plus 2 glyph-preload strings (`0x80012944`, `0x80013910`) | 267 strings (`script/exe/exe.json`), all `u32` and MIPS `lui+addiu`/`lui+ori` refs recorded and verified |
+| `MG.FAR` entries 0-3 (base `0x80120000`) | `MG[0]`: menu/album UI (18 incl. 2 preload charset strings at `0x10C`, `0x170`); `MG[1]`: yabusame help (10); `MG[2]`: swordsmanship help (11, uses `#2`/`#4`/`#6`/`#7`); `MG[3]`: album CG titles (132 `u32` ptrs) | 171 strings (`script/mg/mg_000..003.json`), all refs verified |
+| `GRAPH.FAR` entries 25-35 | dojo-management dialogue: 2-level `u32` offset table (`top_offsets` -> subtables -> NUL-terminated cp932 strings with `/N`, `/P`, `#0/#1/#3`); 0 unpointed strings | 1,301 strings (`script/graph/graph_025..035.json`), byte-exact rebuild verified |
+| `GRAPH`, `MG0/1/2/9`, `SOUND` other entries | no Shift-JIS text, unpacked entries and `MG2.FAR` 14-29 included | scanned |
+
+## Original script quirks (preserved verbatim for roundtrip)
+
+- `scn:131` (4 messages at `0x1a16`, `0x1ad6`, `0x1b40`, `0x204c`): literal `/NFACE` placeholder.
+- `scn:299@0x336`: typo `/お気持ちだけいただきますわ。P` (extra `/` before お, missing `/` before `P`).
+- `graph:027` (`0x3124`, 3-byte NUL pad): typo `はい。わかりました。P` (missing `/` before `P`).
+- `exe:80012944`, `exe:80013910`, `mg:000:010c`, `mg:000:0170`: glyph-preload charset strings (marked `status: "data"`).
+- `exe:800145E0+`: leftover ASCII debug menu strings (`STAFF ROLL`, `DAY EDIT`, ...); `0x8009C9F0+`: ASCII calendar/UI labels (`DAY`, `WEEK`, `MONTH`, `YEAR`, `SUN`-`MON`).
+- Control codes across all sources: `/N`, `/P`, `#0`-`#7`, `&060`/`&030`/`&020`, `<1`/`<2`. Zero control bytes `0x01`-`0x1F`, zero leading/trailing spaces in `SCENARIO.FAR`.
 
 ## Glyphs and layout
 

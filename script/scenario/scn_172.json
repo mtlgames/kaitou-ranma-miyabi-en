@@ -1,0 +1,250 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 172,
+ "size": 1892,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:172:000",
+   "off": "0xa4",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N御免。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:001",
+   "off": "0xd8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nお役目ご苦労様です。/Nまた急務ですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:002",
+   "off": "0x118",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/Nうむ。今宵から一週間、/N楯岡道場の門弟を率いて/N深夜の巡回を行って欲しい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:003",
+   "off": "0x180",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N例の盗賊団ですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:004",
+   "off": "0x1ac",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/Nそうだ。/Nせめて放火だけでも/N避けなくてはな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:005",
+   "off": "0x1f8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nわかりました。/Nお任せください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:006",
+   "off": "0x232",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/Nうむ。/N頼んだぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:007",
+   "off": "0x29e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nう～ん。/N誰に行ってもらおうかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:008",
+   "off": "0x2e0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「琴原淑乃」/N「藤城小春」/N「小石川紗奈」/N他の人にする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:009",
+   "off": "0x350",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「花房美憐」/N「兜山大悟」/N「楯岡新十郎」/Nやっぱり前の三人から選ぶ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:010",
+   "off": "0x3b4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「花房美憐」/N「真壁重蔵」/N「楯岡新十郎」/Nやっぱり前の三人から選ぶ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:011",
+   "off": "0x418",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「花房美憐」/N「穂村武丸」/N「楯岡新十郎」/Nやっぱり前の三人から選ぶ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:012",
+   "off": "0x47c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「花房美憐」/N「麗琳」/N「楯岡新十郎」/Nやっぱり前の三人から選ぶ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:013",
+   "off": "0x4e0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N淑乃さんにお願いしよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:014",
+   "off": "0x52a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nよし、小春に行ってもらおう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:015",
+   "off": "0x578",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N紗奈さんなら間違いないな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:016",
+   "off": "0x5c4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nよし、美憐さんに頼もう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:017",
+   "off": "0x612",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N武丸なら……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:018",
+   "off": "0x64e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N大悟さんなら、安心だな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:019",
+   "off": "0x698",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N真壁さんなら/Nいいだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:020",
+   "off": "0x6e4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N麗琳に任せてみよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:172:021",
+   "off": "0x72a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N僕が行こう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 227,
+ "size": 1552,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:227:000",
+   "off": "0x108",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあ、真壁さん。/N最終審査どうでした？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:001",
+   "off": "0x14e",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N優勝したよ。/N浮世絵を描くそうだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:002",
+   "off": "0x190",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0そこで、新十郎殿……/N頼みがある。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:003",
+   "off": "0x1be",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい、なんです？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:004",
+   "off": "0x1f0",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N稽古をしてもらえないか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:005",
+   "off": "0x224",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nかまいませんけど……、/Nああ、稽古の様子を絵に/Nするんですね？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:006",
+   "off": "0x284",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nそのようなものだ、参るぞ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:007",
+   "off": "0x360",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nいい汗をかいた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:008",
+   "off": "0x38c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nふう、やっぱり真夏の稽古は/Nバテますねえ……あっ、まさか/N汗をかくために稽古を？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:009",
+   "off": "0x3fe",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nふっ、活人剣はいいな、/N新十郎殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:010",
+   "off": "0x440",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0拙者が日の当たる場所に/N出ようとは……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:011",
+   "off": "0x474",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N真壁さんには意義のある/N優勝でしたね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:012",
+   "off": "0x4b8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0どうです、江戸中の評判に/Nなった感想は？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:013",
+   "off": "0x4f0",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N素性が知れると、/N命を狙われることがふえるかも/N知れんな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:014",
+   "off": "0x546",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nええっ！/Nまずいじゃないですか！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:015",
+   "off": "0x588",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nかまわん……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:227:016",
+   "off": "0x5b6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0生き方を変えるには、/Nそれなりの代償がともなう/Nものだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

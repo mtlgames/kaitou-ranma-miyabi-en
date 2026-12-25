@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 143,
+ "size": 970,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:143:000",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/N御免ください。/N新十郎さんは/Nいるかい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:143:001",
+   "off": "0x124",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあっ、辰五郎さん。/Nどうなさいました？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:143:002",
+   "off": "0x164",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/N今日は頼み事をしに/Nきたんでさあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:143:003",
+   "off": "0x1a0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N何でしょうか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:143:004",
+   "off": "0x1c8",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/N放火を防ぐために、町火消しが/N夜回りをしてるんだけどよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:143:005",
+   "off": "0x216",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0仁平の奴が風邪で/N寝込んじまってな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:143:006",
+   "off": "0x246",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nわかりました。/Nそれで僕が仁平さんの代わりに/N巡回をすればいいんですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:143:007",
+   "off": "0x2a8",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nおっ。察しがいいねえ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:143:008",
+   "off": "0x2d4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "手前勝手な頼みだが、なんとか/Nやってもらえないかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:143:009",
+   "off": "0x312",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nええ、大丈夫ですよ。/N僕にも何かができないかと/N思っていたところですから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:143:010",
+   "off": "0x376",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nありがてえ。/Nそれじゃ、/Nよろしく頼みますぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

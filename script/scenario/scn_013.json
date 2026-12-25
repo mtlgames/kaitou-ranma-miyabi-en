@@ -1,0 +1,151 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 13,
+ "size": 1280,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:013:000",
+   "off": "0xb2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nさあて、/Nだいぶ遅くなっちゃったな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:001",
+   "off": "0xf4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0うわわっ、なんだっ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:002",
+   "off": "0x158",
+   "max": 252,
+   "speaker": "少女",
+   "box": "dialogue",
+   "jp": "#2＜少女＞#0/Nあっ、大丈夫ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:003",
+   "off": "0x184",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nええ、だいじょうぶです。/Nすいませんぼーっとしてて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:004",
+   "off": "0x1da",
+   "max": 252,
+   "speaker": "少女",
+   "box": "dialogue",
+   "jp": "#2＜少女＞#0/Nそれはよかったですわ。/Nわたくしもちょっと考え事を/Nしていて、不注意でした。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:005",
+   "off": "0x23e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそんな全然平気ですから。/Nそれより、こんな夜更けに女の/N人の一人歩きは危険ですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:006",
+   "off": "0x2ae",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0こんな遅くまで/Nどうかしたのですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:007",
+   "off": "0x2e2",
+   "max": 252,
+   "speaker": "少女",
+   "box": "dialogue",
+   "jp": "#2＜少女＞#0/N往診の帰りなんです。/N病気は時間を選びません/Nからね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:008",
+   "off": "0x330",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N往診……。/Nなるほど、/Nお医者さんでしたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:009",
+   "off": "0x37e",
+   "max": 252,
+   "speaker": "お医者さんの少女",
+   "box": "dialogue",
+   "jp": "#2＜お医者さんの少女＞#0/Nええ、でもわたくしなんて/Nまだ手伝いだけで、たいした/Nことはできませんけれど。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:010",
+   "off": "0x3f4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0これからの時期は食べ物に/N気をつけて下さいね。/N食中たりが流行っています/Nからね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:011",
+   "off": "0x452",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうですね。/N気をつけます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:013:012",
+   "off": "0x490",
+   "max": 252,
+   "speaker": "お医者さんの少女",
+   "box": "dialogue",
+   "jp": "#2＜お医者さんの少女＞#0/Nわたくしも早く帰ることに/Nいたします。/Nそれでは、ごきげんよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

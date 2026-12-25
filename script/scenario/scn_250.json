@@ -1,0 +1,74 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 250,
+ "size": 558,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:250:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0藤城小春はその後、/N親が勝手にきめた相手との/N縁談を嫌がって家出し、/N新十郎に同行した。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:250:001",
+   "off": "0xc4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0世間では駆け落ちだと/N噂されたが、/N本人は気にしていない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:250:002",
+   "off": "0x10a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0むしろそう言われることを/N喜んでいるようだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:250:003",
+   "off": "0x142",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N駆け落ちって、/Nいっぺんやって/Nみたかったのよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:250:004",
+   "off": "0x190",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ああ、許されざる恋って/N燃えるわぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:250:005",
+   "off": "0x1bc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nほとぼりがさめたら、/Nちゃんと藤城の実家に/N挨拶に行くんだからな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

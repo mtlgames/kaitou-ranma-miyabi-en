@@ -1,0 +1,195 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 85,
+ "size": 1076,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:085:000",
+   "off": "0xda",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:001",
+   "off": "0x10e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "『塔一階』/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:002",
+   "off": "0x12e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/Nうっ、相手が多すぎるわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:003",
+   "off": "0x162",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜盗賊団＞/Nきさまももうおしまいだな。/N覚悟！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:004",
+   "off": "0x19e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/Nここまでか……。/N新十郎さん、後を頼みます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:005",
+   "off": "0x1e2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "『塔一階』/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:006",
+   "off": "0x1fa",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/Nくっ、相手が多すぎる……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:007",
+   "off": "0x230",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜盗賊団＞/Nきさまももうおしまいだな。/N覚悟！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:008",
+   "off": "0x26c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/Nもうダメ。/N……新十郎、ごめん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:009",
+   "off": "0x2a4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "『塔一階』/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:010",
+   "off": "0x2bc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/N相手が多すぎますわ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:011",
+   "off": "0x2f2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜盗賊団＞/Nきさまももうおしまいだな。/N覚悟！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:012",
+   "off": "0x32e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/N……もう限界です。/N新十郎さま、ごめんなさい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:013",
+   "off": "0x376",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "『塔一階』/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:014",
+   "off": "0x38e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/Nくっ、相手が多すぎるぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:015",
+   "off": "0x3c2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜盗賊団＞/Nきさまももうおしまいだな。/N覚悟！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:085:016",
+   "off": "0x3fe",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/Nこれまでか。/N……新の字、悪い。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 127,
+ "size": 864,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:127:000",
+   "off": "0xc6",
+   "max": 252,
+   "speaker": "狭山沖次",
+   "box": "dialogue",
+   "jp": "#2＜狭山沖次＞/N#0失礼、新十郎殿は/Nおられるか？？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:127:001",
+   "off": "0x112",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0あ、鍛冶の狭山さん。/Nどうしたんですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:127:002",
+   "off": "0x154",
+   "max": 252,
+   "speaker": "狭山沖次",
+   "box": "dialogue",
+   "jp": "#2＜狭山沖次＞/N#0新十郎殿の道場で/N剣術指南の師範を/N探していると聞いてな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:127:003",
+   "off": "0x1a6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0売り込みに参ったのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:127:004",
+   "off": "0x1c8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0売り込み？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:127:005",
+   "off": "0x1ec",
+   "max": 252,
+   "speaker": "狭山沖次",
+   "box": "dialogue",
+   "jp": "#2＜狭山沖次＞/N#0ああ、拙者、/N昔は剣士だったのだがな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:127:006",
+   "off": "0x22a",
+   "max": 252,
+   "speaker": "狭山沖次",
+   "box": "dialogue",
+   "jp": "#2＜狭山沖次＞/N#0楯岡道場の人たちの姿を見たら/N久しく消えていた剣士の魂が/N騒ぎ出してな……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:127:007",
+   "off": "0x28e",
+   "max": 252,
+   "speaker": "狭山沖次",
+   "box": "dialogue",
+   "jp": "#2＜狭山沖次＞/N#0これもまた、よい機会では/Nないかと思ったのだが、/Nいかがなものだろう？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:127:008",
+   "off": "0x2f0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0……そうなんですか。/Nとても助かります。/N是非、よろしくお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

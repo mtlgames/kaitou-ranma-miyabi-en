@@ -1,0 +1,162 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 225,
+ "size": 1266,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:225:000",
+   "off": "0xea",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N新十郎殿、用件とは？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:001",
+   "off": "0x11a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N真壁さんにお渡したいものが/Nあるんですよ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:002",
+   "off": "0x16a",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれは甲賀忍びの……？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:003",
+   "off": "0x19c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N真壁さんのと同じにあつらえる/Nの、苦労したんですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:004",
+   "off": "0x1f2",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N何故、新十郎殿が/N拙者の忍び装束を？/N解せんな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:005",
+   "off": "0x23e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこ、恐い顔しないでよ。/Nただ、「新しい方がいいかな」/Nって思っただけです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:006",
+   "off": "0x2aa",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N深いな……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:007",
+   "off": "0x2d2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえっ？　なにがです？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:008",
+   "off": "0x308",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nつまり、気持ちを切り替えろと/N言うのだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:009",
+   "off": "0x34e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nまあ、そうとも言いますね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:010",
+   "off": "0x38a",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N返り血にまみれた忍び装束を/N捨て、改めて活人の忍びとして/N生きよと……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:011",
+   "off": "0x3ee",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nも、もちろんです。/Nいや、わかってもらえて/Nよかったなあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:012",
+   "off": "0x44a",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nかたじけない、新十郎殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:225:013",
+   "off": "0x47e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nははは、参ったな。/N（着替えが必要かと思っただけ/Nなんだけど結果オーライか）/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

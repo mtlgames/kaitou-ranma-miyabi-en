@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 259,
+ "size": 440,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:259:000",
+   "off": "0x70",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0花房美憐はその後、/N禁令を破って海外に渡る。/Nそして、海賊になった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:259:001",
+   "off": "0xc0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0琉球、清国、ルソン、/Nシャムなどで派手に暴れ、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:259:002",
+   "off": "0xfa",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0さらには遠く印度、欧羅巴、/N亜米利加にまで遠征したと/N伝えられる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:259:003",
+   "off": "0x148",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/N世界の海はあたいの海だ！/N誰もあたいを縛ることなんて/Nできないよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

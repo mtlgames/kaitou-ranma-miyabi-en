@@ -1,0 +1,140 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 179,
+ "size": 1256,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:179:000",
+   "off": "0xac",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nいい匂い……味噌の香りって、/Nなんだかほっとするなあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:001",
+   "off": "0x104",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nさあ新十郎さん、温かいうちに/N召し上がってくださいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:002",
+   "off": "0x156",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N昆布ダシで味噌をといて、/Nアサリとネギの薄切り……/Nこれ、深川鍋ですね？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:003",
+   "off": "0x1c0",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N凝った料理は苦手でも/Nこうした庶民の味には/N結構自信があるんですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:004",
+   "off": "0x220",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N僕も、こういう料理のほうが/N安心ですよ。/Nでは、いただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:005",
+   "off": "0x280",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nいかがです、お味のほうは？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:006",
+   "off": "0x2b6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nう、うまい！　美味しいです。/Nなんかこう、/Nすごく懐かしい感じの味で。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:007",
+   "off": "0x31e",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nそういえば、前に新十郎さんが/N風邪で寝込んだときにも、/N作ってあげましたっけ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:008",
+   "off": "0x388",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうか。僕にとっては、/N淑乃さんの料理が「おふくろの/N味」なのかもしれませんね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:009",
+   "off": "0x3fa",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nおふくろだなんて、いやな/N新十郎さん。私はどっちかと/Nいえば新十郎さんの……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:010",
+   "off": "0x464",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえっ？　なんですって？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:179:011",
+   "off": "0x49c",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nな、なんでもありませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

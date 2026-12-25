@@ -1,0 +1,19 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 312,
+ "size": 2928,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:312:000",
+   "off": "0xaf8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0次の背景へ/N次のキャラへ/N終了",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

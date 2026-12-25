@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 244,
+ "size": 400,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:244:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0琴原淑乃は、/N新十郎と共に旅に出た。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:244:001",
+   "off": "0x90",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0新十郎の修行の相手をし、/N共に鍛えあい、/N時には互いの隙をついて/N攻撃するという、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:244:002",
+   "off": "0xee",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0奇妙な旅である。/Nそれが淑乃なりの愛情なので/Nあろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:244:003",
+   "off": "0x130",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎様、隙あり！/Nまだまだ修行が/N足りませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

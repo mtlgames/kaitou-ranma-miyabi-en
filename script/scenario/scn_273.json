@@ -1,0 +1,74 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 273,
+ "size": 472,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:273:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0麗琳は、/N江戸に中国語塾を開いた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:273:001",
+   "off": "0x8e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0そして「江戸前留学」/Nという宣伝で生徒を/N集めている。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:273:002",
+   "off": "0xd0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0そこには、漢詩の好きな者など/N中国文化に興味を持つ者が/N集合して、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:273:003",
+   "off": "0x11e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0単なる語学塾を越えた塾に/Nなっているそうだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:273:004",
+   "off": "0x156",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nニーハオ！/N文化の交流はまず言葉から。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:273:005",
+   "off": "0x194",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0今日も元気に麗琳と/N勉強しましょうね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

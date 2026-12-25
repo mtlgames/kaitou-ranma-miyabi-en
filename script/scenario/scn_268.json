@@ -1,0 +1,41 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 268,
+ "size": 366,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:268:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0御前試合以後、兜山大悟にも、/Nある藩から士官の話が/N持ち込まれた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:268:001",
+   "off": "0xae",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0大悟は真っ先に父の墓に来て、/N悲願のお家再興がなったことを/N報告したという。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:268:002",
+   "off": "0x106",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/N父上、お喜びください。/N兜山家の汚名は/N返上されましたぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

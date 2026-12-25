@@ -1,0 +1,19 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 64,
+ "size": 236,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:064:000",
+   "off": "0xb0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nダミーかも…。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

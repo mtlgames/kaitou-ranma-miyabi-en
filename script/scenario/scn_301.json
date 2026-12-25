@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 301,
+ "size": 1206,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:301:000",
+   "off": "0x16a",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/N何か御用かな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:301:001",
+   "off": "0x1a4",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/Nお帰りですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:301:002",
+   "off": "0x1e8",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/N何をお求めですかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:301:003",
+   "off": "0x260",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/Nこれだね？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:301:004",
+   "off": "0x2a2",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/Nお大事に。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:301:005",
+   "off": "0x2c4",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/Nすまない。/Nこの薬の調合には/Nお金がかかるんです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:301:006",
+   "off": "0x33c",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/N道具置き場がいっぱいだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:301:007",
+   "off": "0x386",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/N今の君に頼める/N仕事はないよ。/Nまた、今度、きてくれるかい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:301:008",
+   "off": "0x3da",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/N他にはないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:301:009",
+   "off": "0x40a",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/Nそれならば、/Nこれをやってくれると、/N非常に助かるのだが。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:301:010",
+   "off": "0x46a",
+   "max": 252,
+   "speaker": "医者",
+   "box": "dialogue",
+   "jp": "#2＜医者＞#0/Nよろしく頼むよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

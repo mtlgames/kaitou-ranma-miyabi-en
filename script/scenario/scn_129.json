@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 129,
+ "size": 844,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:129:000",
+   "off": "0xc6",
+   "max": 252,
+   "speaker": "月島影綱",
+   "box": "dialogue",
+   "jp": "#2＜月島影綱＞/N#0楯岡新十郎殿。/N……おられるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:129:001",
+   "off": "0x112",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0はい、なんでしょうか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:129:002",
+   "off": "0x142",
+   "max": 252,
+   "speaker": "月島影綱",
+   "box": "dialogue",
+   "jp": "#2＜月島影綱＞/N#0ああ、今日は売り込みに/N参ったのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:129:003",
+   "off": "0x182",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0売り込み？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:129:004",
+   "off": "0x1a6",
+   "max": 252,
+   "speaker": "月島影綱",
+   "box": "dialogue",
+   "jp": "#2＜月島影綱＞/N#0拙者、楯岡の道場について/N見聞きし目が覚めたのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:129:005",
+   "off": "0x1f4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0目が覚めた？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:129:006",
+   "off": "0x21a",
+   "max": 252,
+   "speaker": "月島影綱",
+   "box": "dialogue",
+   "jp": "#2＜月島影綱＞/N#0ああ、ここでなら拙者の剣の腕も/N生かすことができると思ってな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:129:007",
+   "off": "0x270",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "よい機会と思ったのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:129:008",
+   "off": "0x28c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どうだろう、ひとつ、/N拙者を師範にやとわないか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:129:009",
+   "off": "0x2c6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0……なるほど、わかりました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:129:010",
+   "off": "0x2fc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0とても助かります。/Nこちらこそ、/Nよろしくお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

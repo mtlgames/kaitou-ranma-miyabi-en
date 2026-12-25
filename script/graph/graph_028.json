@@ -1,0 +1,1301 @@
+{
+ "source": "GRAPH.FAR",
+ "entry": 28,
+ "size": 6506,
+ "top_offsets": [
+  "0x2c",
+  "0x9c",
+  "0xbc",
+  "0xd8",
+  "0x108",
+  "0x120",
+  "0x130",
+  "0x150",
+  "0x180",
+  "0x188",
+  "0x190"
+ ],
+ "sub_table_start": "0x2c",
+ "text_start": "0x1a8",
+ "sub_count": 95,
+ "entries": [
+  {
+   "id": "graph:028:000",
+   "off": "0x1a8",
+   "ptrs": [
+    "0x2c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあら、新十郎さん。/Nどうかしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:001",
+   "off": "0x1e4",
+   "ptrs": [
+    "0x30"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N今日も元気そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:002",
+   "off": "0x21e",
+   "ptrs": [
+    "0x34"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N……何かご用？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:003",
+   "off": "0x242",
+   "ptrs": [
+    "0x38"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nもう少しで、できあがりますか/Nら、待っていて下さいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:004",
+   "off": "0x28e",
+   "ptrs": [
+    "0x3c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあら、新十郎さん。/Nどうかしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:005",
+   "off": "0x2ca",
+   "ptrs": [
+    "0x40"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあら、新十郎さん。/Nどうかしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:006",
+   "off": "0x306",
+   "ptrs": [
+    "0x44"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N今日も元気そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:007",
+   "off": "0x340",
+   "ptrs": [
+    "0x48"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N今日も元気そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:008",
+   "off": "0x37a",
+   "ptrs": [
+    "0x4c",
+    "0x50"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N……何かご用？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:009",
+   "off": "0x39e",
+   "ptrs": [
+    "0x54"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあら、新十郎さん。/Nどうかしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:010",
+   "off": "0x3da",
+   "ptrs": [
+    "0x58"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあら、新十郎さん。/Nどうかしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:011",
+   "off": "0x416",
+   "ptrs": [
+    "0x5c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N今日も元気そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:012",
+   "off": "0x450",
+   "ptrs": [
+    "0x60"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N今日も元気そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:013",
+   "off": "0x48a",
+   "ptrs": [
+    "0x64",
+    "0x68"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N……何かご用？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:014",
+   "off": "0x4ae",
+   "ptrs": [
+    "0x6c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあら、新十郎さん。/Nどうかしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:015",
+   "off": "0x4ea",
+   "ptrs": [
+    "0x70"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあら、新十郎さん。/Nどうかしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:016",
+   "off": "0x526",
+   "ptrs": [
+    "0x74"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N今日も元気そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:017",
+   "off": "0x560",
+   "ptrs": [
+    "0x78"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N今日も元気そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:018",
+   "off": "0x59a",
+   "ptrs": [
+    "0x7c",
+    "0x80"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N……何かご用？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:019",
+   "off": "0x5be",
+   "ptrs": [
+    "0x84"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあら、新十郎さん。/Nどうかしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:020",
+   "off": "0x5fa",
+   "ptrs": [
+    "0x88"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあら、新十郎さん。/Nどうかしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:021",
+   "off": "0x636",
+   "ptrs": [
+    "0x8c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N今日も元気そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:022",
+   "off": "0x670",
+   "ptrs": [
+    "0x90"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N今日も元気そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:023",
+   "off": "0x6aa",
+   "ptrs": [
+    "0x94",
+    "0x98"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N……何かご用？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:024",
+   "off": "0x6ce",
+   "ptrs": [
+    "0x9c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nそうですね。/Nたまには落ち着いて本を読むの/Nもいいですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:025",
+   "off": "0x71e",
+   "ptrs": [
+    "0xa0"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nごめんなさい。/N他に用事がありますので。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:026",
+   "off": "0x75c",
+   "ptrs": [
+    "0xa4"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さんがそう仰るのなら。/Nお薦めの本はありますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:027",
+   "off": "0x7a8",
+   "ptrs": [
+    "0xa8"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nごめんなさい……。これから出かけなければ/Nいけないの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:028",
+   "off": "0x7f4",
+   "ptrs": [
+    "0xac"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N……いいですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:029",
+   "off": "0x81a",
+   "ptrs": [
+    "0xb0"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N私よりもあなたの方が、/Nしっかり本を読むべきでは/Nないのですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:030",
+   "off": "0x870",
+   "ptrs": [
+    "0xb4"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nさすがは新十郎さん。/N日頃の精進があらわれて/Nいますね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:031",
+   "off": "0x8be",
+   "ptrs": [
+    "0xb8"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/Nこの道場の命運はあなたの/N見識にかかっているのですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:032",
+   "off": "0x918",
+   "ptrs": [
+    "0xbc"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nありがとう、新十郎さん。/Nでは、後のことはよろしく/Nお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:033",
+   "off": "0x970",
+   "ptrs": [
+    "0xc0"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nありがとう、新十郎さん。/Nでも、私は大丈夫ですよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:034",
+   "off": "0x9b8",
+   "ptrs": [
+    "0xc4"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nそうですね、そうします。/N新十郎さん。最近、道場主とし/Nての風格が出てきましたね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:035",
+   "off": "0xa20",
+   "ptrs": [
+    "0xc8"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N大丈夫ですよ。/N心配しないで。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:036",
+   "off": "0xa54",
+   "ptrs": [
+    "0xcc"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nわかりました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:037",
+   "off": "0xa78",
+   "ptrs": [
+    "0xd0"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nかまわないで下さい。/N自分のことは自分がよく知って/Nいます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:038",
+   "off": "0xaca",
+   "ptrs": [
+    "0xd4"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/Nうちに茶具がないのをご存じで/Nしたか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:039",
+   "off": "0xb14",
+   "ptrs": [
+    "0xd8"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nでは、新十郎さんの礼儀作法を/N拝見させていただきましよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:040",
+   "off": "0xb64",
+   "ptrs": [
+    "0xdc"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nごめんなさい。/Nまた、日を改めて誘って/N下さい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:041",
+   "off": "0xbaa",
+   "ptrs": [
+    "0xe0"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N招待していただけるの？/Nありがとう、新十郎さん。/N嬉しいわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:042",
+   "off": "0xbfc",
+   "ptrs": [
+    "0xe4"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nごめんなさい……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:043",
+   "off": "0xc24",
+   "ptrs": [
+    "0xe8"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nわかりました。道場主としての/N品格を見させていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:044",
+   "off": "0xc74",
+   "ptrs": [
+    "0xec"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N今、忙しいので失礼します。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:045",
+   "off": "0xca4",
+   "ptrs": [
+    "0xf0"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N結構なお手前でした。/N新十郎さん、ここまでよく精進/Nなさいましたね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:046",
+   "off": "0xcfe",
+   "ptrs": [
+    "0xf4"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nまだまだ、/N精進が足りませんわね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:047",
+   "off": "0xd36",
+   "ptrs": [
+    "0xf8"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N見事なお手前でした。/N何も言うことはありませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:048",
+   "off": "0xd7e",
+   "ptrs": [
+    "0xfc"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N…………。　でも、/N新十郎さんが入れてくれたお茶/Nは、大変おいしかったですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:049",
+   "off": "0xde2",
+   "ptrs": [
+    "0x100"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N努力だけは認めてあげます。/Nがんばってください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:050",
+   "off": "0xe28",
+   "ptrs": [
+    "0x104"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N鉄舟斎様がご覧になられたら、/Nさぞやお嘆きになるでしょう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:051",
+   "off": "0xe78",
+   "ptrs": [
+    "0x108"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nかまいませんけど、/Nどこへ行かれるのですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:052",
+   "off": "0xeba",
+   "ptrs": [
+    "0x10c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nどこへ誘ってくださるの、/N新十郎さん？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:053",
+   "off": "0xef6",
+   "ptrs": [
+    "0x110"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nどこへ行くのですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:054",
+   "off": "0xf20",
+   "ptrs": [
+    "0x114"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nわかりました。/N遅れないで下さいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:055",
+   "off": "0xf5a",
+   "ptrs": [
+    "0x118"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nはい。待っていますから、/N遅れないでくださいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:056",
+   "off": "0xfa0",
+   "ptrs": [
+    "0x11c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N時間があれば、/N行くようにします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:057",
+   "off": "0xfd8",
+   "ptrs": [
+    "0x120"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nこれをいただけるのですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:058",
+   "off": "0x1008",
+   "ptrs": [
+    "0x124"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nありがとうございます。/N大切に使わせていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:059",
+   "off": "0x1052",
+   "ptrs": [
+    "0x128"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さんにいただける/Nなんて思ってもいませんで/Nしたわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:060",
+   "off": "0x10a2",
+   "ptrs": [
+    "0x12c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nありがとう…/N…ございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:061",
+   "off": "0x10d4",
+   "ptrs": [
+    "0x130"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N剣士たる者、日々の精進が大切/Nですからね。/N喜んでご一緒します。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:062",
+   "off": "0x112a",
+   "ptrs": [
+    "0x134"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nごめんなさい。/N今日は忘れ物を取りに来ただけ/Nなの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:063",
+   "off": "0x1174",
+   "ptrs": [
+    "0x138"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nはい、喜んで。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:064",
+   "off": "0x1198",
+   "ptrs": [
+    "0x13c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nごめんなさい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:065",
+   "off": "0x11bc",
+   "ptrs": [
+    "0x140"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nわかりました。/N鉄舟斎様から新十郎さんの事を/N頼まれていますから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:066",
+   "off": "0x1214",
+   "ptrs": [
+    "0x144"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N私に稽古は必要ありません。/Nおひとりでどうぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:067",
+   "off": "0x1258",
+   "ptrs": [
+    "0x148"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nはい、おつかれさまでした。/Nずいぶん上達しましたね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:068",
+   "off": "0x12a2",
+   "ptrs": [
+    "0x14c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nこの子が鉄舟斎様の子/Nだなんて……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:069",
+   "off": "0x12dc",
+   "ptrs": [
+    "0x150"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N特訓ですか？/Nいい心がけです。でも無理は/Nなさらないでください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:070",
+   "off": "0x1332",
+   "ptrs": [
+    "0x154"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nごめんなさい。/N今日は用事がありますので。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:071",
+   "off": "0x1372",
+   "ptrs": [
+    "0x158"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さんがいてくだされば/N心強いですわ。/Nよろしくお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:072",
+   "off": "0x13ca",
+   "ptrs": [
+    "0x15c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nごめんなさい……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:073",
+   "off": "0x13f2",
+   "ptrs": [
+    "0x160"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nいいでしょう。/N道場主としての資格があるか、/N判断させていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:074",
+   "off": "0x144e",
+   "ptrs": [
+    "0x164"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nお断りします。/N鉄舟斎様のご子息に怪我をさせ/Nるわけにはいきませんから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:075",
+   "off": "0x14ac",
+   "ptrs": [
+    "0x168"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん、かなり上達しまし/Nたね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:076",
+   "off": "0x14e6",
+   "ptrs": [
+    "0x16c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nまだまだ、/N精進が足りませんね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:077",
+   "off": "0x151c",
+   "ptrs": [
+    "0x170"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N強くなりましたね。/N新十郎さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:078",
+   "off": "0x1552",
+   "ptrs": [
+    "0x174"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあと一歩でしたね。/Nでも、素質があるのですから、/Nがんばってください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:079",
+   "off": "0x15ae",
+   "ptrs": [
+    "0x178"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nお見事でした。/Nでも、すべてを認めたわけでは/Nありませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:080",
+   "off": "0x1600",
+   "ptrs": [
+    "0x17c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nもう、なにも言いいません。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:081",
+   "off": "0x1630",
+   "ptrs": [
+    "0x180"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nありがとうございます。/Nじゃぁ、新十郎さんに何か一品/N作ってもらおうかしら？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:082",
+   "off": "0x1692",
+   "ptrs": [
+    "0x184"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N大丈夫ですよ。私一人でできま/Nすから。新十郎さんはおとなし/Nく待っていて下さい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:083",
+   "off": "0x16f8",
+   "ptrs": [
+    "0x188"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nそうですか？/N後は盛りつけだけですから、/Nお願いしようかしら。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:084",
+   "off": "0x174c",
+   "ptrs": [
+    "0x18c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さんは私の料理を食べた/Nくないのですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:085",
+   "off": "0x1790",
+   "ptrs": [
+    "0x190"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N今の試合を見せていただきまし/Nたよ。/N日々の精進の賜ですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:086",
+   "off": "0x17e2",
+   "ptrs": [
+    "0x194"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nまだまだ、/N修行が足りませんわね。/Nさぁ、稽古を始めましょう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:087",
+   "off": "0x1836",
+   "ptrs": [
+    "0x198"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nさすがは新十郎さん。/Nこれから先生とお呼びした方が/Nいいかしら？　ふふふっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:088",
+   "off": "0x1898",
+   "ptrs": [
+    "0x19c"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん、今の敗因は何だか/Nおわかりですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:089",
+   "off": "0x18dc",
+   "ptrs": [
+    "0x1a0"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nお疲れさま。/N少しは見直しましたよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:028:090",
+   "off": "0x1916",
+   "ptrs": [
+    "0x1a4"
+   ],
+   "speaker": "琴原淑乃",
+   "box": "dojo_dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N…………。/Nもっと道場主としての自覚を/N持っていただかないと。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  }
+ ]
+}

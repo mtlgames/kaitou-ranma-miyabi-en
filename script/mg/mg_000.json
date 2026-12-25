@@ -1,0 +1,294 @@
+{
+ "source": "MG.FAR",
+ "entry": 0,
+ "base": "0x80120000",
+ "size": 12410,
+ "text_range": [
+  "0x4",
+  "0x1d7"
+ ],
+ "entries": [
+  {
+   "id": "mg:000:0004",
+   "off": "0x4",
+   "ram": "0x80120004",
+   "u32_ptrs": [
+    "0x27fc"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "mg_menu",
+   "jp": "タイトル画面へ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:0014",
+   "off": "0x14",
+   "ram": "0x80120014",
+   "u32_ptrs": [
+    "0x27f4"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "mg_menu",
+   "jp": "アルバムモード",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:0024",
+   "off": "0x24",
+   "ram": "0x80120024",
+   "u32_ptrs": [
+    "0x27ec"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "mg_menu",
+   "jp": "ミニゲーム：剣術指南",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:003c",
+   "off": "0x3c",
+   "ram": "0x8012003c",
+   "u32_ptrs": [
+    "0x27e4"
+   ],
+   "code_refs": [],
+   "max": 31,
+   "box": "mg_menu",
+   "jp": "ミニゲーム：やぶさめシュート",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:005c",
+   "off": "0x5c",
+   "ram": "0x8012005c",
+   "u32_ptrs": [
+    "0x2854"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "mg_menu",
+   "jp": "ミニゲーム",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:0068",
+   "off": "0x68",
+   "ram": "0x80120068",
+   "u32_ptrs": [
+    "0x284c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "mg_menu",
+   "jp": "ストーリー",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:0074",
+   "off": "0x74",
+   "ram": "0x80120074",
+   "u32_ptrs": [
+    "0x2844"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "mg_menu",
+   "jp": "麗琳",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:007c",
+   "off": "0x7c",
+   "ram": "0x8012007c",
+   "u32_ptrs": [
+    "0x283c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "mg_menu",
+   "jp": "楯岡新十郎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:0088",
+   "off": "0x88",
+   "ram": "0x80120088",
+   "u32_ptrs": [
+    "0x2834"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "mg_menu",
+   "jp": "真壁重蔵",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:0094",
+   "off": "0x94",
+   "ram": "0x80120094",
+   "u32_ptrs": [
+    "0x282c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "mg_menu",
+   "jp": "兜山大悟",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:00a0",
+   "off": "0xa0",
+   "ram": "0x801200a0",
+   "u32_ptrs": [
+    "0x2824"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "mg_menu",
+   "jp": "穂村武丸",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:00ac",
+   "off": "0xac",
+   "ram": "0x801200ac",
+   "u32_ptrs": [
+    "0x281c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "mg_menu",
+   "jp": "花房美憐",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:00b8",
+   "off": "0xb8",
+   "ram": "0x801200b8",
+   "u32_ptrs": [
+    "0x2814"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "mg_menu",
+   "jp": "小石川紗奈",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:00c4",
+   "off": "0xc4",
+   "ram": "0x801200c4",
+   "u32_ptrs": [
+    "0x280c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "mg_menu",
+   "jp": "藤城小春",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:00d0",
+   "off": "0xd0",
+   "ram": "0x801200d0",
+   "u32_ptrs": [
+    "0x2804"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "mg_menu",
+   "jp": "琴原淑乃",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:010c",
+   "off": "0x10c",
+   "ram": "0x8012010c",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0xf50",
+     "0xf58",
+     "addiu"
+    ]
+   ],
+   "max": 55,
+   "box": "preload",
+   "jp": "ミニゲーム：やぶさめシュト剣術指南アルバモドタイ画面へ",
+   "en": "",
+   "status": "data",
+   "notes": "glyph preload charset; rebuild from English text"
+  },
+  {
+   "id": "mg:000:0144",
+   "off": "0x144",
+   "ram": "0x80120144",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x1ae0",
+     "0x1af4",
+     "addiu"
+    ]
+   ],
+   "max": 19,
+   "box": "mg_menu",
+   "jp": "%sのアルバムです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:000:0170",
+   "off": "0x170",
+   "ram": "0x80120170",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x1d1c",
+     "0x1d24",
+     "addiu"
+    ]
+   ],
+   "max": 102,
+   "box": "preload",
+   "jp": "のアルバムです。琴原淑乃藤城小春小石川紗奈花房美憐穂村武丸兜山大悟真壁重蔵楯岡新十郎麗琳ストーリミニゲ",
+   "en": "",
+   "status": "data",
+   "notes": "glyph preload charset; rebuild from English text"
+  }
+ ]
+}

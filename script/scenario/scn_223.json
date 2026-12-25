@@ -1,0 +1,162 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 223,
+ "size": 1344,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:223:000",
+   "off": "0xe6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N兜山さん、具合はどうです？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:001",
+   "off": "0x122",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nへっくしょん！/N新十郎殿、戸を閉めろ。/Nクシャミがひどくなる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:002",
+   "off": "0x180",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0へ、へっくしょい！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:003",
+   "off": "0x19e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N（わあ、つ、唾が……）/Nは、はい。/Nなんだか大変そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:004",
+   "off": "0x1fc",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/N参ったよ。鼻風邪ってやつか。/Nこの鼻水と涙だ。/N稽古でもさっぱり集中できん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:005",
+   "off": "0x264",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N紗奈さんに聞いたんですが、/N花粉のせいらしいですよ。/N生活を改めて体質改善を……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:006",
+   "off": "0x2d8",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nっくしん！/N理由なんかどうでもいいから、/N何とかしてくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:007",
+   "off": "0x332",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0これでは稽古にならん！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:008",
+   "off": "0x354",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nさすがの兜山さんも、/N「心頭を滅却すれば……」とは/Nいかないみたいですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:009",
+   "off": "0x3c0",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nいや、しかしな新十郎殿。/Nこれは心頭を滅却する以前の/N問題だぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:010",
+   "off": "0x420",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0は、はくしょい！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:011",
+   "off": "0x43c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nわわっ、汚いなあ。/Nこれ飲んで早く治して/Nくださいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:012",
+   "off": "0x494",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nかたじけない。/Nいやあ、助かった。/Nありがたく頂戴いたすぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:223:013",
+   "off": "0x4ec",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N粉薬をクシャミで/N飛ばさなきゃいいけど……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

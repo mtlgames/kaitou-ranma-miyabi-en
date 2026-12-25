@@ -1,0 +1,195 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 139,
+ "size": 1390,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:139:000",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/N失礼しますよ。/N新十郎さんはおられるかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:001",
+   "off": "0x126",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあっ、無尽堂さん。/Nまだ、返済日まで日にちがあり/Nますよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:002",
+   "off": "0x17c",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nはっはっはっ。/Nそれは来週また改めてお伺い/Nしますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:003",
+   "off": "0x1c8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そうではなくて、本日はお願/Nいがあって参りました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:004",
+   "off": "0x204",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nなんでしょう？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:005",
+   "off": "0x22c",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nつい最近、私が手に入れた荒/Nれ寺に剣士風の男が居座って/Nおりましてね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:006",
+   "off": "0x28c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはぁ…。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:007",
+   "off": "0x2ae",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nその男のために寺を壊すこと/Nができないんですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:008",
+   "off": "0x2f4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そこで新十郎さんにその男を/N追いだして欲しいんです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:009",
+   "off": "0x332",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nでも、そういうことは無尽堂/Nさんが話し合いで解決したほう/Nがいいんじゃないですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:010",
+   "off": "0x39e",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nでは、私の頼みを聞いて/Nいただけないのですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:011",
+   "off": "0x3e2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "残念です。/N私と新十郎様のおつき合いは/Nこれまですな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:012",
+   "off": "0x422",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nまた、それを…。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:013",
+   "off": "0x44c",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nふふふっ。では、/Nもう一度、お聞きしますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:014",
+   "off": "0x492",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nわっ、わかりました。/Nやります。/N僕に任せてください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:015",
+   "off": "0x4e2",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nありがとうございます。/Nそれでは、/Nよろしくお願いしますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:139:016",
+   "off": "0x538",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nとほほほっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

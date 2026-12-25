@@ -1,0 +1,228 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 213,
+ "size": 2008,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:213:000",
+   "off": "0xae",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nさあさ、新の字、熱いうちに/Nおあがりよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:001",
+   "off": "0xf2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうわ、すっごくいい匂い！/N驚いたな、美憐さんがこんなに/N料理が上手とは知らなかった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:002",
+   "off": "0x168",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nだろうね、台所に立つ気に/Nなったの初めてだもの。/Nけど、なかなかのできだろ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:003",
+   "off": "0x1d4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0異国船のコックに頼んで西洋/N料理の特訓を少々してね。/N手なんかほら、このとおり/N傷だらけだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:004",
+   "off": "0x23e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nますます驚いた。努力より遊び/Nの美憐さんが、どうしてそこま/Nで……？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:005",
+   "off": "0x2a4",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nき、決まってるじゃないのさ。/Nあんたに……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:006",
+   "off": "0x2ec",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N僕に……？　なんです？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:007",
+   "off": "0x324",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nう、美味いもん作ったげたかっ/Nたの！　それだけ！　ったく、/N野暮を言わせんじゃないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:008",
+   "off": "0x39a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ほらほら、前置きはいいから/N食べてみておくれよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:009",
+   "off": "0x3d6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nは、はい。てり焼きと揚げ物の/N二品か……いただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:010",
+   "off": "0x42e",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/N……ど、どうだい？　味は？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:011",
+   "off": "0x464",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nもぐもぐ……うまい！　これは/Nうまいよ！　変わった味だけど/Nすごく美味しいですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:012",
+   "off": "0x4d8",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nそうかい。よかった……/N頑張ったかいがあったよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:013",
+   "off": "0x524",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこちらこそ、ごちそうさまでし/Nた。ところで、なんて料理なん/Nです？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:014",
+   "off": "0x588",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nびふてきとかつれつってのさ。/N「テキにカツ」なんて、縁起の/Nいい料理だろ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:015",
+   "off": "0x5f2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0いや～、江戸で牛肉と豚肉を/N手に入れんのには苦労したよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:016",
+   "off": "0x636",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nちょっ、これ獣の肉だったの？/N食べちゃいけないんだぞ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:017",
+   "off": "0x68e",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nでもさ、美味しかったろ。なら/Nいいじゃん。牛肉なんか将軍様/Nも食べてるし、平気平気。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:018",
+   "off": "0x6fe",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうーん。たしかに美味かったの/Nは事実だけど……また食べたく/Nなったらどうするんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:213:019",
+   "off": "0x772",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nふふっ、そしたら、あたいが/Nいつでも作ってあげるよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

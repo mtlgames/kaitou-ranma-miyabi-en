@@ -1,0 +1,221 @@
+{
+ "source": "MG.FAR",
+ "entry": 2,
+ "base": "0x80120000",
+ "size": 30824,
+ "text_range": [
+  "0x1a4",
+  "0x313"
+ ],
+ "entries": [
+  {
+   "id": "mg:002:01a4",
+   "off": "0x1a4",
+   "ram": "0x801201a4",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4c10",
+     "0x4c14",
+     "addiu"
+    ]
+   ],
+   "max": 27,
+   "box": "mg_help",
+   "jp": "　　　「剣術指南の遊び方」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:002:01c0",
+   "off": "0x1c0",
+   "ram": "0x801201c0",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4c7c",
+     "0x4c84",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "　吹き出しに表示される指示を覚え、",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:002:01e4",
+   "off": "0x1e4",
+   "ram": "0x801201e4",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4ccc",
+     "0x4cd4",
+     "addiu"
+    ]
+   ],
+   "max": 39,
+   "box": "mg_help",
+   "jp": "「#2はじめ#4」の号令の後、ボタン操作",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:002:020c",
+   "off": "0x20c",
+   "ram": "0x8012020c",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4d1c",
+     "0x4d24",
+     "addiu"
+    ]
+   ],
+   "max": 31,
+   "box": "mg_help",
+   "jp": "で指示の動作を行って下さい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:002:022c",
+   "off": "0x22c",
+   "ram": "0x8012022c",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4d6c",
+     "0x4d74",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "指示と違う行動をしてしまった場合",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:002:0250",
+   "off": "0x250",
+   "ram": "0x80120250",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4dbc",
+     "0x4dc4",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "もしくは、時間内に入力を完了しな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:002:0274",
+   "off": "0x274",
+   "ram": "0x80120274",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4e0c",
+     "0x4e14",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "かった場合、#6ミス#4となります。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:002:0298",
+   "off": "0x298",
+   "ram": "0x80120298",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4e5c",
+     "0x4e64",
+     "addiu"
+    ]
+   ],
+   "max": 15,
+   "box": "mg_help",
+   "jp": "　＜操作方法＞",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:002:02a8",
+   "off": "0x2a8",
+   "ram": "0x801202a8",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4eac",
+     "0x4eb4",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "　　　#2△#4ボタン　→　「#2上#4」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:002:02cc",
+   "off": "0x2cc",
+   "ram": "0x801202cc",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4efc",
+     "0x4f04",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "　　　#6○#4ボタン　→　「#6中#4」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:002:02f0",
+   "off": "0x2f0",
+   "ram": "0x801202f0",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x4f4c",
+     "0x4f54",
+     "addiu"
+    ]
+   ],
+   "max": 34,
+   "box": "mg_help",
+   "jp": "　　　#7×#4ボタン　→　「#7下#4」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

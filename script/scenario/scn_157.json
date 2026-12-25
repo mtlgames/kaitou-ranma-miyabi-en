@@ -1,0 +1,151 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 157,
+ "size": 996,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:157:000",
+   "off": "0xa0",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N御免。/N誰かおらぬか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:001",
+   "off": "0xe4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい、何でしょう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:002",
+   "off": "0x110",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N楯岡道場主、/N楯岡新十郎だな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:003",
+   "off": "0x14c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:004",
+   "off": "0x16c",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N幕府からの通達を申し渡す。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:005",
+   "off": "0x1a0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "本日をもって、/N楯岡道の街道場としての位を/N剥奪し‥。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:006",
+   "off": "0x1e0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえっ？/Nそれって、もしかして？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:007",
+   "off": "0x218",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/Nそうだ。/Nこの楯岡道場は幕府の評定により/N取り潰されることとなった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:008",
+   "off": "0x276",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "楯岡新十郎、お前には江戸所払い/Nが命じられておる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:009",
+   "off": "0x2b2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N江戸追放？/Nそっ、そんなぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:010",
+   "off": "0x2e8",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N問答無用。/Nお前の不甲斐なさがこういう/N結果になったのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:011",
+   "off": "0x33c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あきらめろ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:157:012",
+   "off": "0x352",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nとほほほっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 220,
+ "size": 1428,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:220:000",
+   "off": "0xac",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nおい、武丸、見舞いにきたよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:001",
+   "off": "0x12a",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nし、新十郎。頼むから、/N大きな声出さねえでくれ。/N頭がガンガンする……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:002",
+   "off": "0x18e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N美憐さんたちと夜遊びし過ぎて/N稽古を休んでるんだ。/N同情はできないな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:003",
+   "off": "0x1f6",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/N言ってくれるねえ。/Nけどよ、美憐の奴も/Nくたばってんだろ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:004",
+   "off": "0x250",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0俺ばっか責めんなよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:005",
+   "off": "0x270",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nところが、美憐さんは/N筋金入りの遊び人なのさ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:006",
+   "off": "0x2bc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0徹夜で遊んでも/N平気で稽古にくるもの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:007",
+   "off": "0x2f2",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/N本当かよ。/Nあいつの身体は/N何でできてやがんだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:008",
+   "off": "0x33e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N疲労回復の特効薬があるのさ。/N南蛮渡来のね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:009",
+   "off": "0x388",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ほら、美憐さんはこれを使って/Nいるよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:010",
+   "off": "0x3fe",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nありがとよ、新十郎。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:011",
+   "off": "0x432",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0そーか、美憐のやつ、/N道理で遊び倒しても次の日は/Nケロッとして……/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:012",
+   "off": "0x4c4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ぐええっ！/Nに、苦っ、なんて苦さだ。/Nう～ん、まずい！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:013",
+   "off": "0x506",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nもう一杯？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:220:014",
+   "off": "0x532",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/N冗談じゃねえや！/N治った、もう治ったよ！/N元気ハツラツだよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

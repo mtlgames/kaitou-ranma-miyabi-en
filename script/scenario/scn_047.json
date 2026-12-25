@@ -1,0 +1,118 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 47,
+ "size": 1016,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:047:000",
+   "off": "0xfe",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N話があると聞いたが。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:047:001",
+   "off": "0x12e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N仕事の依頼が来たんですけど、/N先方が真壁さんを/N指名してるんですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:047:002",
+   "off": "0x194",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nほう、拙者を？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:047:003",
+   "off": "0x1be",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N社殿の屋根掃除なんで、/N身軽な人を頼みたいんだと/N思うんだけど……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:047:004",
+   "off": "0x224",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nなにか問題がある……と？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:047:005",
+   "off": "0x258",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N……実は、/N依頼主が六尊天満宮なんです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:047:006",
+   "off": "0x29e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0あそこの巫女さん、/Nなんだか不気味だったから……。/N盗賊団の罠かも知れないし……/Nどうします？　断ります？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:047:007",
+   "off": "0x318",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nふむ……。/Nやらせてもらおう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:047:008",
+   "off": "0x352",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N……わかりました。/N無茶はしないでくださいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:047:009",
+   "off": "0x3a2",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nああ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

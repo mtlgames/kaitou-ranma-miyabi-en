@@ -1,0 +1,239 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 201,
+ "size": 2186,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:201:000",
+   "off": "0x108",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nハーイ、シンジューロー！/Nパーティー、楽しんでますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:001",
+   "off": "0x158",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい、おかげさまで。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:002",
+   "off": "0x18e",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nあなたの仮装、キュートね。/N日本のオバケですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:003",
+   "off": "0x1e0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nなんだなんだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:004",
+   "off": "0x210",
+   "max": 252,
+   "speaker": "パーティー客",
+   "box": "dialogue",
+   "jp": "#2＜パーティー客＞#0/N決闘だ！　決闘だぞ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:005",
+   "off": "0x24c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N宴会の席で決闘？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:006",
+   "off": "0x27e",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nノー、困りマス！　フランス人/Nはすぐに決闘するのデス。/N彼らは感情で動きますネ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:007",
+   "off": "0x2f4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nと、止めたほうがいいかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:008",
+   "off": "0x3d4",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N無意味な諍いで命を粗末にする/Nこと、許しません！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:009",
+   "off": "0x428",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "choice",
+   "jp": "#3＜楯岡新十郎＞#0/Nあ！？/N「紗奈さん……ですよね？」/N「あ、あなたは？」&060",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:010",
+   "off": "0x4c2",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nはい。やはり、新十郎様には/N見破られてしまいましたね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:011",
+   "off": "0x516",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこの二人、なんで決闘なんか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:012",
+   "off": "0x554",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nわたくしを、どちらが踊りに/N誘うかで争っていたんです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:013",
+   "off": "0x5a8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0どちらも、/Nお断りしましたのに。/N話を聞いてくださらなくって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:014",
+   "off": "0x5f2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nじゃ、僕が誘ったら？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:015",
+   "off": "0x628",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nよろこんでお受けしますわ。/Nでも、二人の手当が終わるまで/Nお待ちになってくださいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:016",
+   "off": "0x6e0",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nええと、わたくしは貴き命を/N愛する者。そう「撫子仮面」/Nとでもお呼びください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:017",
+   "off": "0x74c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N二人も倒しておいて/N「命を愛する」というの/Nですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:018",
+   "off": "0x7a2",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nご安心を。みね打ちです。/Nそれでは、新十郎様、/Nごきげんよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:019",
+   "off": "0x7fe",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N撫子仮面……何者？/Nどうして僕の名を？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:201:020",
+   "off": "0x842",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0それはそうと、紗奈さんは/Nどこへいったんだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

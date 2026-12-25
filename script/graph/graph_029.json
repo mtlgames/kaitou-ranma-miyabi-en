@@ -1,0 +1,1301 @@
+{
+ "source": "GRAPH.FAR",
+ "entry": 29,
+ "size": 6674,
+ "top_offsets": [
+  "0x2c",
+  "0x9c",
+  "0xbc",
+  "0xd8",
+  "0x108",
+  "0x120",
+  "0x130",
+  "0x150",
+  "0x180",
+  "0x188",
+  "0x190"
+ ],
+ "sub_table_start": "0x2c",
+ "text_start": "0x1a8",
+ "sub_count": 95,
+ "entries": [
+  {
+   "id": "graph:029:000",
+   "off": "0x1a8",
+   "ptrs": [
+    "0x2c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nな～に、新十郎。/N相変わらず、冴えない顔を/Nしちゃって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:001",
+   "off": "0x1f6",
+   "ptrs": [
+    "0x30"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねぇねぇ、新十郎。/N暇しているなら、/N一緒に遊ぼう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:002",
+   "off": "0x240",
+   "ptrs": [
+    "0x34"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N……なんだ。新十郎か？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:003",
+   "off": "0x26c",
+   "ptrs": [
+    "0x38"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nどう？/Nいい匂いがするでしょう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:004",
+   "off": "0x2a2",
+   "ptrs": [
+    "0x3c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nな～に、新十郎。/N相変わらず、冴えない顔を/Nしちゃって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:005",
+   "off": "0x2f0",
+   "ptrs": [
+    "0x40"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nな～に、新十郎。/N相変わらず、冴えない顔を/Nしちゃって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:006",
+   "off": "0x33e",
+   "ptrs": [
+    "0x44"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねぇねぇ、新十郎。/N暇しているなら、/N一緒に遊ぼう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:007",
+   "off": "0x388",
+   "ptrs": [
+    "0x48"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねぇねぇ、新十郎。/N暇しているなら、/N一緒に遊ぼう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:008",
+   "off": "0x3d2",
+   "ptrs": [
+    "0x4c",
+    "0x50"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N……なんだ。新十郎か？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:009",
+   "off": "0x3fe",
+   "ptrs": [
+    "0x54"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nな～に、新十郎。/N相変わらず、冴えない顔を/Nしちゃって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:010",
+   "off": "0x44c",
+   "ptrs": [
+    "0x58"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nな～に、新十郎。/N相変わらず、冴えない顔を/Nしちゃって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:011",
+   "off": "0x49a",
+   "ptrs": [
+    "0x5c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねぇねぇ、新十郎。/N暇しているなら、/N一緒に遊ぼう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:012",
+   "off": "0x4e4",
+   "ptrs": [
+    "0x60"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねぇねぇ、新十郎。/N暇しているなら、/N一緒に遊ぼう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:013",
+   "off": "0x52e",
+   "ptrs": [
+    "0x64",
+    "0x68"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N……なんだ。新十郎か？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:014",
+   "off": "0x55a",
+   "ptrs": [
+    "0x6c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nな～に、新十郎。/N相変わらず、冴えない顔を/Nしちゃって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:015",
+   "off": "0x5a8",
+   "ptrs": [
+    "0x70"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nな～に、新十郎。/N相変わらず、冴えない顔を/Nしちゃって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:016",
+   "off": "0x5f6",
+   "ptrs": [
+    "0x74"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねぇねぇ、新十郎。/N暇しているなら、/N一緒に遊ぼう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:017",
+   "off": "0x640",
+   "ptrs": [
+    "0x78"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねぇねぇ、新十郎。/N暇しているなら、/N一緒に遊ぼう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:018",
+   "off": "0x68a",
+   "ptrs": [
+    "0x7c",
+    "0x80"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N……なんだ。新十郎か？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:019",
+   "off": "0x6b6",
+   "ptrs": [
+    "0x84"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nな～に、新十郎。/N相変わらず、冴えない顔を/Nしちゃって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:020",
+   "off": "0x704",
+   "ptrs": [
+    "0x88"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nな～に、新十郎。/N相変わらず、冴えない顔を/Nしちゃって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:021",
+   "off": "0x752",
+   "ptrs": [
+    "0x8c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねぇねぇ、新十郎。/N暇しているなら、/N一緒に遊ぼう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:022",
+   "off": "0x79c",
+   "ptrs": [
+    "0x90"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねぇねぇ、新十郎。/N暇しているなら、/N一緒に遊ぼう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:023",
+   "off": "0x7e6",
+   "ptrs": [
+    "0x94",
+    "0x98"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N……なんだ。新十郎か？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:024",
+   "off": "0x812",
+   "ptrs": [
+    "0x9c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N読書？　退屈だなあ。/Nでも、新十郎がそう言うなら、/Nちょっと読んでみようかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:025",
+   "off": "0x876",
+   "ptrs": [
+    "0xa0"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nえっ～、やだ～。/N誰か、ほかの人を誘ってよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:026",
+   "off": "0x8b8",
+   "ptrs": [
+    "0xa4"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nえっ、なになに、/Nどんな本を持っているの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:027",
+   "off": "0x8f8",
+   "ptrs": [
+    "0xa8"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nごめん。またにして！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:028",
+   "off": "0x922",
+   "ptrs": [
+    "0xac"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nまぁ、たまにはいいか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:029",
+   "off": "0x94e",
+   "ptrs": [
+    "0xb0"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N人に薦めるより、/Nまず、自分が読んだら？/Nじゃあね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:030",
+   "off": "0x998",
+   "ptrs": [
+    "0xb4"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nふ～ん。新十郎って、/N本が好きなんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:031",
+   "off": "0x9d4",
+   "ptrs": [
+    "0xb8"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねえ、新十郎。/N無理しない方が/Nいいんじゃない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:032",
+   "off": "0xa1a",
+   "ptrs": [
+    "0xbc"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nうん。/N朝から調子が悪かったんだ。/N風邪でも引いたかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:033",
+   "off": "0xa68",
+   "ptrs": [
+    "0xc0"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N平気、平気。新十郎の方が顔色/N悪いんじゃない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:034",
+   "off": "0xaac",
+   "ptrs": [
+    "0xc4"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nそうかなあ、/N大丈夫だと思うけど…。でも、/N新十郎の言う通りにするね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:035",
+   "off": "0xb08",
+   "ptrs": [
+    "0xc8"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N大丈夫、大丈夫！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:036",
+   "off": "0xb2e",
+   "ptrs": [
+    "0xcc"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nじゃあ…。そうする。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:037",
+   "off": "0xb58",
+   "ptrs": [
+    "0xd0"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N私のことは、/Nほっといてくれる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:038",
+   "off": "0xb8e",
+   "ptrs": [
+    "0xd4"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nねぇ、新十郎。/Nお茶には道具が必要なんだよ。/N知っていた？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:039",
+   "off": "0xbde",
+   "ptrs": [
+    "0xd8"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nへぇ、新十郎がお茶を？/Nいいよ。どんなお茶が出てくる/Nが楽しみだなぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:040",
+   "off": "0xc3a",
+   "ptrs": [
+    "0xdc"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nお茶という気分じゃないな。/Nまた、今度にしてくれる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:041",
+   "off": "0xc84",
+   "ptrs": [
+    "0xe0"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nえっ、ほんとう！/Nちょ、ちょっと待っててね。/N今、支度してくるから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:042",
+   "off": "0xcde",
+   "ptrs": [
+    "0xe4"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nごめん。またにして！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:043",
+   "off": "0xd08",
+   "ptrs": [
+    "0xe8"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nいいよ。/N退屈しのぎになりそう/Nだもんね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:044",
+   "off": "0xd48",
+   "ptrs": [
+    "0xec"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N一人でどうぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:045",
+   "off": "0xd6c",
+   "ptrs": [
+    "0xf0"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nへ～っ。/N新十郎もやればできるんだね。/Nちょっと見直したかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:046",
+   "off": "0xdc0",
+   "ptrs": [
+    "0xf4"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nあははははっ。/Nやっぱり新十郎だ。お茶なんて/N似合わないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:047",
+   "off": "0xe12",
+   "ptrs": [
+    "0xf8"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N…………。/Nお茶を点てていた新十郎、リン/Nとしていて格好良かったよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:048",
+   "off": "0xe6c",
+   "ptrs": [
+    "0xfc"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N無理に背伸びをしなくたってい/Nいのに……。私は今の新十郎が/N好きなんだから……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:049",
+   "off": "0xed2",
+   "ptrs": [
+    "0x100"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N……新十郎。/Nまた誘ってね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:050",
+   "off": "0xf04",
+   "ptrs": [
+    "0x104"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nあぁ～あ、つまんなかったな。/Nこれだったら、遊びに行った/Nほうがよかったな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:051",
+   "off": "0xf66",
+   "ptrs": [
+    "0x108"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nいいけど、/Nどこに行くの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:052",
+   "off": "0xf96",
+   "ptrs": [
+    "0x10c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nほんと！！/Nねぇねぇ、どこ行くの？/Nどこ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:053",
+   "off": "0xfd6",
+   "ptrs": [
+    "0x110"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N……どこ行くの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:054",
+   "off": "0xffc",
+   "ptrs": [
+    "0x114"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nうん、いいよ。でも、/N少しでも遅れたら、私、/N帰るからね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:055",
+   "off": "0x104c",
+   "ptrs": [
+    "0x118"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nうん、わかった。/N忘れちゃいやだよ。/N約束だからね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:056",
+   "off": "0x1096",
+   "ptrs": [
+    "0x11c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N……うん。/N気が向いたら行く。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:057",
+   "off": "0x10ca",
+   "ptrs": [
+    "0x120"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nえっ、これくれるの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:058",
+   "off": "0x10f4",
+   "ptrs": [
+    "0x124"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nありがとう、新十郎。/N大切にするね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:059",
+   "off": "0x112e",
+   "ptrs": [
+    "0x128"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nあっ、ありがとう/N嬉しい……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:060",
+   "off": "0x1162",
+   "ptrs": [
+    "0x12c"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:061",
+   "off": "0x1170",
+   "ptrs": [
+    "0x130"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nよ～し、気合い入れて行くぞ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:062",
+   "off": "0x11a2",
+   "ptrs": [
+    "0x134"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nごめん。/Nなんだか気合いが入らないや。/N今日はやめておく。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:063",
+   "off": "0x11f2",
+   "ptrs": [
+    "0x138"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nいいよ。/Nふふふっ、新十郎。/N最近、男らしくなってきたね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:064",
+   "off": "0x1242",
+   "ptrs": [
+    "0x13c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nごめん、またにして！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:065",
+   "off": "0x126c",
+   "ptrs": [
+    "0x140"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nいいけど。/N怪我しても知らないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:066",
+   "off": "0x12a4",
+   "ptrs": [
+    "0x144"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N新十郎は人の何倍も稽古をしな/Nくちゃいけないんじゃないの？/Nまぁ、がんばって！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:067",
+   "off": "0x1308",
+   "ptrs": [
+    "0x148"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nなかなかやるじゃないの。/Nでも、/Nこれぐらいあたりまえよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:068",
+   "off": "0x135a",
+   "ptrs": [
+    "0x14c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nあ～あ、カッコわる～ぅ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:069",
+   "off": "0x1388",
+   "ptrs": [
+    "0x150"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N特訓？　いいよ。/Nでも、/N新十郎に耐えられるかなあ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:070",
+   "off": "0x13d2",
+   "ptrs": [
+    "0x154"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nえ～っ、怪我するのやだ！！/Nそんなの一人でやってね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:071",
+   "off": "0x141c",
+   "ptrs": [
+    "0x158"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nうん。/N二人だったら、どんな特訓だっ/Nて乗り越えられるよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:072",
+   "off": "0x146e",
+   "ptrs": [
+    "0x15c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nごめん、またにして！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:073",
+   "off": "0x1498",
+   "ptrs": [
+    "0x160"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N道場主としての威厳を示したい/Nんだろうけど、無理なんじゃ/Nないの。やってみる？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:074",
+   "off": "0x14fc",
+   "ptrs": [
+    "0x164"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nい～や。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:075",
+   "off": "0x151a",
+   "ptrs": [
+    "0x168"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nすごいよ、新十郎！/N完璧じゃない！/N見直したよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:076",
+   "off": "0x1560",
+   "ptrs": [
+    "0x16c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nやっぱり、/N新十郎には無理だったね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:077",
+   "off": "0x159a",
+   "ptrs": [
+    "0x170"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nうん。/N私は新十郎ができる人だって/N知っていたよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:078",
+   "off": "0x15e2",
+   "ptrs": [
+    "0x174"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nもう少しで完璧だったのにね。/Nでも、私は新十郎と一緒に/Nいれて楽しかったよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:079",
+   "off": "0x1644",
+   "ptrs": [
+    "0x178"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nふふふっ。/Nこれからは新十郎様と呼ば/Nなくっちゃいけなかいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:080",
+   "off": "0x1698",
+   "ptrs": [
+    "0x17c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nはっきり言わしてもらうけど、/N新十郎は道場主にむいて/Nいないよ！！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:081",
+   "off": "0x16f0",
+   "ptrs": [
+    "0x180"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nえっ、手伝ってくれるの？/Nありがとう、新十郎。/N二人で作れば最高よね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:082",
+   "off": "0x174c",
+   "ptrs": [
+    "0x184"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nいいって、私に任せて！/N新十郎に任せたら、せっかくの/N料理が台無しになっちゃう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:083",
+   "off": "0x17b2",
+   "ptrs": [
+    "0x188"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nそう、じゃぁ、お願いしちゃお/Nうかな。/Nでも、味を加えちゃ、だめよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:084",
+   "off": "0x180c",
+   "ptrs": [
+    "0x18c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N大丈夫！/Nそれより、/N料理を運ぶのを手伝ってよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:085",
+   "off": "0x1852",
+   "ptrs": [
+    "0x190"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nよしよし。/Nよくがんばったね。/N誉めてあげよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:086",
+   "off": "0x1898",
+   "ptrs": [
+    "0x194"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nしんじゅ～ろ～う。/N道場主が負けてどうするの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:087",
+   "off": "0x18dc",
+   "ptrs": [
+    "0x198"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nやったね、新十郎。/Nこれで道場の評判が/Nまた上がったよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:088",
+   "off": "0x192a",
+   "ptrs": [
+    "0x19c"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N負けちゃったか。/Nでも、気にすることないよ。/Nこの仇は私が取ってあげる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:089",
+   "off": "0x1988",
+   "ptrs": [
+    "0x1a0"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/Nまぁ、新十郎は道場主なんだか/N負けられたらるんだけど…、/Nこの調子でがんばってね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:029:090",
+   "off": "0x19f0",
+   "ptrs": [
+    "0x1a4"
+   ],
+   "speaker": "藤城小春",
+   "box": "dojo_dialogue",
+   "jp": "#1＜藤城小春＞#0/N新十郎……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  }
+ ]
+}

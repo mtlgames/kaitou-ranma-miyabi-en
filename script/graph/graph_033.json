@@ -1,0 +1,1301 @@
+{
+ "source": "GRAPH.FAR",
+ "entry": 33,
+ "size": 4712,
+ "top_offsets": [
+  "0x2c",
+  "0x9c",
+  "0xbc",
+  "0xd8",
+  "0x108",
+  "0x120",
+  "0x130",
+  "0x150",
+  "0x180",
+  "0x188",
+  "0x190"
+ ],
+ "sub_table_start": "0x2c",
+ "text_start": "0x1a8",
+ "sub_count": 95,
+ "entries": [
+  {
+   "id": "graph:033:000",
+   "off": "0x1a8",
+   "ptrs": [
+    "0x2c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:001",
+   "off": "0x1c8",
+   "ptrs": [
+    "0x30"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれは新十郎殿。/Nいかがなされた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:002",
+   "off": "0x200",
+   "ptrs": [
+    "0x34"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:003",
+   "off": "0x220",
+   "ptrs": [
+    "0x38"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "挨拶台所/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:004",
+   "off": "0x22c",
+   "ptrs": [
+    "0x3c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:005",
+   "off": "0x24c",
+   "ptrs": [
+    "0x40"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:006",
+   "off": "0x26c",
+   "ptrs": [
+    "0x44"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれは新十郎殿。/Nいかがなされた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:007",
+   "off": "0x2a4",
+   "ptrs": [
+    "0x48"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれは新十郎殿。/Nいかがなされた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:008",
+   "off": "0x2dc",
+   "ptrs": [
+    "0x4c",
+    "0x50"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:009",
+   "off": "0x2fc",
+   "ptrs": [
+    "0x54"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:010",
+   "off": "0x31c",
+   "ptrs": [
+    "0x58"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:011",
+   "off": "0x33c",
+   "ptrs": [
+    "0x5c"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:012",
+   "off": "0x340",
+   "ptrs": [
+    "0x60"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれは新十郎殿。/Nいかがなされた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:013",
+   "off": "0x378",
+   "ptrs": [
+    "0x64",
+    "0x68"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:014",
+   "off": "0x398",
+   "ptrs": [
+    "0x6c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:015",
+   "off": "0x3b8",
+   "ptrs": [
+    "0x70"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:016",
+   "off": "0x3d8",
+   "ptrs": [
+    "0x74"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれは新十郎殿。/Nいかがなされた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:017",
+   "off": "0x410",
+   "ptrs": [
+    "0x78"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれは新十郎殿。/Nいかがなされた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:018",
+   "off": "0x448",
+   "ptrs": [
+    "0x7c",
+    "0x80"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:019",
+   "off": "0x468",
+   "ptrs": [
+    "0x84"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:020",
+   "off": "0x488",
+   "ptrs": [
+    "0x88"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:021",
+   "off": "0x4a8",
+   "ptrs": [
+    "0x8c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれは新十郎殿。/Nいかがなされた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:022",
+   "off": "0x4e0",
+   "ptrs": [
+    "0x90"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれは新十郎殿。/Nいかがなされた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:023",
+   "off": "0x518",
+   "ptrs": [
+    "0x94",
+    "0x98"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:024",
+   "off": "0x538",
+   "ptrs": [
+    "0x9c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nいいだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:025",
+   "off": "0x55a",
+   "ptrs": [
+    "0xa0"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N私には必要ない。/N御免。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:026",
+   "off": "0x588",
+   "ptrs": [
+    "0xa4"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nいいだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:027",
+   "off": "0x5aa",
+   "ptrs": [
+    "0xa8"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N私には必要ない。/N御免。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:028",
+   "off": "0x5d8",
+   "ptrs": [
+    "0xac"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nわかった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:029",
+   "off": "0x5f8",
+   "ptrs": [
+    "0xb0"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N必要ない。御免。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:030",
+   "off": "0x61e",
+   "ptrs": [
+    "0xb4"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこうしてゆっくり本を読んでい/Nると、剣のみに頼って生きてき/Nた時代が寂しく感じられるな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:031",
+   "off": "0x68c",
+   "ptrs": [
+    "0xb8"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N書で命を守ることはできない/Nようだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:032",
+   "off": "0x6c8",
+   "ptrs": [
+    "0xbc"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N新十郎殿がそう言うのならば、/N少し休ましてもらう。/N何かあったら起こしてくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:033",
+   "off": "0x72c",
+   "ptrs": [
+    "0xc0"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nいや、大丈夫だ。/N心配にはおよばん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:034",
+   "off": "0x766",
+   "ptrs": [
+    "0xc4"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N新十郎殿がそう言うのならば、/N少し休ましてもらう。/N何かあったら起こしてくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:035",
+   "off": "0x7ca",
+   "ptrs": [
+    "0xc8"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nいや、大丈夫だ。/N心配にはおよばん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:036",
+   "off": "0x804",
+   "ptrs": [
+    "0xcc"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N……わかった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:037",
+   "off": "0x828",
+   "ptrs": [
+    "0xd0"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:038",
+   "off": "0x848",
+   "ptrs": [
+    "0xd4"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N茶会には茶具が/N必要ではないのか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:039",
+   "off": "0x880",
+   "ptrs": [
+    "0xd8"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N……承知した。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:040",
+   "off": "0x8a4",
+   "ptrs": [
+    "0xdc"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nせっかくだが、/N遠慮をさせていただく。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:041",
+   "off": "0x8e0",
+   "ptrs": [
+    "0xe0"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N……承知した。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:042",
+   "off": "0x904",
+   "ptrs": [
+    "0xe4"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nせっかくだが、/N遠慮をさせていただく。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:043",
+   "off": "0x940",
+   "ptrs": [
+    "0xe8"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nいいだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:044",
+   "off": "0x962",
+   "ptrs": [
+    "0xec"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N断る！！　新十郎殿には、/N道場主として、他にやるべき事/Nがあるのではないか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:045",
+   "off": "0x9c4",
+   "ptrs": [
+    "0xf0"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N見事な手前だった。/Nつかの間だったが、安らぎを/N得ることができた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:046",
+   "off": "0xa1c",
+   "ptrs": [
+    "0xf4"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:047",
+   "off": "0xa3c",
+   "ptrs": [
+    "0xf8"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N見事な手前だった。/Nつかの間だったが、安らぎを/N得ることができた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:048",
+   "off": "0xa94",
+   "ptrs": [
+    "0xfc"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:049",
+   "off": "0xab4",
+   "ptrs": [
+    "0x100"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nどうやら、私の目に狂いは/Nなかったようだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:050",
+   "off": "0xaf4",
+   "ptrs": [
+    "0x104"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N私はこの道場に何を期待したの/Nだろうか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:051",
+   "off": "0xb32",
+   "ptrs": [
+    "0x108"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nどこへ行かれるのか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:052",
+   "off": "0xb5c",
+   "ptrs": [
+    "0x10c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nどこへ行かれるのか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:053",
+   "off": "0xb86",
+   "ptrs": [
+    "0x110"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nどこへだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:054",
+   "off": "0xba6",
+   "ptrs": [
+    "0x114"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N承知。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:055",
+   "off": "0xbc2",
+   "ptrs": [
+    "0x118"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N承知/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:056",
+   "off": "0xbdc",
+   "ptrs": [
+    "0x11c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nわかった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:057",
+   "off": "0xbfc",
+   "ptrs": [
+    "0x120"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれをくれるのか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:058",
+   "off": "0xc24",
+   "ptrs": [
+    "0x124"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:059",
+   "off": "0xc44",
+   "ptrs": [
+    "0x128"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nかたじけない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:060",
+   "off": "0xc68",
+   "ptrs": [
+    "0x12c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:061",
+   "off": "0xc88",
+   "ptrs": [
+    "0x130"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nいいだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:062",
+   "off": "0xcaa",
+   "ptrs": [
+    "0x134"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N断る！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:063",
+   "off": "0xcc6",
+   "ptrs": [
+    "0x138"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nいいだろう/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:064",
+   "off": "0xce6",
+   "ptrs": [
+    "0x13c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N断る！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:065",
+   "off": "0xd02",
+   "ptrs": [
+    "0x140"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N断る理由はない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:066",
+   "off": "0xd28",
+   "ptrs": [
+    "0x144"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N自分の力量というものを考えた/Nらどうだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:067",
+   "off": "0xd66",
+   "ptrs": [
+    "0x148"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N今のが活人剣に通じる鍛錬か。/N実に清々しい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:068",
+   "off": "0xda8",
+   "ptrs": [
+    "0x14c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N今のは、/N何のための鍛錬だったのだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:069",
+   "off": "0xde2",
+   "ptrs": [
+    "0x150"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nいいだろう。/Nしかし、新十郎殿の気力が/N続くかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:070",
+   "off": "0xe2a",
+   "ptrs": [
+    "0x154"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nご遠慮願おう。/N怪我をするだけだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:071",
+   "off": "0xe62",
+   "ptrs": [
+    "0x158"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nいいだろう。/Nしかし、新十郎殿の気力が/N続くかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:072",
+   "off": "0xeaa",
+   "ptrs": [
+    "0x15c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nご遠慮願おう。/N怪我をするだけだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:073",
+   "off": "0xee2",
+   "ptrs": [
+    "0x160"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N勝手にするがいい。/Nただし、命の保証はしないぞ。/N/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:074",
+   "off": "0xf2a",
+   "ptrs": [
+    "0x164"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N来るな！！/N未熟者の面倒を見るつもりは/Nない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:075",
+   "off": "0xf6e",
+   "ptrs": [
+    "0x168"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nまだまだ隙がありすぎる。/Nだが、筋はいい。/Nこれからの鍛錬次第だな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:076",
+   "off": "0xfc8",
+   "ptrs": [
+    "0x16c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nまだまだだな。/N地道に鍛錬を続けることだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:077",
+   "off": "0x1008",
+   "ptrs": [
+    "0x170"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nまだまだ隙がありすぎる。/Nだが、筋はいい。/Nこれからの鍛錬次第だな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:078",
+   "off": "0x1062",
+   "ptrs": [
+    "0x174"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nまだまだだな。/N地道に鍛錬を続けることだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:079",
+   "off": "0x10a2",
+   "ptrs": [
+    "0x178"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N見事だった、新十郎殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:080",
+   "off": "0x10ce",
+   "ptrs": [
+    "0x17c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nもはや何も言うまい……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:081",
+   "off": "0x10fc",
+   "ptrs": [
+    "0x180"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "手伝い返事承諾/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:082",
+   "off": "0x110e",
+   "ptrs": [
+    "0x184"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "手伝い返事拒否/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:083",
+   "off": "0x1120",
+   "ptrs": [
+    "0x188"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "交代返事承諾/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:084",
+   "off": "0x1130",
+   "ptrs": [
+    "0x18c"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "交代返事拒否/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:085",
+   "off": "0x1140",
+   "ptrs": [
+    "0x190"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれが活人剣というものか。/N新十郎殿、/N是非、ご教授くだされ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:086",
+   "off": "0x1194",
+   "ptrs": [
+    "0x194"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:087",
+   "off": "0x11b4",
+   "ptrs": [
+    "0x198"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nこれが活人剣というものか。/N新十郎殿、/N是非、ご教授くだされ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:088",
+   "off": "0x1208",
+   "ptrs": [
+    "0x19c"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:089",
+   "off": "0x1228",
+   "ptrs": [
+    "0x1a0"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:033:090",
+   "off": "0x1248",
+   "ptrs": [
+    "0x1a4"
+   ],
+   "speaker": "真壁重蔵",
+   "box": "dojo_dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  }
+ ]
+}

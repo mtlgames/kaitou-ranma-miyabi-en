@@ -1,0 +1,118 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 164,
+ "size": 826,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:164:000",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/N失礼しますよ。/N新十郎殿はおられるかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:164:001",
+   "off": "0x124",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこんにちは無尽堂さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:164:002",
+   "off": "0x154",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/N本日は借金返済日でございます。/Nご用意の方はいかがですかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:164:003",
+   "off": "0x1aa",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい、ここに。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:164:004",
+   "off": "0x1d2",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nそれでは確かめさせて/Nいただきます。/Nひい、ふう、みい……………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:164:005",
+   "off": "0x22a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "……………………………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:164:006",
+   "off": "0x248",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "はい、/N確かに三十両いただきました。/Nこの調子でがんばって/Nくださいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:164:007",
+   "off": "0x29a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:164:008",
+   "off": "0x2ba",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nそれでは、また来月の支払い、/Nよろしくお願いしますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:164:009",
+   "off": "0x30a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

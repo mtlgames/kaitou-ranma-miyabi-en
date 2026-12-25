@@ -1,0 +1,63 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 281,
+ "size": 532,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:281:000",
+   "off": "0x52",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0旅から帰った鉄舟斎は/N新十郎の成長を認め、/N改めて彼に/N道場主の座を譲った。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:281:001",
+   "off": "0xa6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0御前試合の優勝や/Nその他の活躍が/N評判になっていることもあって/N楯岡道場は大繁盛。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:281:002",
+   "off": "0x100",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0新十郎は活人の剣の伝授のため/N大忙しの毎日で、/N嬉しい悲鳴を上げている。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:281:003",
+   "off": "0x150",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N父さんも勝手だなあ。/N道場を僕に任せて、/N自分は楽隠居だなんて……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:281:004",
+   "off": "0x1ae",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0こら、そこの弟子、/N剣の振り方がなってないぞ。/Nもっと活人の/N気合いを入れろ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

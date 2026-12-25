@@ -1,0 +1,162 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 290,
+ "size": 1620,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:290:000",
+   "off": "0x1cc",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nいらっしゃいませ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:001",
+   "off": "0x212",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nお帰りになりますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:002",
+   "off": "0x260",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/N何にいたしましょう？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:003",
+   "off": "0x2dc",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nこちらでよろしいですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:004",
+   "off": "0x330",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nありがとうございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:005",
+   "off": "0x362",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nお金が足りないですな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:006",
+   "off": "0x3c2",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/N道具置き場が/Nいっぱいですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:007",
+   "off": "0x3fc",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/N何を売って/Nいただけるのですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:008",
+   "off": "0x486",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nこちらでよろしいですね？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:009",
+   "off": "0x4d2",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nありがとうございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:010",
+   "off": "0x546",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nあいにく仕事はないねぇ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:011",
+   "off": "0x57a",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nもう他に仕事はありません。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:012",
+   "off": "0x5ba",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nでは、/Nこれをお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:290:013",
+   "off": "0x600",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nそれでは、よろしく。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

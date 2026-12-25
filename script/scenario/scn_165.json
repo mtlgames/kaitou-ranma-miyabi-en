@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 165,
+ "size": 914,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:165:000",
+   "off": "0x72",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nう～ん、/N月に三十両の払いか……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:165:001",
+   "off": "0xae",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "やっぱりお金を稼ぐには、/N淑乃さんの言う通り、/N武芸大会で活躍するしかない/Nのかなぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:165:002",
+   "off": "0x10e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "確かに大会で好成績を残せば、/N武芸大会後の評定で評価され、/N助成金を多くもらえる/Nだろうけど……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:165:003",
+   "off": "0x176",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それよりは、町から依頼を/N受けて報酬をもらった方が/N確実じゃないのかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:165:004",
+   "off": "0x1c8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あっ、でも、大きな依頼を/Nもらうには、武芸大会とかで/N活躍して道場としての支持を/N得られないとだめか……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:165:005",
+   "off": "0x23c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "う～ん、結局、/N武芸大会で活躍するしか/Nないのか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:165:006",
+   "off": "0x278",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "えっ～と、次の武芸大会は、/N四月一週末で、それから/N七月と十月に開催されて、/Nそして……、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:165:007",
+   "off": "0x2d8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "お正月に御前試合があるん/Nだったよな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:165:008",
+   "off": "0x304",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "父上が帰ってくるまで、/N道場は僕が守っていかないと/Nいけないのか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:165:009",
+   "off": "0x34c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "僕にできるだろうか……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:165:010",
+   "off": "0x36e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "とほほほほっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

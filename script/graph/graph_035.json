@@ -1,0 +1,1301 @@
+{
+ "source": "GRAPH.FAR",
+ "entry": 35,
+ "size": 6616,
+ "top_offsets": [
+  "0x2c",
+  "0x9c",
+  "0xbc",
+  "0xd8",
+  "0x108",
+  "0x120",
+  "0x130",
+  "0x150",
+  "0x180",
+  "0x188",
+  "0x190"
+ ],
+ "sub_table_start": "0x2c",
+ "text_start": "0x1a8",
+ "sub_count": 95,
+ "entries": [
+  {
+   "id": "graph:035:000",
+   "off": "0x1a8",
+   "ptrs": [
+    "0x2c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nおっ、新十郎殿ではないか。/N日々精進を積み重ねておるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:001",
+   "off": "0x1f6",
+   "ptrs": [
+    "0x30"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N最近、道場主としての風格が/Nでてきましたな。/N一門として頼もしいですぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:002",
+   "off": "0x254",
+   "ptrs": [
+    "0x34"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:003",
+   "off": "0x274",
+   "ptrs": [
+    "0x38"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "挨拶台所/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:004",
+   "off": "0x280",
+   "ptrs": [
+    "0x3c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nおっ、新十郎殿ではないか。/N日々精進を積み重ねておるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:005",
+   "off": "0x2ce",
+   "ptrs": [
+    "0x40"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nおっ、新十郎殿ではないか。/N日々精進を積み重ねておるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:006",
+   "off": "0x31c",
+   "ptrs": [
+    "0x44"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N最近、道場主としての風格が/Nでてきましたな。/N一門として頼もしいですぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:007",
+   "off": "0x37a",
+   "ptrs": [
+    "0x48"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N最近、道場主としての風格が/Nでてきましたな。/N一門として頼もしいですぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:008",
+   "off": "0x3d8",
+   "ptrs": [
+    "0x4c",
+    "0x50"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:009",
+   "off": "0x3f8",
+   "ptrs": [
+    "0x54"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nおっ、新十郎殿ではないか。/N日々精進を積み重ねておるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:010",
+   "off": "0x446",
+   "ptrs": [
+    "0x58"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nおっ、新十郎殿ではないか。/N日々精進を積み重ねておるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:011",
+   "off": "0x494",
+   "ptrs": [
+    "0x5c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N最近、道場主としての風格が/Nでてきましたな。/N一門として頼もしいですぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:012",
+   "off": "0x4f2",
+   "ptrs": [
+    "0x60"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N最近、道場主としての風格が/Nでてきましたな。/N一門として頼もしいですぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:013",
+   "off": "0x550",
+   "ptrs": [
+    "0x64",
+    "0x68"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:014",
+   "off": "0x570",
+   "ptrs": [
+    "0x6c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nおっ、新十郎殿ではないか。/N日々精進を積み重ねておるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:015",
+   "off": "0x5be",
+   "ptrs": [
+    "0x70"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nおっ、新十郎殿ではないか。/N日々精進を積み重ねておるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:016",
+   "off": "0x60c",
+   "ptrs": [
+    "0x74"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N最近、道場主としての風格が/Nでてきましたな。/N一門として頼もしいですぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:017",
+   "off": "0x66a",
+   "ptrs": [
+    "0x78"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N最近、道場主としての風格が/Nでてきましたな。/N一門として頼もしいですぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:018",
+   "off": "0x6c8",
+   "ptrs": [
+    "0x7c",
+    "0x80"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:019",
+   "off": "0x6e8",
+   "ptrs": [
+    "0x84"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nおっ、新十郎殿ではないか。/N日々精進を積み重ねておるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:020",
+   "off": "0x736",
+   "ptrs": [
+    "0x88"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nおっ、新十郎殿ではないか。/N日々精進を積み重ねておるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:021",
+   "off": "0x784",
+   "ptrs": [
+    "0x8c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N最近、道場主としての風格が/Nでてきましたな。/N一門として頼もしいですぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:022",
+   "off": "0x7e2",
+   "ptrs": [
+    "0x90"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N最近、道場主としての風格が/Nでてきましたな。/N一門として頼もしいですぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:023",
+   "off": "0x840",
+   "ptrs": [
+    "0x94",
+    "0x98"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:024",
+   "off": "0x860",
+   "ptrs": [
+    "0x9c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nうむ……。/Nこれからの剣士は頭も鍛えなけ/Nれば、時代についていけんか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:025",
+   "off": "0x8bc",
+   "ptrs": [
+    "0xa0"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nいや、拙者は学問というのが/N苦手でなぁ。またの機会という/Nことで……御免。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:026",
+   "off": "0x91c",
+   "ptrs": [
+    "0xa4"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nうむ……。/Nこれからの剣士は頭も鍛えなけ/Nれば、時代についていけんか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:027",
+   "off": "0x978",
+   "ptrs": [
+    "0xa8"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nいや、拙者は学問というのが/N苦手でなぁ。またの機会という/Nことで……御免。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:028",
+   "off": "0x9d8",
+   "ptrs": [
+    "0xac"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nそれも一興か。/Nいいだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:029",
+   "off": "0xa0a",
+   "ptrs": [
+    "0xb0"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nいらん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:030",
+   "off": "0xa28",
+   "ptrs": [
+    "0xb4"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nおおぅ、新十郎殿。/Nなんだか世界が変わって/N見えますぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:031",
+   "off": "0xa76",
+   "ptrs": [
+    "0xb8"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nやはり、拙者には剣を振ってい/Nるほうが合っているようだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:032",
+   "off": "0xac4",
+   "ptrs": [
+    "0xbc"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nそうだな、休める時に休んで/Nおかないと、いざという時に/N力を発揮できんな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:033",
+   "off": "0xb24",
+   "ptrs": [
+    "0xc0"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N心配ご無用！！/Nそう簡単に壊れる体ではない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:034",
+   "off": "0xb66",
+   "ptrs": [
+    "0xc4"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nそうだな、休める時に休んで/Nおかないと、いざという時に/N力を発揮できんな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:035",
+   "off": "0xbc6",
+   "ptrs": [
+    "0xc8"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N心配ご無用！！/Nそう簡単に壊れる体ではない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:036",
+   "off": "0xc08",
+   "ptrs": [
+    "0xcc"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nわかった……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:037",
+   "off": "0xc2c",
+   "ptrs": [
+    "0xd0"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nいらん。/N俺に構うな！！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:038",
+   "off": "0xc5a",
+   "ptrs": [
+    "0xd4"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N新十郎殿は茶具を持って/Nいなかったのではないか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:039",
+   "off": "0xca0",
+   "ptrs": [
+    "0xd8"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nほほう、茶か。/Nうむ。茶道を通して、精神鍛錬/Nを行うのもいいだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:040",
+   "off": "0xcfa",
+   "ptrs": [
+    "0xdc"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nいらん、いらん。/N今は茶より剣を振っている方が/Nいい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:041",
+   "off": "0xd46",
+   "ptrs": [
+    "0xe0"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nほほう、茶か。/Nうむ。茶道を通して、精神鍛錬/Nを行うのもいいだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:042",
+   "off": "0xda0",
+   "ptrs": [
+    "0xe4"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nいらん、いらん。/N今は茶より剣を振っている方が/Nいい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:043",
+   "off": "0xdec",
+   "ptrs": [
+    "0xe8"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nうむ、道場主としての礼儀作法/Nを見極めさせていただく。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:044",
+   "off": "0xe38",
+   "ptrs": [
+    "0xec"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N遠慮する。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:045",
+   "off": "0xe58",
+   "ptrs": [
+    "0xf0"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nあの静寂が精神を研ぎ澄まし、/N心が洗われたようだ。/N礼を言うぞ、新十郎殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:046",
+   "off": "0xeb8",
+   "ptrs": [
+    "0xf4"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N無駄な時間を過ごしてしまった/Nようだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:047",
+   "off": "0xef4",
+   "ptrs": [
+    "0xf8"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nあの静寂が精神を研ぎ澄まし、/N心が洗われたようだ。/N礼を言うぞ、新十郎殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:048",
+   "off": "0xf54",
+   "ptrs": [
+    "0xfc"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N無駄な時間を過ごしてしまった/Nようだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:049",
+   "off": "0xf90",
+   "ptrs": [
+    "0x100"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N拙者は何か勘違いをして/Nいたらしい。/Nすまなかった、新十郎殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:050",
+   "off": "0xfe4",
+   "ptrs": [
+    "0x104"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nなぜ、鷹から鳶が生まれたの/Nだろうか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:051",
+   "off": "0x1020",
+   "ptrs": [
+    "0x108"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N別に用はないが、/Nどこに行くのだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:052",
+   "off": "0x1058",
+   "ptrs": [
+    "0x10c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N別に用はないが、/Nどこに行くのだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:053",
+   "off": "0x1090",
+   "ptrs": [
+    "0x110"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N明日？/Nどこへ行くのだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:054",
+   "off": "0x10be",
+   "ptrs": [
+    "0x114"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nうむ。町を見聞して歩くのも、/N修行のうちだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:055",
+   "off": "0x1102",
+   "ptrs": [
+    "0x118"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nうむ。町を見聞して歩くのも、/N修行のうちだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:056",
+   "off": "0x1146",
+   "ptrs": [
+    "0x11c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N修行に差し支えなかったら、行/Nくだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:057",
+   "off": "0x1184",
+   "ptrs": [
+    "0x120"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nこれ拙者に？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:058",
+   "off": "0x11a6",
+   "ptrs": [
+    "0x124"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nかたじけない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:059",
+   "off": "0x11ca",
+   "ptrs": [
+    "0x128"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N我が道場主から貰った物ならば/N家宝にしなくてはならんな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:060",
+   "off": "0x1218",
+   "ptrs": [
+    "0x12c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:061",
+   "off": "0x1238",
+   "ptrs": [
+    "0x130"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nなに！/N拙者と一緒に鍛錬がしたいと？/Nいい心がけだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:062",
+   "off": "0x1282",
+   "ptrs": [
+    "0x134"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nすまん。/N今日は一人でやってくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:063",
+   "off": "0x12ba",
+   "ptrs": [
+    "0x138"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nなに！/N拙者と一緒に鍛錬がしたいと？/Nいい心がけだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:064",
+   "off": "0x1304",
+   "ptrs": [
+    "0x13c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nすまん。/N今日は一人でやってくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:065",
+   "off": "0x133c",
+   "ptrs": [
+    "0x140"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N一緒に鍛錬だと？/N好きにすればいい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:066",
+   "off": "0x1376",
+   "ptrs": [
+    "0x144"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N御免被る。/N修行の邪魔だ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:067",
+   "off": "0x13a6",
+   "ptrs": [
+    "0x148"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nなかなかやるではないか。/Nこの調子で、日々の精進を共に/N続けていこう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:068",
+   "off": "0x1402",
+   "ptrs": [
+    "0x14c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N拙者には人を見る目がなかった/Nようだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:069",
+   "off": "0x143e",
+   "ptrs": [
+    "0x150"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nほほう、面白い。拙者の特訓に/Nついてこれるかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:070",
+   "off": "0x1484",
+   "ptrs": [
+    "0x154"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nすまん。/N今日は疲れている。/Nまたにしてくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:071",
+   "off": "0x14c8",
+   "ptrs": [
+    "0x158"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nほほう、面白い。拙者の特訓に/Nついてこれるかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:072",
+   "off": "0x150e",
+   "ptrs": [
+    "0x15c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nすまん。/N今日は疲れている。/Nまたにしてくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:073",
+   "off": "0x1552",
+   "ptrs": [
+    "0x160"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N無理だと思うが、まぁ、やって/Nみるがいい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:074",
+   "off": "0x1592",
+   "ptrs": [
+    "0x164"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N断る。/N道場主に怪我をさせるわけには/Nいかんからな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:075",
+   "off": "0x15dc",
+   "ptrs": [
+    "0x168"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N拙者の特訓についてくるとは。/Nさすがだな、新十郎殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:076",
+   "off": "0x1626",
+   "ptrs": [
+    "0x16c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nまだまだだな。だが、/N拙者の特訓についてこようと/Nした心意気には感心したぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:077",
+   "off": "0x1688",
+   "ptrs": [
+    "0x170"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N拙者の特訓についてくるとは。/Nさすがだな、新十郎殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:078",
+   "off": "0x16d2",
+   "ptrs": [
+    "0x174"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nまだまだだな。だが、/N拙者の特訓についてこようと/Nした心意気には感心したぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:079",
+   "off": "0x1734",
+   "ptrs": [
+    "0x178"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nあの特訓をやり遂げるとは。/Nどうやら拙者の方が間違って/Nいたようだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:080",
+   "off": "0x178e",
+   "ptrs": [
+    "0x17c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N自分の力さえも、/N見極められないようでは/Nな……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:081",
+   "off": "0x17d6",
+   "ptrs": [
+    "0x180"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "手伝い返事承諾/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:082",
+   "off": "0x17e8",
+   "ptrs": [
+    "0x184"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "手伝い返事拒否/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:083",
+   "off": "0x17fa",
+   "ptrs": [
+    "0x188"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "交代返事承諾/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:084",
+   "off": "0x180a",
+   "ptrs": [
+    "0x18c"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "交代返事拒否/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:085",
+   "off": "0x181a",
+   "ptrs": [
+    "0x190"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nまずまずと言ったところか。/Nさぁ、新十郎殿、/N稽古を始めよう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:086",
+   "off": "0x186e",
+   "ptrs": [
+    "0x194"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nう～ん、踏み込みが甘いな。/N今日は重点的に/Nそこを稽古しよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:087",
+   "off": "0x18c2",
+   "ptrs": [
+    "0x198"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nさすがは新十郎殿。/Nもはや何も言いますまい。/N一生、ついていきますぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:088",
+   "off": "0x191e",
+   "ptrs": [
+    "0x19c"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nう～ん、踏み込みが甘いな。/N今日は重点的に/Nそこを稽古しよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:089",
+   "off": "0x1972",
+   "ptrs": [
+    "0x1a0"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N今の相手には勝って当たり前。/N油断されぬように。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:035:090",
+   "off": "0x19b8",
+   "ptrs": [
+    "0x1a4"
+   ],
+   "speaker": "兜山大悟",
+   "box": "dojo_dialogue",
+   "jp": "#1＜兜山大悟＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  }
+ ]
+}

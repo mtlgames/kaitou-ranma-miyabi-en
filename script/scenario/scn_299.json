@@ -1,0 +1,96 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 299,
+ "size": 1148,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:299:000",
+   "off": "0x1cc",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nいらっしゃいませ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:299:001",
+   "off": "0x210",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nお帰りですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:299:002",
+   "off": "0x24e",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/N何にしますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:299:003",
+   "off": "0x2d4",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/N新十郎さん。/Nお金が足りませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:299:004",
+   "off": "0x336",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/N今、間に合っていますから…。/N/お気持ちだけいただきますわ。P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:299:005",
+   "off": "0x38e",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nもう他に仕事はないの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:299:006",
+   "off": "0x3cc",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nそうですか？/Nじゃあ、お願いしようかしら？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:299:007",
+   "off": "0x422",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nよろしくお願いしますね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 218,
+ "size": 1194,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:218:000",
+   "off": "0xce",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nなぁ、新の字。/N明日、暇かい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:001",
+   "off": "0x108",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nう～ん。/N特に予定はなかったかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:002",
+   "off": "0x148",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nそうかい。/Nじゃあ、明日、あたいに/Nつき合ってくれないかい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:003",
+   "off": "0x1a0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0西洋堂で買い物をしよう/Nと思っているんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:004",
+   "off": "0x1dc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N明日？　う～ん、どうしよう？/N「絶対に行くよ」/N「ちょっと用事が……」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:005",
+   "off": "0x254",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N絶対に行くよ。/Nなんだかわからないけど/Nとにかく行くよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:006",
+   "off": "0x2aa",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0あっ！/Nさては、僕に荷物を持たせようと/Nいう魂胆ですね？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:007",
+   "off": "0x2ee",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nふふふっ。/Nそれは明日のお楽しみ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:008",
+   "off": "0x32c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0それじゃ、明日、西洋堂の前で/N待っているからね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:009",
+   "off": "0x37e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nごめん、美憐さん。/Nその日はどうしても用事が……/Nまた今度誘ってくれるかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:010",
+   "off": "0x3e8",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nまあ、しゃあないか。/N急な話だし……/N新十郎も迷惑だよな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:218:011",
+   "off": "0x43e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N『なんだか今日は/N妙にしおらしいなあ……/Nどうしたんだろ？』/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

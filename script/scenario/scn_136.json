@@ -1,0 +1,96 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 136,
+ "size": 808,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:136:000",
+   "off": "0xa8",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/N御免ください。/N新十郎さまは/Nいらっしゃいますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:136:001",
+   "off": "0x106",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nは～い。/Nあっ、よろず屋さん。/Nどうなさいました？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:136:002",
+   "off": "0x152",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/N実は…。/Nこの荷物を港まで運んで/Nいただきたいのです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:136:003",
+   "off": "0x1a0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N港にですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:136:004",
+   "off": "0x1c6",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nはい。/N本来なら私が行くべきなのです/Nが、どうも、あそこは苦手で。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:136:005",
+   "off": "0x220",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "新十郎さま、/Nお願いでございます。/Nこの荷物を港まで/N届けてください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:136:006",
+   "off": "0x286",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあっ、よろず屋さん。/N待ってください！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:136:007",
+   "off": "0x2c6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あ～あ、/N荷物をおいて行っちゃったよ。/Nしょうがない。/N後で届けてあげよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

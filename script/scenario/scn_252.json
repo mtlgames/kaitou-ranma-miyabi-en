@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 252,
+ "size": 422,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:252:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0小石川紗奈は養生所の/N薬草園において、/N青木という人物と共同で/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:252:001",
+   "off": "0xaa",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0外国から渡来した新しい作物の/N栽培を研究している。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:252:002",
+   "off": "0xe8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0その作物とは甘藷（かんしょ）/Nという一種のイモだそうだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:252:003",
+   "off": "0x12c",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nこの研究が成功すれば、/N飢きんでの餓死者は大幅に/N減ることになるでしょう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

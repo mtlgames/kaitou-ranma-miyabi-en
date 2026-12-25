@@ -1,0 +1,283 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 37,
+ "size": 2876,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:037:000",
+   "off": "0x16e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nどうです、彼の具合は？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:001",
+   "off": "0x1e6",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N順調に回復してますわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:002",
+   "off": "0x21e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ただ、頭を強く打って/N記憶がはっきりしない/Nようですわ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:003",
+   "off": "0x266",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N真壁重蔵という自分の名前/Nだけは思い出せたみたい/Nなのですが。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:004",
+   "off": "0x2c6",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N気長に経過を見守るしか/Nないですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:005",
+   "off": "0x308",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはあ……そうなのですか……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:006",
+   "off": "0x346",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0それから……/N今日は新十郎様に/Nお願いがあって参りました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:007",
+   "off": "0x38c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nな、なんですか？/N急に改まって？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:008",
+   "off": "0x3ce",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nわたくしをこちらの道場で/N鍛えていただけませんか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:009",
+   "off": "0x41e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nは、はあ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:010",
+   "off": "0x44a",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N近頃は物騒な事件が起こって/Nいますし、わたくしも護身術を/N学びたいと思ったのです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:011",
+   "off": "0x4ba",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nう～ん、なるほど。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:012",
+   "off": "0x4ee",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N真壁さんの往診に参りますし、/N医師が活人剣を学ぶのは/N意義のあることと思うのです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:013",
+   "off": "0x562",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0どうか、わたくしにも剣術を/N教えてください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:014",
+   "off": "0x59a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nふむふむ、なるほど。/Nそれは助かるかな……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:015",
+   "off": "0x6bc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nと、いうわけで今度から/Nここで一緒に修行することに/Nなった小石川紗奈さんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:016",
+   "off": "0x732",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0みんな、女性同士なんだし/N仲良くやってもらいたいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:017",
+   "off": "0x7b8",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nお医者さんが剣術ねぇ。/Nま、稽古に怪我はつきものだし/N……悪くないか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:018",
+   "off": "0x85e",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nはい、/Nよろしくお願いいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:019",
+   "off": "0x8e2",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nこちらこそ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:020",
+   "off": "0x90e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0紗奈さん、薙刀（なぎなた）を/N使うんでしょ、/N稽古が楽しみだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:021",
+   "off": "0x9a6",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N真壁さんの往診の方も/Nお願いしますね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:022",
+   "off": "0xa2c",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nはい。/N色々と新しいお薬を/N試していますので。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:023",
+   "off": "0xa78",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nま、まさかそのせいで/N記憶喪失になったんじゃ……？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:037:024",
+   "off": "0xacc",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N何かおっしゃいました？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

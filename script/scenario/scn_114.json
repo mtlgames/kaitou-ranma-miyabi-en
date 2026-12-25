@@ -1,0 +1,184 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 114,
+ "size": 1508,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:114:000",
+   "off": "0xb6",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/N異国の間者殿。/N当神社になんの御用かえ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:001",
+   "off": "0xfc",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nカンジャ？/Nワタシ達は病気では/Nありませんよ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:002",
+   "off": "0x148",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nただ、ジンジャにお参りに/N来ただけね……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:003",
+   "off": "0x190",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/Nふっ、ここに祀られているのが/N誰なのか、ご存じなので/Nあろうな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:004",
+   "off": "0x1ee",
+   "max": 252,
+   "speaker": "グレッグ",
+   "box": "dialogue",
+   "jp": "#2＜グレッグ＞#0/N第六天魔王、織田信長。/N日本のみならず、中国すら/N焦土とした覇王だ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:005",
+   "off": "0x252",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/N調査は済ませてあるという/Nことかえ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:006",
+   "off": "0x294",
+   "max": 252,
+   "speaker": "アルフレッド",
+   "box": "dialogue",
+   "jp": "#2＜アルフレッド＞#0/N鬼すら意のままに操った/Nという魔力にあやかりにね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:007",
+   "off": "0x2ea",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nワタシの国で、コボルトや/Nオークは、もう見ることが/Nできないね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:008",
+   "off": "0x348",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "だから、ニホンの鬼が見られる/Nここに来ようと思ったね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:009",
+   "off": "0x38c",
+   "max": 252,
+   "speaker": "アルフレッド",
+   "box": "dialogue",
+   "jp": "#2＜アルフレッド＞#0/Nコボルトやオークは私の国での/N鬼の呼び方だ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:010",
+   "off": "0x3dc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "私もただの一度も見たことは/Nないけどね。だが日本の鬼は、/Nとてもチャーミングのようだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:011",
+   "off": "0x440",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/Nな、何と申した？！/N貴様ら、事と次第によっては/N生きて帰さぬ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:012",
+   "off": "0x49c",
+   "max": 252,
+   "speaker": "アルフレッド",
+   "box": "dialogue",
+   "jp": "#2＜アルフレッド＞#0/Nきれいな巫女さんを拝ませて/Nもらいに来ただけさ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:013",
+   "off": "0x4f0",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/Nば、ばかな事を……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:014",
+   "off": "0x522",
+   "max": 252,
+   "speaker": "アルフレッド",
+   "box": "dialogue",
+   "jp": "#2＜アルフレッド＞#0/N私達は参拝客なんだよ。/Nもうちょっと笑ってくれた方が/Nうれしいんだけどな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:114:015",
+   "off": "0x590",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/Nか、勝手にするがよい！！/Nわらわは何も知らん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

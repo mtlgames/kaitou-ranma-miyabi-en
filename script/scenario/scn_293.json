@@ -1,0 +1,19 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 293,
+ "size": 166,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:293:000",
+   "off": "0x66",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nやっぱり道場で休もう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

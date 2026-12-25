@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 277,
+ "size": 432,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:277:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0新十郎の旅には、/N麗琳が同行している。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:277:001",
+   "off": "0x92",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0が……、/Nそれが修行の旅ということを/N理解しているのかどうか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:277:002",
+   "off": "0xdc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0麗琳は、特に日本の温泉が/N気にいったようで、/N旅は温泉地巡りの様相を/N呈している。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:277:003",
+   "off": "0x13a",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N日本って温泉多いのね。/N修行で疲れた身体をいやすのに/N最高よ。気持ちいいわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

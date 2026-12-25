@@ -1,0 +1,272 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 174,
+ "size": 2146,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:174:000",
+   "off": "0xe2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうわっ、すごい人込みだ。/N淑乃さん、見つかるかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:001",
+   "off": "0x138",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0な、なんの音だ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:002",
+   "off": "0x15c",
+   "max": 252,
+   "speaker": "花見客",
+   "box": "dialogue",
+   "jp": "#2＜花見客＞#0/N酔っ払いが川に落ちたぞ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:003",
+   "off": "0x1aa",
+   "max": 252,
+   "speaker": "酔っ払い",
+   "box": "dialogue",
+   "jp": "#2＜酔っ払い＞#0/Nた、助けてくれ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:004",
+   "off": "0x1d6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nた、大変だ！/Nだれか助けにいかないと……/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:005",
+   "off": "0x21c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0って、ど、どうしてみんな僕を/N見るんですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:006",
+   "off": "0x254",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0他に泳げる人っていないの？/Nわ、わかりましたよ、/N僕が助けに行きますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:007",
+   "off": "0x2a8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ええい、こうなりゃヤケだ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:008",
+   "off": "0x2de",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0うーっ、冷たい！/Nさ、つかまって。いきますよ。/Nよし、引っ張りあげて！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:009",
+   "off": "0x32c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0わっ！　ブクブクブク……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:010",
+   "off": "0x356",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあれ、ここはどこだ？/N僕はいったい……？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:011",
+   "off": "0x3f2",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nお目覚めですか、新十郎さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:012",
+   "off": "0x42a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nし、淑乃さん！？/Nそうか、僕は川に落ちた/N酔っ払いを助けに……/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:013",
+   "off": "0x486",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ハ、ハクション！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:014",
+   "off": "0x4a6",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N春とはいっても、水練には/N早すぎですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:015",
+   "off": "0x4ee",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0それも二本差しのまま/N飛び込むなんて！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:016",
+   "off": "0x526",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "choice",
+   "jp": "#3＜楯岡新十郎＞#0/Nいやあ、/N「すみません。心配をかけて」/N「大丈夫ですよ」&060",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:017",
+   "off": "0x5c2",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さんには、もう少し/Nしっかりしてもらわないと。/N寒くありません？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:018",
+   "off": "0x624",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nええ、平気です。/Nこうしてると暖かいから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:019",
+   "off": "0x670",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N困った道場主さん。しかたない/Nわね、もう少しこのまま花見を/N楽しみますか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:020",
+   "off": "0x71c",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N本当に、/Nしっかりしてください。/N道場主さん！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:021",
+   "off": "0x766",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nもっ、もちろんです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:022",
+   "off": "0x798",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0でも、もうしばらく/Nこうしてていいですか？/Nさ、寒くって……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:174:023",
+   "off": "0x7e6",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nふふっ、はいはい。/Nしょうのない道場主さんね。/N先が思いやられますわ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

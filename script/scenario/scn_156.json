@@ -1,0 +1,173 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 156,
+ "size": 1510,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:156:000",
+   "off": "0xec",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nハーイ、シンジュウロー！/Nいますカ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:001",
+   "off": "0x12a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあっ、サテラさん。/Nいらっしゃい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:002",
+   "off": "0x16a",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/N今週末、ワタシの船で/Nハロウィンパーティーを開き/Nマ～ス。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:003",
+   "off": "0x1ba",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シンジュウローも招待します。/N必ず女性を同伴して来て/Nくださいネ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:004",
+   "off": "0x206",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはろうぃん？　ぱ～てぃ？/Nなんですか、それ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:005",
+   "off": "0x250",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nそれは来てからのお楽しみね。/Nシィー、ユー、アゲイン！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:006",
+   "off": "0x2e0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N何なんだろう？/Nとりあえず、週末に女の子と/N南蛮船に行けばいいのかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:007",
+   "off": "0x34c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「琴原淑乃」/N「藤城小春」/N「小石川紗奈」/N「花房美憐」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:008",
+   "off": "0x3a4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「琴原淑乃」/N「藤城小春」/N「小石川紗奈」/N他の人にする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:009",
+   "off": "0x3fc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「花房美憐」/N「麗琳」/Nやっぱり前の三人から選ぶ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:010",
+   "off": "0x44c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうだ。/N淑乃さんと行こう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:011",
+   "off": "0x49a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nよし、小春を誘ってみよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:012",
+   "off": "0x4e6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N紗奈さんって、/Nこういうことは好きかな？/N誘ってみよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:013",
+   "off": "0x550",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N美憐さんなら、/N二つ返事だろうな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:156:014",
+   "off": "0x5a4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nよし、麗琳を誘おう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

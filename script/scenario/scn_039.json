@@ -1,0 +1,85 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 39,
+ "size": 818,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:039:000",
+   "off": "0x152",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/Nふ、ふ、ふ……見たり見たり、/N人の中に鬼っ子が一人……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:039:001",
+   "off": "0x1a8",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nむっ……貴様は！？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:039:002",
+   "off": "0x1d6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N真壁さん、どうしたんです？/N試合が始まりますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:039:003",
+   "off": "0x224",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ここで遅れると/N失格になっちゃうんですから、/N早くっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:039:004",
+   "off": "0x26a",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N……あ、ああ。そうだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:039:005",
+   "off": "0x2a2",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/Nいずれまたお会いしようぞ。/N鬼っ子の真壁重蔵どの……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:039:006",
+   "off": "0x2f6",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nくっ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

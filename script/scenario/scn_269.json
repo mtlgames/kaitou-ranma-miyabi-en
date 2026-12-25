@@ -1,0 +1,41 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 269,
+ "size": 368,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:269:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0真壁重蔵は、/N朝顔や菊を育てて鉢植えを/N売る花屋となった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:269:001",
+   "off": "0xa6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0……というのは表の顔で、/N裏では許せぬ悪人を懲らしめる/N仕事人をしているともいう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:269:002",
+   "off": "0x104",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N花を見ているとすさんだ心が/Nなごむ。/Nあなたも一鉢いかがかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

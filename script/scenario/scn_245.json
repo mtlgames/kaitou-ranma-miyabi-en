@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 245,
+ "size": 430,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:245:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0藤城小春は、/N長崎に住む伯父が陰謀に/N巻き込まれたと聞いて、/N助けるために旅に出た。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:245:001",
+   "off": "0xc0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0旅の途中「縮緬問屋の御隠居」/Nなる人物の一行と出会い、/N同行することになる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:245:002",
+   "off": "0x118",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0旅の道々で、彼らと共に悪を/N懲らしめているようだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:245:003",
+   "off": "0x156",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nこんなに悪代官が多いとは/N思わなかったわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 291,
+ "size": 1038,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:291:000",
+   "off": "0x1ca",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nおや、/N新十郎様ではありませんか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:291:001",
+   "off": "0x202",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どうぞ、中に入って/N休んでいってください/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:291:002",
+   "off": "0x244",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nおや、お帰りですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:291:003",
+   "off": "0x29c",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nすいません。今は人手が足りて/Nおりやして……。/Nまた今度、お願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:291:004",
+   "off": "0x2fe",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/N今のだけですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:291:005",
+   "off": "0x332",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nいつも気にかけていただいて/Nありがとうございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:291:006",
+   "off": "0x37a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "では、/Nこの依頼をお願いいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:291:007",
+   "off": "0x3b6",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nよろしくお願いいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

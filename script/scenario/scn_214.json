@@ -1,0 +1,151 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 214,
+ "size": 1450,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:214:000",
+   "off": "0xee",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nささやかなものですが、これ…/N…僕の気持ちです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:001",
+   "off": "0x140",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nえ？　ホントに？　新の字があ/Nたいにかい？　からかうのはお/Nよしよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:002",
+   "off": "0x1a0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N美憐さん、派手な飾り細工って/N好きでしょ。日頃お世話になっ/Nているお礼の気持ちですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:003",
+   "off": "0x258",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nふふっ、いやだねえ、/Nこんなことしなくても、/Nわかってるよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:004",
+   "off": "0x2b4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0あんたの気持ちなんて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:005",
+   "off": "0x2d6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nな、なんですか。その意味あり/Nげな目線は。他意はありません/Nよ他意は。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:006",
+   "off": "0x37e",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nえ、ないのかい？/Nつまんないね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:007",
+   "off": "0x3be",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0男が女に贈り物するんだ/N下心の一つや二つ、あったって/Nいいんだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:008",
+   "off": "0x40c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそんなもんですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:009",
+   "off": "0x440",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nあったり前さ。けど嬉しいね。/N新の字にしちゃ上出来だもの。/N……大事にするよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:010",
+   "off": "0x4aa",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nははは、いや、参ったなあ。/N（猫に鈴ってバレたら、/N怒るだろうなあ）/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:011",
+   "off": "0x510",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/N鈴飾りね……/Nま、これが小判ならぶん殴って/Nやるとこだけどさ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:214:012",
+   "off": "0x56a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N（ぎくっ！　バレてた？）/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 258,
+ "size": 486,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:258:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0花房美憐は、一躍江戸の英雄、/Nいや日本の英雄となった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:258:001",
+   "off": "0xa2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0なんと空を飛んだのである。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:258:002",
+   "off": "0xc8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ちなみに、フランスの/Nモンゴルフィエ兄弟の/N熱気球初飛行は、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:258:003",
+   "off": "0x110",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0これよりも数十年後の/Nことである。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:258:004",
+   "off": "0x13e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0美憐は世界で初めて空を飛ぶと/Nいう快挙をなしとげたのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:258:005",
+   "off": "0x182",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nひゃっほう！/N空を飛ぶってのは/N最高に気持ちがいいね！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

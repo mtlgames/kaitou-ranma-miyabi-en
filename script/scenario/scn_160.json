@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 160,
+ "size": 824,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:160:000",
+   "off": "0xa4",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N御免。/N楯岡道場道場主、/N楯岡新十郎はいるか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:160:001",
+   "off": "0xfa",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい、何でしょうか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:160:002",
+   "off": "0x128",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N本日の評定の結果を/N申し伝える。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:160:003",
+   "off": "0x160",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:160:004",
+   "off": "0x180",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N評定により、楯岡道場は/N街道場「乙」と評価され、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:160:005",
+   "off": "0x1c4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "助成金六十両が/N支給されることとなった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:160:006",
+   "off": "0x1f6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nありがとうございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:160:007",
+   "off": "0x232",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N楯岡道場の評判は上様にも/N届いており、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:160:008",
+   "off": "0x26c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0お主の活躍をお喜びになった/N上様からこの品を預かってきた。/Nありがたく頂戴いたせ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:160:009",
+   "off": "0x2ca",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/Nこれからも気を抜かず、/N精進されよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:160:010",
+   "off": "0x306",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nははっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

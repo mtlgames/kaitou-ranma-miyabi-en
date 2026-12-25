@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 31,
+ "size": 452,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:031:000",
+   "off": "0x9c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nしっかし、すごいでっかい/Nもの作るねえ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:031:001",
+   "off": "0xe2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0道場や練習に使うものじゃ/Nなさそうだし……。/Nこれも剣の道なんだろうか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:031:002",
+   "off": "0x136",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ま、いいや。/Nとっとと仕事を/N片づけようっと。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:031:003",
+   "off": "0x170",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0それにしても、この塔。/Nどこからお金が出てるの/Nかなあ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

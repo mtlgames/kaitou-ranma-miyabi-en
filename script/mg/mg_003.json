@@ -1,0 +1,1992 @@
+{
+ "source": "MG.FAR",
+ "entry": 3,
+ "base": "0x80120000",
+ "size": 20336,
+ "text_range": [
+  "0x11f0",
+  "0x1965"
+ ],
+ "entries": [
+  {
+   "id": "mg:003:11f0",
+   "off": "0x11f0",
+   "ram": "0x801211f0",
+   "u32_ptrs": [
+    "0x10c0"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "album_title",
+   "jp": "ぴ～す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:11f8",
+   "off": "0x11f8",
+   "ram": "0x801211f8",
+   "u32_ptrs": [
+    "0x10b4"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "今日もがんばろう",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:120c",
+   "off": "0x120c",
+   "ram": "0x8012120c",
+   "u32_ptrs": [
+    "0x10a8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "いった～",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1218",
+   "off": "0x1218",
+   "ram": "0x80121218",
+   "u32_ptrs": [
+    "0x109c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "ねむい…",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1224",
+   "off": "0x1224",
+   "ram": "0x80121224",
+   "u32_ptrs": [
+    "0x1090"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "おやすみなさい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1234",
+   "off": "0x1234",
+   "ram": "0x80121234",
+   "u32_ptrs": [
+    "0x1084"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "お疲れさまでした",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1248",
+   "off": "0x1248",
+   "ram": "0x80121248",
+   "u32_ptrs": [
+    "0x1078"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "album_title",
+   "jp": "ちゃお",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1250",
+   "off": "0x1250",
+   "ram": "0x80121250",
+   "u32_ptrs": [
+    "0x106c"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "あと一息かな",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1260",
+   "off": "0x1260",
+   "ram": "0x80121260",
+   "u32_ptrs": [
+    "0x1060"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "どうでしたか",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1270",
+   "off": "0x1270",
+   "ram": "0x80121270",
+   "u32_ptrs": [
+    "0x1054"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "エピローグ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:127c",
+   "off": "0x127c",
+   "ram": "0x8012127c",
+   "u32_ptrs": [
+    "0x1048"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "小鳥と魔由羅",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:128c",
+   "off": "0x128c",
+   "ram": "0x8012128c",
+   "u32_ptrs": [
+    "0x103c"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "魔王信長の復活・二",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:12a0",
+   "off": "0x12a0",
+   "ram": "0x801212a0",
+   "u32_ptrs": [
+    "0x1030"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "魔王信長の復活・一",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:12b4",
+   "off": "0x12b4",
+   "ram": "0x801212b4",
+   "u32_ptrs": [
+    "0x1024"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "album_title",
+   "jp": "活人剣",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:12bc",
+   "off": "0x12bc",
+   "ram": "0x801212bc",
+   "u32_ptrs": [
+    "0x1018"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "聖剣・魔剣の起源",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:12d0",
+   "off": "0x12d0",
+   "ram": "0x801212d0",
+   "u32_ptrs": [
+    "0x100c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "御影の勝利",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:12dc",
+   "off": "0x12dc",
+   "ram": "0x801212dc",
+   "u32_ptrs": [
+    "0x1000"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "album_title",
+   "jp": "大団円",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:12e4",
+   "off": "0x12e4",
+   "ram": "0x801212e4",
+   "u32_ptrs": [
+    "0xff4"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "新十郎と御影",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:12f4",
+   "off": "0x12f4",
+   "ram": "0x801212f4",
+   "u32_ptrs": [
+    "0xfe8"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "みんなで温泉・二",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1308",
+   "off": "0x1308",
+   "ram": "0x80121308",
+   "u32_ptrs": [
+    "0xfdc"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "華麗なる追撃",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1318",
+   "off": "0x1318",
+   "ram": "0x80121318",
+   "u32_ptrs": [
+    "0xfd0"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "傷ついた三忍者",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1328",
+   "off": "0x1328",
+   "ram": "0x80121328",
+   "u32_ptrs": [
+    "0xfc4"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "夢幻塔からの脱出",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:133c",
+   "off": "0x133c",
+   "ram": "0x8012133c",
+   "u32_ptrs": [
+    "0xfb8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "魔剣の威力",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1348",
+   "off": "0x1348",
+   "ram": "0x80121348",
+   "u32_ptrs": [
+    "0xfac"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "義宗危機一髪",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1358",
+   "off": "0x1358",
+   "ram": "0x80121358",
+   "u32_ptrs": [
+    "0xfa0"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "炎羅対鉄舟斎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1368",
+   "off": "0x1368",
+   "ram": "0x80121368",
+   "u32_ptrs": [
+    "0xf94"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "魔王御影真幌",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1378",
+   "off": "0x1378",
+   "ram": "0x80121378",
+   "u32_ptrs": [
+    "0xf88"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "大逆転の一発",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1388",
+   "off": "0x1388",
+   "ram": "0x80121388",
+   "u32_ptrs": [
+    "0xf7c"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "サテラたちの真意",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:139c",
+   "off": "0x139c",
+   "ram": "0x8012139c",
+   "u32_ptrs": [
+    "0xf70"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "真壁の叫び",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:13a8",
+   "off": "0x13a8",
+   "ram": "0x801213a8",
+   "u32_ptrs": [
+    "0xf64"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "やり投げ小石川",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:13b8",
+   "off": "0x13b8",
+   "ram": "0x801213b8",
+   "u32_ptrs": [
+    "0xf58"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "火消しの美憐",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:13c8",
+   "off": "0x13c8",
+   "ram": "0x801213c8",
+   "u32_ptrs": [
+    "0xf4c"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "album_title",
+   "jp": "盗み聞き　ばれちゃった",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:13e0",
+   "off": "0x13e0",
+   "ram": "0x801213e0",
+   "u32_ptrs": [
+    "0xf40"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "瀕死の忍者",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:13ec",
+   "off": "0x13ec",
+   "ram": "0x801213ec",
+   "u32_ptrs": [
+    "0xf34"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "みんなで温泉・一",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1400",
+   "off": "0x1400",
+   "ram": "0x80121400",
+   "u32_ptrs": [
+    "0xf28"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "御前試合優勝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1410",
+   "off": "0x1410",
+   "ram": "0x80121410",
+   "u32_ptrs": [
+    "0xf1c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "御影の一撃",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:141c",
+   "off": "0x141c",
+   "ram": "0x8012141c",
+   "u32_ptrs": [
+    "0xf10"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "兜山の入門",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1428",
+   "off": "0x1428",
+   "ram": "0x80121428",
+   "u32_ptrs": [
+    "0xf04"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "ナース小石川",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1438",
+   "off": "0x1438",
+   "ram": "0x80121438",
+   "u32_ptrs": [
+    "0xef8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "美憐登場",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1444",
+   "off": "0x1444",
+   "ram": "0x80121444",
+   "u32_ptrs": [
+    "0xeec"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "どきどき小春",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1454",
+   "off": "0x1454",
+   "ram": "0x80121454",
+   "u32_ptrs": [
+    "0xee0"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "団子のお味は？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1464",
+   "off": "0x1464",
+   "ram": "0x80121464",
+   "u32_ptrs": [
+    "0xed4"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "品定めをする外国人",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1478",
+   "off": "0x1478",
+   "ram": "0x80121478",
+   "u32_ptrs": [
+    "0xec8"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "徳山新之助登場",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1488",
+   "off": "0x1488",
+   "ram": "0x80121488",
+   "u32_ptrs": [
+    "0xdc0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "麗琳同行",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1494",
+   "off": "0x1494",
+   "ram": "0x80121494",
+   "u32_ptrs": [
+    "0xdb4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "麗琳結婚",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:14a0",
+   "off": "0x14a0",
+   "ram": "0x801214a0",
+   "u32_ptrs": [
+    "0xda8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "軽業師麗琳",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:14ac",
+   "off": "0x14ac",
+   "ram": "0x801214ac",
+   "u32_ptrs": [
+    "0xd9c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "革命家麗琳",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:14b8",
+   "off": "0x14b8",
+   "ram": "0x801214b8",
+   "u32_ptrs": [
+    "0xd90"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "教師麗琳",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:14c4",
+   "off": "0x14c4",
+   "ram": "0x801214c4",
+   "u32_ptrs": [
+    "0xd84"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "通詞麗琳",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:14d0",
+   "off": "0x14d0",
+   "ram": "0x801214d0",
+   "u32_ptrs": [
+    "0xd78"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "麗琳告白",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:14dc",
+   "off": "0x14dc",
+   "ram": "0x801214dc",
+   "u32_ptrs": [
+    "0xd6c"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "麗琳美人番付優勝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:14f0",
+   "off": "0x14f0",
+   "ram": "0x801214f0",
+   "u32_ptrs": [
+    "0xd60"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "満願全席",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:14fc",
+   "off": "0x14fc",
+   "ram": "0x801214fc",
+   "u32_ptrs": [
+    "0xd54"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "シンデレラ麗琳",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:150c",
+   "off": "0x150c",
+   "ram": "0x8012150c",
+   "u32_ptrs": [
+    "0xd48"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "ホームシック",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:151c",
+   "off": "0x151c",
+   "ram": "0x8012151c",
+   "u32_ptrs": [
+    "0xd3c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "射的は素敵",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1528",
+   "off": "0x1528",
+   "ram": "0x80121528",
+   "u32_ptrs": [
+    "0xd30"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "カルチャーショック",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:153c",
+   "off": "0x153c",
+   "ram": "0x8012153c",
+   "u32_ptrs": [
+    "0xbd4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "放浪新十郎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1548",
+   "off": "0x1548",
+   "ram": "0x80121548",
+   "u32_ptrs": [
+    "0xbc8"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "道場主新十郎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1558",
+   "off": "0x1558",
+   "ram": "0x80121558",
+   "u32_ptrs": [
+    "0xbbc"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "長者新十郎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1564",
+   "off": "0x1564",
+   "ram": "0x80121564",
+   "u32_ptrs": [
+    "0xbb0"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "将軍指南役新十郎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1578",
+   "off": "0x1578",
+   "ram": "0x80121578",
+   "u32_ptrs": [
+    "0xba4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "剣豪新十郎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1584",
+   "off": "0x1584",
+   "ram": "0x80121584",
+   "u32_ptrs": [
+    "0xb98"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "新十郎美人番付優勝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1598",
+   "off": "0x1598",
+   "ram": "0x80121598",
+   "u32_ptrs": [
+    "0xa24"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "風車の真壁",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:15a4",
+   "off": "0x15a4",
+   "ram": "0x801215a4",
+   "u32_ptrs": [
+    "0xa18"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "俳人真壁",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:15b0",
+   "off": "0x15b0",
+   "ram": "0x801215b0",
+   "u32_ptrs": [
+    "0xa0c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "花屋真壁",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:15bc",
+   "off": "0x15bc",
+   "ram": "0x801215bc",
+   "u32_ptrs": [
+    "0xa00"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "真壁美人番付優勝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:15d0",
+   "off": "0x15d0",
+   "ram": "0x801215d0",
+   "u32_ptrs": [
+    "0x88c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "仕官兜山",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:15dc",
+   "off": "0x15dc",
+   "ram": "0x801215dc",
+   "u32_ptrs": [
+    "0x880"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "探検家兜山",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:15e8",
+   "off": "0x15e8",
+   "ram": "0x801215e8",
+   "u32_ptrs": [
+    "0x874"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "傘職人兜山",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:15f4",
+   "off": "0x15f4",
+   "ram": "0x801215f4",
+   "u32_ptrs": [
+    "0x868"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "兜山美人番付優勝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1608",
+   "off": "0x1608",
+   "ram": "0x80121608",
+   "u32_ptrs": [
+    "0x6f4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "顔役武丸",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1614",
+   "off": "0x1614",
+   "ram": "0x80121614",
+   "u32_ptrs": [
+    "0x6e8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "講釈師武丸",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1620",
+   "off": "0x1620",
+   "ram": "0x80121620",
+   "u32_ptrs": [
+    "0x6dc"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "若旦那武丸",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:162c",
+   "off": "0x162c",
+   "ram": "0x8012162c",
+   "u32_ptrs": [
+    "0x6d0"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "武丸美人番付優勝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1640",
+   "off": "0x1640",
+   "ram": "0x80121640",
+   "u32_ptrs": [
+    "0x5d4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "花房同行",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:164c",
+   "off": "0x164c",
+   "ram": "0x8012164c",
+   "u32_ptrs": [
+    "0x5c8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "花房結婚",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1658",
+   "off": "0x1658",
+   "ram": "0x80121658",
+   "u32_ptrs": [
+    "0x5bc"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "ロッカー花房",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1668",
+   "off": "0x1668",
+   "ram": "0x80121668",
+   "u32_ptrs": [
+    "0x5b0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "海賊花房",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1674",
+   "off": "0x1674",
+   "ram": "0x80121674",
+   "u32_ptrs": [
+    "0x5a4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "飛行士花房",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1680",
+   "off": "0x1680",
+   "ram": "0x80121680",
+   "u32_ptrs": [
+    "0x598"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "大親分花房",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:168c",
+   "off": "0x168c",
+   "ram": "0x8012168c",
+   "u32_ptrs": [
+    "0x58c"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "ウェディングドレス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:16a0",
+   "off": "0x16a0",
+   "ram": "0x801216a0",
+   "u32_ptrs": [
+    "0x580"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "花房美人番付優勝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:16b4",
+   "off": "0x16b4",
+   "ram": "0x801216b4",
+   "u32_ptrs": [
+    "0x574"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "テキにカツ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:16c0",
+   "off": "0x16c0",
+   "ram": "0x801216c0",
+   "u32_ptrs": [
+    "0x568"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "カウボーイ美憐",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:16d0",
+   "off": "0x16d0",
+   "ram": "0x801216d0",
+   "u32_ptrs": [
+    "0x55c"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "男は狼なのよ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:16e0",
+   "off": "0x16e0",
+   "ram": "0x801216e0",
+   "u32_ptrs": [
+    "0x550"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "御輿と美憐",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:16ec",
+   "off": "0x16ec",
+   "ram": "0x801216ec",
+   "u32_ptrs": [
+    "0x544"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "花火の美憐",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:16f8",
+   "off": "0x16f8",
+   "ram": "0x801216f8",
+   "u32_ptrs": [
+    "0x538"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "花房のいたずら",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1708",
+   "off": "0x1708",
+   "ram": "0x80121708",
+   "u32_ptrs": [
+    "0x43c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "小石川同行",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1714",
+   "off": "0x1714",
+   "ram": "0x80121714",
+   "u32_ptrs": [
+    "0x430"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "小石川結婚",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1720",
+   "off": "0x1720",
+   "ram": "0x80121720",
+   "u32_ptrs": [
+    "0x424"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "アイドル小石川",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1730",
+   "off": "0x1730",
+   "ram": "0x80121730",
+   "u32_ptrs": [
+    "0x418"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "師範小石川",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:173c",
+   "off": "0x173c",
+   "ram": "0x8012173c",
+   "u32_ptrs": [
+    "0x40c"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "研究者小石川",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:174c",
+   "off": "0x174c",
+   "ram": "0x8012174c",
+   "u32_ptrs": [
+    "0x400"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "看護婦小石川",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:175c",
+   "off": "0x175c",
+   "ram": "0x8012175c",
+   "u32_ptrs": [
+    "0x3f4"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "小石川の招待",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:176c",
+   "off": "0x176c",
+   "ram": "0x8012176c",
+   "u32_ptrs": [
+    "0x3e8"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "小石川美人番付優勝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1780",
+   "off": "0x1780",
+   "ram": "0x80121780",
+   "u32_ptrs": [
+    "0x3dc"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "計算と愛情",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:178c",
+   "off": "0x178c",
+   "ram": "0x8012178c",
+   "u32_ptrs": [
+    "0x3d0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "撫子仮面",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1798",
+   "off": "0x1798",
+   "ram": "0x80121798",
+   "u32_ptrs": [
+    "0x3c4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "月世界旅行",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:17a4",
+   "off": "0x17a4",
+   "ram": "0x801217a4",
+   "u32_ptrs": [
+    "0x3b8"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "ガマの油売り",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:17b4",
+   "off": "0x17b4",
+   "ram": "0x801217b4",
+   "u32_ptrs": [
+    "0x3ac"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "album_title",
+   "jp": "花火学",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:17bc",
+   "off": "0x17bc",
+   "ram": "0x801217bc",
+   "u32_ptrs": [
+    "0x3a0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "神童小石川",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:17c8",
+   "off": "0x17c8",
+   "ram": "0x801217c8",
+   "u32_ptrs": [
+    "0x2b0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "小春同行",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:17d4",
+   "off": "0x17d4",
+   "ram": "0x801217d4",
+   "u32_ptrs": [
+    "0x2a4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "小春結婚",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:17e0",
+   "off": "0x17e0",
+   "ram": "0x801217e0",
+   "u32_ptrs": [
+    "0x298"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "美容師小春",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:17ec",
+   "off": "0x17ec",
+   "ram": "0x801217ec",
+   "u32_ptrs": [
+    "0x28c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "姐さん小春",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:17f8",
+   "off": "0x17f8",
+   "ram": "0x801217f8",
+   "u32_ptrs": [
+    "0x280"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "学者小春",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1804",
+   "off": "0x1804",
+   "ram": "0x80121804",
+   "u32_ptrs": [
+    "0x274"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "世直し小春",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1810",
+   "off": "0x1810",
+   "ram": "0x80121810",
+   "u32_ptrs": [
+    "0x268"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "小春のお見合い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1820",
+   "off": "0x1820",
+   "ram": "0x80121820",
+   "u32_ptrs": [
+    "0x25c"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "小春美人番付優勝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1834",
+   "off": "0x1834",
+   "ram": "0x80121834",
+   "u32_ptrs": [
+    "0x250"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "失敗作と出前",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1844",
+   "off": "0x1844",
+   "ram": "0x80121844",
+   "u32_ptrs": [
+    "0x244"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "小悪魔小春",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1850",
+   "off": "0x1850",
+   "ram": "0x80121850",
+   "u32_ptrs": [
+    "0x238"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "月より団子より",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1860",
+   "off": "0x1860",
+   "ram": "0x80121860",
+   "u32_ptrs": [
+    "0x22c"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "駄菓子と小春",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1870",
+   "off": "0x1870",
+   "ram": "0x80121870",
+   "u32_ptrs": [
+    "0x220"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "はしゃぐ小春",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1880",
+   "off": "0x1880",
+   "ram": "0x80121880",
+   "u32_ptrs": [
+    "0x214"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "馬とお姫様",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:188c",
+   "off": "0x188c",
+   "ram": "0x8012188c",
+   "u32_ptrs": [
+    "0x208"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "疑似恋愛",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1898",
+   "off": "0x1898",
+   "ram": "0x80121898",
+   "u32_ptrs": [
+    "0x118"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "琴原同行",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:18a4",
+   "off": "0x18a4",
+   "ram": "0x801218a4",
+   "u32_ptrs": [
+    "0x10c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "琴原結婚",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:18b0",
+   "off": "0x18b0",
+   "ram": "0x801218b0",
+   "u32_ptrs": [
+    "0x100"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "義母琴原",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:18bc",
+   "off": "0x18bc",
+   "ram": "0x801218bc",
+   "u32_ptrs": [
+    "0xf4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "隠密琴原",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:18c8",
+   "off": "0x18c8",
+   "ram": "0x801218c8",
+   "u32_ptrs": [
+    "0xe8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "教師琴原",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:18d4",
+   "off": "0x18d4",
+   "ram": "0x801218d4",
+   "u32_ptrs": [
+    "0xdc"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "義賊琴原",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:18e0",
+   "off": "0x18e0",
+   "ram": "0x801218e0",
+   "u32_ptrs": [
+    "0xd0"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "琴原と芝居見物",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:18f0",
+   "off": "0x18f0",
+   "ram": "0x801218f0",
+   "u32_ptrs": [
+    "0xc4"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "album_title",
+   "jp": "琴原美人番付優勝",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1904",
+   "off": "0x1904",
+   "ram": "0x80121904",
+   "u32_ptrs": [
+    "0xb8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "懐かしい味",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1910",
+   "off": "0x1910",
+   "ram": "0x80121910",
+   "u32_ptrs": [
+    "0xac"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "闘牛士琴原",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:191c",
+   "off": "0x191c",
+   "ram": "0x8012191c",
+   "u32_ptrs": [
+    "0xa0"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "月夜の思い出",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:192c",
+   "off": "0x192c",
+   "ram": "0x8012192c",
+   "u32_ptrs": [
+    "0x94"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "album_title",
+   "jp": "一緒に盆踊り",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:193c",
+   "off": "0x193c",
+   "ram": "0x8012193c",
+   "u32_ptrs": [
+    "0x88"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "琴原と花火",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1948",
+   "off": "0x1948",
+   "ram": "0x80121948",
+   "u32_ptrs": [
+    "0x7c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "album_title",
+   "jp": "ひざまくら",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:003:1954",
+   "off": "0x1954",
+   "ram": "0x80121954",
+   "u32_ptrs": [
+    "0x70"
+   ],
+   "code_refs": [],
+   "max": 16,
+   "box": "album_title",
+   "jp": "少女時代の思い出",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 264,
+ "size": 436,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:264:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0穂村武丸は、講釈師となった。/N新十郎や道場の面々の活躍を/N語らせれば、/N彼の右に出る者はいない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:264:001",
+   "off": "0xcc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0もっとも「講釈師、見てきた/Nような嘘をつき」という/Nぐらいで話の内容は/Nあまり信用しないほうがいい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:264:002",
+   "off": "0x13c",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nその時、楯岡道場の新十郎、/N群がる敵をちぎっては投げ/Nちぎっては投げ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 155,
+ "size": 932,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:155:000",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/N失礼しますよ。/N新十郎殿はおられるかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:001",
+   "off": "0x124",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあっ、無尽堂さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:002",
+   "off": "0x150",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nいかがでしたかな。/N道場の運営は？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:003",
+   "off": "0x188",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nまだ、何とも……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:004",
+   "off": "0x1b4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "でも、淑乃さんがいてくれる/Nので何とかなると思います。/N僕一人だけだったら、/Nどうなるかわかりませんけど。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:005",
+   "off": "0x224",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nはっはっはっはっは。/Nそれは結構。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:006",
+   "off": "0x25c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "では、今月末から返済金額/N三十両を受け取りに参ります/Nので、よろしく。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:007",
+   "off": "0x2ac",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:008",
+   "off": "0x2cc",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nもし、仕事がなくて/Nお困りでしたら、店まで/Nいらっしゃってください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:009",
+   "off": "0x326",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "仕事を紹介させていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:010",
+   "off": "0x34e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:155:011",
+   "off": "0x36e",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nそれでは、また。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

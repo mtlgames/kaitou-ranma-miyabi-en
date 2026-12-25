@@ -1,0 +1,19 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 11,
+ "size": 280,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:011:000",
+   "off": "0xa4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N優勝は修兵塾かぁ。/Nすごい実力だったんだな。/N御影君達って‥…。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -12,7 +12,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 
 | File | Covers | State |
 |---|---|---|
-| [text.md](text.md) | encoding, control codes, script VM, other text ranges, BIOS font, free space | scripts verified; EXE/MG/GRAPH pointer layouts and size limits open |
+| [text.md](text.md) | encoding, control codes, script VM, EXE/MG/GRAPH text pools & pointers, BIOS font, free space | verified (phase 4); script size limit open |
 | [archives.md](archives.md) | disc files, FAR archives, both LZ formats | verified |
 | [graphics.md](graphics.md), graphics.tsv | text drawn as graphics | surveyed by eye |
 | [debug.md](debug.md) | game flow, warp patch points, scene proof bytes, what the debug tool doesn't reach | verified |

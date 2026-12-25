@@ -1,0 +1,118 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 151,
+ "size": 898,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:151:000",
+   "off": "0xa8",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/N御免ください。/Nよろず屋でございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:151:001",
+   "off": "0xe6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "新十郎様は/Nいらっしゃいますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:151:002",
+   "off": "0x120",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nは～い。/Nちょっと待ってください！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:151:003",
+   "off": "0x15c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "こんにちは、よろず屋さん。/N今日はどうしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:151:004",
+   "off": "0x194",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nお忙しいとは存じますが、/Nまた、港まで行って/Nいただきたいのですが。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:151:005",
+   "off": "0x1f4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえっ？/Nまた品物を届けるんですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:151:006",
+   "off": "0x230",
+   "max": 252,
+   "speaker": "よろず屋",
+   "box": "dialogue",
+   "jp": "#2＜よろず屋＞#0/Nいえ。/N今度は品物を取りに行って/Nいただきたいのです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:151:007",
+   "off": "0x27e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "私はどうもあそこは苦手で…。/Nでは、よろしく頼みます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:151:008",
+   "off": "0x2d4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあ～っ、よろず屋さん！/Nちょっと待ってください！！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:151:009",
+   "off": "0x320",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "あ～あ、受取書を置いて、/N行っちゃったよ。/Nしょうがない。/N行ってあげよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

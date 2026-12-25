@@ -1,0 +1,250 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 181,
+ "size": 2580,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:181:000",
+   "off": "0xf2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、はい、薬です。/N具合はどうですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:001",
+   "off": "0x140",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nええ、だいぶ良くなったけれど/N熱がぬけなくて……。/Nまだ体がだるいのよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:002",
+   "off": "0x1a4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N「風邪は万病の元」です。/Nゆっくり休んでくださいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:003",
+   "off": "0x1f6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0道場のほうは/N心配いりませんからね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:004",
+   "off": "0x26a",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nありがとう、新十郎さん。/N今の一言……、/Nとっても嬉しいわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:005",
+   "off": "0x2c2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうですか？　/N僕、そんな大したこと言ってな/Nいけど……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:006",
+   "off": "0x31e",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nううん。病気の時って、/N心細くなって、余計な心配を/Nしてしまうでしょ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:007",
+   "off": "0x384",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0今みたいに励まされると、/Nすうっと気持ちが楽になるもの/Nなんですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:008",
+   "off": "0x3d4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえっ、淑乃さんも？/N風邪で寝込むなんて滅多にない/Nから、気づかなかったなあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:009",
+   "off": "0x482",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N……新十郎さん、「鬼の霍乱」/Nって言いたいんでしょ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:010",
+   "off": "0x4d8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "choice",
+   "jp": "#3＜楯岡新十郎＞#0/N・・・、/N「えっ、『鬼のカクラン』？」/N「（きっぱりと）違いますよ」&060",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:011",
+   "off": "0x57c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえっ、『鬼のカクラン』？/Nですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:012",
+   "off": "0x600",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N困った道場主さんね……。/Nそのくらい、/N知っててくださいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:013",
+   "off": "0x69c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「鬼の霍乱」というのは……/Nふだん丈夫な人が、病気になる/Nことのたとえですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:014",
+   "off": "0x6f6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nし、知らなかった！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:015",
+   "off": "0x76a",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nやっぱり私がいないと……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:016",
+   "off": "0x7a4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0お薬をいただいて、/N早く治さないといけないみたい/Nですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:017",
+   "off": "0x7ea",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはあ、すみません。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:018",
+   "off": "0x856",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N僕は、淑乃さんは病気で心細く/Nなったりしないと思ってて。/Nだけど、やっぱり……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:019",
+   "off": "0x908",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nやっぱり……なんなんです？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:020",
+   "off": "0x93e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nやっぱり、/N淑乃さんも女の子なんだな、/Nなんて思っちゃって……/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:181:021",
+   "off": "0x9de",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

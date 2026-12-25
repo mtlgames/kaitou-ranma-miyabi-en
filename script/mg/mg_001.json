@@ -1,0 +1,202 @@
+{
+ "source": "MG.FAR",
+ "entry": 1,
+ "base": "0x80120000",
+ "size": 46008,
+ "text_range": [
+  "0x2c",
+  "0x14f"
+ ],
+ "entries": [
+  {
+   "id": "mg:001:002c",
+   "off": "0x2c",
+   "ram": "0x8012002c",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x3628",
+     "0x362c",
+     "addiu"
+    ]
+   ],
+   "max": 19,
+   "box": "mg_help",
+   "jp": "「流鏑馬しゅうと」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:001:0040",
+   "off": "0x40",
+   "ram": "0x80120040",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x363c",
+     "0x3644",
+     "addiu"
+    ]
+   ],
+   "max": 31,
+   "box": "mg_help",
+   "jp": "このゲームは、画面左から流れて",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:001:0060",
+   "off": "0x60",
+   "ram": "0x80120060",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x3654",
+     "0x365c",
+     "addiu"
+    ]
+   ],
+   "max": 31,
+   "box": "mg_help",
+   "jp": "くる的を弓で射るゲームです。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:001:0080",
+   "off": "0x80",
+   "ram": "0x80120080",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x366c",
+     "0x3674",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "方向キーの上下で照準を移動させて",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:001:00a4",
+   "off": "0xa4",
+   "ram": "0x801200a4",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x3684",
+     "0x368c",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "矢を打ち込む高さを決めて下さい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:001:00c8",
+   "off": "0xc8",
+   "ram": "0x801200c8",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x369c",
+     "0x36a4",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "○ボタンを押すと、矢をうちます。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:001:00ec",
+   "off": "0xec",
+   "ram": "0x801200ec",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x36b4",
+     "0x36bc",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "タイミングよく押して的に当ててく",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:001:0110",
+   "off": "0x110",
+   "ram": "0x80120110",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x36cc",
+     "0x36d4",
+     "addiu"
+    ]
+   ],
+   "max": 11,
+   "box": "mg_help",
+   "jp": "ださい。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:001:011c",
+   "off": "0x11c",
+   "ram": "0x8012011c",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x36e4",
+     "0x36ec",
+     "addiu"
+    ]
+   ],
+   "max": 35,
+   "box": "mg_help",
+   "jp": "的の中心に近いほど獲得点数は高く",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "mg:001:0140",
+   "off": "0x140",
+   "ram": "0x80120140",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x36fc",
+     "0x3704",
+     "addiu"
+    ]
+   ],
+   "max": 14,
+   "box": "mg_help",
+   "jp": "なっています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

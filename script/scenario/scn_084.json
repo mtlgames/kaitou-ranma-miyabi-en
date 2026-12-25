@@ -1,0 +1,195 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 84,
+ "size": 1250,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:084:000",
+   "off": "0xd4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:001",
+   "off": "0x108",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "『塔入り口』/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:002",
+   "off": "0x12a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/N……はぁ、はぁ、後から後から/Nきりがないわね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:003",
+   "off": "0x170",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜修兵塾門弟＞/Nさすがに/N息が切れてきたようだな……。/N覚悟！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:004",
+   "off": "0x1bc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/Nこれが限界ですね。/N新十郎さん、後を頼みます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:005",
+   "off": "0x202",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "『塔入り口』/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:006",
+   "off": "0x21c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/N……はあ、はあ、この人たち、/N後から後からきりがないわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:007",
+   "off": "0x26c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜修兵塾門弟＞/Nさすがに/N息が切れてきたようだな……。/N覚悟！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:008",
+   "off": "0x2b8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/Nもうダメ。/N……新十郎、ごめん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:009",
+   "off": "0x2f0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "『塔入り口』/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:010",
+   "off": "0x30a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/N……はぁ、はぁ、この方々、/N後から後から、/Nきりがないですわね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:011",
+   "off": "0x364",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜修兵塾門弟＞/Nさすがに/N息が切れてきたようだな……。/N覚悟！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:012",
+   "off": "0x3b0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/Nああ、もう限界です。/N新十郎さま、ごめんなさい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:013",
+   "off": "0x3fa",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "『塔入り口』/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:014",
+   "off": "0x414",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/N……はあ、はあ、こいつら、/N後から後からきりがない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:015",
+   "off": "0x460",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜修兵塾門弟＞/Nさすがに/N息が切れてきたようだな……。/N覚悟！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:084:016",
+   "off": "0x4ac",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/Nこれまでか。/N……新の字、悪い。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

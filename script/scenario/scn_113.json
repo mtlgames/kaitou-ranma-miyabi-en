@@ -1,0 +1,239 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 113,
+ "size": 1950,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:113:000",
+   "off": "0xb6",
+   "max": 252,
+   "speaker": "忍者千尋",
+   "box": "dialogue",
+   "jp": "#2＜忍者千尋＞#0/Nあーあ、ついに始めちゃったね。/Nでも、さすがはお姉の内偵通り、/N回船問屋か……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:001",
+   "off": "0x12c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "よく燃えるねえ。/Nちょっとやりすぎなんじゃ/Nないのかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:002",
+   "off": "0x172",
+   "max": 252,
+   "speaker": "グレッグ",
+   "box": "dialogue",
+   "jp": "#2＜グレッグ＞#0/N消しに行っては/Nあげないのかい？/Nクノイチのお嬢さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:003",
+   "off": "0x1c8",
+   "max": 252,
+   "speaker": "忍者千尋",
+   "box": "dialogue",
+   "jp": "#2＜忍者千尋＞#0/Nだ、だれだいっ？！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:004",
+   "off": "0x1fa",
+   "max": 252,
+   "speaker": "グレッグ",
+   "box": "dialogue",
+   "jp": "#2＜グレッグ＞#0/Nさあてね。私の記憶が確かなら/Nどこかで会っているんじゃ/Nないのかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:005",
+   "off": "0x25e",
+   "max": 252,
+   "speaker": "忍者千尋",
+   "box": "dialogue",
+   "jp": "#2＜忍者千尋＞#0/Nお、おまえは……！！/Nここで一体何をしている？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:006",
+   "off": "0x2ac",
+   "max": 252,
+   "speaker": "グレッグ",
+   "box": "dialogue",
+   "jp": "#2＜グレッグ＞#0/N目的は同じだったって事だ。/N私も連中を追っていたんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:007",
+   "off": "0x302",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "狙いは、魔剣「巳鎚」。/Nそうだろう？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:008",
+   "off": "0x334",
+   "max": 252,
+   "speaker": "忍者千尋",
+   "box": "dialogue",
+   "jp": "#2＜忍者千尋＞#0/Nい、いったい何者だい？/N事と次第によっては、あんたを/N斬らなきゃならないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:009",
+   "off": "0x3a0",
+   "max": 252,
+   "speaker": "グレッグ",
+   "box": "dialogue",
+   "jp": "#2＜グレッグ＞#0/Nふっ、今日はそういう予定では/Nないのでな。/N剣を納めてもらおう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:010",
+   "off": "0x400",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0よけいな詮索はお互いしない/Nようにしよう。/Nここで命のやりとりをした/Nところで何も得る物はない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:011",
+   "off": "0x470",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それに、みてみるがいい。/N連中を……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:012",
+   "off": "0x500",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/N火事と喧嘩は江戸の華ってね！/Nめ組のみんな、しっかりやっと/Nくれよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:013",
+   "off": "0x560",
+   "max": 252,
+   "speaker": "忍者千尋",
+   "box": "dialogue",
+   "jp": "#2＜忍者千尋＞#0/N美憐……何やってるんだ。/Nあんなところで？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:014",
+   "off": "0x5a6",
+   "max": 252,
+   "speaker": "グレッグ",
+   "box": "dialogue",
+   "jp": "#2＜グレッグ＞#0/N楯岡道場も、この件に/N感づきつつある。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:015",
+   "off": "0x5e8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "正体がばれないように/Nせいぜい注意するんだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:016",
+   "off": "0x620",
+   "max": 252,
+   "speaker": "忍者千尋",
+   "box": "dialogue",
+   "jp": "#2＜忍者千尋＞#0/Nあんたに言われたかないよっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:017",
+   "off": "0x658",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "部外者がこれ以上火遊びすると/Nやけど位じゃすまないからね。/N気をつけな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:018",
+   "off": "0x6aa",
+   "max": 252,
+   "speaker": "グレッグ",
+   "box": "dialogue",
+   "jp": "#2＜グレッグ＞#0/Nまた団子でもいただきに/N参ろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:019",
+   "off": "0x6e6",
+   "max": 252,
+   "speaker": "忍者千尋",
+   "box": "dialogue",
+   "jp": "#2＜忍者千尋＞#0/Nまったく、どうしてこう/Nややこしい奴ばっかり/Nなんだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:113:020",
+   "off": "0x73c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "さっぱりわかんないや。/Nとにかく戻ってお姉に/N報告するかぁ‥…。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

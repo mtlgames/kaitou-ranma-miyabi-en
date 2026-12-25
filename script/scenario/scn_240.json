@@ -1,0 +1,63 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 240,
+ "size": 480,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:240:000",
+   "off": "0x5c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0琴原淑乃は、/Nしつけのなっていない/N近頃の少年少女たちを嘆いて、/N礼儀作法の先生となる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:240:001",
+   "off": "0xbc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0彼女の指導は子供たちにも/N親にも好評で、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:240:002",
+   "off": "0xec",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0この分だと彼女の教室は/N楯岡道場より繁盛する/Nかもしれない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:240:003",
+   "off": "0x134",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nみなさんの周りに礼儀の/Nなっていない人がいたら、/N私のところによこしてください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:240:004",
+   "off": "0x1a0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0私が厳しく指導して/N差し上げます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

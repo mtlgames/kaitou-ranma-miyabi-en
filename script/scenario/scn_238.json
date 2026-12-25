@@ -1,0 +1,184 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 238,
+ "size": 1474,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:238:000",
+   "off": "0xa2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N今日は美人番付の最終発表。/N優勝したい気もするけど、/Nさすがに無理だろうな……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:001",
+   "off": "0x110",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0どれどれ、かわら版を……。/Nえーっ！？　ぼ、僕が優勝！？/N信じられない……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:002",
+   "off": "0x1be",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこんな感じでいいですか……？/N浮世絵になるとはね。/Nううっ、照れるなあ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:003",
+   "off": "0x224",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nん～、刀の角度が今いちだね。/N新の字、もっとこう、斜めに構/Nえたらどうだい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:004",
+   "off": "0x288",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこうですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:005",
+   "off": "0x2ae",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nだめですよ、新十郎さん。/N楯岡の流派にそんな構えはない/Nでしょう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:006",
+   "off": "0x308",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそ、そうですね。すみません。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:007",
+   "off": "0x33e",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N新十郎、情けない顔しないの！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:008",
+   "off": "0x372",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0打ち込み稽古のときみたいに、/N凛々しく、ビッときめてよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:009",
+   "off": "0x3b2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nやれやれ。優勝してもちっとも/N嬉しくないぞ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:010",
+   "off": "0x3fc",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nでも、小春さんのおっしゃる/Nとおりですわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:011",
+   "off": "0x440",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0真剣な顔の新十郎様って、/N素敵ですもの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:012",
+   "off": "0x470",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nまあね。/N江戸で一番かどうかはともかく/Nなかなかのもんさ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:013",
+   "off": "0x4c2",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nうちの道場主は、/N江戸一番の美少年か……/N悪くないわね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:014",
+   "off": "0x512",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nふ～ん。やっぱり、/Nみんな新十郎を意識してたんだ。/Nあたしも含めてね……！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:238:015",
+   "off": "0x574",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nなーんか、/Nオモチャにされてるなあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

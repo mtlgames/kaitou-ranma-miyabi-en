@@ -1,0 +1,162 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 235,
+ "size": 1358,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:235:000",
+   "off": "0xbe",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N麗琳、優勝できた？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:001",
+   "off": "0x132",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nうん、優勝したよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:002",
+   "off": "0x15c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nたいしたもんだなあ。/N江戸一番の美人は大陸からきた/N女の子ってわけか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:003",
+   "off": "0x1c4",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N審査の人と約束したんだ。/N優勝したら、新十郎先生と/N一緒の絵にしてもらうって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:004",
+   "off": "0x236",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえっ！　そっ、そうなの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:005",
+   "off": "0x310",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0麗琳、くっつぎすぎだよ。/Nちょっと、/Nまずいんじゃないの……？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:006",
+   "off": "0x35e",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nいいの。いいの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:007",
+   "off": "0x38a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0これで有名になっても/N麗琳には仲良しの人がいるって/Nわかるでしょ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:008",
+   "off": "0x3d8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nいや、あのね、麗琳……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:009",
+   "off": "0x412",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N麗琳が好きだと、先生は困る？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:010",
+   "off": "0x446",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうーん、まあ困りはしないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:011",
+   "off": "0x484",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nなら、こんな絵にしちゃお……/Nチュッ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:012",
+   "off": "0x4c2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nわわわっ！　よせって！/N僕には道場主の体面って/Nもんが……！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:235:013",
+   "off": "0x51c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ま、いいか……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

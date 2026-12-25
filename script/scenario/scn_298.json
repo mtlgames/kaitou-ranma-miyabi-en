@@ -1,0 +1,74 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 298,
+ "size": 1108,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:298:000",
+   "off": "0x288",
+   "max": 252,
+   "speaker": "瓦版屋",
+   "box": "dialogue",
+   "jp": "#2＜瓦版屋＞#0/Nやぁ、新十郎さん。/N調子はどうだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:298:001",
+   "off": "0x2d6",
+   "max": 252,
+   "speaker": "瓦版屋",
+   "box": "dialogue",
+   "jp": "#2＜瓦版屋＞#0/Nん？　帰るのかい？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:298:002",
+   "off": "0x32c",
+   "max": 252,
+   "speaker": "瓦版屋",
+   "box": "dialogue",
+   "jp": "#2＜瓦版屋＞#0/Nうちの仕事は新十郎さんには、/N無理だよ。/Nやめておきな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:298:003",
+   "off": "0x37e",
+   "max": 252,
+   "speaker": "瓦版屋",
+   "box": "dialogue",
+   "jp": "#2＜瓦版屋＞#0/Nもうないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:298:004",
+   "off": "0x3ae",
+   "max": 252,
+   "speaker": "瓦版屋",
+   "box": "dialogue",
+   "jp": "#2＜瓦版屋＞#0/Nそっか、/Nじゃあ、ひとつ、/N頼まれてくれるかい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:298:005",
+   "off": "0x406",
+   "max": 252,
+   "speaker": "瓦版屋",
+   "box": "dialogue",
+   "jp": "#2＜瓦版屋＞#0/Nよろしく頼むよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

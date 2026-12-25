@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 58,
+ "size": 1030,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:058:000",
+   "off": "0xb8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nもうすぐ僕たちの試合だ。/N緊張するなあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:058:001",
+   "off": "0x142",
+   "max": 252,
+   "speaker": "謎の男",
+   "box": "dialogue",
+   "jp": "#2＜謎の男＞#0/Nやあ、新十郎君じゃないか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:058:002",
+   "off": "0x176",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあ、この間の……/N僕のことを覚えていて/Nくれたんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:058:003",
+   "off": "0x1cc",
+   "max": 252,
+   "speaker": "謎の男",
+   "box": "dialogue",
+   "jp": "#2＜謎の男＞#0/N当たり前じゃないか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:058:004",
+   "off": "0x1fe",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0この武芸大会で/N試合ができるように/N頑張ろうって誓った仲だろ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:058:005",
+   "off": "0x248",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそこまで言われると/N困ってしまうな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:058:006",
+   "off": "0x28a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0正直言って僕はまだ大会で/N勝ったためしがないんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:058:007",
+   "off": "0x2cc",
+   "max": 252,
+   "speaker": "謎の男",
+   "box": "dialogue",
+   "jp": "#2＜謎の男＞#0/N僕たちだって今回が初出場さ。/Nお互い健闘しよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:058:008",
+   "off": "0x316",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nありがとう。/Nええと、まだ名前を/N聞いてなかったね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:058:009",
+   "off": "0x36c",
+   "max": 252,
+   "speaker": "謎の男",
+   "box": "dialogue",
+   "jp": "#2＜謎の男＞#0/Nああ、ごめん。/N僕は御影真幌（みかげまほろ）/N修兵塾の道場主さ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:058:010",
+   "off": "0x3ca",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0じゃあ、次は試合で会おう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

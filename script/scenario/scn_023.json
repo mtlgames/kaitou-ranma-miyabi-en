@@ -1,0 +1,107 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 23,
+ "size": 854,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:023:000",
+   "off": "0xae",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nさあて、ここの仕事は/N一段落ついたかなあ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:023:001",
+   "off": "0x13e",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nハロー、シンジューロー/N元気してるー？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:023:002",
+   "off": "0x17e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあ、サテラさん。/Nどうですか、調子は。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:023:003",
+   "off": "0x1c6",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/N最近、材木の荷下ろしが/N多くてうるさいデスね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:023:004",
+   "off": "0x20e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nへえー、/N最近火事続きですからね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:023:005",
+   "off": "0x252",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nそうそう、うるさくなって/N二、三日すぎると火事が/N起こること多いネ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:023:006",
+   "off": "0x2b0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそれも妙な話ですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:023:007",
+   "off": "0x2e6",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/N需要と供給ってやつねー。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:023:008",
+   "off": "0x318",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N需要と供給、か。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

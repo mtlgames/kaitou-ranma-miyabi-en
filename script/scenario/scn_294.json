@@ -1,0 +1,96 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 294,
+ "size": 1174,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:294:000",
+   "off": "0x226",
+   "max": 252,
+   "speaker": "女将",
+   "box": "dialogue",
+   "jp": "#2＜女将＞#0/Nいらっしゃい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:294:001",
+   "off": "0x260",
+   "max": 252,
+   "speaker": "女将",
+   "box": "dialogue",
+   "jp": "#2＜女将＞#0/Nお帰りですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:294:002",
+   "off": "0x298",
+   "max": 252,
+   "speaker": "女将",
+   "box": "dialogue",
+   "jp": "#2＜女将＞#0/N何にします？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:294:003",
+   "off": "0x316",
+   "max": 252,
+   "speaker": "女将",
+   "box": "dialogue",
+   "jp": "#2＜女将＞#0/Nお客さん。/Nお代をいただかないと。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:294:004",
+   "off": "0x372",
+   "max": 252,
+   "speaker": "女将",
+   "box": "dialogue",
+   "jp": "#2＜女将＞#0/Nごめんなさいね。/N今、間に合っているのよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:294:005",
+   "off": "0x3b4",
+   "max": 252,
+   "speaker": "女将",
+   "box": "dialogue",
+   "jp": "#2＜女将＞#0/Nもうないの。/Nごめんなさい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:294:006",
+   "off": "0x3f2",
+   "max": 252,
+   "speaker": "女将",
+   "box": "dialogue",
+   "jp": "#2＜女将＞#0/Nあら、ちょうどいいわ。/Nこれをしてもらおうかしら？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:294:007",
+   "off": "0x44a",
+   "max": 252,
+   "speaker": "女将",
+   "box": "dialogue",
+   "jp": "#2＜女将＞#0/Nじゃ、お願いね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

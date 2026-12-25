@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 207,
+ "size": 1054,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:207:000",
+   "off": "0xce",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N新十郎様。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:207:001",
+   "off": "0xf6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい。/N何でしょうか、紗奈さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:207:002",
+   "off": "0x134",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N突然の話で/N申し訳ないのですが、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:207:003",
+   "off": "0x172",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0明日、私の家まで/N来ていただけませんか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:207:004",
+   "off": "0x1a6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:207:005",
+   "off": "0x1d0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N明日？　う～ん、どうしよう？/N「絶対に行きます」/N「ちょっと用事が……」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:207:006",
+   "off": "0x24a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N絶対に行きますよ。/Nなんだかわからないけど/Nとにかく行きます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:207:007",
+   "off": "0x2a6",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nお待ちしておりますから、/N必ず来てくださいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:207:008",
+   "off": "0x2f2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "これは私と新十郎様にとって、/N大切な事ですから……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:207:009",
+   "off": "0x346",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nごめんなさい、紗奈さん。/Nその日はどうしても用事が……/Nまた日を改めて誘って下さい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:207:010",
+   "off": "0x3b8",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nそう……。/Nどういたしましょう。/N困りましたわあ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

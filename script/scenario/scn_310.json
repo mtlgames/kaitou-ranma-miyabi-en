@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 310,
+ "size": 4116,
+ "empty_ff": 3,
+ "entries": [
+  {
+   "id": "scn:310:000",
+   "off": "0x52",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0<2武芸大会/N　神無月/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:310:001",
+   "off": "0x6e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0<2第一回戦/N対　馳倉道場/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:310:002",
+   "off": "0x5c6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0<2第二回戦/N対　巌武館/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:310:003",
+   "off": "0xafa",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0<2決勝戦/N対　修兵塾/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

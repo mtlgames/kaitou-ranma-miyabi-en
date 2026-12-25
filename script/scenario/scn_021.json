@@ -1,0 +1,228 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 21,
+ "size": 2452,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:021:000",
+   "off": "0xbc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nどうも、昨日騒がしいと/N思ったら火事があったんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:001",
+   "off": "0x152",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nよお、新十郎殿。/N情報が早いな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:002",
+   "off": "0x190",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそれを言ったら新之助さん/Nだって……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:003",
+   "off": "0x1d4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0それにしても、また火事ですか。/N最近多いですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:004",
+   "off": "0x294",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/N新十郎さんもそう思うだろ。/Nここのところ不審火がやたら/N多くてな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:005",
+   "off": "0x2f4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0こっちは大忙しだぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:006",
+   "off": "0x314",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N不審火、ですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:007",
+   "off": "0x3c6",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/N俺はこの件に作為的なものが/Nあるとにらんでいる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:008",
+   "off": "0x414",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N何かつかんでいるんですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:009",
+   "off": "0x450",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nいろいろ調べてはいるが、/Nまだなんともいえんな。/Nだがな、俺はこう思うんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:010",
+   "off": "0x4be",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0巷を騒がす美術品ねらいの/N盗賊団と不審火はなんらかの/N関連があると。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:011",
+   "off": "0x592",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nまったく、故意でやってる奴が/Nいるとしたら……/N許すことはできないですぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:012",
+   "off": "0x63a",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/Nあとひとつ……/Nいや、これはまだ確証が/Nないからな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:013",
+   "off": "0x690",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0それはともかく、一歩間違えば/N江戸の街そのものがなくなり/Nかねない事だからな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:014",
+   "off": "0x6ea",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:015",
+   "off": "0x714",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0僕たちもはやく盗賊団を/N捕まえられるように/N努力しますから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:016",
+   "off": "0x7e0",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nああ、頼みますぜ。新十郎さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:017",
+   "off": "0x89c",
+   "max": 252,
+   "speaker": "徳山新之助",
+   "box": "dialogue",
+   "jp": "#2＜徳山新之助＞#0/N俺も継続して調べてみる。/N何かわかったら報告する。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:018",
+   "off": "0x8ec",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0この火事で誰が得をするのか、/Nそのあたりをよく考えていくと/N真相に迫れると思う。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:021:019",
+   "off": "0x948",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうですね、/N注意してみます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

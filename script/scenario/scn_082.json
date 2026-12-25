@@ -1,0 +1,239 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 82,
+ "size": 1502,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:082:000",
+   "off": "0xf8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:001",
+   "off": "0x134",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/N淑乃さん、こいつらの相手を/N頼みます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:002",
+   "off": "0x178",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/Nわかりました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:003",
+   "off": "0x1a2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "江戸城を狙ったり、/N江戸に火を放ったこの方々は/N許せません。/N成敗させていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:004",
+   "off": "0x206",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/N新十郎さん、私のことは/N気にせず存分に戦って/Nください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:005",
+   "off": "0x256",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/Nすまない、淑乃さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:006",
+   "off": "0x284",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/N小春、/Nこいつらの相手をしてくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:007",
+   "off": "0x2c4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/N任せて！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:008",
+   "off": "0x2e8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "江戸城を狙ったり、/N江戸に火を放ったこいつらを/N許しはしないんだから！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:009",
+   "off": "0x33c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/N新十郎は、先に行って。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:010",
+   "off": "0x36a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/N頼んだ、小春。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:011",
+   "off": "0x392",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/N紗奈さん、こいつらの相手を/Nお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:012",
+   "off": "0x3da",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/N任せてください！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:013",
+   "off": "0x408",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "江戸城を狙ったり、/N江戸に火を放ったこの方々を/N許しはいたしません。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:014",
+   "off": "0x45a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/N新十郎さま、お気をつけて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:015",
+   "off": "0x48e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/Nすまない、紗奈さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:016",
+   "off": "0x4bc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/N美憐さん、こいつらを頼む。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:017",
+   "off": "0x4f4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/Nあいよっ。任せときな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:018",
+   "off": "0x526",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "江戸城を狙ったり、/N江戸に火を放ったこいつらは/N絶対許せねぇと/N思ってたんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:019",
+   "off": "0x582",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/Nさあ、早く行け、新の字！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:082:020",
+   "off": "0x5b2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/Nすまない、美憐さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

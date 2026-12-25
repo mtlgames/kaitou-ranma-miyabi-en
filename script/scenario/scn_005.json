@@ -1,0 +1,261 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 5,
+ "size": 2094,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:005:000",
+   "off": "0xb6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0武器屋にて……/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:001",
+   "off": "0x10c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nやっぱり騎士さんは武器に/N興味が？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:002",
+   "off": "0x154",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nええ、ワタシたち。/Nニホンのカタナにとても/N興味があります。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:003",
+   "off": "0x1be",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N外人さん達って、/Nそういうものが珍しいんだぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:004",
+   "off": "0x210",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nええ、とってもとっても/N興味深いデス。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:005",
+   "off": "0x260",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあ、/Nなんでまたここに/Nいるんだよー。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:006",
+   "off": "0x2a8",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nだって、/Nたのしそうなんだもーん。/Nね、淑乃さん？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:007",
+   "off": "0x2fa",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nえ、ええ。/Nまだまだ、知らなければ/Nならないことは多いですわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:008",
+   "off": "0x354",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nああっ、淑乃さんまで。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:009",
+   "off": "0x38c",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nいいじゃんいいじゃん。/N人数が多い方がきっと/N面白いよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:010",
+   "off": "0x3e0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそれで、サテラさん達は/N刀剣類に興味がおありなん/Nですね？　それもいわくつきの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:011",
+   "off": "0x456",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/N岩を砕き山をも割く剣や、/N国を破壊してしまうものも/Nあるとか……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:012",
+   "off": "0x4c2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうですねえ。言い伝えでは/Nいろんな神話がありますけど。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:013",
+   "off": "0x514",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0僕はまだそういう剣には/Nお目にかかってないですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:014",
+   "off": "0x54e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0それにそういう剣の出てくる/N話はずいぶんと昔ですから。/N今となっては胡散臭い話/Nですよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:015",
+   "off": "0x5bc",
+   "max": 252,
+   "speaker": "アルフレッド",
+   "box": "dialogue",
+   "jp": "#2＜アルフレッド＞#0/Nしかし、逸話や伝説は/N往々にして真実を伝えている/Nことが多いんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:016",
+   "off": "0x61e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0火のないところに煙は立たず、/Nってね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:017",
+   "off": "0x650",
+   "max": 252,
+   "speaker": "グレッグ",
+   "box": "dialogue",
+   "jp": "#2＜グレッグ＞#0/Nそのような珍しい剣であれば/N是非とも本国に持ち帰り/N商売したいと思います。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:018",
+   "off": "0x6b6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0心当たりはございませんかな。/N新十郎殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:019",
+   "off": "0x6fa",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそういわれてもねえ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:020",
+   "off": "0x738",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nワタシとってもとっても/N日本の強い武器に興味が/Nありマス。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:021",
+   "off": "0x78c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0何か気がついたことが/Nあったらいつでも知らせて。/Nね、シンジューロー。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:005:022",
+   "off": "0x7ee",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nは、はあ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

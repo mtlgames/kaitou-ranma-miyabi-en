@@ -1,0 +1,107 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 162,
+ "size": 696,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:162:000",
+   "off": "0xa0",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N御免。/N楯岡道場道場主、/N楯岡新十郎はいるか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:162:001",
+   "off": "0xf6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい、何でしょうか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:162:002",
+   "off": "0x124",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N本日の評定の結果を/N申し伝える。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:162:003",
+   "off": "0x15c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:162:004",
+   "off": "0x17c",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N評定により、楯岡道場は/N街道場「丁」と評価され、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:162:005",
+   "off": "0x1c0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0助成金三十両が/N支給されることとなった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:162:006",
+   "off": "0x1f4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nありがとうございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:162:007",
+   "off": "0x224",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N評定では、楯岡道場の存在を/N疑問視する声もあったと聞く。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:162:008",
+   "off": "0x270",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0街道場としての役割を十二分に/N考えて、精進せよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

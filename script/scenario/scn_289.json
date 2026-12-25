@@ -1,0 +1,96 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 289,
+ "size": 662,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:289:000",
+   "off": "0xc6",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N何か用か。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:289:001",
+   "off": "0xe8",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/Nんっ？/N今日はいかがなされた？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:289:002",
+   "off": "0x11e",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:289:003",
+   "off": "0x152",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/Nもう用事はないな。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:289:004",
+   "off": "0x1a6",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/Nお主に任せられる仕事はない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:289:005",
+   "off": "0x1da",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/N他にはない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:289:006",
+   "off": "0x208",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/Nそうか、/Nこれならばどうだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:289:007",
+   "off": "0x24a",
+   "max": 252,
+   "speaker": "武士",
+   "box": "dialogue",
+   "jp": "#2＜武士＞#0/Nよろしく頼むぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

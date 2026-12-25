@@ -1,0 +1,195 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 44,
+ "size": 1632,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:044:000",
+   "off": "0x152",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:001",
+   "off": "0x17c",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/Nふふふ……まだおりましたのか。/N活人剣の道場に/N人殺しの忍びが……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:002",
+   "off": "0x1de",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N拙者には……/N拙者のやり方がある。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:003",
+   "off": "0x220",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/Nおやおや、/Nまさか本気で活人剣を学ぶ/Nおつもりか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:004",
+   "off": "0x270",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0そのこと、/Nそなたの主が知れば……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:005",
+   "off": "0x2a4",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N貴様、どこまで知っている？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:006",
+   "off": "0x2de",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/Nわらわは人の心に触れるだけ。/N嘘つきの真壁殿に、/Nカマをかけたまでじゃ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:007",
+   "off": "0x344",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nそうか、貴様は……！？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:008",
+   "off": "0x376",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそ、そこの修兵塾の人、/N試合前にもめ事は困ります！/N真壁さん、早くこっちへ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:009",
+   "off": "0x3e4",
+   "max": 252,
+   "speaker": "魔由羅",
+   "box": "dialogue",
+   "jp": "#2＜魔由羅＞#0/Nとんだ邪魔が入り申したな。/Nでは、またの機会にゆるりと。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:010",
+   "off": "0x47c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N何者なんです、あの女の子？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:011",
+   "off": "0x4fa",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nやつは……鬼だ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:012",
+   "off": "0x526",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nへっ？　なんですって？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:013",
+   "off": "0x55e",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/Nまだ、/N生き残りがいたのか……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:014",
+   "off": "0x59a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nなんのことです？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:015",
+   "off": "0x5cc",
+   "max": 252,
+   "speaker": "真壁重蔵",
+   "box": "dialogue",
+   "jp": "#1＜真壁重蔵＞#0/N時がきたら必ず説明する……。/N用心しろ。あの敵は手強い。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:044:016",
+   "off": "0x620",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそ、そうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

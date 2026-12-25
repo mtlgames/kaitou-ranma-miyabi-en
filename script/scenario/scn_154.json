@@ -1,0 +1,140 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 154,
+ "size": 972,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:154:000",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N御免。/N新十郎殿はいるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:001",
+   "off": "0x11a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい、/Nなんでしょう？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:002",
+   "off": "0x14a",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/Nなんでしょう、ではない！！/N今、自分が置かれている状況を/Nわかっているのか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:003",
+   "off": "0x1b4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nと、言いますと？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:004",
+   "off": "0x1de",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/Nなに暢気なことを‥。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:005",
+   "off": "0x20c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "自分がこれまで/N何をしてきたか、/Nわかっていないのか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:006",
+   "off": "0x24c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:007",
+   "off": "0x26c",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N馬鹿者！！/Nお前の楯岡道場に対する/N幕府の評価は最低だぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:008",
+   "off": "0x2c0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "このままの評価では、/N次の評定で間違いなく/N取りつぶされるぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:009",
+   "off": "0x308",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nええ～っ！！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:010",
+   "off": "0x32e",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N尊敬する鉄舟斎様のご子息だか/Nらこそ、こうして職務を越えて/N忠告をしに来たのだが、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:154:011",
+   "off": "0x39a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "無駄足だったかもしれんな‥。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

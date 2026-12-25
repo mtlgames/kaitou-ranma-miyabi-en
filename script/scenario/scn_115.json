@@ -1,0 +1,272 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 115,
+ "size": 2054,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:115:000",
+   "off": "0xa6",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nゴメンクダサーイ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:001",
+   "off": "0xd6",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nあら、いらっしゃいませ、/Nサテラさん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:002",
+   "off": "0x11e",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nおじゃまするネ。/Nお団子とお茶を下さいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:003",
+   "off": "0x166",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nはいはい……/Nしばらくお待ち下さい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:004",
+   "off": "0x1d8",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nんー、やっぱりここのお団子は/Nおいしいデス。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:005",
+   "off": "0x222",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nそういっていただけると/N光栄ですわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:006",
+   "off": "0x268",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それにしても今日はいつも/Nご一緒の男の方が/Nいらっしゃいませんのね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:007",
+   "off": "0x2ba",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nええ、アルはきっとどこかで/N女の子を口説いてるはずデス。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:008",
+   "off": "0x310",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "グレッグは船で番をしていマス。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:009",
+   "off": "0x33c",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nふうん、そうなんですかあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:010",
+   "off": "0x378",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nときに、雪芽さんはご存じ/Nデスか？　巷を騒がす美女/N盗賊団のことを。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:011",
+   "off": "0x3da",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/N美女盗賊団、ですって？/Nなんですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:012",
+   "off": "0x420",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/N最近、巷を騒がせている美術品/N専門の盗賊団……あれは三人の/N美少女なんだそうデス。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:013",
+   "off": "0x490",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nま、ま、まさかあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:014",
+   "off": "0x4c4",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/N何人も目撃者がいるそうデス。/Nなんだか憧れちゃうと/Nおもいませんか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:015",
+   "off": "0x526",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "高価で美しい美術品だけを狙う/N怪盗、美少女三姉妹。/N絵になると思いません？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:016",
+   "off": "0x57e",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nあは、あははは。/Nきっと何かの見間違いなんじゃ/Nありませんか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:017",
+   "off": "0x5de",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "泥棒さんが現れるのって、/N夜なんでしょ？/N暗くて男女の区別も/Nつかないんじゃないですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:018",
+   "off": "0x644",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nどうなんでしょうねえ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:019",
+   "off": "0x678",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nきっと噂に尾ひれが付いて/N大きくなってしまった/Nだけですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:020",
+   "off": "0x6d6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "サテラさん。/Nお団子、もう一ついかが/Nですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:021",
+   "off": "0x712",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nあはっ、よいデスね。/Nください、ください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:022",
+   "off": "0x75a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それにしても、不思議な話だと/N思いませんデスか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:115:023",
+   "off": "0x798",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nあは、はーい。いまお団子/Nお持ちしますから。/N待っててくださいねー。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

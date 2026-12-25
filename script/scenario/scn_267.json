@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 267,
+ "size": 422,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:267:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0兜山大悟は、/N蝦夷やその北方の地域へ探検と/N測量の旅に出た。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:267:001",
+   "off": "0xa8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0彼ならば、極寒の北の果てでも/Nへこたれることはあるまい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:267:002",
+   "off": "0xec",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0戻ってきたら、/Nさぞ珍しい土産話を聞けること/Nだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:267:003",
+   "off": "0x12e",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/N狭い日本に閉じこもっていては/Nだめだ。これからは世界に目を/N向けないとな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 8,
+ "size": 1952,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:008:000",
+   "off": "0xee",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nよう、新十郎さんじゃねーか。/N元気にやってるかい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:001",
+   "off": "0x13a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあっ、/Nこれは火消しの辰五郎さん。/Nええ、調子はいいですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:002",
+   "off": "0x194",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0辰五郎さんの方は調子は/Nいかがですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:003",
+   "off": "0x1ca",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nああ、こちとら火事もなく/N日々平和さあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:004",
+   "off": "0x20c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそれはよかったですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:005",
+   "off": "0x244",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/N時に新十郎さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:006",
+   "off": "0x272",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0こんな話を知ってるかい？/N最近巷を騒がせている/N盗賊団の話のこと……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:007",
+   "off": "0x2c4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nなんですか？　初耳だな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:008",
+   "off": "0x2fe",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nああ、何でも骨董品や/N刀剣ばかりを狙う美術品専門の/N盗賊団がいるって話よ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:009",
+   "off": "0x366",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0なんでも、この間は回船問屋の/N三笠屋さんの蔵がやられたって、/N江戸中その噂で持ちきりよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:010",
+   "off": "0x3d0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "choice",
+   "jp": "#3＜楯岡新十郎＞#0/Nへええええ。/N「そうなんだあ」/N「気をつけなきゃ」&060",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:011",
+   "off": "0x462",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nふうん、そうなんだ……。/Nでも、僕らは気にする/N必要ありませんね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:012",
+   "off": "0x4c6",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nちげえねえ。/Nそういう心配はお金持ちだけが/Nやってればいいんだからな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:013",
+   "off": "0x526",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあははっ、そうですね。/Nまた面白い話があったら/N教えて下さい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:014",
+   "off": "0x586",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nおう、まかせとけ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:015",
+   "off": "0x5f4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N僕たちも気をつけなきゃ/Nいけませんね。戸締まりは/Nしっかりしとかないと。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:016",
+   "off": "0x65e",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nふふっ、/Nなーに馬鹿なこと/Nいってるんだい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:017",
+   "off": "0x6a8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0おれたちみたいな/N金目の物なんて何にもない/N家に誰が盗みにはいるって/Nいうんですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:018",
+   "off": "0x708",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそっか、それもそうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:008:019",
+   "off": "0x744",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nしっかりしてくれよ、/N新十郎さん。/Nはははははっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

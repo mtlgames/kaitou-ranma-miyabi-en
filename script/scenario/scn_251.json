@@ -1,0 +1,63 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 251,
+ "size": 476,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:251:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0小石川紗奈は/N医者として活動している。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:251:001",
+   "off": "0x92",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0この頃、蝦夷で大規模な反乱が/N起こり、幕府は軍を派遣して/Nこれを鎮圧。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:251:002",
+   "off": "0xe4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0紗奈は医師として、/Nその戦場に向かった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:251:003",
+   "off": "0x118",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0そして野戦診療所を築き、/N敵味方の区別なく負傷者を/N手当したという。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:251:004",
+   "off": "0x168",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N怪我をされた方に、/N敵も味方もありません。/N同じ人間ではないですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

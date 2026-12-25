@@ -1,0 +1,2180 @@
+{
+ "source": "GRAPH.FAR",
+ "entry": 26,
+ "size": 6428,
+ "top_offsets": [
+  "0x28",
+  "0x6c",
+  "0xb0",
+  "0xf4",
+  "0x138",
+  "0x17c",
+  "0x1c0",
+  "0x204",
+  "0x248",
+  "0x28c"
+ ],
+ "sub_table_start": "0x28",
+ "text_start": "0x298",
+ "sub_count": 156,
+ "entries": [
+  {
+   "id": "graph:026:000",
+   "off": "0x298",
+   "ptrs": [
+    "0x28"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "みなさん、/N始めましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:001",
+   "off": "0x2b4",
+   "ptrs": [
+    "0x2c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "道場を大きく/Nするぞ！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:002",
+   "off": "0x2ce",
+   "ptrs": [
+    "0x30"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "ふぅっ・・/N疲れたなぁ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:003",
+   "off": "0x2e8",
+   "ptrs": [
+    "0x34",
+    "0x38"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "受けて立ちま/Nしょう。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:004",
+   "off": "0x300",
+   "ptrs": [
+    "0x44"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "誰ですか？/Nそこにいるのは？/N出てきてください。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:005",
+   "off": "0x332",
+   "ptrs": [
+    "0x48"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "うぁ、/Nだっ、だれだ！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:006",
+   "off": "0x34c",
+   "ptrs": [
+    "0x3c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "道場の名にかけて、/Nこの人を守る！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:007",
+   "off": "0x370",
+   "ptrs": [
+    "0x40"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "まずい・・。/Nこのまま守りきる/N事ができるかな？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:008",
+   "off": "0x3a2",
+   "ptrs": [
+    "0x4c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "さぁ、盗んだ物を/N返してください。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:009",
+   "off": "0x3c6",
+   "ptrs": [
+    "0x50"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あれ、/Nいつの間にか追い/Nつめられちゃった。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:010",
+   "off": "0x3f4",
+   "ptrs": [
+    "0x54"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "これ以上、逃げら/Nれませんよ。/N観念してください。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:011",
+   "off": "0x428",
+   "ptrs": [
+    "0x58"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "とほほっ。/N絶体絶命かな・・。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:012",
+   "off": "0x448",
+   "ptrs": [
+    "0x5c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "ほんとは、/Nここで試合はした/Nくないんですけど。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:013",
+   "off": "0x47a",
+   "ptrs": [
+    "0x60"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "もし負けてしまっ/Nたらどうしよう。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:014",
+   "off": "0x49e",
+   "ptrs": [
+    "0x64",
+    "0x68"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "御免ください。/N試合をしていただ/Nきたいのですが。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:015",
+   "off": "0x4d2",
+   "ptrs": [
+    "0x6c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "では、始めましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:016",
+   "off": "0x4e8",
+   "ptrs": [
+    "0x70"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "楯岡道場の名を江戸/N中に広めましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:017",
+   "off": "0x510",
+   "ptrs": [
+    "0x74"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "やる気が/N出ませんね。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:018",
+   "off": "0x528",
+   "ptrs": [
+    "0x78"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "わかりました。/Nお受けします。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:019",
+   "off": "0x548",
+   "ptrs": [
+    "0x7c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "仕方がありま/Nせんね。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:020",
+   "off": "0x560",
+   "ptrs": [
+    "0x88"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "そこに隠れてるの/Nはわかっています。/N出てきなさい！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:021",
+   "off": "0x596",
+   "ptrs": [
+    "0x8c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "えっ？/N誰？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:022",
+   "off": "0x5a4",
+   "ptrs": [
+    "0x80"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "何人たりとも、/Nこの方に指一本/N触れさせません！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:023",
+   "off": "0x5d6",
+   "ptrs": [
+    "0x84"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "いけない、敵！/N私の命に代えても、/Nお護りしなければ！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:024",
+   "off": "0x60e",
+   "ptrs": [
+    "0x90"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "見つけましたよ。/Nおとなしく盗んだ/N物を返しなさい。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:025",
+   "off": "0x644",
+   "ptrs": [
+    "0x94"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "くっ、逆に追いつ/Nめられてしまった/Nようですね。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:026",
+   "off": "0x676",
+   "ptrs": [
+    "0x98"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "観念して、/Nおとなしく/N縛につきなさい。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:027",
+   "off": "0x6a0",
+   "ptrs": [
+    "0x9c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "しまった！！/N罠だったの！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:028",
+   "off": "0x6bc",
+   "ptrs": [
+    "0xa0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "講義の妨害を/Nしようと言うの/Nですか？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:029",
+   "off": "0x6e4",
+   "ptrs": [
+    "0xa4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "調子が悪い時に/N限って・・。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:030",
+   "off": "0x702",
+   "ptrs": [
+    "0xa8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "どなたか、/N私の相手をしてく/Nださいませんか？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:031",
+   "off": "0x732",
+   "ptrs": [
+    "0xac"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "ふぅっ・・。/N道場主の命で試合/Nに参りました。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:032",
+   "off": "0x762",
+   "ptrs": [
+    "0xb0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "さぁ、始めるわよ！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:033",
+   "off": "0x776",
+   "ptrs": [
+    "0xb4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "楯岡の名を江戸中に/N轟かせるわよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:034",
+   "off": "0x79a",
+   "ptrs": [
+    "0xb8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "つまんないね。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:035",
+   "off": "0x7aa",
+   "ptrs": [
+    "0xbc"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "いいよ。相手/Nしてあげる。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:036",
+   "off": "0x7c6",
+   "ptrs": [
+    "0xc0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "うっそー。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:037",
+   "off": "0x7d2",
+   "ptrs": [
+    "0xcc"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "隠れていないで、/N正々堂々と戦った/Nら？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:038",
+   "off": "0x7fc",
+   "ptrs": [
+    "0xd0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "きゃっ！/Nだっ、誰？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:039",
+   "off": "0x812",
+   "ptrs": [
+    "0xc4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "この方に何の用？/N話によっては私が/N相手になるわよ！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:040",
+   "off": "0x848",
+   "ptrs": [
+    "0xc8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "えっー！/Nこの人、本当に狙/Nわれていたんだ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:041",
+   "off": "0x876",
+   "ptrs": [
+    "0xd4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "怪我をしない/Nうちに盗んだ物を/N返しなさい。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:042",
+   "off": "0x8a4",
+   "ptrs": [
+    "0xd8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "どうしてあたしが/N追いつめられてい/Nるのよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:043",
+   "off": "0x8d2",
+   "ptrs": [
+    "0xdc"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "とうとう、/N見つけたわよ。/N観念しなさい！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:044",
+   "off": "0x8fe",
+   "ptrs": [
+    "0xe0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "わっ！！/Nいきなり何？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:045",
+   "off": "0x916",
+   "ptrs": [
+    "0xe4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "えっ、道場破り？/N丁度いいわ。皆、/Nよく見ているのよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:046",
+   "off": "0x94e",
+   "ptrs": [
+    "0xe8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "立場上、負ける/Nわけにはいかない/Nんだけど・・。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:047",
+   "off": "0x980",
+   "ptrs": [
+    "0xec"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "たのもう！！/N腕に自信のある人、/N勝負しない？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:048",
+   "off": "0x9b0",
+   "ptrs": [
+    "0xf0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "試合はしたく/Nないんだけど、/N命令だからね。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:049",
+   "off": "0x9de",
+   "ptrs": [
+    "0xf4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "それではみなさん、/Nはじめましょう！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:050",
+   "off": "0xa06",
+   "ptrs": [
+    "0xf8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "楯岡の名を江戸中に/N広めましょう。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:051",
+   "off": "0xa2a",
+   "ptrs": [
+    "0xfc"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "やっぱり、剣術は/N面白くないですね。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:052",
+   "off": "0xa50",
+   "ptrs": [
+    "0x100"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "私、/N強いですよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:053",
+   "off": "0xa64",
+   "ptrs": [
+    "0x104"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "手加減して/Nくださいね。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:054",
+   "off": "0xa7e",
+   "ptrs": [
+    "0x110"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "どなたですか？/Nそこで隠れて/Nいらっしゃる人は。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:055",
+   "off": "0xab0",
+   "ptrs": [
+    "0x114"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "きゃっ！/Nどなたですか？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:056",
+   "off": "0xaca",
+   "ptrs": [
+    "0x108"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あなたですね。/Nこの方の命を狙っ/Nている人は！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:057",
+   "off": "0xafa",
+   "ptrs": [
+    "0x10c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "はっ！！/Nいきなり、何を/Nするのですか！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:058",
+   "off": "0xb26",
+   "ptrs": [
+    "0x118"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "やっぱり、ここで/Nしたか。盗んだ物/Nを返しなさい。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:059",
+   "off": "0xb5a",
+   "ptrs": [
+    "0x11c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あら、私とした/Nことが、罠に/Nはまるなんて。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:060",
+   "off": "0xb88",
+   "ptrs": [
+    "0x120"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "もう逃げられませ/Nんよ。/Nどうしますか？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:061",
+   "off": "0xbb2",
+   "ptrs": [
+    "0x124"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "いけない。相手の/N術中に、はまって/Nしまいましたわ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:062",
+   "off": "0xbe8",
+   "ptrs": [
+    "0x128"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "私の講義の邪魔を/Nしないでください。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:063",
+   "off": "0xc0e",
+   "ptrs": [
+    "0x12c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "今日の講義では、/N実践を行うつもり/Nはないのですが。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:064",
+   "off": "0xc44",
+   "ptrs": [
+    "0x130"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "ごめんください。/N試合をしていただ/Nきたいのですが。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:065",
+   "off": "0xc7a",
+   "ptrs": [
+    "0x134"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あの～。/N試合をしていただ/Nけませんか？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:066",
+   "off": "0xca4",
+   "ptrs": [
+    "0x138"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "よーし！/Nみんな始めるよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:067",
+   "off": "0xcc0",
+   "ptrs": [
+    "0x13c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "みんな、/N気合いを入れな！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:068",
+   "off": "0xcdc",
+   "ptrs": [
+    "0x140"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "帰っちゃおうかな。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:069",
+   "off": "0xcf0",
+   "ptrs": [
+    "0x144"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "後悔しても/N知らないよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:070",
+   "off": "0xd0a",
+   "ptrs": [
+    "0x148"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "調子が悪いの/Nになぁ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:071",
+   "off": "0xd22",
+   "ptrs": [
+    "0x154"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "誰だい、そこに/N隠れているのは？/Nミエミエだよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:072",
+   "off": "0xd54",
+   "ptrs": [
+    "0x158"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あいた！/Nいきなり、/Nなにするんだい！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:073",
+   "off": "0xd7c",
+   "ptrs": [
+    "0x14c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あたいの目が黒い/Nうちは、好き勝手/Nさせないよ！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:074",
+   "off": "0xdae",
+   "ptrs": [
+    "0x150"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "殺し屋？/N勝てるかなぁ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:075",
+   "off": "0xdc8",
+   "ptrs": [
+    "0x15c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "さぁ、盗んだ物を/Nおとなしく/N返しな！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:076",
+   "off": "0xdf2",
+   "ptrs": [
+    "0x160"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "くっ、盗人に/Nまんまと踊らされ/Nちまったかい。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:077",
+   "off": "0xe22",
+   "ptrs": [
+    "0x164"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "もう、逃げられな/Nいよ。/N観念しな！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:078",
+   "off": "0xe4a",
+   "ptrs": [
+    "0x168"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "やられた！/N形勢逆転か！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:079",
+   "off": "0xe66",
+   "ptrs": [
+    "0x16c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "おっ？/Nあたいに喧嘩を/N売るのかい？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:080",
+   "off": "0xe8c",
+   "ptrs": [
+    "0x170"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "まいったなぁ。/N今日は調子が/N悪いんだよな。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:081",
+   "off": "0xeba",
+   "ptrs": [
+    "0x174"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "誰かいないかい？/N美憐さまが喧嘩を/N売りに来たよ！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:082",
+   "off": "0xef0",
+   "ptrs": [
+    "0x178"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "こうなりゃ、/N破れかぶれだ。/N誰か勝負しな！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:083",
+   "off": "0xf20",
+   "ptrs": [
+    "0x17c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "よーし、/Nガンガン行こう！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:084",
+   "off": "0xf3c",
+   "ptrs": [
+    "0x180"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "先生のために、/Nがんばるよ！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:085",
+   "off": "0xf5a",
+   "ptrs": [
+    "0x184"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あ～ぁ、/Nつまんな～い。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:086",
+   "off": "0xf74",
+   "ptrs": [
+    "0x188"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "怪我をしても/N知らないよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:087",
+   "off": "0xf90",
+   "ptrs": [
+    "0x18c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "うーん。/Nしかたないな。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:088",
+   "off": "0xfaa",
+   "ptrs": [
+    "0x198"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "そこに隠れている/Nのは、誰？　麗琳/Nが相手になるよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:089",
+   "off": "0xfe0",
+   "ptrs": [
+    "0x19c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "わっわっわ！/N誰！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:090",
+   "off": "0xff4",
+   "ptrs": [
+    "0x190"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "お前が殺し屋だな。/N麗琳が成敗して/Nくれるね。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:091",
+   "off": "0x1024",
+   "ptrs": [
+    "0x194"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "正面から挑んで/Nくるなんて、/Nいい度胸じゃん。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:092",
+   "off": "0x1054",
+   "ptrs": [
+    "0x1a0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "はやく/N盗った物を/N返してよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:093",
+   "off": "0x1074",
+   "ptrs": [
+    "0x1a4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あっちゃ～。/N麗琳、もしかして/Nだまされた？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:094",
+   "off": "0x10a2",
+   "ptrs": [
+    "0x1a8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あきらめたら？/N麗琳からは絶対に/N逃げられないよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:095",
+   "off": "0x10d6",
+   "ptrs": [
+    "0x1ac"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "ここで逃したら、/Nもう捕まえること/Nはできないね。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:096",
+   "off": "0x110a",
+   "ptrs": [
+    "0x1b0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "道場破り？/Nじゃ、講義は実践/Nに変更しよう。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:097",
+   "off": "0x1138",
+   "ptrs": [
+    "0x1b4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "えっ～。/N今日の予定に試合/Nはないよぅ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:098",
+   "off": "0x1162",
+   "ptrs": [
+    "0x1b8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "たのもう！/N私は楯岡道場一の/N剣士、麗琳。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:099",
+   "off": "0x118e",
+   "ptrs": [
+    "0x1bc"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "先生の命令で試合/Nに来ました。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:100",
+   "off": "0x11ae",
+   "ptrs": [
+    "0x1c0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "…………。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:101",
+   "off": "0x11ba",
+   "ptrs": [
+    "0x1c4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "では、稽古を始める。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:102",
+   "off": "0x11d0",
+   "ptrs": [
+    "0x1c8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "…………。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:103",
+   "off": "0x11dc",
+   "ptrs": [
+    "0x1cc"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "命を/N粗末にするな。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:104",
+   "off": "0x11f2",
+   "ptrs": [
+    "0x1d0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "これも/N運命か・・。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:105",
+   "off": "0x1208",
+   "ptrs": [
+    "0x1dc"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "……。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:106",
+   "off": "0x1210",
+   "ptrs": [
+    "0x1e0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "不覚！/N気配を察知できぬ/Nとは。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:107",
+   "off": "0x1232",
+   "ptrs": [
+    "0x1d4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "笑止！/N私に待ち伏せなど/N無意味だ！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:108",
+   "off": "0x1258",
+   "ptrs": [
+    "0x1d8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "ちっ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:109",
+   "off": "0x1260",
+   "ptrs": [
+    "0x1e4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "忍びの追跡からは/N逃れられない。/Nあきらめることだ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:110",
+   "off": "0x1296",
+   "ptrs": [
+    "0x1e8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "なに！/N身代わりの術だと！/N本体はどこだ！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:111",
+   "off": "0x12c4",
+   "ptrs": [
+    "0x1ec"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あきらめろ。/Nすでにお前は/N私の結界の中だ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:112",
+   "off": "0x12f2",
+   "ptrs": [
+    "0x1f0"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "なに！/N私の結界を破り、/N攻撃してくるとは。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:113",
+   "off": "0x1320",
+   "ptrs": [
+    "0x1f4"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "道場破りか。/Nいいだろう。/N相手をしよう。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:114",
+   "off": "0x134c",
+   "ptrs": [
+    "0x1f8"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "私に安息の日々は/Nないのか。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:115",
+   "off": "0x136a",
+   "ptrs": [
+    "0x1fc"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "……。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:116",
+   "off": "0x1372",
+   "ptrs": [
+    "0x200"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "……。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:117",
+   "off": "0x137a",
+   "ptrs": [
+    "0x204"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "さぁ、気合いを/N入れて行くぜ！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:118",
+   "off": "0x139c",
+   "ptrs": [
+    "0x208"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "よっしゃ、楯岡の名/Nを天下に広めるぞ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:119",
+   "off": "0x13c4",
+   "ptrs": [
+    "0x20c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あ～、ほんとうに/N新十郎で大丈夫か？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:120",
+   "off": "0x13ea",
+   "ptrs": [
+    "0x210"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "ふっ、/N後悔すんなよ！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:121",
+   "off": "0x1402",
+   "ptrs": [
+    "0x214"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "あ～あ、/Nついてねぇや。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:122",
+   "off": "0x141c",
+   "ptrs": [
+    "0x220"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "おい、そこで/N隠れている奴。/N出て来いよ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:123",
+   "off": "0x1448",
+   "ptrs": [
+    "0x224"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "おっと、あぶねぇ！/N誰だ、いきなり！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:124",
+   "off": "0x1470",
+   "ptrs": [
+    "0x218"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "俺様がついている/Nのに、襲ってくる/Nとはいい度胸だな！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:125",
+   "off": "0x14a8",
+   "ptrs": [
+    "0x21c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "か～ぁ、油断した！/Nまさか、そこから/N襲ってくるとは。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:126",
+   "off": "0x14e0",
+   "ptrs": [
+    "0x228"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "逃げられないぜ。/Nおとなしく/N盗んだ物を返しな。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:127",
+   "off": "0x1512",
+   "ptrs": [
+    "0x22c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "いて！/Nしまった。罠か！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:128",
+   "off": "0x152c",
+   "ptrs": [
+    "0x230"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "さぁ、/N追いつめたぜ。/Nほら、どうする？",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:129",
+   "off": "0x1556",
+   "ptrs": [
+    "0x234"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "ちくしょう！/Nはめられた！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:130",
+   "off": "0x1574",
+   "ptrs": [
+    "0x238"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "俺様の講義を/N邪魔する奴は、/N返り討ちだ！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:131",
+   "off": "0x15a0",
+   "ptrs": [
+    "0x23c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "道場破りだと。/Nちっ、/Nついてねぇな。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:132",
+   "off": "0x15c8",
+   "ptrs": [
+    "0x240"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "俺は楯岡道場の/N穂村武丸だ。/N誰か勝負しな！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:133",
+   "off": "0x15f6",
+   "ptrs": [
+    "0x244"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "まぁ、いたらで/Nいいんだけどよ。/N誰か勝負しねぇか。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:134",
+   "off": "0x162c",
+   "ptrs": [
+    "0x248"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "さぁ～て、/N始めるとするか。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:135",
+   "off": "0x164a",
+   "ptrs": [
+    "0x24c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "楯岡道場を日本一の/N道場にするぞ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:136",
+   "off": "0x166e",
+   "ptrs": [
+    "0x250"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "頼りない道場主の下/Nではやってられんな。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:137",
+   "off": "0x1698",
+   "ptrs": [
+    "0x254"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "面白い。/N受けて立とう。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:138",
+   "off": "0x16b2",
+   "ptrs": [
+    "0x258"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "避けて/N通れぬか・・。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:139",
+   "off": "0x16ca",
+   "ptrs": [
+    "0x264"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "頭隠して尻隠さず/Nとはこのことか。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:140",
+   "off": "0x16ee",
+   "ptrs": [
+    "0x268"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "むむっ、/N何奴！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:141",
+   "off": "0x1702",
+   "ptrs": [
+    "0x25c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "曲者め！/Nこの兜山大悟が/N相手をしよう。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:142",
+   "off": "0x172c",
+   "ptrs": [
+    "0x260"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "うおっ！/N待ち伏せとは、/N卑怯な！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:143",
+   "off": "0x1752",
+   "ptrs": [
+    "0x26c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "おとなしく物を/N返せば、軽い仕置/Nきで許してやるぞ。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:144",
+   "off": "0x1788",
+   "ptrs": [
+    "0x270"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "で、できる・・。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:145",
+   "off": "0x179a",
+   "ptrs": [
+    "0x274"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "そろそろ、観念し/Nたらどうだ。/Nもう逃げられんぞ！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:146",
+   "off": "0x17ce",
+   "ptrs": [
+    "0x278"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "むむっ、奴はどこ/Nに行った！/Nぐはっ！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:147",
+   "off": "0x17f8",
+   "ptrs": [
+    "0x27c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "ふっ、腕試しか。/Nここに拙者がいた/Nのが運の尽きだな。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:148",
+   "off": "0x1830",
+   "ptrs": [
+    "0x280"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "うっ、腕試しか。/N何も拙者がいる時/Nに来なくても。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:149",
+   "off": "0x1864",
+   "ptrs": [
+    "0x284"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "拙者の剣術がどれ/Nほど上達したか、/N試させていただく。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:150",
+   "off": "0x189c",
+   "ptrs": [
+    "0x288"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "無理にとは言わん、/N誰か拙者の相手を/Nしてくれぬか。",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:151",
+   "off": "0x18d2",
+   "ptrs": [
+    "0x28c"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "いざ！/N尋常に勝負！！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:152",
+   "off": "0x18ea",
+   "ptrs": [
+    "0x290"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "看板を/Nいただくぞ！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:026:153",
+   "off": "0x1900",
+   "ptrs": [
+    "0x294"
+   ],
+   "speaker": "",
+   "box": "dojo_line",
+   "jp": "楯岡の剣、/N試してやろう！",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  }
+ ]
+}

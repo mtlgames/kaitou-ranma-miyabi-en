@@ -1,0 +1,206 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 186,
+ "size": 1920,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:186:000",
+   "off": "0xac",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N遅いなあ、小春のやつ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:001",
+   "off": "0xf0",
+   "max": 252,
+   "speaker": "役人",
+   "box": "dialogue",
+   "jp": "#2＜役人＞#0/N暴れ馬だ！　とめてくれ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:002",
+   "off": "0x120",
+   "max": 252,
+   "speaker": "花見客",
+   "box": "dialogue",
+   "jp": "#2＜花見客＞#0/Nうわっ、危ない！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:003",
+   "off": "0x160",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうひゃあ、助けてーっ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:004",
+   "off": "0x1f2",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nどうどう！　そう、いい子ね、/Nおとなしくなさい。ほら、桜が/Nきれいでしょう？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:005",
+   "off": "0x25a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nすごい、あっさりと暴れ馬を！/Nどこかのお屋敷のお姫様が？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:006",
+   "off": "0x2b4",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N新十郎、遅刻してごめんね！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:007",
+   "off": "0x2f0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "choice",
+   "jp": "#3＜楯岡新十郎＞#0/N！？/N「こ、小春だったのか」/N「どちらの姫君様ですか？」&060",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:008",
+   "off": "0x38c",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nよかった、あたしだって/N気づいてくれて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:009",
+   "off": "0x3d4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0お茶の席を/N抜け出すのに/N手間どっちゃったの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:010",
+   "off": "0x40e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N藤城家で茶会が？/Nじゃ、花見に誘ったりしたのは/Nまずかったなあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:011",
+   "off": "0x470",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nいいのいいの。/N暴れ馬も出たりして、こっちの/Nほうがずっと楽しいもん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:012",
+   "off": "0x4d6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0お菓子くすねてきたから、/N花見しながら食べようね、/N新十郎。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:013",
+   "off": "0x51e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N見た目はお姫様そのものだし、/N本当にお姫様なのに……。/Nやっぱり小春だなあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:014",
+   "off": "0x5ce",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N藤城昌信の娘、小春と申します/Nが、新十郎殿は、わらわとの/N約束、お忘れにございますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:015",
+   "off": "0x644",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0そのくらい気づいてよね！/N父上の目を盗んで、/Nお茶の席から抜け出すの、/N苦労したんだから！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:016",
+   "off": "0x6aa",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこ、小春だったの？！/Nそうか、小春って大旗本の/Nお嬢様だったんだよな……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:186:017",
+   "off": "0x716",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nでも、新十郎が知ってる/Nいつものあたしが、/N本当のあたしだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

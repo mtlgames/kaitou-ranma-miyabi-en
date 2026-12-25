@@ -1,0 +1,217 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 192,
+ "size": 1898,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:192:000",
+   "off": "0xf2",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nヤッホー、新十郎！/Nあたしに用ってな～に？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:001",
+   "off": "0x138",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうむ……小春、ちょっと話があ/Nる。そこに座りなさい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:002",
+   "off": "0x18e",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nなによ、気持ち悪い。/N新十郎のくせに、あたしに/Nお説教する気？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:003",
+   "off": "0x1e8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nご、ごめんごめん。/N真面目な話をしたかった/Nだけなんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:004",
+   "off": "0x242",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nふ～ん、ならよし。/N聞いたげるとしますか。/Nで、なんなの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:005",
+   "off": "0x298",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N小春さ、稽古のたびに「自分に/N合う小太刀がない」ってぼやい/Nてるだろ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:006",
+   "off": "0x300",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nうん。長さが合うと重いし、/N重さが手頃だと今度は刀身が/N短くて間合いがとりにくいの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:007",
+   "off": "0x374",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0色々ためしたけど、/Nどれも今一つなのよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:008",
+   "off": "0x3ac",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0だから、あたしにも軽く扱えて/N太刀筋に合うような/N小太刀がないかなあって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:009",
+   "off": "0x402",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこれなんかどうだ？/N小春の理想に近いと/N思うんだけど。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:010",
+   "off": "0x456",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0なんでも、かの巴御前が/N自ら名工に指示して作らせたと/Nいう、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:011",
+   "off": "0x49e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0女性専用の小太刀なんだ。/N（ウソくさいけどね……）/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:012",
+   "off": "0x4e0",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nふうん。どれどれ……エイッ！/Nヤアッ！　トオッ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:013",
+   "off": "0x52c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nわたたた！　あ、危ないなあ、/Nいきなり……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:014",
+   "off": "0x57a",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nわお！　すごい、これよ、この/N感じよ！　こんな小太刀が/N欲しかったの！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:015",
+   "off": "0x5dc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nよかった。小春にあげるから、/N大事に使っておくれよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:016",
+   "off": "0x632",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nうん。ありがとう、新十郎。/Nでもさ、この小太刀どしたの？/N買ったの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:017",
+   "off": "0x692",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうん。小春にぴったりだと、/N思ってね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:192:018",
+   "off": "0x71a",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nあたしのこと気にかけてくれて/Nたんだ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

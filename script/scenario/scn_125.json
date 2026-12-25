@@ -1,0 +1,85 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 125,
+ "size": 722,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:125:000",
+   "off": "0xc6",
+   "max": 252,
+   "speaker": "端島平四郎",
+   "box": "dialogue",
+   "jp": "#2＜端島平四郎＞/N#0新十郎殿、新十郎殿は/Nおられるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:125:001",
+   "off": "0x116",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0あ、裏の長屋の端島さん。/Nどうしたんですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:125:002",
+   "off": "0x15c",
+   "max": 252,
+   "speaker": "端島平四郎",
+   "box": "dialogue",
+   "jp": "#2＜端島平四郎＞/N#0ああ、新十郎殿が道場主に/Nなったと聞いてな。/N売り込みに参ったのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:125:003",
+   "off": "0x1be",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0売り込み？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:125:004",
+   "off": "0x1e2",
+   "max": 252,
+   "speaker": "端島平四郎",
+   "box": "dialogue",
+   "jp": "#2＜端島平四郎＞/N#0ああ、拙者、剣術指南の師範の/N口を探しておってなぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:125:005",
+   "off": "0x230",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0鉄舟斎殿が出奔した今、/Nよい機会と思ったのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:125:006",
+   "off": "0x26a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0……そうなんですか。/Nた、助かります。/Nよろしくお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,162 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 134,
+ "size": 1412,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:134:000",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N御免。/Nここの主はいるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:001",
+   "off": "0x11a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい。僕がこの楯岡道場の主、/N楯岡新十郎です。/N何か御用ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:002",
+   "off": "0x174",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/Nそなたが楯岡新十郎か。/Nでは、奉行所からの通達を/N申し渡す。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:003",
+   "off": "0x1ce",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N奉行所から？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:004",
+   "off": "0x1f4",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N最近、夜中に不審な輩が現れる/Nという目撃談が江戸中から奉/N行所に届いてな、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:005",
+   "off": "0x258",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "大岡様が、民の不安を取り除く/Nため、各道場から一人ずつ剣士/Nを選出して夜の巡回をさせるこ/Nとをお決めになられたのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:006",
+   "off": "0x2d6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nと言うと、/N楯岡道場からも一人、選出しな/Nければいけないのですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:007",
+   "off": "0x332",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/Nそうだ。/N本日の深夜からだ。/Nよろしく頼むぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:008",
+   "off": "0x37e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:009",
+   "off": "0x3e2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nさて、誰に行ってもらおうかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:010",
+   "off": "0x420",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0誰に行ってもらおうかな？/N「琴原に頼む」/N「小春に頼む」/N「自分が行く」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:011",
+   "off": "0x488",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうだ。/N淑乃さんにお願いしよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:012",
+   "off": "0x4dc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N小春なら大丈夫かな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:134:013",
+   "off": "0x522",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nみんなにも/N予定があることだし、/Nここは僕が行こう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

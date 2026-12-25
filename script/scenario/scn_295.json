@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 295,
+ "size": 1342,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:295:000",
+   "off": "0x1cc",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/Nいらっしゃいませ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:295:001",
+   "off": "0x20c",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/Nお帰りですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:295:002",
+   "off": "0x252",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/N何にいたしましょうか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:295:003",
+   "off": "0x2ce",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/Nこちらでございますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:295:004",
+   "off": "0x31e",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/Nありがとうございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:295:005",
+   "off": "0x34e",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/N代金が足りないようですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:295:006",
+   "off": "0x3b0",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/N道具置き場がいっぱいですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:295:007",
+   "off": "0x3fe",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/N信頼できる方のみに/Nお願いしておりますので、/Nご遠慮願いたい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:295:008",
+   "off": "0x456",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/Nもうありませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:295:009",
+   "off": "0x48c",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/Nでは、新十郎さま。/Nこれをやって/Nいただけますか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:295:010",
+   "off": "0x4e6",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/Nよろしくお願いいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 145,
+ "size": 1640,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:145:000",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/N御免ください。/Nどなたか、いらっしゃいませ/Nんか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:001",
+   "off": "0x132",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあっ、雪芽さん。/Nどうなさいました？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:002",
+   "off": "0x170",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/N先ほどお城から、/N夜会で召し上がるお団子の/N注文がありまして。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:003",
+   "off": "0x1cc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N夜会ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:004",
+   "off": "0x1f2",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nええ。それで夜に出来たての/Nお団子を届ける事になったん/Nですけど、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:005",
+   "off": "0x24e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "私たちだけじゃ心細いので、/N楯岡道場の門弟の方について/Nきて欲しいんです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:006",
+   "off": "0x2a2",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあははっ。/Nそんなのおやすい/Nご用ですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:007",
+   "off": "0x2e6",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nありがとうございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:008",
+   "off": "0x316",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "では、今日のお仕事が終わっ/Nたら、お店まで来ていただけ/Nますか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:009",
+   "off": "0x360",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい。/Nいいですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:010",
+   "off": "0x38e",
+   "max": 252,
+   "speaker": "大河内雪芽",
+   "box": "dialogue",
+   "jp": "#2＜大河内雪芽＞#0/Nよろしくお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:011",
+   "off": "0x3be",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nう～ん。/N誰に行ってもらおうかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:012",
+   "off": "0x400",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「琴原淑乃」/N「藤城小春」/N「小石川紗奈」/N他の人にする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:013",
+   "off": "0x458",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「花房美憐」/N「穂村武丸」/N「楯岡新十郎」/Nやっぱり前の三人から選ぶ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:014",
+   "off": "0x4c0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N淑乃さんにお願いしよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:015",
+   "off": "0x50a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nよし、小春に行ってもらおう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:016",
+   "off": "0x558",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N紗奈さんなら間違いないな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:017",
+   "off": "0x5a4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nよし、美憐さんだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:018",
+   "off": "0x5ee",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N武丸ならいいかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:145:019",
+   "off": "0x62e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N僕が出よう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

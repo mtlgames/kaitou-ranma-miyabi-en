@@ -1,0 +1,206 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 126,
+ "size": 1530,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:126:000",
+   "off": "0xc0",
+   "max": 252,
+   "speaker": "芦屋雪乃介",
+   "box": "dialogue",
+   "jp": "#2＜芦屋雪乃介＞/N#0ごめんください。/N楯岡新十郎君は/Nどなたですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:001",
+   "off": "0x11e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0あ、あ、芦屋雪之介さんでは/Nないですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:002",
+   "off": "0x160",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "売れっ子の女形の芦屋さんが、/Nどうして、こんなところへ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:003",
+   "off": "0x19e",
+   "max": 252,
+   "speaker": "芦屋雪乃介",
+   "box": "dialogue",
+   "jp": "#2＜芦屋雪乃介＞/N#0最近の楯岡道場の活躍を/N耳にしてね。/N君に会ってみたかったんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:004",
+   "off": "0x1fc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0そっ、そうですか。/Nあっ、いや、どうも、/Nはじめまして、楯岡新十郎です。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:005",
+   "off": "0x25e",
+   "max": 252,
+   "speaker": "芦屋雪乃介",
+   "box": "dialogue",
+   "jp": "#2＜芦屋雪乃介＞/N#0あはははっ。よかったよ。/N体躯のいい無骨な剣士/Nじゃなくて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:006",
+   "off": "0x2b8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0はぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:007",
+   "off": "0x2d8",
+   "max": 252,
+   "speaker": "芦屋雪乃介",
+   "box": "dialogue",
+   "jp": "#2＜芦屋雪乃介＞/N#0実は頼み事があって来たんだ。/N時々でいいんだけど、僕の所へ/N稽古に来て欲しいんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:008",
+   "off": "0x348",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0はぁ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:009",
+   "off": "0x368",
+   "max": 252,
+   "speaker": "芦屋雪乃介",
+   "box": "dialogue",
+   "jp": "#2＜芦屋雪乃介＞/N#0僕の舞踊の稽古場に/N嫌がらせにくる輩がいてね。/N実に困っているんだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:010",
+   "off": "0x3cc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0そういうことは奉行所に/Nお願いした方がいいんじゃ/Nないですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:011",
+   "off": "0x424",
+   "max": 252,
+   "speaker": "芦屋雪乃介",
+   "box": "dialogue",
+   "jp": "#2＜芦屋雪乃介＞/N#0うん。前に一度、警備を/Nつけてもらったことが/Nあったんだけど、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:012",
+   "off": "0x47c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "物々しくて稽古に/N身が入らなくってね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:013",
+   "off": "0x4a8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それよりも弟子の中に剣士が/Nいてくれた方がいいと/N思ったんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:014",
+   "off": "0x4f0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0僕が舞踊ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:015",
+   "off": "0x51a",
+   "max": 252,
+   "speaker": "芦屋雪乃介",
+   "box": "dialogue",
+   "jp": "#2＜芦屋雪乃介＞/N#0君だけではなく、門弟の方にも/N来てもらって構わないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:016",
+   "off": "0x56a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "もちろん、授業料は破格に/Nするから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:126:017",
+   "off": "0x598",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0……わかりました。/Nこちらこそ、/Nよろしくお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

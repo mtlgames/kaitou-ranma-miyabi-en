@@ -1,0 +1,228 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 19,
+ "size": 2106,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:019:000",
+   "off": "0xf2",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/N聞いたかい、新十郎さん。/N例の盗賊団の話をさ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:001",
+   "off": "0x13e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0また出たんだよ。/N今度は港の回船問屋が/N狙われたそうだけどよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:002",
+   "off": "0x188",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえっ、/Nいつそんなことが……？！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:003",
+   "off": "0x1ca",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/N蔵にしまっておいた先祖伝来の/N高価な美術品や刀剣類を/Nごっそりやられちまったらしい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:004",
+   "off": "0x238",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0#0/N金には手をつけずに、/N美術品の方を、ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:005",
+   "off": "0x288",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nああ、しかも目撃した人間の/N言うことにゃえらいべっぴん/Nさんの三人組だったそうだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:006",
+   "off": "0x2fa",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "choice",
+   "jp": "#3＜楯岡新十郎＞#0#0/N……………！！/N「女の人なんですか？」/N「そう言えば、僕らも…。」&060",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:007",
+   "off": "0x39e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0#0/N…………てことは、/N盗賊団は女の人なんですか！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:008",
+   "off": "0x3f0",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nそう思うだろう？/Nその話を聞いておれも/Nおどろいちまってよお。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:009",
+   "off": "0x44c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0世の中何が起こるか/N分からんと言うが/N今度ばかりはこの辰五郎も/Nおどろいちまったぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:010",
+   "off": "0x4ac",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0#0/Nふうん……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:011",
+   "off": "0x4d4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0辰五郎さん、情報ありがとう/Nございます。/Nとても興味をそそられますね。/Nまたお願いしますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:012",
+   "off": "0x540",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nああ、また面白い話が聞けたら/Nいの一番で知らせてやるぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:013",
+   "off": "0x5d4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N……そう言えば、/N僕らも不審な奴らを/N見ましたよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:014",
+   "off": "0x628",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nそれは、/Nどんな奴だったんだい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:015",
+   "off": "0x662",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0#0/Nこう全身黒づくめで……。/N妙な仮面をかぶっているん/Nですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:016",
+   "off": "0x6c2",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nほう、そりゃおもしれえ話だな。/N最近、そんな風体をした連中を/N火事場で見かけるのさ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:017",
+   "off": "0x730",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0#0/Nふうん……。/Nそうなんですかあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:018",
+   "off": "0x770",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0辰五郎さん、情報ありがとう/Nございます。/Nとても興味をそそられますね。/Nまたお願いしますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:019:019",
+   "off": "0x7dc",
+   "max": 252,
+   "speaker": "辰五郎",
+   "box": "dialogue",
+   "jp": "#2＜辰五郎＞#0/Nああ、また面白い話が聞けたら/N一番に知らせてやるぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

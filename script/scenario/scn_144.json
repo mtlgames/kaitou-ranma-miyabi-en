@@ -1,0 +1,85 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 144,
+ "size": 628,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:144:000",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/N失礼しますよ。/N新十郎さんはおられるかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:144:001",
+   "off": "0x126",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあっ、無尽堂さん。/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:144:002",
+   "off": "0x15e",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nはっはっはっ。/N私が来た理由は、/Nもうおわかりのようですな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:144:003",
+   "off": "0x1b0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今回は港での積み荷の整理を/Nお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:144:004",
+   "off": "0x1e4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはぁ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:144:005",
+   "off": "0x208",
+   "max": 252,
+   "speaker": "無尽堂",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂＞#0/Nでは、/Nよろしくお願いしますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:144:006",
+   "off": "0x23e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nとほほほっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 17,
+ "size": 1256,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:017:000",
+   "off": "0xc6",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nうまいうまい。/Nどんどんもってきてくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:001",
+   "off": "0x10e",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nすごい食べっぷりね。/Nなんかあきれちゃう……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:002",
+   "off": "0x15c",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nああ、まったくだ。/Nこんなやつ飼ってると、/N楯岡道場は破産しちまうよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:003",
+   "off": "0x1c2",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nもぐもぐ……。/N何か言ったかな……。/N花房美憐殿。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:004",
+   "off": "0x214",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nあっ、えっ何でもない、/N何でもない。/Nゆっくり食べてていいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:005",
+   "off": "0x272",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nああ、腹が減っては/N戦はできぬってな。/Nおかわりもらえるかい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:006",
+   "off": "0x2d0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0えええーと。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:007",
+   "off": "0x2ec",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N小石川紗奈です。/Nわかりましたわ、/Nすぐに持って参ります。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:008",
+   "off": "0x348",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0急いで食べ過ぎるとのどに/N詰まって危ないですよ。/Nね、大悟さん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:009",
+   "off": "0x398",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nだ、大悟さん？！/Nむぐぐっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:010",
+   "off": "0x3d4",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nあー、兜山が白目むいて/Nひっくり返ったぁ～。/Nこらーしっかりしろー。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:011",
+   "off": "0x456",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはあ、なんかとっても/Nにぎやかになって/Nよかったな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:017:012",
+   "off": "0x4a4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0うんうん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

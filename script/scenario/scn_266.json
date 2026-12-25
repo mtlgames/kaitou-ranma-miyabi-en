@@ -1,0 +1,63 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 266,
+ "size": 506,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:266:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0御前試合以後、兜山大悟にも、/N士官の話があった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:266:001",
+   "off": "0x9c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0が……、/Nあれほどお家再興を望んでいた/Nはずの彼が、/Nそのすべてを断った。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:266:002",
+   "off": "0xf2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0現在彼は、平和な時代の武士の/Nあるべき姿を悟り、傘貼りの/N内職で生活している。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:266:003",
+   "off": "0x14c",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/N侍だの家だのにこだわるなんて/N愚かなことだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:266:004",
+   "off": "0x194",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0こうして傘を作っている方が、/Nよっぽど世の中のためになると/Nいうものだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

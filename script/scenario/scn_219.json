@@ -1,0 +1,162 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 219,
+ "size": 1476,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:219:000",
+   "off": "0xf0",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nうん？　新十郎。/Nなんかくれるのか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:001",
+   "off": "0x134",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0なんだか知らんがくれるなら/Nもらってやるぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:002",
+   "off": "0x16c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N……やっぱ、やめとこうかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:003",
+   "off": "0x1ea",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおいおい、人を期待させといて/Nそりゃねーだろ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:004",
+   "off": "0x234",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nわかったよ。ほら、これだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:005",
+   "off": "0x270",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nなんだこりゃ？　カビくせえ本/Nだな。あ、まさか、俺に読めっ/Nてんじゃねーだろうな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:006",
+   "off": "0x2de",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあのさ、本ってのは、ふつう、/N読むものだと思うけど。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:007",
+   "off": "0x334",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nめんどくせーな。小石川の嬢ち/Nゃんにでもあげてくれや。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:008",
+   "off": "0x386",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N武丸、この『五輪の書』は、/N剣豪・宮本武蔵が/N書いた本だよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:009",
+   "off": "0x424",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nあの二刀流の……。/Nそっか、/Nそれで俺に読めってか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:010",
+   "off": "0x474",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうん。良くも悪くも、剣の道の/N参考になればと思ってさ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:011",
+   "off": "0x4cc",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nふむ。読書って柄じゃねーが、/Nんじゃ、目を通してみるか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:012",
+   "off": "0x520",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N枕にしないように。/Nあとで感想を聞かせてもらう/Nからね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:219:013",
+   "off": "0x57a",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nわかったわかった。/N楽しみにしてな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 304,
+ "size": 908,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:304:000",
+   "off": "0xc4",
+   "max": 252,
+   "speaker": "御影真幌",
+   "box": "dialogue",
+   "jp": "#2＜御影真幌＞#0/Nやぁ。新十郎君。/Nどうしたんだい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:304:001",
+   "off": "0xfe",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N今日は、/Nお手合わせ願います。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:304:002",
+   "off": "0x136",
+   "max": 252,
+   "speaker": "御影真幌",
+   "box": "dialogue",
+   "jp": "#2＜御影真幌＞#0/Nかまわないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:304:003",
+   "off": "0x232",
+   "max": 252,
+   "speaker": "御影真幌",
+   "box": "dialogue",
+   "jp": "#2＜御影真幌＞#0/N強いね。新十郎君は。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:304:004",
+   "off": "0x332",
+   "max": 252,
+   "speaker": "御影真幌",
+   "box": "dialogue",
+   "jp": "#2＜御影真幌＞#0/Nいい勝負だったよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

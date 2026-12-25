@@ -1,0 +1,239 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 81,
+ "size": 1644,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:081:000",
+   "off": "0x166",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:001",
+   "off": "0x19a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/N淑乃さん、/Nこの場はお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:002",
+   "off": "0x1da",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/Nわかりました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:003",
+   "off": "0x200",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜修兵塾門弟＞/Nあ、こら、待て！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:004",
+   "off": "0x22e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/N新十郎さんの邪魔は/Nさせませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:005",
+   "off": "0x26c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/Nあなたがたの相手は私です！/N新十郎さん、/Nさあ、早くお行きなさい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:006",
+   "off": "0x2cc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/N小春、この場は頼むぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:007",
+   "off": "0x300",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/Nまーかせて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:008",
+   "off": "0x324",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜修兵塾門弟＞/Nあ、こら、待て！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:009",
+   "off": "0x352",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/Nおっと、/N新十郎の邪魔はさせないわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:010",
+   "off": "0x392",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/Nあんたたちの相手は/Nこのわたしよ！/Nかかってきなさい！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:011",
+   "off": "0x3e6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/Nでは、紗奈さん。/Nこの場はあなたの長刀で/N防いでください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:012",
+   "off": "0x43e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/Nはい。/Nでは新十郎さまも/Nお気をつけて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:013",
+   "off": "0x480",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜修兵塾門弟＞/Nあ、こら、待て！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:014",
+   "off": "0x4ae",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/Nいけません、/N新十郎さまの邪魔は/Nさせませんわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:015",
+   "off": "0x4fc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/Nみなさまのお相手は、/Nこの小石川紗奈がつとめさせて/Nいただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:016",
+   "off": "0x55e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/N美憐さん、/Nこいつらを頼みます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:017",
+   "off": "0x59c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/Nおう、やってやるぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:018",
+   "off": "0x5c8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜修兵塾門弟＞/Nあ、こら、待て！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:019",
+   "off": "0x5f6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/Nおっと、邪魔はさせねえ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:081:020",
+   "off": "0x62a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/Nさあ、どっからでも/Nかかってきやがれ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

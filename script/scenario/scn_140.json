@@ -1,0 +1,239 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 140,
+ "size": 1880,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:140:000",
+   "off": "0xa4",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/N御免ください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:001",
+   "off": "0xdc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこれは越後屋のご主人では/Nありませんか。/Nどうかなさいましたか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:002",
+   "off": "0x136",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/N実は今日から両国橋で花火大会/Nが行われるのですが、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:003",
+   "off": "0x17e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今になって警備を行う人間の数/Nが揃っていない事がわかりまし/Nてね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:004",
+   "off": "0x1c6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "新十郎様にも、門弟の方を一人/Nお連れになって警備に加わって/Nいただきたく、お願いに参りま/Nした。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:005",
+   "off": "0x22c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "もうすでにご予定を立てておい/Nででしょうが、引き受けていた/Nだけないでしょうか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:006",
+   "off": "0x286",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうですか。わかりました。/N僕らで良ければ、お受けいたし/Nます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:007",
+   "off": "0x2e0",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/Nありがとうございます。/N新十郎様には、見物客に混じっ/Nて警備を行っていただきますの/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:008",
+   "off": "0x348",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "で、どなたか女性の方と一緒が/Nよろしいかと存じます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:009",
+   "off": "0x386",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:010",
+   "off": "0x3ac",
+   "max": 252,
+   "speaker": "越後屋",
+   "box": "dialogue",
+   "jp": "#2＜越後屋＞#0/Nそれでは、/Nよろしくお願いいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:011",
+   "off": "0x3ec",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nはい。お任せください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:012",
+   "off": "0x460",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nさて、/N誰に同行してもらおうかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:013",
+   "off": "0x4a8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「琴原淑乃」/N「藤城小春」/N「小石川紗奈」/N「花房美憐」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:014",
+   "off": "0x500",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「琴原淑乃」/N「藤城小春」/N「小石川紗奈」/N他の人にする",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:015",
+   "off": "0x558",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「花房美憐」/N「麗琳」/Nやっぱり前の三人から選ぶ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:016",
+   "off": "0x5a8",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうだ。/N淑乃さんと行こう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:017",
+   "off": "0x5f6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nよし、小春を誘ってみよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:018",
+   "off": "0x642",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N紗奈さんって、/Nこういうことは好きかな？/N誘ってみよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:019",
+   "off": "0x6ac",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N美憐さんなら、/N二つ返事だろうな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:140:020",
+   "off": "0x700",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nよし、江戸の花火を麗琳に/N見せてあげよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

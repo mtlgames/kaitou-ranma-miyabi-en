@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 265,
+ "size": 416,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:265:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0穂村武丸は/N歓楽街の顔役となった。/Nいわゆる地廻りである。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:265:001",
+   "off": "0xa6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0気さくな武丸は/N住民からも信頼され、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:265:002",
+   "off": "0xd6",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0たちの悪い客をあしらったり、/N喧嘩の仲裁をしたりと、/N町の秩序を守っている。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:265:003",
+   "off": "0x12e",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/N何か困ったことがあったら、/N俺んとこに来な。/Nいつでも相談に乗るぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

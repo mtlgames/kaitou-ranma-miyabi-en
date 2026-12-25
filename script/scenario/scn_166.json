@@ -1,0 +1,30 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 166,
+ "size": 280,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:166:000",
+   "off": "0x72",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N今週末は、/Nいよいよ武芸大会か。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:166:001",
+   "off": "0xac",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "道場主として、今週は特に/Nみんなの状態に気をつけて/N指示を出さなくっちゃ/Nいけないな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 83,
+ "size": 1794,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:083:000",
+   "off": "0x10c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:001",
+   "off": "0x14c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/Nあなたのお相手は私よ。/N新十郎さん、/N御影はきっと上です。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:002",
+   "off": "0x19e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/Nわかった。/N淑乃さん、気をつけて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:003",
+   "off": "0x1de",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜魔由羅＞/Nおのれ、わらわを無視して/N行く気かえ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:004",
+   "off": "0x21e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜琴原淑乃＞/N邪魔はさせません。/Nあなたの相手は、私です。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:005",
+   "off": "0x266",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜魔由羅＞/Nふん、我が鬼力の恐ろしさを/N思い知るがよい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:006",
+   "off": "0x2ac",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/Nあんたなんかわたしで充分よ。/N新十郎、御影はきっと上よ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:007",
+   "off": "0x2fc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/Nわかった。/N小春、気をつけて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:008",
+   "off": "0x338",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜魔由羅＞/Nおのれ、わらわを無視して行く/N気かえ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:009",
+   "off": "0x378",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜藤城小春＞/Nあんたの相手は、わたしだって/N言ってるでしょ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:010",
+   "off": "0x3c2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜魔由羅＞/N小娘め、我が鬼力の恐ろしさを/N思い知るがよい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:011",
+   "off": "0x40a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/Nあなたのお相手はわたくしが/Nいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:012",
+   "off": "0x450",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "新十郎さま、御影さんはきっと/N上ですわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:013",
+   "off": "0x482",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/Nわかった。/N紗奈さん、気をつけて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:014",
+   "off": "0x4c2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜魔由羅＞/Nおのれ、わらわを無視して行く/N気かえ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:015",
+   "off": "0x502",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜小石川紗奈＞/Nあなたのお相手は、わたくしだ/Nと言ったはずです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:016",
+   "off": "0x550",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜魔由羅＞/N小娘め、我が鬼力の恐ろしさを/N思い知るがよい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:017",
+   "off": "0x598",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/Nてめえなんざあたいで充分だ。/N新の字、早く上へ行け！/N御影はきっと上だ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:018",
+   "off": "0x5f8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜楯岡新十郎＞/Nわかった。/N美憐さんも気をつけて。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:019",
+   "off": "0x638",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜魔由羅＞/Nおのれ、わらわを無視して行く/N気かえ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:020",
+   "off": "0x678",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜花房美憐＞/Nてめえの相手は、あたいだって/N言ってるだろ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:083:021",
+   "off": "0x6c0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "＜魔由羅＞/N小娘め、我が鬼力の恐ろしさを/N思い知るがよい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

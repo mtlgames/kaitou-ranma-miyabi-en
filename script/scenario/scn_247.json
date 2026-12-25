@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 247,
+ "size": 410,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:247:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0藤城小春は、さらに小太刀の/N技を鍛えるために、/N裏の社会に/N潜り込んでしまった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:247:001",
+   "off": "0xbc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0今では、/N「小春のアネゴ」と言えば、/N任侠の世界ではちょっとした/N有名人である。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:247:002",
+   "off": "0x118",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nおひけえなすって！/Nなんてね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:247:003",
+   "off": "0x152",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0こういうのって/N実は前から憧れてたのよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

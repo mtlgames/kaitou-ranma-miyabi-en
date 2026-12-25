@@ -1,0 +1,74 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 260,
+ "size": 562,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:260:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0花房美憐は、まったく/N新しい音楽を創始した。/Nなかなか激しいが/Nノリノリの曲だ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:260:001",
+   "off": "0xbc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0伝統的な音楽の関係者からは/N評判が悪く、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:260:002",
+   "off": "0xf0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0「あんな騒々しい音を聞くのは/N六つの苦しみだ、六苦だ」と/Nけなされている。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:260:003",
+   "off": "0x146",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0しかし美憐の「ろっく」は、/N江戸の若者たちから圧倒的に/N支持され、/N大流行となっている。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:260:004",
+   "off": "0x1aa",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nへーい、みんな、/Nのってるかーい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:260:005",
+   "off": "0x1e8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0それじゃ次の曲/Nいってみようか、/Nいぇーい！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

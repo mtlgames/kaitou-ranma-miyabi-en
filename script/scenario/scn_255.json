@@ -1,0 +1,63 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 255,
+ "size": 476,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:255:000",
+   "off": "0x70",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0新十郎と結婚した紗奈は、/N江戸でも一番の良妻として/N評判が高い。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:255:001",
+   "off": "0xbc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0万事控えめで、/Nさりげなく夫を立て、/N健康管理に気を使う紗奈は、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:255:002",
+   "off": "0x108",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0新十郎にとってもはや/Nなくてはならない/N存在である。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:255:003",
+   "off": "0x148",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N新十郎様、/N稽古のしすぎは身体に/Nよくありませんわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:255:004",
+   "off": "0x19a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ほどほどになさって/Nくださいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

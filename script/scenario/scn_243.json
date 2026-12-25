@@ -1,0 +1,41 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 243,
+ "size": 376,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:243:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0琴原淑乃、いや、楯岡淑乃は、/N夫新十郎と共に、/N武家社会の名士たちと/Nつきあっている。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:243:001",
+   "off": "0xc2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0季節ごとに句会や茶席を/N催したり、招かれたりと、/N風流な日々を送っている。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:243:002",
+   "off": "0x118",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎様、今度の野点も、/Nご一緒に参りましょうね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

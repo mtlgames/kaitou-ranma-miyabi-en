@@ -1,0 +1,217 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 108,
+ "size": 2334,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:108:000",
+   "off": "0xbc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nさあて、用事も済んだことだし/N道場に戻ろうかな。/Nきっと小春達待ってるぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:001",
+   "off": "0x168",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nあやややぁ、困ったなあ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:002",
+   "off": "0x19c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあれれれ、外国の人みたいだ。/N何か困っているようだぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:003",
+   "off": "0x1f6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nどうしようか……。/N「女の子に声をかける」/N「急いで帰る」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:004",
+   "off": "0x290",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nお嬢ちゃん、どうしたんだい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:005",
+   "off": "0x2ce",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nあのねあのね。/N麗琳、道に迷ってしまったの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:006",
+   "off": "0x312",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nふうん、そうなんだ。どこに/N行こうとしていたのかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:007",
+   "off": "0x3be",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nえっとね、イケ、イケ……/Nイケブクロ……。/Nそう、池袋に行きたいの/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:008",
+   "off": "0x418",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nなんだ、池袋か。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:009",
+   "off": "0x446",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "じゃあ、もうだいぶ近くだよ。/Nその道を西の方に抜けていけば/Nすぐに着くよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:010",
+   "off": "0x49e",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nホントホント？/N謝謝、ありがとう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:011",
+   "off": "0x532",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今までいろんな人に聞いたん/Nだけど、みんな逃げるみたいに/N走って行っちゃって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:012",
+   "off": "0x60e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "麗琳に教えてくれたのは、/Nアナタが初めてよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:013",
+   "off": "0x644",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうなんだ。/Nまだ、外人さんは珍しいからね。/N怖がってるんだよ、きっと。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:014",
+   "off": "0x6ea",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ちゃんと言葉も通じるし、/Nそんなに不安がらなくても……。/Nあれ、いないぞ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:015",
+   "off": "0x73e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "気が早い娘だな……。/N道に迷わずに着けるといいな。/Nさあて、僕も早くかえろっと。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:016",
+   "off": "0x7da",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nいやいや、/N一秒でも早く帰らないとな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:017",
+   "off": "0x85e",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "小春に一人で遊んでたんじゃ/Nないかって勘ぐられるのも/Nいやだし。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:108:018",
+   "off": "0x8a8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "まったく、遊びに出たいなら/N一人で行けばいいのに、/Nどーして僕を連れ回したがる/Nんだろう。はあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

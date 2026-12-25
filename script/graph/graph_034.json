@@ -1,0 +1,1301 @@
+{
+ "source": "GRAPH.FAR",
+ "entry": 34,
+ "size": 6396,
+ "top_offsets": [
+  "0x2c",
+  "0x9c",
+  "0xbc",
+  "0xd8",
+  "0x108",
+  "0x120",
+  "0x130",
+  "0x150",
+  "0x180",
+  "0x188",
+  "0x190"
+ ],
+ "sub_table_start": "0x2c",
+ "text_start": "0x1a8",
+ "sub_count": 95,
+ "entries": [
+  {
+   "id": "graph:034:000",
+   "off": "0x1a8",
+   "ptrs": [
+    "0x2c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおっ、新十郎じゃないか。/Nなんだ、暇そうだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:001",
+   "off": "0x1ec",
+   "ptrs": [
+    "0x30"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nよう、道場主殿。/N今日は何をしているんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:002",
+   "off": "0x22e",
+   "ptrs": [
+    "0x34"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N……なんだ。新十郎か。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:003",
+   "off": "0x25a",
+   "ptrs": [
+    "0x38"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "挨拶台所/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:004",
+   "off": "0x266",
+   "ptrs": [
+    "0x3c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおっ、新十郎じゃないか。/Nなんだ、暇そうだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:005",
+   "off": "0x2aa",
+   "ptrs": [
+    "0x40"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおっ、新十郎じゃないか。/Nなんだ、暇そうだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:006",
+   "off": "0x2ee",
+   "ptrs": [
+    "0x44"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nよう、道場主殿。/N今日は何をしているんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:007",
+   "off": "0x330",
+   "ptrs": [
+    "0x48"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nよう、道場主殿。/N今日は何をしているんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:008",
+   "off": "0x372",
+   "ptrs": [
+    "0x4c",
+    "0x50"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N……なんだ。新十郎か。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:009",
+   "off": "0x39e",
+   "ptrs": [
+    "0x54"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおっ、新十郎じゃないか。/Nなんだ、暇そうだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:010",
+   "off": "0x3e2",
+   "ptrs": [
+    "0x58"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおっ、新十郎じゃないか。/Nなんだ、暇そうだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:011",
+   "off": "0x426",
+   "ptrs": [
+    "0x5c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nよう、道場主殿。/N今日は何をしているんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:012",
+   "off": "0x468",
+   "ptrs": [
+    "0x60"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nよう、道場主殿。/N今日は何をしているんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:013",
+   "off": "0x4aa",
+   "ptrs": [
+    "0x64",
+    "0x68"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N……なんだ。新十郎か。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:014",
+   "off": "0x4d6",
+   "ptrs": [
+    "0x6c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおっ、新十郎じゃないか。/Nなんだ、暇そうだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:015",
+   "off": "0x51a",
+   "ptrs": [
+    "0x70"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおっ、新十郎じゃないか。/Nなんだ、暇そうだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:016",
+   "off": "0x55e",
+   "ptrs": [
+    "0x74"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nよう、道場主殿。/N今日は何をしているんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:017",
+   "off": "0x5a0",
+   "ptrs": [
+    "0x78"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nよう、道場主殿。/N今日は何をしているんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:018",
+   "off": "0x5e2",
+   "ptrs": [
+    "0x7c",
+    "0x80"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N……なんだ。新十郎か。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:019",
+   "off": "0x60e",
+   "ptrs": [
+    "0x84"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおっ、新十郎じゃないか。/Nなんだ、暇そうだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:020",
+   "off": "0x652",
+   "ptrs": [
+    "0x88"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおっ、新十郎じゃないか。/Nなんだ、暇そうだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:021",
+   "off": "0x696",
+   "ptrs": [
+    "0x8c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nよう、道場主殿。/N今日は何をしているんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:022",
+   "off": "0x6d8",
+   "ptrs": [
+    "0x90"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nよう、道場主殿。/N今日は何をしているんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:023",
+   "off": "0x71a",
+   "ptrs": [
+    "0x94",
+    "0x98"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N……なんだ。新十郎か。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:024",
+   "off": "0x746",
+   "ptrs": [
+    "0x9c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N読書だって……。/N何か面白い本を持っている？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:025",
+   "off": "0x788",
+   "ptrs": [
+    "0xa0"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nガラじゃないね。/N本を読むより、外に出ていた/N方がいいや。じゃな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:026",
+   "off": "0x7e0",
+   "ptrs": [
+    "0xa4"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N道場主殿が薦められるなら、/N断れないよな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:027",
+   "off": "0x820",
+   "ptrs": [
+    "0xa8"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nすまん、新十郎！！/N今日、これから出かけなければ/Nならん。またにしてくれ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:028",
+   "off": "0x880",
+   "ptrs": [
+    "0xac"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nまぁ、気分転換にはいいか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:029",
+   "off": "0x8b0",
+   "ptrs": [
+    "0xb0"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nいい、遠慮しておく。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:030",
+   "off": "0x8da",
+   "ptrs": [
+    "0xb4"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおいおい、新十郎。/Nお前、見かけによらず頭がいい/Nんだな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:031",
+   "off": "0x92a",
+   "ptrs": [
+    "0xb8"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおい、新十郎。/Nもう一度、寺子屋に通った方が/Nいいんじゃないか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:032",
+   "off": "0x980",
+   "ptrs": [
+    "0xbc"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nえっ、そんなに疲れた顔を/Nしているか？　わかった。/N今日はおとなしくしているよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:033",
+   "off": "0x9e6",
+   "ptrs": [
+    "0xc0"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N大丈夫だよ。/N心配無用。じゃあな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:034",
+   "off": "0xa1e",
+   "ptrs": [
+    "0xc4"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nえっ、そんなに疲れた顔を/Nしているか？　わかった。/N今日はおとなしくしているよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:035",
+   "off": "0xa84",
+   "ptrs": [
+    "0xc8"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N大丈夫だよ。/N心配無用。じゃあな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:036",
+   "off": "0xabc",
+   "ptrs": [
+    "0xcc"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nはいはい。道場主殿の言う通り/Nにしますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:037",
+   "off": "0xafc",
+   "ptrs": [
+    "0xd0"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N関係ねぇだろ。/N俺様が何をしようと俺様の勝手/Nじゃねぇか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:038",
+   "off": "0xb4c",
+   "ptrs": [
+    "0xd4"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおいおい、新十郎。/Nうちには茶具なんて気の利いた/N物はねぇだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:039",
+   "off": "0xba4",
+   "ptrs": [
+    "0xd8"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N茶かぁ……。/Nそれじゃ、お手並み拝見と/Nいこうか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:040",
+   "off": "0xbec",
+   "ptrs": [
+    "0xdc"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N今日はやめとくとよ。/N狭い部屋でじっと座っている/Nなんて我慢できないからな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:041",
+   "off": "0xc4e",
+   "ptrs": [
+    "0xe0"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N茶かぁ……。/Nそれじゃ、お手並み拝見と/Nいこうか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:042",
+   "off": "0xc96",
+   "ptrs": [
+    "0xe4"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N今日はやめとくとよ。/N狭い部屋でじっと座っている/Nなんて我慢できないからな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:043",
+   "off": "0xcf8",
+   "ptrs": [
+    "0xe8"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N茶ぁ？　茶ねぇ…。/Nまっ、いいか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:044",
+   "off": "0xd30",
+   "ptrs": [
+    "0xec"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nいや。遠慮しておく。/Nじゃあな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:045",
+   "off": "0xd66",
+   "ptrs": [
+    "0xf0"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nなんだか、よくわからねぇけど/N品が出たような気がするぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:046",
+   "off": "0xdb4",
+   "ptrs": [
+    "0xf4"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nふっ……。なんだか難しいね。/N茶道というのは。/Nまぁ、何事も経験かな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:047",
+   "off": "0xe10",
+   "ptrs": [
+    "0xf8"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nなんだか、よくわからねぇけど/N品が出たような気がするぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:048",
+   "off": "0xe5e",
+   "ptrs": [
+    "0xfc"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nふっ……。なんだか難しいね。/N茶道というのは。/Nまぁ、何事も経験かな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:049",
+   "off": "0xeba",
+   "ptrs": [
+    "0x100"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N新十郎、なかなか様になってい/Nたぜ。/Nまた誘ってくれよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:050",
+   "off": "0xf08",
+   "ptrs": [
+    "0x104"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nこういうのは、その人間の内に/Nあるものがでてくるんだろな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:051",
+   "off": "0xf58",
+   "ptrs": [
+    "0x108"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nで？/Nどこに遊びに行くんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:052",
+   "off": "0xf8c",
+   "ptrs": [
+    "0x10c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nはいはい。道場主殿の頼みなら/Nどこだってお供しますよ。/Nで、どこに行くんだい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:053",
+   "off": "0xff0",
+   "ptrs": [
+    "0x110"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nどこ行くんだよ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:054",
+   "off": "0x1016",
+   "ptrs": [
+    "0x114"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nいいぜ。/Nじゃぁ、明日な。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:055",
+   "off": "0x1046",
+   "ptrs": [
+    "0x118"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nいいぜ。/Nじゃぁ、明日な。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:056",
+   "off": "0x1076",
+   "ptrs": [
+    "0x11c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nああ、/Nその時、暇していたらな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:057",
+   "off": "0x10ac",
+   "ptrs": [
+    "0x120"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nへぇ、/Nこれくれるの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:058",
+   "off": "0x10d8",
+   "ptrs": [
+    "0x124"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nありがとよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:059",
+   "off": "0x10fa",
+   "ptrs": [
+    "0x128"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nこりゃすげぇ！/N気に入ったよ、新十郎。/Nありがとな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:060",
+   "off": "0x1144",
+   "ptrs": [
+    "0x12c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N一応、/N礼は言っとくよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:061",
+   "off": "0x1172",
+   "ptrs": [
+    "0x130"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nいいぜ。だがよ、言ったからに/Nは俺より先にへばるなよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:062",
+   "off": "0x11be",
+   "ptrs": [
+    "0x134"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N今日はやめとくよ。/Nごめんな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:063",
+   "off": "0x11f2",
+   "ptrs": [
+    "0x138"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nいいぜ。だがよ、言ったからに/Nは俺より先にへばるなよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:064",
+   "off": "0x123e",
+   "ptrs": [
+    "0x13c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N今日はやめとくよ。/Nごめんな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:065",
+   "off": "0x1272",
+   "ptrs": [
+    "0x140"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nまぁ、いいけどよ。/N俺の邪魔はすんなよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:066",
+   "off": "0x12b0",
+   "ptrs": [
+    "0x144"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N新十郎と一緒に鍛錬しても意味/Nがねぇよ。一人でやんな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:067",
+   "off": "0x12fc",
+   "ptrs": [
+    "0x148"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおいおい、新十郎。/Nすごいじゃないか。/Nさすがは楯岡道場の主だな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:068",
+   "off": "0x1354",
+   "ptrs": [
+    "0x14c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nあ～あ、道場主がこのままだと/N楯岡道場も危ういな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:069",
+   "off": "0x139c",
+   "ptrs": [
+    "0x150"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nいいぜ。じぁゃ、先に音を/N上げた方がメシをおごることに/Nしようぜ！！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:070",
+   "off": "0x13f6",
+   "ptrs": [
+    "0x154"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nすまん。今日は調子が出ねえ。/Nまた今度にしてくれや。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:071",
+   "off": "0x1440",
+   "ptrs": [
+    "0x158"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nいいぜ。じぁゃ、先に音を/N上げた方がメシをおごることに/Nしようぜ！！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:072",
+   "off": "0x149a",
+   "ptrs": [
+    "0x15c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nすまん。今日は調子が出ねえ。/Nまた今度にしてくれや。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:073",
+   "off": "0x14e4",
+   "ptrs": [
+    "0x160"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N俺の邪魔だけは/Nしないでくれよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:074",
+   "off": "0x151a",
+   "ptrs": [
+    "0x164"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nお前には無理だ。/Nやめてとけよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:075",
+   "off": "0x1550",
+   "ptrs": [
+    "0x168"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nお前の勝ちか……。/Nさすがは道場主殿だな。/Nでも、次は負けねぇぜ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:076",
+   "off": "0x15a8",
+   "ptrs": [
+    "0x16c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N俺の勝ちだな。/Nもう少し強くなってもらわない/Nと俺らの肩身が狭いよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:077",
+   "off": "0x1602",
+   "ptrs": [
+    "0x170"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nお前の勝ちか……。/Nさすがは道場主殿だな。/Nでも、次は負けねぇぜ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:078",
+   "off": "0x165a",
+   "ptrs": [
+    "0x174"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N俺の勝ちだな。/Nもう少し強くなってもらわない/Nと俺らの肩身が狭いよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:079",
+   "off": "0x16b4",
+   "ptrs": [
+    "0x178"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/N思ったより、やるじゃないか。/N能ある鷹は爪隠すといった/Nところか。見直したぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:080",
+   "off": "0x1718",
+   "ptrs": [
+    "0x17c"
+   ],
+   "speaker": "穂村武丸",
+   "box": "dojo_dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nはぁ、これが/N楯岡道場の主の姿か……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:081",
+   "off": "0x1754",
+   "ptrs": [
+    "0x180"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "手伝い返事承諾/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:082",
+   "off": "0x1766",
+   "ptrs": [
+    "0x184"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "手伝い返事拒否/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:083",
+   "off": "0x1778",
+   "ptrs": [
+    "0x188"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "交代返事承諾/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:084",
+   "off": "0x1788",
+   "ptrs": [
+    "0x18c"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "交代返事拒否/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:085",
+   "off": "0x1798",
+   "ptrs": [
+    "0x190"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "やったじゃないか、新十郎。/Nお前はやればできるんだから、/N足りないのは気合いだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:086",
+   "off": "0x17ee",
+   "ptrs": [
+    "0x194"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "しょうがねぇな。/Nほら、/N稽古につき合ってやるよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:087",
+   "off": "0x1824",
+   "ptrs": [
+    "0x198"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "やったじゃないか、新十郎。/Nお前はやればできるんだから、/N足りないのは気合いだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:088",
+   "off": "0x187a",
+   "ptrs": [
+    "0x19c"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "しょうがねぇな。/Nほら、/N稽古につき合ってやるよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:089",
+   "off": "0x18b0",
+   "ptrs": [
+    "0x1a0"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "まぁ、/Nよくやったんじゃないの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:034:090",
+   "off": "0x18d4",
+   "ptrs": [
+    "0x1a4"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "格好わりぃなぁ。/N修行が足りねぇよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  }
+ ]
+}

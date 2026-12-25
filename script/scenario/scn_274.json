@@ -1,0 +1,63 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 274,
+ "size": 446,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:274:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0麗琳は中国に帰った後、/N反政府活動に身を投じた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:274:001",
+   "off": "0x9c",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0清は満洲民族の建てた/N征服王朝なので、/N漢民族の独立を/N取り戻そうというわけだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:274:002",
+   "off": "0xf8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0今日も麗琳は、/N広大な中国のどこかで/N戦っている。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:274:003",
+   "off": "0x136",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nこれは、/N中国を近代化するための/N戦いでもあるわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:274:004",
+   "off": "0x180",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0苦しいけど/N最後まで戦いぬくよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

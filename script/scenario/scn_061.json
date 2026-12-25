@@ -1,0 +1,195 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 61,
+ "size": 1880,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:061:000",
+   "off": "0x112",
+   "max": 252,
+   "speaker": "御影真幌",
+   "box": "dialogue",
+   "jp": "#2＜御影真幌＞#0/Nやあ、新十郎君。/N調子の方はどうだい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:001",
+   "off": "0x15a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N御影君。/N「調子ならばっちりさ」/N「ちょっといまいちかな」",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:002",
+   "off": "0x1f0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうん。調子は上々、出番はまだ/Nかと待ってるところさ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:003",
+   "off": "0x246",
+   "max": 252,
+   "speaker": "御影真幌",
+   "box": "dialogue",
+   "jp": "#2＜御影真幌＞#0/Nそれはよかった。じゃあ、試合/Nで会おう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:004",
+   "off": "0x2bc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうーん、君だから言えるけど、/N正直言って調子は今一つだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:005",
+   "off": "0x316",
+   "max": 252,
+   "speaker": "御影真幌",
+   "box": "dialogue",
+   "jp": "#2＜御影真幌＞#0/Nまあ、/N誰だって調子のよくない時は/Nあるよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:006",
+   "off": "0x364",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0でも、自分が苦しい時は/N敵も苦しいって言うよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:007",
+   "off": "0x39e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nつまり、頑張れってことだね。/Nありがとう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:008",
+   "off": "0x3ea",
+   "max": 252,
+   "speaker": "御影真幌",
+   "box": "dialogue",
+   "jp": "#2＜御影真幌＞#0/Nじゃあ、試合で会おう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:009",
+   "off": "0x4ce",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nおい、今、/Nあいつと何を話してたんだ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:010",
+   "off": "0x510",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあいつって、御影君のこと？/Nただ挨拶をしただけだよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:011",
+   "off": "0x562",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0彼はとてもいいひとなんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:012",
+   "off": "0x58c",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nバカ、/N奴は修兵塾の道場主なんだぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:013",
+   "off": "0x5cc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそりゃ、/N試合では敵味方だけどね。/Nでもいい人はいい人さ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:014",
+   "off": "0x628",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/N………………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:015",
+   "off": "0x652",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N何だい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:061:016",
+   "off": "0x6fc",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nいや、何でもない。/Nそれより、試合が始まるぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

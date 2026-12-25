@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 253,
+ "size": 418,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:253:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0小石川紗奈は、/N女性たちのための/N護身術道場を開いた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:253:001",
+   "off": "0xa2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0万一稽古中に怪我をしても、/N彼女の医術で治してもらえる/Nという安心感から、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:253:002",
+   "off": "0xf8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0入門希望者は多く、/N道場は繁盛している。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:253:003",
+   "off": "0x12c",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N新十郎様、来年の御前試合では/Nぜひうちの道場と/Nお手合わせくださいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

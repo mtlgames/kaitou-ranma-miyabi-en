@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 296,
+ "size": 1332,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:296:000",
+   "off": "0x1cc",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/Nいらっしゃいませ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:296:001",
+   "off": "0x20c",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/Nもう、よろしいですか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:296:002",
+   "off": "0x25a",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/Nどれをご所望ですかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:296:003",
+   "off": "0x2d6",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/Nよろしいですかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:296:004",
+   "off": "0x322",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/Nありがとうございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:296:005",
+   "off": "0x352",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/Nお客様、/N代金をいただきたく存じます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:296:006",
+   "off": "0x3c0",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/N道具置き場がいっぱいですな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:296:007",
+   "off": "0x40e",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/N結構でございます。/N人手は足りておりますので。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:296:008",
+   "off": "0x456",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/Nもうありませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:296:009",
+   "off": "0x48c",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/Nそうですか。/Nでは、これをお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:296:010",
+   "off": "0x4dc",
+   "max": 252,
+   "speaker": "文化堂",
+   "box": "dialogue",
+   "jp": "#2＜文化堂＞#0/Nよろしくお願いいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

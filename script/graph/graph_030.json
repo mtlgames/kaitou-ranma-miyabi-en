@@ -1,0 +1,1301 @@
+{
+ "source": "GRAPH.FAR",
+ "entry": 30,
+ "size": 7014,
+ "top_offsets": [
+  "0x2c",
+  "0x9c",
+  "0xbc",
+  "0xd8",
+  "0x108",
+  "0x120",
+  "0x130",
+  "0x150",
+  "0x180",
+  "0x188",
+  "0x190"
+ ],
+ "sub_table_start": "0x2c",
+ "text_start": "0x1a8",
+ "sub_count": 95,
+ "entries": [
+  {
+   "id": "graph:030:000",
+   "off": "0x1a8",
+   "ptrs": [
+    "0x2c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら、新十郎様。/Nこんにちわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:001",
+   "off": "0x1de",
+   "ptrs": [
+    "0x30"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nふふふっ、新十郎様。/Nご機嫌麗しゅう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:002",
+   "off": "0x21c",
+   "ptrs": [
+    "0x34"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら……。/N何か忘れ物ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:003",
+   "off": "0x252",
+   "ptrs": [
+    "0x38"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nもう少しで、/Nできあがりますので、ちょっと/N待っていてくださいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:004",
+   "off": "0x2ac",
+   "ptrs": [
+    "0x3c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら、新十郎様。/Nこんにちわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:005",
+   "off": "0x2e2",
+   "ptrs": [
+    "0x40"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら、新十郎様。/Nこんにちわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:006",
+   "off": "0x318",
+   "ptrs": [
+    "0x44"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nふふふっ、新十郎様。/Nご機嫌麗しゅう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:007",
+   "off": "0x356",
+   "ptrs": [
+    "0x48"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nふふふっ、新十郎様。/Nご機嫌麗しゅう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:008",
+   "off": "0x394",
+   "ptrs": [
+    "0x4c",
+    "0x50"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら……。/N何か忘れ物ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:009",
+   "off": "0x3ca",
+   "ptrs": [
+    "0x54"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら、新十郎様。/Nこんにちわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:010",
+   "off": "0x400",
+   "ptrs": [
+    "0x58"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら、新十郎様。/Nこんにちわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:011",
+   "off": "0x436",
+   "ptrs": [
+    "0x5c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nふふふっ、新十郎様。/Nご機嫌麗しゅう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:012",
+   "off": "0x474",
+   "ptrs": [
+    "0x60"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nふふふっ、新十郎様。/Nご機嫌麗しゅう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:013",
+   "off": "0x4b2",
+   "ptrs": [
+    "0x64",
+    "0x68"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら……。/N何か忘れ物ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:014",
+   "off": "0x4e8",
+   "ptrs": [
+    "0x6c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら、新十郎様。/Nこんにちわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:015",
+   "off": "0x51e",
+   "ptrs": [
+    "0x70"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら、新十郎様。/Nこんにちわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:016",
+   "off": "0x554",
+   "ptrs": [
+    "0x74"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nふふふっ、新十郎様。/Nご機嫌麗しゅう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:017",
+   "off": "0x592",
+   "ptrs": [
+    "0x78"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nふふふっ、新十郎様。/Nご機嫌麗しゅう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:018",
+   "off": "0x5d0",
+   "ptrs": [
+    "0x7c",
+    "0x80"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら……。/N何か忘れ物ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:019",
+   "off": "0x606",
+   "ptrs": [
+    "0x84"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら、新十郎様。/Nこんにちわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:020",
+   "off": "0x63c",
+   "ptrs": [
+    "0x88"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら、新十郎様。/Nこんにちわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:021",
+   "off": "0x672",
+   "ptrs": [
+    "0x8c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nふふふっ、新十郎様。/Nご機嫌麗しゅう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:022",
+   "off": "0x6b0",
+   "ptrs": [
+    "0x90"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nふふふっ、新十郎様。/Nご機嫌麗しゅう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:023",
+   "off": "0x6ee",
+   "ptrs": [
+    "0x94",
+    "0x98"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあら……。/N何か忘れ物ですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:024",
+   "off": "0x724",
+   "ptrs": [
+    "0x9c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N読書ですか。はい。/N私もご一緒させてください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:025",
+   "off": "0x76a",
+   "ptrs": [
+    "0xa0"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N申し訳ありません。私、/Nこれから出かけなければ/Nなりませんの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:026",
+   "off": "0x7c0",
+   "ptrs": [
+    "0xa4"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N新十郎様と一緒なら、/Nなにをしても/N楽しそうですわね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:027",
+   "off": "0x80e",
+   "ptrs": [
+    "0xa8"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nすみません。/N今日は疲れていますので、/N遠慮させていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:028",
+   "off": "0x866",
+   "ptrs": [
+    "0xac"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nそうですね……。/Nそうしますか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:029",
+   "off": "0x89e",
+   "ptrs": [
+    "0xb0"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N私は結構ですから、/Nお一人でどうぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:030",
+   "off": "0x8da",
+   "ptrs": [
+    "0xb4"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nすごいです、新十郎様。/Nこれからもいろいろ/Nご教授くださいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:031",
+   "off": "0x930",
+   "ptrs": [
+    "0xb8"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N新十郎様……。/Nもっと漢字を覚えて下さい。/Nお話になりませんわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:032",
+   "off": "0x988",
+   "ptrs": [
+    "0xbc"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nおわかりになりますか？/Nでは、お言葉に甘えて/N休ませていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:033",
+   "off": "0x9e4",
+   "ptrs": [
+    "0xc0"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nわたくしは大丈夫ですよ。/N自分の健康管理ぐらいは/Nできますから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:034",
+   "off": "0xa3c",
+   "ptrs": [
+    "0xc4"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N大丈夫だとは思うのですが、/Nそうおっしゃるのなら/N無理はいたしません。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:035",
+   "off": "0xa9a",
+   "ptrs": [
+    "0xc8"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N心配してくださって/Nありがとうございます。/Nでも、私は大丈夫ですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:036",
+   "off": "0xaf6",
+   "ptrs": [
+    "0xcc"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nはい。そういたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:037",
+   "off": "0xb24",
+   "ptrs": [
+    "0xd0"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N大丈夫です。/Nほかに御用がなければ、/Nこれで失礼します。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:038",
+   "off": "0xb74",
+   "ptrs": [
+    "0xd4"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N新十郎様は茶具をお持ちじゃ/Nありませんよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:039",
+   "off": "0xbb8",
+   "ptrs": [
+    "0xd8"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nえっ、新十郎様がお茶を……。/N是非、ご一緒させてください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:040",
+   "off": "0xc0a",
+   "ptrs": [
+    "0xdc"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N今日は一度、家に戻らなければ/Nなりませんので、これで失礼/Nさせていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:041",
+   "off": "0xc70",
+   "ptrs": [
+    "0xe0"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nまぁ、うれしいです。/Nでは、私も手伝いいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:042",
+   "off": "0xcba",
+   "ptrs": [
+    "0xe4"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nすみません。/N今日はちょっと用事が……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:043",
+   "off": "0xcfa",
+   "ptrs": [
+    "0xe8"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nわかりました。/N出席させていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:044",
+   "off": "0xd3a",
+   "ptrs": [
+    "0xec"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N結構です。/N失礼します。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:045",
+   "off": "0xd6a",
+   "ptrs": [
+    "0xf0"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N大変おいしいお茶でした。/Nお招きいただき、/Nありがとうございました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:046",
+   "off": "0xdc6",
+   "ptrs": [
+    "0xf4"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N本日はお気持ちだけを/Nいただいておきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:047",
+   "off": "0xe08",
+   "ptrs": [
+    "0xf8"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N今日は新十郎様の意外な一面を/N見ることができて、楽しい時間/Nを過ごすことができました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:048",
+   "off": "0xe76",
+   "ptrs": [
+    "0xfc"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N失敗は成功の源です。/N次はきっとうまくいきますわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:049",
+   "off": "0xec0",
+   "ptrs": [
+    "0x100"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N結構なお手前でした……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:050",
+   "off": "0xef0",
+   "ptrs": [
+    "0x104"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N茶の礼儀作法には、その人の心/Nが表れると言います。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:051",
+   "off": "0xf3a",
+   "ptrs": [
+    "0x108"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nべつに用事はありませんけど、/Nどちらへ行かれるのですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:052",
+   "off": "0xf8a",
+   "ptrs": [
+    "0x10c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nはい。/Nどこへでも/Nお供させていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:053",
+   "off": "0xfce",
+   "ptrs": [
+    "0x110"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N…………。/Nどちらへ行かれるのですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:054",
+   "off": "0x100c",
+   "ptrs": [
+    "0x114"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nわかりました。/Nでは、また明日。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:055",
+   "off": "0x1044",
+   "ptrs": [
+    "0x118"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nはい。では、/Nそこでお待ちしております。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:056",
+   "off": "0x1084",
+   "ptrs": [
+    "0x11c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N明日、用事がなければ、/N行かせていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:057",
+   "off": "0x10ca",
+   "ptrs": [
+    "0x120"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nこれをくださるのですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:058",
+   "off": "0x10fa",
+   "ptrs": [
+    "0x124"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nありがとうございます、/N新十郎様。/N大事に使わせていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:059",
+   "off": "0x1152",
+   "ptrs": [
+    "0x128"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nありがとうございます。/N一生、大切にします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:060",
+   "off": "0x1196",
+   "ptrs": [
+    "0x12c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N……あっ、/Nありがとうございます……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:061",
+   "off": "0x11d4",
+   "ptrs": [
+    "0x130"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nはい、喜んで！！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:062",
+   "off": "0x11fc",
+   "ptrs": [
+    "0x134"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N今日は稽古場の掃除に来ただけ/Nなんです。/Nごめんなさい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:063",
+   "off": "0x124c",
+   "ptrs": [
+    "0x138"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nはい。是非、/Nご一緒させてください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:064",
+   "off": "0x1288",
+   "ptrs": [
+    "0x13c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nすみません。/N今日は疲れていますので/Nこれで帰らしていただきます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:065",
+   "off": "0x12e2",
+   "ptrs": [
+    "0x140"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nわかりました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:066",
+   "off": "0x1308",
+   "ptrs": [
+    "0x144"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N新十郎様……。みんなで仲良く/N鍛錬しているだけでは、/N強くならないと思います。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:067",
+   "off": "0x136e",
+   "ptrs": [
+    "0x148"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N活人剣のなんたるかがわかって/Nきました。これからもよろしく/Nお願いします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:068",
+   "off": "0x13d0",
+   "ptrs": [
+    "0x14c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N本当に今の鍛錬が活人剣の/N極意に通じるのですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:069",
+   "off": "0x1418",
+   "ptrs": [
+    "0x150"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N特訓ですか？/Nこれでさらに武芸の奥深さを/N体験できるのですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:070",
+   "off": "0x146e",
+   "ptrs": [
+    "0x154"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nすみません。/N私はそこまで護身術を極めたい/Nと考えていませんので……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:071",
+   "off": "0x14cc",
+   "ptrs": [
+    "0x158"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nはい。新十郎様と一緒なら怖く/Nありません。/Nおつき合いいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:072",
+   "off": "0x1526",
+   "ptrs": [
+    "0x15c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nすみません。/N今日は用事が……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:073",
+   "off": "0x155e",
+   "ptrs": [
+    "0x160"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N特訓ですか……？/N新十郎様には無理だと思います/Nけど……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:074",
+   "off": "0x15b0",
+   "ptrs": [
+    "0x164"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nお一人でどうぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:075",
+   "off": "0x15d8",
+   "ptrs": [
+    "0x168"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N新十郎様の助力によって、本日/Nの特訓を全うすることができま/Nした。ありがとうございます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:076",
+   "off": "0x1648",
+   "ptrs": [
+    "0x16c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nまだ私たちには特訓なんて/N無理だったのかもしれません。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:077",
+   "off": "0x1696",
+   "ptrs": [
+    "0x170"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nやりましたね。新十郎様。/N二人の力を合わせれば、/Nできない事なんてないですよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:078",
+   "off": "0x16fe",
+   "ptrs": [
+    "0x174"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N今日は目標に到達することが/Nできませんでしたね。でも、/N次は必ず成功させしよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:079",
+   "off": "0x1766",
+   "ptrs": [
+    "0x178"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nすごい気迫でした。普段、/Nあの気迫を見せないのは、周囲/Nへの心遣いだったのですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:080",
+   "off": "0x17d0",
+   "ptrs": [
+    "0x17c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N道場主があの調子だと、/Nこの先、心配です。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:081",
+   "off": "0x1812",
+   "ptrs": [
+    "0x180"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N手伝ってくださるのですか？/Nでは、新十郎様。これを/N味見してくださいますか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:082",
+   "off": "0x1876",
+   "ptrs": [
+    "0x184"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nふふっ、そう言ってつまみ食い/Nするつもりでしょう。/N顔に書いてあります。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:083",
+   "off": "0x18d6",
+   "ptrs": [
+    "0x188"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nそうですか……。/Nでは、七輪の火には気をつけて/N下さいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:084",
+   "off": "0x1928",
+   "ptrs": [
+    "0x18c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nせっかく、新十郎様に喜んで/Nいただこうと思ったのに……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:085",
+   "off": "0x1978",
+   "ptrs": [
+    "0x190"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nさすがは、新十郎様ですわ。/Nさぁ、私にも稽古をつけてくだ/Nさいまし。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:086",
+   "off": "0x19d4",
+   "ptrs": [
+    "0x194"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N負けてしまいましたね。/Nでは、今の戦いを振り返って/Nみましょう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:087",
+   "off": "0x1a2c",
+   "ptrs": [
+    "0x198"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nすばらしいですわ、新十郎様。/N私、新十郎様と一緒に稽古が/Nできて幸せです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:088",
+   "off": "0x1a8e",
+   "ptrs": [
+    "0x19c"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nお怪我はありませんか。/N無茶はしないでくださいね。/N私、心配で心配で…。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:089",
+   "off": "0x1aee",
+   "ptrs": [
+    "0x1a0"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N勝てて良かったですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:030:090",
+   "off": "0x1b1c",
+   "ptrs": [
+    "0x1a4"
+   ],
+   "speaker": "小石川紗奈",
+   "box": "dojo_dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N楯岡道場の剣術って、/N本当に役に立つのでしょうか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  }
+ ]
+}

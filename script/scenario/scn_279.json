@@ -1,0 +1,74 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 279,
+ "size": 512,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:279:000",
+   "off": "0x52",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0楯岡新十郎は、/N三顧の礼をもって/N将軍義宗の剣術指南役に/N迎えられた。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:279:001",
+   "off": "0xa0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0そして剣術のみならず、/N侍としての生き方や/N正しい政治についても/N指導したという。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:279:002",
+   "off": "0xfa",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0楯岡道場の活人剣は、/Nその後も代々の将軍に/N伝授されることだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:279:003",
+   "off": "0x144",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N上様、江戸市中のことなら/N我らに任せて、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:279:004",
+   "off": "0x186",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0たまには書類の決済も/Nしてくださいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:279:005",
+   "off": "0x1b4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0老中方にしかられるのは、/N指南役の僕なんですからね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

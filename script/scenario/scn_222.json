@@ -1,0 +1,195 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 222,
+ "size": 1728,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:222:000",
+   "off": "0xea",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/N新十郎殿、ずいぶん面白そうな/Nものを買ったじゃないか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:001",
+   "off": "0x13c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N鍛練にもってこいの道具を見つ/Nけたんで、兜山さんにさしあげ/Nようと思いましてね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:002",
+   "off": "0x1ae",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nゲタなどで、なにを鍛練しよう/Nというのだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:003",
+   "off": "0x1f4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nただのゲタじゃありません。/Nはくだけで足腰の鍛練になる、/N新時代の鍛練用具なんですよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:004",
+   "off": "0x268",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0鉄製で、いざとなれば刀も受け/Nられるし、使わないときは漬物/Nの重しになって、収納も簡単。/Nね、いい道具でしょ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:005",
+   "off": "0x2e6",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/N……要するに、鉄ゲタだろ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:006",
+   "off": "0x31c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあれ、鉄ゲタを知ってるなんて/N兜山さんて見かけによらず流行/Nに敏感ですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:007",
+   "off": "0x388",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nやれやれ、どこまでお人よし/Nなのかな、新十郎殿は。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:008",
+   "off": "0x3da",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0だまされたのに/N気づいておらんのか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:009",
+   "off": "0x40a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nだまされた？　僕が？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:010",
+   "off": "0x440",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/N鉄ゲタは大昔からある鍛練の/N道具だ。たしかに拙者好みの/N鍛練法ではあるが……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:011",
+   "off": "0x4aa",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nだったらいいじゃないですか、/N試してみてくださいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:012",
+   "off": "0x500",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nしかし、拙者より新十郎殿が/N使うべきだ。なにより、胆力が/N身につくからな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:013",
+   "off": "0x566",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N大丈夫、/N僕の分もありますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:014",
+   "off": "0x5a6",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nなんだ、二つも買ったのか！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:015",
+   "off": "0x5dc",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nまさか。大盤振る舞い期間とや/Nらで、同じ鉄ゲタがもう一足/Nついてくるんですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:222:016",
+   "off": "0x64c",
+   "max": 252,
+   "speaker": "兜山大悟",
+   "box": "dialogue",
+   "jp": "#1＜兜山大悟＞#0/Nな、なるほど。しかたない、/N拙者も新十郎殿に付き合って/N足腰を鍛えるとするか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

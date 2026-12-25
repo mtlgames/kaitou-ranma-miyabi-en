@@ -1,0 +1,206 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 194,
+ "size": 1770,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:194:000",
+   "off": "0x100",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N新十郎！/Nやったわ、優勝よ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:001",
+   "off": "0x138",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nほ、本当！？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:002",
+   "off": "0x166",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nホントだよ！/N審査の時、どうしてたか教えて/Nあげる……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:003",
+   "off": "0x1be",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0ごにょごにょごにょ……。/Nって感じかなあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:004",
+   "off": "0x1f4",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえええー、まさか。/N小春がそんなことを？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:005",
+   "off": "0x23e",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nうふふふっ！/N表彰式に来てみればホントか/Nウソかわかるから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:006",
+   "off": "0x296",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nよ、よし。/N小春の晴れ舞台見に行くよ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:007",
+   "off": "0x37a",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nまあ、新十郎様。/N江戸一番の美人に会った感想は/Nいかがなものかしら？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:008",
+   "off": "0x3d6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nええっ、本当に小春なの！？/N（そっか……よく考えたら/N大旗本のお姫様なんだっけ。）/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:009",
+   "off": "0x442",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0いつもの小春と正反対だね。/N本物は町娘も顔負けなくらい、/Nお転婆で活発なのにさ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:010",
+   "off": "0x49e",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nだから、来ちゃだめだったの。/N新十郎がいたら、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:011",
+   "off": "0x4e8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0いつものあたしに戻っちゃう/Nもん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:012",
+   "off": "0x512",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nははは、たしかにそうかも。/Nでも、いつもの小春のままでも/N優勝してたと思うけどな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:013",
+   "off": "0x582",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nえ……。/Nね、ねえねえ、新十郎、/Nホントにそう思う？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:014",
+   "off": "0x5ce",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nうん。いつものほうが、/Nずっと自然だもの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:015",
+   "off": "0x616",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nふうん。新十郎がそんなふうに/N思っててくれたなんて……/Nうれしいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:016",
+   "off": "0x672",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nえ、なんだって？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:194:017",
+   "off": "0x6a0",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/Nううん、なんでもなーい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

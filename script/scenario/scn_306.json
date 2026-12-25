@@ -1,0 +1,74 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 306,
+ "size": 762,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:306:000",
+   "off": "0x108",
+   "max": 252,
+   "speaker": "無尽堂主人",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂主人＞#0/Nこれはこれは、新十郎殿。/N道場の運営の方は/Nいかがですかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:306:001",
+   "off": "0x172",
+   "max": 252,
+   "speaker": "無尽堂主人",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂主人＞#0/Nお帰りですか。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:306:002",
+   "off": "0x1c8",
+   "max": 252,
+   "speaker": "無尽堂主人",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂主人＞#0/N残念ながら、本日、/N紹介できる仕事は/Nございません。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:306:003",
+   "off": "0x21a",
+   "max": 252,
+   "speaker": "無尽堂主人",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂主人＞#0/N他に仕事はありませんよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:306:004",
+   "off": "0x25a",
+   "max": 252,
+   "speaker": "無尽堂主人",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂主人＞#0/Nよろしい。/Nご紹介いたしましょう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:306:005",
+   "off": "0x2a8",
+   "max": 252,
+   "speaker": "無尽堂主人",
+   "box": "dialogue",
+   "jp": "#2＜無尽堂主人＞#0/Nお願いしますよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

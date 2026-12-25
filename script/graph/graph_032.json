@@ -1,0 +1,1301 @@
+{
+ "source": "GRAPH.FAR",
+ "entry": 32,
+ "size": 5730,
+ "top_offsets": [
+  "0x2c",
+  "0x9c",
+  "0xbc",
+  "0xd8",
+  "0x108",
+  "0x120",
+  "0x130",
+  "0x150",
+  "0x180",
+  "0x188",
+  "0x190"
+ ],
+ "sub_table_start": "0x2c",
+ "text_start": "0x1a8",
+ "sub_count": 95,
+ "entries": [
+  {
+   "id": "graph:032:000",
+   "off": "0x1a8",
+   "ptrs": [
+    "0x2c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生！/N麗琳、退屈だよぅ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:001",
+   "off": "0x1d4",
+   "ptrs": [
+    "0x30"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生！/N麗琳と一緒に遊ぼう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:002",
+   "off": "0x208",
+   "ptrs": [
+    "0x34"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N……先生。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:003",
+   "off": "0x224",
+   "ptrs": [
+    "0x38"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nあっ、先生！/Nだめだめ、入って来ちゃ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:004",
+   "off": "0x25c",
+   "ptrs": [
+    "0x3c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生！/N麗琳、退屈だよぅ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:005",
+   "off": "0x288",
+   "ptrs": [
+    "0x40"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生！/N麗琳、退屈だよぅ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:006",
+   "off": "0x2b4",
+   "ptrs": [
+    "0x44"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生！/N麗琳と一緒に遊ぼう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:007",
+   "off": "0x2e8",
+   "ptrs": [
+    "0x48"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生！/N麗琳と一緒に遊ぼう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:008",
+   "off": "0x31c",
+   "ptrs": [
+    "0x4c",
+    "0x50"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N……先生。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:009",
+   "off": "0x338",
+   "ptrs": [
+    "0x54"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生！/N麗琳、退屈だよぅ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:010",
+   "off": "0x364",
+   "ptrs": [
+    "0x58"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生！/N麗琳、退屈だよぅ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:011",
+   "off": "0x390",
+   "ptrs": [
+    "0x5c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生！/N麗琳と一緒に遊ぼう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:012",
+   "off": "0x3c4",
+   "ptrs": [
+    "0x60"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生！/N麗琳と一緒に遊ぼう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:013",
+   "off": "0x3f8",
+   "ptrs": [
+    "0x64",
+    "0x68"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N……先生。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:014",
+   "off": "0x414",
+   "ptrs": [
+    "0x6c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生！/N麗琳、退屈だよぅ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:015",
+   "off": "0x440",
+   "ptrs": [
+    "0x70"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生！/N麗琳、退屈だよぅ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:016",
+   "off": "0x46c",
+   "ptrs": [
+    "0x74"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生！/N麗琳と一緒に遊ぼう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:017",
+   "off": "0x4a0",
+   "ptrs": [
+    "0x78"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生！/N麗琳と一緒に遊ぼう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:018",
+   "off": "0x4d4",
+   "ptrs": [
+    "0x7c",
+    "0x80"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N……先生。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:019",
+   "off": "0x4f0",
+   "ptrs": [
+    "0x84"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生！/N麗琳、退屈だよぅ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:020",
+   "off": "0x51c",
+   "ptrs": [
+    "0x88"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生！/N麗琳、退屈だよぅ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:021",
+   "off": "0x548",
+   "ptrs": [
+    "0x8c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生！/N麗琳と一緒に遊ぼう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:022",
+   "off": "0x57c",
+   "ptrs": [
+    "0x90"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生！/N麗琳と一緒に遊ぼう！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:023",
+   "off": "0x5b0",
+   "ptrs": [
+    "0x94",
+    "0x98"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N……先生。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:024",
+   "off": "0x5cc",
+   "ptrs": [
+    "0x9c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N本を読むの？/N先生が読んでくれるなら、/N麗琳、一緒にいてもいいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:025",
+   "off": "0x620",
+   "ptrs": [
+    "0xa0"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nつまんないからやだ！/N麗琳は遊びに出かけるよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:026",
+   "off": "0x660",
+   "ptrs": [
+    "0xa4"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生と一緒にいられるのなら、/N何だっていいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:027",
+   "off": "0x6a0",
+   "ptrs": [
+    "0xa8"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nや～ぁ！/N本なんて面白くないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:028",
+   "off": "0x6d2",
+   "ptrs": [
+    "0xac"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nたまには先生の言うことも/N聞いてあげよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:029",
+   "off": "0x70e",
+   "ptrs": [
+    "0xb0"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nこれから出かけるんだ。/Nばいばい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:030",
+   "off": "0x742",
+   "ptrs": [
+    "0xb4"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N面白かったよ。/Nまた、本を読んでね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:031",
+   "off": "0x778",
+   "ptrs": [
+    "0xb8"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生が何を言っているか、/Nわからなかったよ。/Nそれって麗琳のせい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:032",
+   "off": "0x7cc",
+   "ptrs": [
+    "0xbc"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nは～い。/Nじゃぁ、遊びに行ってこよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:033",
+   "off": "0x804",
+   "ptrs": [
+    "0xc0"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N平気だよ。/N麗琳のことは麗琳がよく知って/Nいるんだから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:034",
+   "off": "0x84e",
+   "ptrs": [
+    "0xc4"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nうん。先生が休めというなら/Nそうする。/N先生、一緒にいてくれる？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:035",
+   "off": "0x8a0",
+   "ptrs": [
+    "0xc8"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nごめんね、先生。/N麗琳、これから出かけるの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:036",
+   "off": "0x8de",
+   "ptrs": [
+    "0xcc"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nわかった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:037",
+   "off": "0x8fa",
+   "ptrs": [
+    "0xd0"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nやだよ。なんで麗琳が/N先生の言うことを/N聞かなくちゃいけないの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:038",
+   "off": "0x94c",
+   "ptrs": [
+    "0xd4"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生は茶具を持っていたっけ？/N道具がないと茶会はできないん/Nじゃないの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:039",
+   "off": "0x9a6",
+   "ptrs": [
+    "0xd8"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nやるやる！/N江戸のお茶って、大好き！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:040",
+   "off": "0x9dc",
+   "ptrs": [
+    "0xdc"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N麗琳、行かない。/Nじっとしているなんて、/Nつまらないもん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:041",
+   "off": "0xa28",
+   "ptrs": [
+    "0xe0"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nうん。/N先生と麗琳、二人っきり……。/Nなんかドキドキしちゃうよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:042",
+   "off": "0xa7a",
+   "ptrs": [
+    "0xe4"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nごめんね、先生。/N麗琳、これからでかけるの/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:043",
+   "off": "0xab6",
+   "ptrs": [
+    "0xe8"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N今、退屈しているから、/Nやってもいいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:044",
+   "off": "0xaf0",
+   "ptrs": [
+    "0xec"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nや～！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:045",
+   "off": "0xb08",
+   "ptrs": [
+    "0xf0"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生。/N今度は麗琳にやらせてね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:046",
+   "off": "0xb40",
+   "ptrs": [
+    "0xf4"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生のへたっぴ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:047",
+   "off": "0xb62",
+   "ptrs": [
+    "0xf8"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nお茶を点てている時の先生って/Nいつもと違っていて、/N麗琳、ドキドキしちゃった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:048",
+   "off": "0xbc2",
+   "ptrs": [
+    "0xfc"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N失敗しても、先生への愛は/N変わらないわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:049",
+   "off": "0xbfc",
+   "ptrs": [
+    "0x100"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N少しは面白かったかな。/Nまたやってもいいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:050",
+   "off": "0xc3a",
+   "ptrs": [
+    "0x104"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nほんとにつまんなかった。/Nもういいや。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:051",
+   "off": "0xc72",
+   "ptrs": [
+    "0x108"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nうん、いいよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:052",
+   "off": "0xc92",
+   "ptrs": [
+    "0x10c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nほんとう！/Nねぇ、どこに連れていって/Nくれるの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:053",
+   "off": "0xcd4",
+   "ptrs": [
+    "0x110"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nいいけど…。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:054",
+   "off": "0xcf2",
+   "ptrs": [
+    "0x114"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nわかったぁ。/N必ず行くからね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:055",
+   "off": "0xd22",
+   "ptrs": [
+    "0x118"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nわ～い、楽しみだなぁ。/N早く明日にならないかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:056",
+   "off": "0xd64",
+   "ptrs": [
+    "0x11c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N……うん。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:057",
+   "off": "0xd80",
+   "ptrs": [
+    "0x120"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nえっ、これを麗琳にくれるの？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:058",
+   "off": "0xdae",
+   "ptrs": [
+    "0x124"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nありがとう、先生。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:059",
+   "off": "0xdd2",
+   "ptrs": [
+    "0x128"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、ありがとう。/Nわ～い。/N宝箱にしまっておこう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:060",
+   "off": "0xe18",
+   "ptrs": [
+    "0x12c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N…………。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:061",
+   "off": "0xe34",
+   "ptrs": [
+    "0x130"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nいいよ。/N先生、一緒にがんばろうね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:062",
+   "off": "0xe6a",
+   "ptrs": [
+    "0x134"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N今日は疲れちゃったから、/N何もやらないよ。/Nバイバイ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:063",
+   "off": "0xeb2",
+   "ptrs": [
+    "0x138"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生と一緒にいられるんだもん/N断るわけないじゃん。/Nさぁ、早く始めようよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:064",
+   "off": "0xf0e",
+   "ptrs": [
+    "0x13c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nごめんね、先生。/N麗琳、これからでかけるの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:065",
+   "off": "0xf4c",
+   "ptrs": [
+    "0x140"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nべつに、いいけど、/N麗琳の邪魔はしないでね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:066",
+   "off": "0xf8a",
+   "ptrs": [
+    "0x144"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nいや。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:067",
+   "off": "0xfa2",
+   "ptrs": [
+    "0x148"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nやっぱり、先生はすごいや。/Nこの調子でどんどん麗琳を/N鍛えてね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:068",
+   "off": "0xff4",
+   "ptrs": [
+    "0x14c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nあ～あ、つまんな～い。/N道場を変えようかな～ぁ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:069",
+   "off": "0x1036",
+   "ptrs": [
+    "0x150"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nふふふっ。/N先生、麗琳の実力を見て/N驚かないでよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:070",
+   "off": "0x107a",
+   "ptrs": [
+    "0x154"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nやだ。/Nいくら先生と一緒でも、/Nいやなものはいやなの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:071",
+   "off": "0x10c2",
+   "ptrs": [
+    "0x158"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nよ～し、麗琳、先生のために/Nもっともっと強くなるぞ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:072",
+   "off": "0x1108",
+   "ptrs": [
+    "0x15c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nごめんね、先生。/N麗琳、これからでかけるの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:073",
+   "off": "0x1146",
+   "ptrs": [
+    "0x160"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nいいけど。/N怪我をしても麗琳のせいには/Nしないでよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:074",
+   "off": "0x118e",
+   "ptrs": [
+    "0x164"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nやだ。/Nだって先生、弱いんだもん！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:075",
+   "off": "0x11c2",
+   "ptrs": [
+    "0x168"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生にはかないません。/Nこれからも色々教えてね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:076",
+   "off": "0x1204",
+   "ptrs": [
+    "0x16c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生？/N今、本当に実力を出していた？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:077",
+   "off": "0x123a",
+   "ptrs": [
+    "0x170"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nもう、二人が揃えば敵なしって/N感じね！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:078",
+   "off": "0x1272",
+   "ptrs": [
+    "0x174"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、ごめんなさい。/N麗琳のせいで、/N失敗しちゃったね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:079",
+   "off": "0x12bc",
+   "ptrs": [
+    "0x178"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nすごい……、先生。/Nこれからは先生の言うことを/Nなんでも聞きます。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:080",
+   "off": "0x1310",
+   "ptrs": [
+    "0x17c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nやっぱり、怪我をしたでしょ。/Nそれじゃ、これからは/N麗琳にかまわないでね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:081",
+   "off": "0x136c",
+   "ptrs": [
+    "0x180"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、料理できるの？/Nじゃあ、麗琳に江戸の料理を/N教えてよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:082",
+   "off": "0x13ba",
+   "ptrs": [
+    "0x184"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nえっ～。/N先生は麗琳が作った料理を/N食べたくないんだ！！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:083",
+   "off": "0x1404",
+   "ptrs": [
+    "0x188"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nじゃ、二人の共同開発と言うこ/Nとで、この中華料理を江戸風に/N作り替えてくれる？/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:084",
+   "off": "0x1464",
+   "ptrs": [
+    "0x18c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N絶対にいや。/N麗琳の料理を先生に食べて/Nもらうんだから。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:085",
+   "off": "0x14ae",
+   "ptrs": [
+    "0x190"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、先生、先生！！/N麗琳、感動だよ。/N先生って本当に強いよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:086",
+   "off": "0x1500",
+   "ptrs": [
+    "0x194"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/Nあ～あ、負けちゃった。/Nだめだよ。/Nもっと本気にならなくちゃ！/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:087",
+   "off": "0x1550",
+   "ptrs": [
+    "0x198"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、すごく格好良かったよ。/N麗琳も先生みたいな剣士に/Nなりたいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:088",
+   "off": "0x15a6",
+   "ptrs": [
+    "0x19c"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N負けちゃったけど、/N先生の良さは麗琳だけが/N知ってるよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:089",
+   "off": "0x15f0",
+   "ptrs": [
+    "0x1a0"
+   ],
+   "speaker": "",
+   "box": "dojo_dialogue",
+   "jp": "うん。/Nやっぱり、麗琳の目に狂いは/Nなかったね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  },
+  {
+   "id": "graph:032:090",
+   "off": "0x1624",
+   "ptrs": [
+    "0x1a4"
+   ],
+   "speaker": "麗琳",
+   "box": "dojo_dialogue",
+   "jp": "#1＜麗琳＞#0/N先生。/N今日からは麗琳が道場主を/Nやろうか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": "",
+   "pad": 2
+  }
+ ]
+}

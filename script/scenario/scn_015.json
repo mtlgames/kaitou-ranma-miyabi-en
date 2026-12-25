@@ -1,0 +1,283 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 15,
+ "size": 2426,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:015:000",
+   "off": "0xcc",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nどうですか、具合の方は？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:001",
+   "off": "0xfe",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nええ、おかげで/Nもうばっちり復調しました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:002",
+   "off": "0x146",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nまあ、それはよかったですわ。/Nでは、もうお薬もお出し/Nしなくてもよいようですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:003",
+   "off": "0x1b0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nこれ以上、薬飲んで休んで/Nなんていたら体力が有り/N余っちゃって大変ですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:004",
+   "off": "0x218",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nうふふっ、そのようですわね。/Nそれで……今日はひとつ/Nお願いがあって参りましたの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:005",
+   "off": "0x284",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nは、はい。なんでしょう。/N急に改まって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:006",
+   "off": "0x2ca",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nわたくしをこの道場で/N修行させて下さい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:007",
+   "off": "0x30c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nは、はあ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:008",
+   "off": "0x334",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N最近、江戸も物騒ですから/N護身術を学ぼうと思っていた/Nところだったんです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:009",
+   "off": "0x398",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nは、はあ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:010",
+   "off": "0x3c0",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nそれに道場の道場主さんの所に/N往診に来るなんて/N滅多にないことですし。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:011",
+   "off": "0x424",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0これもなにかの縁だと思います。/Nわたくしにも剣術を/N教えて下さい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:012",
+   "off": "0x508",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N……と、いうわけで今度から/Nここで一緒に修行をすることに/Nなった小石川紗奈さんです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:013",
+   "off": "0x57a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0仲良くやってもらいたいと/Nおもうんだけどー。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:014",
+   "off": "0x5b6",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N今度はお医者さんかぁ。/Nひょっとすると重宝するかもね。/Nみんな生傷絶えないし。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:015",
+   "off": "0x624",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nはい、/Nよろしくお願いいたします。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:016",
+   "off": "0x668",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nま、アンタが入ってくれるなら/N誰かがまた料理を作り始めても/N平気だろうね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:017",
+   "off": "0x6d2",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nあ、あのあの……ごめんなさい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:018",
+   "off": "0x710",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0私がうっかりしていた/Nばっかりに新十郎さんを/Nひどい目に遭わせてしまって。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:019",
+   "off": "0x766",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nま、そうだけど……/N淑乃さんも今度からは/N気をつけてよね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:020",
+   "off": "0x7be",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0でもなんだか、逆に体力が/Nついた気がするよ。/N紗奈さんにもらった/N薬のおかげかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:021",
+   "off": "0x820",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/Nあはっ、そうかもしれませんわ。/Nちょっと実験して南蛮渡来の/N秘薬を入れてみましたの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:022",
+   "off": "0x896",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0効果があったようで、/Nわたくしもうれしいです。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:023",
+   "off": "0x8d0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N実験、ですか。/N……うまくいったから/Nよかったようなものの……/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:015:024",
+   "off": "0x930",
+   "max": 252,
+   "speaker": "小石川紗奈",
+   "box": "dialogue",
+   "jp": "#1＜小石川紗奈＞#0/N何かおっしゃいました？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

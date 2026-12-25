@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 261,
+ "size": 386,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:261:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0美憐は新十郎と結婚、/N楯岡美憐となった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:261:001",
+   "off": "0x94",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0それはよいのだが、/N家事の苦手な美憐は、/N愛する新十郎のため/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:261:002",
+   "off": "0xdc",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0今更ながら必死に/N花嫁修業中の日々/Nである。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:261:003",
+   "off": "0x114",
+   "max": 252,
+   "speaker": "花房美憐",
+   "box": "dialogue",
+   "jp": "#1＜花房美憐＞#0/Nごめんよ。/Nまた料理焦がしちゃって。/N今度はうまく作るから……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

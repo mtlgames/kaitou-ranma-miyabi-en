@@ -1,0 +1,173 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 233,
+ "size": 1518,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:233:000",
+   "off": "0xf2",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N先生、用事ってなあに？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:001",
+   "off": "0x120",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N麗琳は、/N日本の歴史に興味があるって/N言ってたよね？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:002",
+   "off": "0x176",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nうん。/N日本の王・ノブナガのことを/N詳しく知りたいの。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:003",
+   "off": "0x1c8",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0大陸に攻めてきた/N魔王のこと……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:004",
+   "off": "0x1f6",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nだと思ったから、文化堂で/Nこれを手に入れてきたよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:005",
+   "off": "0x24a",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N古い本……？/Nなんですか、これ？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:006",
+   "off": "0x282",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N信長公記といって、/N織田信長に仕えた人の書いた/N日記だよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:007",
+   "off": "0x2da",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0大陸での戦いのことも/N書いてあると思う。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:008",
+   "off": "0x328",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/N謝謝！　先生、ありがとう！/Nこれで、あいつの弱点がわかる/Nかも知れないよ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:009",
+   "off": "0x38e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあいつ？　弱点？/Nなんの話だい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:010",
+   "off": "0x410",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nな、なんでもないよ。/N信長の戦いを、試合の参考に/Nするという意味ね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:011",
+   "off": "0x46c",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nふむ……。/Nたしかに桶狭間の戦いとか、/N鉄砲の利用とか、/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:012",
+   "off": "0x4c2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0学ぶところは多いね。でも、/N奇抜すぎて、うちの剣法には、/Nあまり向いてない気も/Nするけどなあ……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:013",
+   "off": "0x534",
+   "max": 252,
+   "speaker": "麗琳",
+   "box": "dialogue",
+   "jp": "#1＜麗琳＞#0/Nと、とにかく読んでみるよ。/N麗琳、とても楽しみね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:233:014",
+   "off": "0x57e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそれなら良かったけどさ……。/N（変わった趣味だよなあ、/N　麗琳って……）/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

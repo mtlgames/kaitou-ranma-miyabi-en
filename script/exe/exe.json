@@ -1,0 +1,4700 @@
+{
+ "source": "SLPS_018.25",
+ "base": "0x8000f800",
+ "pools": [
+  [
+   "0x800123e4",
+   "0x80012401",
+   "version"
+  ],
+  [
+   "0x800124dc",
+   "0x80012944",
+   "memcard"
+  ],
+  [
+   "0x80012944",
+   "0x80012959",
+   "preload_main"
+  ],
+  [
+   "0x80012bf4",
+   "0x80013069",
+   "dojo_ui"
+  ],
+  [
+   "0x80013910",
+   "0x8001395b",
+   "preload_battle"
+  ],
+  [
+   "0x80013974",
+   "0x800139a1",
+   "battle_moves"
+  ],
+  [
+   "0x80013cdc",
+   "0x800145de",
+   "items_events"
+  ],
+  [
+   "0x8009bf6c",
+   "0x8009bf89",
+   "nav_labels"
+  ],
+  [
+   "0x8009bfc4",
+   "0x8009bfdc",
+   "dojo_labels"
+  ],
+  [
+   "0x8009c120",
+   "0x8009c155",
+   "battle_labels"
+  ],
+  [
+   "0x8009c1c8",
+   "0x8009c1ed",
+   "actors"
+  ],
+  [
+   "0x8009c20c",
+   "0x8009c413",
+   "places_items"
+  ]
+ ],
+ "entries": [
+  {
+   "id": "exe:800123E4",
+   "off": "0x2be4",
+   "ram": "0x800123e4",
+   "pool": "version",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x7a68",
+     "0x7a70",
+     "addiu"
+    ]
+   ],
+   "max": 28,
+   "box": "save_header",
+   "jp": "快刀乱麻　雅　Ｖｅｒ．０７１",
+   "en": "",
+   "status": "todo",
+   "notes": "save/version header string - verify before editing"
+  },
+  {
+   "id": "exe:800124DC",
+   "off": "0x2cdc",
+   "ram": "0x800124dc",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74c04"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "memcard",
+   "jp": "クリアー情報を/N呼出ますか？/Nはい　いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012508",
+   "off": "0x2d08",
+   "ram": "0x80012508",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74c00"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "memcard",
+   "jp": "クリアー情報が/N設定されませんでした。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012530",
+   "off": "0x2d30",
+   "ram": "0x80012530",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bfc"
+   ],
+   "code_refs": [],
+   "max": 31,
+   "box": "memcard",
+   "jp": "クリアー情報を/N設定しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012550",
+   "off": "0x2d50",
+   "ram": "0x80012550",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bf8"
+   ],
+   "code_refs": [],
+   "max": 67,
+   "box": "memcard",
+   "jp": "クリアー情報を呼出ます。/Nメモリーカードを/N抜かないでください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012594",
+   "off": "0x2d94",
+   "ram": "0x80012594",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bf4"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "memcard",
+   "jp": "記録しても/Nよろしいですか？/Nはい　いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800125C0",
+   "off": "0x2dc0",
+   "ram": "0x800125c0",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bf0"
+   ],
+   "code_refs": [],
+   "max": 51,
+   "box": "memcard",
+   "jp": "おまけモードの情報を/N記録しますか？/Nはい　いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800125F4",
+   "off": "0x2df4",
+   "ram": "0x800125f4",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bec"
+   ],
+   "code_refs": [],
+   "max": 47,
+   "box": "memcard",
+   "jp": "ここまでの/N経過を記録しますか？/Nはい　いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012624",
+   "off": "0x2e24",
+   "ram": "0x80012624",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74be8"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "memcard",
+   "jp": "呼出に/N失敗しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001263C",
+   "off": "0x2e3c",
+   "ram": "0x8001263c",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74be4"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "memcard",
+   "jp": "呼出が/N終了しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012654",
+   "off": "0x2e54",
+   "ram": "0x80012654",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74be0"
+   ],
+   "code_refs": [],
+   "max": 55,
+   "box": "memcard",
+   "jp": "呼出中です。/Nメモリーカードを/N抜かないでください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001268C",
+   "off": "0x2e8c",
+   "ram": "0x8001268c",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bdc"
+   ],
+   "code_refs": [],
+   "max": 31,
+   "box": "memcard",
+   "jp": "よろしいですか？/Nはい　いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800126AC",
+   "off": "0x2eac",
+   "ram": "0x800126ac",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bd8"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "memcard",
+   "jp": "どれを/N呼出しますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800126C4",
+   "off": "0x2ec4",
+   "ram": "0x800126c4",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bd4"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "memcard",
+   "jp": "データがありません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800126DC",
+   "off": "0x2edc",
+   "ram": "0x800126dc",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bd0"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "memcard",
+   "jp": "記録に/N失敗しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800126F4",
+   "off": "0x2ef4",
+   "ram": "0x800126f4",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bcc"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "memcard",
+   "jp": "記録が/N終了しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001270C",
+   "off": "0x2f0c",
+   "ram": "0x8001270c",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bc8"
+   ],
+   "code_refs": [],
+   "max": 55,
+   "box": "memcard",
+   "jp": "記録中です。/Nメモリーカードを/N抜かないでください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012744",
+   "off": "0x2f44",
+   "ram": "0x80012744",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bc4"
+   ],
+   "code_refs": [],
+   "max": 47,
+   "box": "memcard",
+   "jp": "上書きしても/Nよろしいですか？/Nはい　いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012774",
+   "off": "0x2f74",
+   "ram": "0x80012774",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bc0"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "memcard",
+   "jp": "どこに/N記録しますか？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001278C",
+   "off": "0x2f8c",
+   "ram": "0x8001278c",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bbc"
+   ],
+   "code_refs": [],
+   "max": 31,
+   "box": "memcard",
+   "jp": "空きブロックが/Nありません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800127AC",
+   "off": "0x2fac",
+   "ram": "0x800127ac",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bb8"
+   ],
+   "code_refs": [],
+   "max": 63,
+   "box": "memcard",
+   "jp": "フォーマット中です。/Nメモリーカードを/N抜かないでください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800127EC",
+   "off": "0x2fec",
+   "ram": "0x800127ec",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bb4"
+   ],
+   "code_refs": [],
+   "max": 75,
+   "box": "memcard",
+   "jp": "メモリーカードが初期化さ/Nれていません。/N初期化しますか？/Nはい　いいえ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012838",
+   "off": "0x3038",
+   "ram": "0x80012838",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bb0"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "memcard",
+   "jp": "メモリーカードが初期化さ/Nれていません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012864",
+   "off": "0x3064",
+   "ram": "0x80012864",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74bac"
+   ],
+   "code_refs": [],
+   "max": 63,
+   "box": "memcard",
+   "jp": "メモリーカードがメモリー/Nカード差込口１に差されて/Nいません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800128A4",
+   "off": "0x30a4",
+   "ram": "0x800128a4",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74ba8"
+   ],
+   "code_refs": [],
+   "max": 79,
+   "box": "memcard",
+   "jp": "快刀乱麻のデータを/N読み込んでいます。/Nメモリーカードを/N抜かないでください。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800128F4",
+   "off": "0x30f4",
+   "ram": "0x800128f4",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74ba4"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "memcard",
+   "jp": "メモリーカードとの/N通信に失敗しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012920",
+   "off": "0x3120",
+   "ram": "0x80012920",
+   "pool": "memcard",
+   "u32_ptrs": [
+    "0x74ba0"
+   ],
+   "code_refs": [],
+   "max": 35,
+   "box": "memcard",
+   "jp": "メモリーカードを/N調べています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012944",
+   "off": "0x3144",
+   "ram": "0x80012944",
+   "pool": "preload_main",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x17d30",
+     "0x17d38",
+     "addiu"
+    ],
+    [
+     "0x17da0",
+     "0x17da8",
+     "addiu"
+    ],
+    [
+     "0x17e1c",
+     "0x17e24",
+     "addiu"
+    ],
+    [
+     "0x17ecc",
+     "0x17ed4",
+     "addiu"
+    ],
+    [
+     "0x17f68",
+     "0x17f70",
+     "addiu"
+    ],
+    [
+     "0x17ff8",
+     "0x18000",
+     "addiu"
+    ],
+    [
+     "0x18068",
+     "0x18070",
+     "addiu"
+    ],
+    [
+     "0x180f0",
+     "0x180f8",
+     "addiu"
+    ],
+    [
+     "0x18138",
+     "0x18140",
+     "addiu"
+    ],
+    [
+     "0x181ac",
+     "0x181b4",
+     "addiu"
+    ],
+    [
+     "0x181fc",
+     "0x18204",
+     "addiu"
+    ],
+    [
+     "0x182b4",
+     "0x182bc",
+     "addiu"
+    ],
+    [
+     "0x1830c",
+     "0x18314",
+     "addiu"
+    ],
+    [
+     "0x183f0",
+     "0x183f8",
+     "addiu"
+    ],
+    [
+     "0x184a8",
+     "0x184b0",
+     "addiu"
+    ],
+    [
+     "0x184ec",
+     "0x184f4",
+     "addiu"
+    ],
+    [
+     "0x18534",
+     "0x1853c",
+     "addiu"
+    ],
+    [
+     "0x1868c",
+     "0x18694",
+     "addiu"
+    ],
+    [
+     "0x186e0",
+     "0x186e8",
+     "addiu"
+    ],
+    [
+     "0x1876c",
+     "0x18774",
+     "addiu"
+    ],
+    [
+     "0x187b4",
+     "0x187bc",
+     "addiu"
+    ],
+    [
+     "0x18824",
+     "0x1882c",
+     "addiu"
+    ],
+    [
+     "0x18874",
+     "0x1887c",
+     "addiu"
+    ],
+    [
+     "0x18934",
+     "0x1893c",
+     "addiu"
+    ],
+    [
+     "0x18990",
+     "0x18998",
+     "addiu"
+    ],
+    [
+     "0x189d4",
+     "0x189dc",
+     "addiu"
+    ],
+    [
+     "0x18a10",
+     "0x18a18",
+     "addiu"
+    ],
+    [
+     "0x18a4c",
+     "0x18a54",
+     "addiu"
+    ],
+    [
+     "0x18ac8",
+     "0x18ad0",
+     "addiu"
+    ],
+    [
+     "0x18b28",
+     "0x18b30",
+     "addiu"
+    ],
+    [
+     "0x18b64",
+     "0x18b6c",
+     "addiu"
+    ],
+    [
+     "0x18c54",
+     "0x18c5c",
+     "addiu"
+    ],
+    [
+     "0x18ce0",
+     "0x18ce8",
+     "addiu"
+    ],
+    [
+     "0x18e2c",
+     "0x18e34",
+     "addiu"
+    ],
+    [
+     "0x18e90",
+     "0x18e98",
+     "addiu"
+    ],
+    [
+     "0x18fd8",
+     "0x18fe0",
+     "addiu"
+    ],
+    [
+     "0x191a0",
+     "0x191a8",
+     "addiu"
+    ],
+    [
+     "0x1926c",
+     "0x19274",
+     "addiu"
+    ],
+    [
+     "0x192b0",
+     "0x192b8",
+     "addiu"
+    ],
+    [
+     "0x19308",
+     "0x19310",
+     "addiu"
+    ],
+    [
+     "0x1935c",
+     "0x19364",
+     "addiu"
+    ],
+    [
+     "0x19408",
+     "0x19410",
+     "addiu"
+    ],
+    [
+     "0x1944c",
+     "0x19454",
+     "addiu"
+    ],
+    [
+     "0x19488",
+     "0x19490",
+     "addiu"
+    ],
+    [
+     "0x194c4",
+     "0x194cc",
+     "addiu"
+    ],
+    [
+     "0x195a0",
+     "0x195a8",
+     "addiu"
+    ],
+    [
+     "0x195e4",
+     "0x195ec",
+     "addiu"
+    ],
+    [
+     "0x19678",
+     "0x19680",
+     "addiu"
+    ],
+    [
+     "0x196d0",
+     "0x196d8",
+     "addiu"
+    ],
+    [
+     "0x19834",
+     "0x1983c",
+     "addiu"
+    ],
+    [
+     "0x198e4",
+     "0x198ec",
+     "addiu"
+    ],
+    [
+     "0x19920",
+     "0x19928",
+     "addiu"
+    ],
+    [
+     "0x199b0",
+     "0x199b8",
+     "addiu"
+    ],
+    [
+     "0x19a04",
+     "0x19a0c",
+     "addiu"
+    ],
+    [
+     "0x19a7c",
+     "0x19a84",
+     "addiu"
+    ],
+    [
+     "0x19b7c",
+     "0x19b84",
+     "addiu"
+    ],
+    [
+     "0x19c2c",
+     "0x19c34",
+     "addiu"
+    ],
+    [
+     "0x19d58",
+     "0x19d60",
+     "addiu"
+    ],
+    [
+     "0x19da0",
+     "0x19da8",
+     "addiu"
+    ],
+    [
+     "0x1a480",
+     "0x1a488",
+     "addiu"
+    ],
+    [
+     "0x1a5c4",
+     "0x1a5cc",
+     "addiu"
+    ]
+   ],
+   "max": 20,
+   "box": "preload",
+   "jp": "計画道場江戸終了－＿",
+   "en": "",
+   "status": "data",
+   "notes": "glyph preload charset; rebuild from English text"
+  },
+  {
+   "id": "exe:80012BF4",
+   "off": "0x33f4",
+   "ram": "0x80012bf4",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75264"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "dojo_dialogue",
+   "jp": "まだ、今週の師範代を/N決めていませんよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012C20",
+   "off": "0x3420",
+   "ram": "0x80012c20",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75260"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "dojo_dialogue",
+   "jp": "まだ、全員に指示を出/Nしていませんよ。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012C48",
+   "off": "0x3448",
+   "ram": "0x80012c48",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x7525c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "dojo_dialogue",
+   "jp": "どこへ？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012C54",
+   "off": "0x3454",
+   "ram": "0x80012c54",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75258"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "dojo_dialogue",
+   "jp": "終了します",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012C60",
+   "off": "0x3460",
+   "ram": "0x80012c60",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75ba4"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "dojo_dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0どうしようかな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012C88",
+   "off": "0x3488",
+   "ram": "0x80012c88",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bf4"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "dojo_dialogue",
+   "jp": "#2＜グレッグ＞#0/N時間の無駄だったな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012CB4",
+   "off": "0x34b4",
+   "ram": "0x80012cb4",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bf0"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "dojo_dialogue",
+   "jp": "#2＜グレッグ＞#0/Nまた、出直してくる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012CE0",
+   "off": "0x34e0",
+   "ram": "0x80012ce0",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bec"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "dojo_dialogue",
+   "jp": "#2＜炎羅＞#0/N時間の無駄だったな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012D08",
+   "off": "0x3508",
+   "ram": "0x80012d08",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75be8"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "dojo_dialogue",
+   "jp": "#2＜炎羅＞#0/Nまた、出直してくる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012D30",
+   "off": "0x3530",
+   "ram": "0x80012d30",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75be4"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "dojo_dialogue",
+   "jp": "#2＜鬼塚吾平＞#0/N時間の無駄だったな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012D5C",
+   "off": "0x355c",
+   "ram": "0x80012d5c",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75be0"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "dojo_dialogue",
+   "jp": "#2＜鬼塚吾平＞#0/Nまた、出直してくる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012D88",
+   "off": "0x3588",
+   "ram": "0x80012d88",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bdc"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "dojo_dialogue",
+   "jp": "#2＜馳倉嘉代＞#0/N時間の無駄だったな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012DB4",
+   "off": "0x35b4",
+   "ram": "0x80012db4",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bd8"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "dojo_dialogue",
+   "jp": "#2＜馳倉嘉代＞#0/Nまた、出直してくる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012DE0",
+   "off": "0x35e0",
+   "ram": "0x80012de0",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bd4"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "dojo_dialogue",
+   "jp": "#2＜グレッグ＞#0/N見込み違いだったか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012E0C",
+   "off": "0x360c",
+   "ram": "0x80012e0c",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bd0"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "dojo_dialogue",
+   "jp": "#2＜炎羅＞#0/N見込み違いだったか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012E34",
+   "off": "0x3634",
+   "ram": "0x80012e34",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bcc"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "dojo_dialogue",
+   "jp": "#2＜鬼塚吾平＞#0/N見込み違いだったか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012E60",
+   "off": "0x3660",
+   "ram": "0x80012e60",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bc8"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "dojo_dialogue",
+   "jp": "#2＜馳倉嘉代＞#0/N見込み違いだったか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012E8C",
+   "off": "0x368c",
+   "ram": "0x80012e8c",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bc4"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "dojo_dialogue",
+   "jp": "#2＜グレッグ＞#0/Nお手合わせ願おう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012EB4",
+   "off": "0x36b4",
+   "ram": "0x80012eb4",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bc0"
+   ],
+   "code_refs": [],
+   "max": 35,
+   "box": "dojo_dialogue",
+   "jp": "#2＜炎羅＞#0/Nお手合わせ願おう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012ED8",
+   "off": "0x36d8",
+   "ram": "0x80012ed8",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bbc"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "dojo_dialogue",
+   "jp": "#2＜鬼塚吾平＞#0/Nお手合わせ願おう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012F00",
+   "off": "0x3700",
+   "ram": "0x80012f00",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75bb8"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "dojo_dialogue",
+   "jp": "#2＜馳倉嘉代＞#0/Nお手合わせ願おう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012F28",
+   "off": "0x3728",
+   "ram": "0x80012f28",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75c04"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "dojo_dialogue",
+   "jp": "#0読書中・・・・・/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012F40",
+   "off": "0x3740",
+   "ram": "0x80012f40",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75c20"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "dojo_dialogue",
+   "jp": "#0鍛錬中・・・・・/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012F58",
+   "off": "0x3758",
+   "ram": "0x80012f58",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75c30"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "dojo_dialogue",
+   "jp": "#0茶会中・・・・・/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012F70",
+   "off": "0x3770",
+   "ram": "0x80012f70",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75c40"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "dojo_dialogue",
+   "jp": "#0特訓中・・・・・/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012F88",
+   "off": "0x3788",
+   "ram": "0x80012f88",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75c50"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "dojo_dialogue",
+   "jp": "#0休息中・・・・・/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012FA0",
+   "off": "0x37a0",
+   "ram": "0x80012fa0",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75c5c",
+    "0x75c68"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "dojo_dialogue",
+   "jp": "#0料理中・・・・・/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012FB8",
+   "off": "0x37b8",
+   "ram": "0x80012fb8",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75c58"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "dojo_dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0腕を振るうぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80012FE0",
+   "off": "0x37e0",
+   "ram": "0x80012fe0",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75c54"
+   ],
+   "code_refs": [],
+   "max": 51,
+   "box": "dojo_dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0お腹すいたな。何か作ろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013014",
+   "off": "0x3814",
+   "ram": "0x80013014",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75c64"
+   ],
+   "code_refs": [],
+   "max": 35,
+   "box": "dojo_dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0がんばるぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013038",
+   "off": "0x3838",
+   "ram": "0x80013038",
+   "pool": "dojo_ui",
+   "u32_ptrs": [
+    "0x75c6c"
+   ],
+   "code_refs": [],
+   "max": 48,
+   "box": "dojo_dialogue",
+   "jp": "#3＜楯岡新十郎＞/N#0さてと、出かけるとしよう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013910",
+   "off": "0x4110",
+   "ram": "0x80013910",
+   "pool": "preload_battle",
+   "u32_ptrs": [
+    "0x8c8e0"
+   ],
+   "code_refs": [],
+   "max": 74,
+   "box": "preload",
+   "jp": "攻撃一離脱迎防御精神統技会話押すかわす金剛神行歩硬気功穏行心眼奥義説得降参",
+   "en": "",
+   "status": "data",
+   "notes": "glyph preload charset; rebuild from English text"
+  },
+  {
+   "id": "exe:80013974",
+   "off": "0x4174",
+   "ram": "0x80013974",
+   "pool": "battle_moves",
+   "u32_ptrs": [
+    "0x765c0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "battle_label",
+   "jp": "飛びさり",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013980",
+   "off": "0x4180",
+   "ram": "0x80013980",
+   "pool": "battle_moves",
+   "u32_ptrs": [
+    "0x765b8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "battle_label",
+   "jp": "鍔迫合い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001398C",
+   "off": "0x418c",
+   "ram": "0x8001398c",
+   "pool": "battle_moves",
+   "u32_ptrs": [
+    "0x765b0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "battle_label",
+   "jp": "飛込斬り",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013998",
+   "off": "0x4198",
+   "ram": "0x80013998",
+   "pool": "battle_moves",
+   "u32_ptrs": [
+    "0x765ac"
+   ],
+   "code_refs": [],
+   "max": 8,
+   "box": "battle_label",
+   "jp": "一撃離脱",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013CDC",
+   "off": "0x44dc",
+   "ram": "0x80013cdc",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f40"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "道場破り",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013CE8",
+   "off": "0x44e8",
+   "ram": "0x80013ce8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f34",
+    "0x80f38",
+    "0x80f3c"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "修兵塾の盗賊団",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013CF8",
+   "off": "0x44f8",
+   "ram": "0x80013cf8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f30"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "厳武館門下生",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D08",
+   "off": "0x4508",
+   "ram": "0x80013d08",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f2c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "鬼塚吾平",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D14",
+   "off": "0x4514",
+   "ram": "0x80013d14",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f28"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "馳倉道場門下生",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D24",
+   "off": "0x4524",
+   "ram": "0x80013d24",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f24"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "馳倉嘉代",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D30",
+   "off": "0x4530",
+   "ram": "0x80013d30",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f20"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "グレッグ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D3C",
+   "off": "0x453c",
+   "ram": "0x80013d3c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f1c"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "アルフレッド",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D4C",
+   "off": "0x454c",
+   "ram": "0x80013d4c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f14"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "女隱密Ｃ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D58",
+   "off": "0x4558",
+   "ram": "0x80013d58",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f10"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "女隱密Ｂ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D64",
+   "off": "0x4564",
+   "ram": "0x80013d64",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f0c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "女隱密Ａ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D70",
+   "off": "0x4570",
+   "ram": "0x80013d70",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80efc",
+    "0x80f00"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "御影真幌",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D7C",
+   "off": "0x457c",
+   "ram": "0x80013d7c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80ef4",
+    "0x80f68"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "兜山大悟",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D88",
+   "off": "0x4588",
+   "ram": "0x80013d88",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80ef0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "稲村武丸",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013D94",
+   "off": "0x4594",
+   "ram": "0x80013d94",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80eec",
+    "0x80f60"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "真壁重蔵",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013DA0",
+   "off": "0x45a0",
+   "ram": "0x80013da0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80ee4",
+    "0x80f58"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "花房美憐",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013DAC",
+   "off": "0x45ac",
+   "ram": "0x80013dac",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80ee0",
+    "0x80f54"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "小石川紗奈",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013DB8",
+   "off": "0x45b8",
+   "ram": "0x80013db8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80edc",
+    "0x80f50"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "藤城小春",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013DC4",
+   "off": "0x45c4",
+   "ram": "0x80013dc4",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80ed8",
+    "0x80f4c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "琴原淑乃",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013DD0",
+   "off": "0x45d0",
+   "ram": "0x80013dd0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80ed4",
+    "0x80ef8",
+    "0x80f48",
+    "0x80f6c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "楯岡新十郎",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013DDC",
+   "off": "0x45dc",
+   "ram": "0x80013ddc",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x80f64"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "穂村武丸",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013DE8",
+   "off": "0x45e8",
+   "ram": "0x80013de8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8ca00"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "よろしいですか",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013DF8",
+   "off": "0x45f8",
+   "ram": "0x80013df8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8ca04"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "ui_label",
+   "jp": "アイテムはありません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013E10",
+   "off": "0x4610",
+   "ram": "0x80013e10",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8ca08"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "何もありません。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013E24",
+   "off": "0x4624",
+   "ram": "0x80013e24",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810d0"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "ui_label",
+   "jp": "は「活人剣奥義神山烈震」を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013E50",
+   "off": "0x4650",
+   "ram": "0x80013e50",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810cc"
+   ],
+   "code_refs": [],
+   "max": 47,
+   "box": "ui_label",
+   "jp": "は「活人剣奥義交叉打ち・旋刃」を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013E80",
+   "off": "0x4680",
+   "ram": "0x80013e80",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810c8"
+   ],
+   "code_refs": [],
+   "max": 47,
+   "box": "ui_label",
+   "jp": "は「真壁口伝闘術奥義夢幻陣」を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013EB0",
+   "off": "0x46b0",
+   "ram": "0x80013eb0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810c4"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "ui_label",
+   "jp": "は「活人剣奥義雷龍召喚」を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013EDC",
+   "off": "0x46dc",
+   "ram": "0x80013edc",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810c0"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "ui_label",
+   "jp": "は「活人剣奥義御霊砕き」を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013F08",
+   "off": "0x4708",
+   "ram": "0x80013f08",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810bc"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "ui_label",
+   "jp": "は「活人剣奥義月光輪舞」を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013F34",
+   "off": "0x4734",
+   "ram": "0x80013f34",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810b8"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "ui_label",
+   "jp": "は「活人剣奥義飛天一閃」を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013F60",
+   "off": "0x4760",
+   "ram": "0x80013f60",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810b4"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "ui_label",
+   "jp": "は「活人剣奥義螺旋相克」を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013F8C",
+   "off": "0x478c",
+   "ram": "0x80013f8c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810b0"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "ui_label",
+   "jp": "は「活人剣奥義神剣降臨」を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013FB8",
+   "off": "0x47b8",
+   "ram": "0x80013fb8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810ac"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "ui_label",
+   "jp": "は心眼を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013FD0",
+   "off": "0x47d0",
+   "ram": "0x80013fd0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810a8"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "ui_label",
+   "jp": "は穏行を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80013FE8",
+   "off": "0x47e8",
+   "ram": "0x80013fe8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810a4"
+   ],
+   "code_refs": [],
+   "max": 27,
+   "box": "ui_label",
+   "jp": "は硬気功を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014004",
+   "off": "0x4804",
+   "ram": "0x80014004",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x810a0"
+   ],
+   "code_refs": [],
+   "max": 27,
+   "box": "ui_label",
+   "jp": "は神行歩を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014020",
+   "off": "0x4820",
+   "ram": "0x80014020",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8109c"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "ui_label",
+   "jp": "は金剛を修得しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014038",
+   "off": "0x4838",
+   "ram": "0x80014038",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81094"
+   ],
+   "code_refs": [],
+   "max": 27,
+   "box": "ui_label",
+   "jp": "は行方不明になりました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014054",
+   "off": "0x4854",
+   "ram": "0x80014054",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81090"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "ui_label",
+   "jp": "は困っている人達を助けようとしています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014080",
+   "off": "0x4880",
+   "ram": "0x80014080",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8108c"
+   ],
+   "code_refs": [],
+   "max": 31,
+   "box": "ui_label",
+   "jp": "は目的を忘れ、散歩しています。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800140A0",
+   "off": "0x48a0",
+   "ram": "0x800140a0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81088"
+   ],
+   "code_refs": [],
+   "max": 31,
+   "box": "ui_label",
+   "jp": "、豪遊発覚！！　資金－１０両",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800140C0",
+   "off": "0x48c0",
+   "ram": "0x800140c0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81084"
+   ],
+   "code_refs": [],
+   "max": 27,
+   "box": "ui_label",
+   "jp": "は過労状態になりました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800140DC",
+   "off": "0x48dc",
+   "ram": "0x800140dc",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81080"
+   ],
+   "code_refs": [],
+   "max": 35,
+   "box": "ui_label",
+   "jp": "は依頼主を激怒させてしまいました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014100",
+   "off": "0x4900",
+   "ram": "0x80014100",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8107c"
+   ],
+   "code_refs": [],
+   "max": 43,
+   "box": "ui_label",
+   "jp": "は依頼を成功させることができませんでした。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001412C",
+   "off": "0x492c",
+   "ram": "0x8001412c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81078"
+   ],
+   "code_refs": [],
+   "max": 39,
+   "box": "ui_label",
+   "jp": "は依頼を解決し、高い評価を受けました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014154",
+   "off": "0x4954",
+   "ram": "0x80014154",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81074"
+   ],
+   "code_refs": [],
+   "max": 31,
+   "box": "ui_label",
+   "jp": "は無事、依頼を解決しました。",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014174",
+   "off": "0x4974",
+   "ram": "0x80014174",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83438"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "英国要人の護衛",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014184",
+   "off": "0x4984",
+   "ram": "0x80014184",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x833d4"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "江戸城内の/N警備",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014198",
+   "off": "0x4998",
+   "ram": "0x80014198",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8330c",
+    "0x83370"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "盗賊の探索",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800141A4",
+   "off": "0x49a4",
+   "ram": "0x800141a4",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x832a8"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "城門の/N警備",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800141B4",
+   "off": "0x49b4",
+   "ram": "0x800141b4",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x831e0"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "西洋堂の手伝い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800141C4",
+   "off": "0x49c4",
+   "ram": "0x800141c4",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8317c"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "越後屋の手伝い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800141D4",
+   "off": "0x49d4",
+   "ram": "0x800141d4",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83118"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "升屋の手伝い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800141E4",
+   "off": "0x49e4",
+   "ram": "0x800141e4",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x830b4"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "文化堂の手伝い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800141F4",
+   "off": "0x49f4",
+   "ram": "0x800141f4",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83050"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "よろず屋の/N手伝い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014208",
+   "off": "0x4a08",
+   "ram": "0x80014208",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82fec"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "ui_label",
+   "jp": "無尽堂蔵乃介の/N護衛",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014220",
+   "off": "0x4a20",
+   "ram": "0x80014220",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82e5c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "蔵の整頓",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001422C",
+   "off": "0x4a2c",
+   "ram": "0x8001422c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82d94"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "？？の配達",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014238",
+   "off": "0x4a38",
+   "ram": "0x80014238",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82d30"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "渡世人の護衛",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014248",
+   "off": "0x4a48",
+   "ram": "0x80014248",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82ccc"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "賭場の用心棒",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014258",
+   "off": "0x4a58",
+   "ram": "0x80014258",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82c68"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "刀製作の手伝い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014268",
+   "off": "0x4a68",
+   "ram": "0x80014268",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82c04"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "病人の看護",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014274",
+   "off": "0x4a74",
+   "ram": "0x80014274",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82ba0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "薬草の収集",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014280",
+   "off": "0x4a80",
+   "ram": "0x80014280",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82b3c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "薬の配達",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001428C",
+   "off": "0x4a8c",
+   "ram": "0x8001428c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82ad8"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "猫目茶屋の/N手伝い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800142A0",
+   "off": "0x4aa0",
+   "ram": "0x800142a0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82a74"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "団子の配達",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800142AC",
+   "off": "0x4aac",
+   "ram": "0x800142ac",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82a10"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "瓦版のネタ探し",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800142BC",
+   "off": "0x4abc",
+   "ram": "0x800142bc",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82948"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "書庫の整頓",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800142C8",
+   "off": "0x4ac8",
+   "ram": "0x800142c8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x828e4"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "絵草紙作家の/N取材",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800142DC",
+   "off": "0x4adc",
+   "ram": "0x800142dc",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82880"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "越後屋利義の/N護衛",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800142F0",
+   "off": "0x4af0",
+   "ram": "0x800142f0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8281c"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "ui_label",
+   "jp": "盗まれた家宝の/N探索",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014308",
+   "off": "0x4b08",
+   "ram": "0x80014308",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x827b8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "蔵の整理",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014314",
+   "off": "0x4b14",
+   "ram": "0x80014314",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82754",
+    "0x82f88"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "ui_label",
+   "jp": "盗まれた品物の/N探索",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001432C",
+   "off": "0x4b2c",
+   "ram": "0x8001432c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8268c"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "板前さんの/N手伝い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014340",
+   "off": "0x4b40",
+   "ram": "0x80014340",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x825c4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "出前の配達",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001434C",
+   "off": "0x4b4c",
+   "ram": "0x8001434c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x824fc"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "建設現場の/N警備",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014360",
+   "off": "0x4b60",
+   "ram": "0x80014360",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82498"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "建設工事の/N手伝い",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014374",
+   "off": "0x4b74",
+   "ram": "0x80014374",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82434",
+    "0x83244"
+   ],
+   "code_refs": [],
+   "max": 27,
+   "box": "ui_label",
+   "jp": "江戸城半蔵門の/N改修工事",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014390",
+   "off": "0x4b90",
+   "ram": "0x80014390",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x823d0"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "ui_label",
+   "jp": "西洋堂からの/N探索依頼",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800143A8",
+   "off": "0x4ba8",
+   "ram": "0x800143a8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8236c"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "ui_label",
+   "jp": "文化堂からの/N探索依頼",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800143C0",
+   "off": "0x4bc0",
+   "ram": "0x800143c0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82308"
+   ],
+   "code_refs": [],
+   "max": 27,
+   "box": "ui_label",
+   "jp": "よろず屋からの/N探索依頼",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800143DC",
+   "off": "0x4bdc",
+   "ram": "0x800143dc",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x822a4"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "寺子屋の先生",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800143EC",
+   "off": "0x4bec",
+   "ram": "0x800143ec",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82240"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "芦屋雪乃介の/N護衛",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014400",
+   "off": "0x4c00",
+   "ram": "0x80014400",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x821dc"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "品物の鑑定",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001440C",
+   "off": "0x4c0c",
+   "ram": "0x8001440c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82178",
+    "0x82628",
+    "0x829ac",
+    "0x82f24"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "お客への対応",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001441C",
+   "off": "0x4c1c",
+   "ram": "0x8001441c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x82114",
+    "0x82ec0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "品物の配達",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014428",
+   "off": "0x4c28",
+   "ram": "0x80014428",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x820b0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "倉庫の整頓",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014434",
+   "off": "0x4c34",
+   "ram": "0x80014434",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8204c",
+    "0x82560",
+    "0x826f0",
+    "0x82df8"
+   ],
+   "code_refs": [],
+   "max": 27,
+   "box": "ui_label",
+   "jp": "依頼失敗による/N苦情の対応",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014450",
+   "off": "0x4c50",
+   "ram": "0x80014450",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81fe8"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "警備隊の指南役",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014460",
+   "off": "0x4c60",
+   "ram": "0x80014460",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81f84"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "幕府要人の護衛",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014470",
+   "off": "0x4c70",
+   "ram": "0x80014470",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81f20"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "罪人の捜索",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001447C",
+   "off": "0x4c7c",
+   "ram": "0x8001447c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81ebc"
+   ],
+   "code_refs": [],
+   "max": 19,
+   "box": "ui_label",
+   "jp": "江戸城周辺の/N警備",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014490",
+   "off": "0x4c90",
+   "ram": "0x80014490",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81d2c"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "天竺便の荷揚げ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800144A0",
+   "off": "0x4ca0",
+   "ram": "0x800144a0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81c00"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "新田開墾",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800144AC",
+   "off": "0x4cac",
+   "ram": "0x800144ac",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81a70"
+   ],
+   "code_refs": [],
+   "max": 27,
+   "box": "ui_label",
+   "jp": "深川掘り割りの/N補修工事",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800144C8",
+   "off": "0x4cc8",
+   "ram": "0x800144c8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81a0c"
+   ],
+   "code_refs": [],
+   "max": 15,
+   "box": "ui_label",
+   "jp": "長者屋敷の警備",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800144D8",
+   "off": "0x4cd8",
+   "ram": "0x800144d8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8187c",
+    "0x819a8",
+    "0x81b9c",
+    "0x81cc8",
+    "0x81e58"
+   ],
+   "code_refs": [],
+   "max": 23,
+   "box": "ui_label",
+   "jp": "護身術講座の/N指南役",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800144F0",
+   "off": "0x4cf0",
+   "ram": "0x800144f0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81818",
+    "0x81944",
+    "0x81b38",
+    "0x81df4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "喧嘩の仲裁",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800144FC",
+   "off": "0x4cfc",
+   "ram": "0x800144fc",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x817b4",
+    "0x818e0",
+    "0x81ad4",
+    "0x81c64",
+    "0x81d90"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "町内の巡回",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014508",
+   "off": "0x4d08",
+   "ram": "0x80014508",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x81750"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "町内の掃除",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014514",
+   "off": "0x4d14",
+   "ram": "0x80014514",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x84034"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "妖刀村雨",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014520",
+   "off": "0x4d20",
+   "ram": "0x80014520",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x84000"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "賢者之石",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001452C",
+   "off": "0x4d2c",
+   "ram": "0x8001452c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83fcc"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "舶来時計",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014538",
+   "off": "0x4d38",
+   "ram": "0x80014538",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83f64"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "蒔絵硯箱",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014544",
+   "off": "0x4d44",
+   "ram": "0x80014544",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83f30"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "銅製香炉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014550",
+   "off": "0x4d50",
+   "ram": "0x80014550",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83efc"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "竹内文献",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001455C",
+   "off": "0x4d5c",
+   "ram": "0x8001455c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83ec8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "信楽の椀",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014568",
+   "off": "0x4d68",
+   "ram": "0x80014568",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83e94"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "舶来家具",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014574",
+   "off": "0x4d74",
+   "ram": "0x80014574",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83cf4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "静小太刀",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014580",
+   "off": "0x4d80",
+   "ram": "0x80014580",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83b88"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "西洋菓子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8001458C",
+   "off": "0x4d8c",
+   "ram": "0x8001458c",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83a50"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "写楽の絵",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:80014598",
+   "off": "0x4d98",
+   "ram": "0x80014598",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x83a1c"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "蘭学辞典",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800145A4",
+   "off": "0x4da4",
+   "ram": "0x800145a4",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x839e8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "五輪の書",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800145B0",
+   "off": "0x4db0",
+   "ram": "0x800145b0",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x837e0"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "手ぬぐい",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800145BC",
+   "off": "0x4dbc",
+   "ram": "0x800145bc",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x837ac"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "懐石料理",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800145C8",
+   "off": "0x4dc8",
+   "ram": "0x800145c8",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x835a4"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "師宣の絵",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:800145D4",
+   "off": "0x4dd4",
+   "ram": "0x800145d4",
+   "pool": "items_events",
+   "u32_ptrs": [
+    "0x8353c"
+   ],
+   "code_refs": [],
+   "max": 9,
+   "box": "ui_label",
+   "jp": "かんざし",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009BF6C",
+   "off": "0x8c76c",
+   "ram": "0x8009bf6c",
+   "pool": "nav_labels",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x1a04c",
+     "0x1a054",
+     "addiu"
+    ]
+   ],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "計画",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009BF74",
+   "off": "0x8c774",
+   "ram": "0x8009bf74",
+   "pool": "nav_labels",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x1a06c",
+     "0x1a074",
+     "addiu"
+    ]
+   ],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "道場",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009BF7C",
+   "off": "0x8c77c",
+   "ram": "0x8009bf7c",
+   "pool": "nav_labels",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x1a090",
+     "0x1a098",
+     "addiu"
+    ]
+   ],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "江戸",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009BF84",
+   "off": "0x8c784",
+   "ram": "0x8009bf84",
+   "pool": "nav_labels",
+   "u32_ptrs": [],
+   "code_refs": [
+    [
+     "0x1a0a8",
+     "0x1a0b0",
+     "addiu"
+    ]
+   ],
+   "max": 4,
+   "box": "ui_label",
+   "jp": "終了",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009BFC4",
+   "off": "0x8c7c4",
+   "ram": "0x8009bfc4",
+   "pool": "dojo_labels",
+   "u32_ptrs": [
+    "0x75254"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "資金",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009BFCC",
+   "off": "0x8c7cc",
+   "ram": "0x8009bfcc",
+   "pool": "dojo_labels",
+   "u32_ptrs": [
+    "0x75250"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "何　を",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009BFD4",
+   "off": "0x8c7d4",
+   "ram": "0x8009bfd4",
+   "pool": "dojo_labels",
+   "u32_ptrs": [
+    "0x7524c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "誰　に",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C120",
+   "off": "0x8c920",
+   "ram": "0x8009c120",
+   "pool": "battle_labels",
+   "u32_ptrs": [
+    "0x765c4"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "battle_label",
+   "jp": "奥義",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C128",
+   "off": "0x8c928",
+   "ram": "0x8009c128",
+   "pool": "battle_labels",
+   "u32_ptrs": [
+    "0x765bc"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "battle_label",
+   "jp": "押す",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C130",
+   "off": "0x8c930",
+   "ram": "0x8009c130",
+   "pool": "battle_labels",
+   "u32_ptrs": [
+    "0x765b4"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "battle_label",
+   "jp": "迎撃",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C138",
+   "off": "0x8c938",
+   "ram": "0x8009c138",
+   "pool": "battle_labels",
+   "u32_ptrs": [
+    "0x765a8"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "battle_label",
+   "jp": "立斬り",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C140",
+   "off": "0x8c940",
+   "ram": "0x8009c140",
+   "pool": "battle_labels",
+   "u32_ptrs": [
+    "0x765a4"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "battle_label",
+   "jp": "敗北",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C148",
+   "off": "0x8c948",
+   "ram": "0x8009c148",
+   "pool": "battle_labels",
+   "u32_ptrs": [
+    "0x765a0"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "battle_label",
+   "jp": "勝利",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C150",
+   "off": "0x8c950",
+   "ram": "0x8009c150",
+   "pool": "battle_labels",
+   "u32_ptrs": [
+    "0x7659c"
+   ],
+   "code_refs": [],
+   "max": 4,
+   "box": "battle_label",
+   "jp": "登場",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C1C8",
+   "off": "0x8c9c8",
+   "ram": "0x8009c1c8",
+   "pool": "actors",
+   "u32_ptrs": [
+    "0x80f44"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "悪漢",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C1D0",
+   "off": "0x8c9d0",
+   "ram": "0x8009c1d0",
+   "pool": "actors",
+   "u32_ptrs": [
+    "0x80f18"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "サテラ",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C1D8",
+   "off": "0x8c9d8",
+   "ram": "0x8009c1d8",
+   "pool": "actors",
+   "u32_ptrs": [
+    "0x80f08"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "魔由羅",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C1E0",
+   "off": "0x8c9e0",
+   "ram": "0x8009c1e0",
+   "pool": "actors",
+   "u32_ptrs": [
+    "0x80f04"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "炎羅",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C1E8",
+   "off": "0x8c9e8",
+   "ram": "0x8009c1e8",
+   "pool": "actors",
+   "u32_ptrs": [
+    "0x80ee8",
+    "0x80f5c"
+   ],
+   "code_refs": [],
+   "max": 4,
+   "box": "ui_label",
+   "jp": "麗琳",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C20C",
+   "off": "0x8ca0c",
+   "ram": "0x8009c20c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81040"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "無尽堂",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C214",
+   "off": "0x8ca14",
+   "ram": "0x8009c214",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x8103c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "西洋堂",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C21C",
+   "off": "0x8ca1c",
+   "ram": "0x8009c21c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81038"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "天満宮",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C224",
+   "off": "0x8ca24",
+   "ram": "0x8009c224",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81034"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "刀　匠",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C22C",
+   "off": "0x8ca2c",
+   "ram": "0x8009c22c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81030"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "養生所",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C234",
+   "off": "0x8ca34",
+   "ram": "0x8009c234",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x8102c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "茶　屋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C23C",
+   "off": "0x8ca3c",
+   "ram": "0x8009c23c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81028"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "浅草寺",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C244",
+   "off": "0x8ca44",
+   "ram": "0x8009c244",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81024"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "文化堂",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C24C",
+   "off": "0x8ca4c",
+   "ram": "0x8009c24c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81020"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "越後屋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C254",
+   "off": "0x8ca54",
+   "ram": "0x8009c254",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x8101c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "升　屋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C25C",
+   "off": "0x8ca5c",
+   "ram": "0x8009c25c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81018"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "現　場",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C264",
+   "off": "0x8ca64",
+   "ram": "0x8009c264",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81014"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "め　組",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C26C",
+   "off": "0x8ca6c",
+   "ram": "0x8009c26c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81010"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "万　屋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C274",
+   "off": "0x8ca74",
+   "ram": "0x8009c274",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x8100c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "品　川",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C27C",
+   "off": "0x8ca7c",
+   "ram": "0x8009c27c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81008"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "新　宿",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C284",
+   "off": "0x8ca84",
+   "ram": "0x8009c284",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81004"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "浅　草",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C28C",
+   "off": "0x8ca8c",
+   "ram": "0x8009c28c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81000"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "日本橋",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C294",
+   "off": "0x8ca94",
+   "ram": "0x8009c294",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x80ffc"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "麻　布",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C29C",
+   "off": "0x8ca9c",
+   "ram": "0x8009c29c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x80ff8"
+   ],
+   "code_refs": [],
+   "max": 11,
+   "box": "ui_label",
+   "jp": "幕　府",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2A8",
+   "off": "0x8caa8",
+   "ram": "0x8009c2a8",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x811c0"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "狭山流",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2B0",
+   "off": "0x8cab0",
+   "ram": "0x8009c2b0",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81198"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "明石流",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2B8",
+   "off": "0x8cab8",
+   "ram": "0x8009c2b8",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81170"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "月島流",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2C0",
+   "off": "0x8cac0",
+   "ram": "0x8009c2c0",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81148"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "芦屋流",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2C8",
+   "off": "0x8cac8",
+   "ram": "0x8009c2c8",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x81120"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "端島流",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2D0",
+   "off": "0x8cad0",
+   "ram": "0x8009c2d0",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x810f8"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "徳山流",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2D8",
+   "off": "0x8cad8",
+   "ram": "0x8009c2d8",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83f98"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "西陣織",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2E0",
+   "off": "0x8cae0",
+   "ram": "0x8009c2e0",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83e60"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "闘不破",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2E8",
+   "off": "0x8cae8",
+   "ram": "0x8009c2e8",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83e2c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "ドレス",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2F0",
+   "off": "0x8caf0",
+   "ram": "0x8009c2f0",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83df8"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "地球儀",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C2F8",
+   "off": "0x8caf8",
+   "ram": "0x8009c2f8",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83dc4"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "西洋鏡",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C300",
+   "off": "0x8cb00",
+   "ram": "0x8009c300",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83d90"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "長崎絵",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C308",
+   "off": "0x8cb08",
+   "ram": "0x8009c308",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83d5c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "斬馬刀",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C310",
+   "off": "0x8cb10",
+   "ram": "0x8009c310",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83d28"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "青竜刀",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C318",
+   "off": "0x8cb18",
+   "ram": "0x8009c318",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83cc0"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "虎徹",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C320",
+   "off": "0x8cb20",
+   "ram": "0x8009c320",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83c8c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "包丁",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C328",
+   "off": "0x8cb28",
+   "ram": "0x8009c328",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83c58"
+   ],
+   "code_refs": [],
+   "max": 3,
+   "box": "ui_label",
+   "jp": "釘",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C32C",
+   "off": "0x8cb2c",
+   "ram": "0x8009c32c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83c24"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "倍命丹",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C334",
+   "off": "0x8cb34",
+   "ram": "0x8009c334",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83bf0"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "反魂丹",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C33C",
+   "off": "0x8cb3c",
+   "ram": "0x8009c33c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83bbc"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "万金丹",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C344",
+   "off": "0x8cb44",
+   "ram": "0x8009c344",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83b54"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "お汁粉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C34C",
+   "off": "0x8cb4c",
+   "ram": "0x8009c34c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83b20"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "栗餅",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C354",
+   "off": "0x8cb54",
+   "ram": "0x8009c354",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83aec"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "田楽",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C35C",
+   "off": "0x8cb5c",
+   "ram": "0x8009c35c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83ab8"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "団子",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C364",
+   "off": "0x8cb64",
+   "ram": "0x8009c364",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x839b4"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "兵学書",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C36C",
+   "off": "0x8cb6c",
+   "ram": "0x8009c36c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83980"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "人情本",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C374",
+   "off": "0x8cb74",
+   "ram": "0x8009c374",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x8394c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "洒落本",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C37C",
+   "off": "0x8cb7c",
+   "ram": "0x8009c37c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83918"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "滑稽本",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C384",
+   "off": "0x8cb84",
+   "ram": "0x8009c384",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x838e4"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "振袖",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C38C",
+   "off": "0x8cb8c",
+   "ram": "0x8009c38c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x838b0"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "長裃",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C394",
+   "off": "0x8cb94",
+   "ram": "0x8009c394",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x8387c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "羽織",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C39C",
+   "off": "0x8cb9c",
+   "ram": "0x8009c39c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83848"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "留袖",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3A4",
+   "off": "0x8cba4",
+   "ram": "0x8009c3a4",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83814"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "小袖",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3AC",
+   "off": "0x8cbac",
+   "ram": "0x8009c3ac",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83778"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "天ぷら",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3B4",
+   "off": "0x8cbb4",
+   "ram": "0x8009c3b4",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83744"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "焼き魚",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3BC",
+   "off": "0x8cbbc",
+   "ram": "0x8009c3bc",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83710"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "うどん",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3C4",
+   "off": "0x8cbc4",
+   "ram": "0x8009c3c4",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x836dc"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "握り飯",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3CC",
+   "off": "0x8cbcc",
+   "ram": "0x8009c3cc",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x836a8",
+    "0x83a84"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "お茶",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3D4",
+   "off": "0x8cbd4",
+   "ram": "0x8009c3d4",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83674"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "稽古場",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3DC",
+   "off": "0x8cbdc",
+   "ram": "0x8009c3dc",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83640"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "屋敷",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3E4",
+   "off": "0x8cbe4",
+   "ram": "0x8009c3e4",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x8360c"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "霊木刀",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3EC",
+   "off": "0x8cbec",
+   "ram": "0x8009c3ec",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x835d8"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "涼炉",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3F4",
+   "off": "0x8cbf4",
+   "ram": "0x8009c3f4",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83570"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "三味線",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C3FC",
+   "off": "0x8cbfc",
+   "ram": "0x8009c3fc",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x83508"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "琵琶",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C404",
+   "off": "0x8cc04",
+   "ram": "0x8009c404",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x834d4"
+   ],
+   "code_refs": [],
+   "max": 7,
+   "box": "ui_label",
+   "jp": "鉄下駄",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C40C",
+   "off": "0x8cc0c",
+   "ram": "0x8009c40c",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x834a0"
+   ],
+   "code_refs": [],
+   "max": 3,
+   "box": "ui_label",
+   "jp": "櫛",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "exe:8009C410",
+   "off": "0x8cc10",
+   "ram": "0x8009c410",
+   "pool": "places_items",
+   "u32_ptrs": [
+    "0x8346c"
+   ],
+   "code_refs": [],
+   "max": 2,
+   "box": "ui_label",
+   "jp": "紅",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

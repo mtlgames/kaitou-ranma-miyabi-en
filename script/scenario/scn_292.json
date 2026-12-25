@@ -1,0 +1,129 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 292,
+ "size": 1340,
+ "empty_ff": 0,
+ "entries": [
+  {
+   "id": "scn:292:000",
+   "off": "0x1cc",
+   "max": 252,
+   "speaker": "大工の棟梁",
+   "box": "dialogue",
+   "jp": "#2＜大工の棟梁＞#0/Nおや、/N新十郎さんじゃないですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:292:001",
+   "off": "0x208",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "どうしたんですか？/Nこんなところで。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:292:002",
+   "off": "0x24a",
+   "max": 252,
+   "speaker": "大工の棟梁",
+   "box": "dialogue",
+   "jp": "#2＜大工の棟梁＞#0/Nもうお戻りになるんで？",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:292:003",
+   "off": "0x290",
+   "max": 252,
+   "speaker": "大工の棟梁",
+   "box": "dialogue",
+   "jp": "#2＜大工の棟梁＞#0/Nどうするんだい？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:292:004",
+   "off": "0x30a",
+   "max": 252,
+   "speaker": "大工の棟梁",
+   "box": "dialogue",
+   "jp": "#2＜大工の棟梁＞#0/Nそれでいいんだね？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:292:005",
+   "off": "0x35a",
+   "max": 252,
+   "speaker": "大工の棟梁",
+   "box": "dialogue",
+   "jp": "#2＜大工の棟梁＞#0/Nありがとよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:292:006",
+   "off": "0x384",
+   "max": 252,
+   "speaker": "大工の棟梁",
+   "box": "dialogue",
+   "jp": "#2＜大工の棟梁＞#0/Nお金が足りないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:292:007",
+   "off": "0x3fa",
+   "max": 252,
+   "speaker": "大工の棟梁",
+   "box": "dialogue",
+   "jp": "#2＜大工の棟梁＞#0/N新十郎さんに、/N力仕事は無理だよ。/N力がついたら手伝ってくれよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:292:008",
+   "off": "0x458",
+   "max": 252,
+   "speaker": "大工の棟梁",
+   "box": "dialogue",
+   "jp": "#2＜大工の棟梁＞#0/Nもうないよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:292:009",
+   "off": "0x48c",
+   "max": 252,
+   "speaker": "大工の棟梁",
+   "box": "dialogue",
+   "jp": "#2＜大工の棟梁＞#0/N手伝ってくれるって？/Nそいつは助かる。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:292:010",
+   "off": "0x4de",
+   "max": 252,
+   "speaker": "大工の棟梁",
+   "box": "dialogue",
+   "jp": "#2＜大工の棟梁＞#0/Nそれじゃ、/Nよろしく頼むぜ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

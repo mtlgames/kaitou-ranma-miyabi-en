@@ -1,0 +1,173 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 182,
+ "size": 1598,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:182:000",
+   "off": "0x108",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、美人番付の最終結果/N……どうでした？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:001",
+   "off": "0x158",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nご・う・か・く……！/Nうふふっ、/N優勝してしまいました。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:002",
+   "off": "0x1b0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0表彰式には、新十郎さんも/N一緒に来てくださいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:003",
+   "off": "0x28e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、/N優勝おめでとうございます。/Nご感想は？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:004",
+   "off": "0x2e2",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N私が江戸一番の美人だなんて、/N嬉しいような怖いような、/N不思議な気持ちよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:005",
+   "off": "0x348",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nそうですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:006",
+   "off": "0x372",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0僕は『江戸娘』って/N淑乃さんのためにあるような/N言葉だと思いますけど。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:007",
+   "off": "0x3c8",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nそ、そうかしら……？/Nいやだ、新十郎さんたら。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:008",
+   "off": "0x416",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0その気にさせないで/Nくださいな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:009",
+   "off": "0x442",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nだって、/N本当に優勝したんだから、/Nいいじゃありませんか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:010",
+   "off": "0x49e",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N私は、この噂で楯岡道場が/N評判になってくれれば……と/N思っただけですよ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:011",
+   "off": "0x502",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N美人番付で優勝した美女が/N指南してくれる道場……か。/N門弟が集まりそうですね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:012",
+   "off": "0x572",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/Nでしょう？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:013",
+   "off": "0x598",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nまあ、不純な動機の人は、/Nみんな淑乃さんが/N追い出しちゃいそうだけど。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:182:014",
+   "off": "0x600",
+   "max": 252,
+   "speaker": "琴原淑乃",
+   "box": "dialogue",
+   "jp": "#1＜琴原淑乃＞#0/N新十郎さん！/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

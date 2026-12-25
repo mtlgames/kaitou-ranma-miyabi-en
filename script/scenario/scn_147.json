@@ -1,0 +1,151 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 147,
+ "size": 1086,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:147:000",
+   "off": "0xec",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nグッドモーニング！/Nシンジュウロー。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:001",
+   "off": "0x12a",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nあっ、サテラさん。/Nどうしましたか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:002",
+   "off": "0x16c",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/N実はですネェ。/N私のグランパー、古い本を/Nコレクションしているね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:003",
+   "off": "0x1c4",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そこで私、お土産として/Nグランパーの欲しい本を/Nプレゼントしたいね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:004",
+   "off": "0x212",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nどんな本なんですか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:005",
+   "off": "0x244",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/N剣に関する本ね。/Nでも、私たち本屋さんが/Nどこにあるか知らない。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:006",
+   "off": "0x29a",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "そこで、シンジュウローに/N案内して欲しいネ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:007",
+   "off": "0x2d0",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N本屋巡りか…。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:008",
+   "off": "0x2fc",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/N一日中というわけでは/Nありません。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:009",
+   "off": "0x334",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "仕事の合間につきあって/Nくれればいいんですよ。/Nお願いね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:010",
+   "off": "0x378",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/N空いている時間を/Nうまく利用すれば、/Nなんとかなるかな？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:011",
+   "off": "0x3ca",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "わかりました。/Nお引き受けしましょう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:147:012",
+   "off": "0x3fa",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nサンキュー、/Nシンジュウロー。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

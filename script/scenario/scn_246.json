@@ -1,0 +1,63 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 246,
+ "size": 448,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:246:000",
+   "off": "0x70",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0藤城小春は突然学問に/N目覚めたようだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:246:001",
+   "off": "0xa2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0以前は嫌っていたはずの書物を/N毎日むさぼるように/N読みあさっている。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:246:002",
+   "off": "0xf2",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0このままいくと、/Nいずれは希代の学者と/Nなるだろう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:246:003",
+   "off": "0x132",
+   "max": 252,
+   "speaker": "藤城小春",
+   "box": "dialogue",
+   "jp": "#1＜藤城小春＞#0/N西洋の学問って凄いのね。/N日本も負けていられないわ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:246:004",
+   "off": "0x182",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0あたし、/N立派な学者になるんだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

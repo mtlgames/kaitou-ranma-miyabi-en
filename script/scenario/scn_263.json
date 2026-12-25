@@ -1,0 +1,52 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 263,
+ "size": 460,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:263:000",
+   "off": "0x60",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0遊び人として/N浮き名を流した穂村武丸も、/Nとうとう年貢の納め時。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:263:001",
+   "off": "0xac",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0彼は結婚し、/N所帯を持つついでに、/N家業の材木屋も継がされる/Nことになった。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:263:002",
+   "off": "0x104",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "#0今では、/N以前の遊びぶりが嘘のように、/Nすっかり真面目な若旦那と/Nなっている。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:263:003",
+   "off": "0x15e",
+   "max": 252,
+   "speaker": "穂村武丸",
+   "box": "dialogue",
+   "jp": "#1＜穂村武丸＞#0/Nやれやれ、/N俺もとうとう人生の墓場か。/Nまあ、それもいいけどね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

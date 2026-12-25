@@ -1,0 +1,74 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 138,
+ "size": 652,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:138:000",
+   "off": "0xd2",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/N御免。/N新十郎殿はおられるか？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:138:001",
+   "off": "0x11e",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nまた事件ですか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:138:002",
+   "off": "0x148",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/Nそうだ。再び、あの不審な輩が/N出没したという噂が飛び交うよ/Nうになってな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:138:003",
+   "off": "0x1ac",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "今回は前回よりも警備を強化す/Nることとなり、道場に在籍する/N剣士全員で巡回にあたってもら/Nう。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:138:004",
+   "off": "0x210",
+   "max": 252,
+   "speaker": "楯岡新十郎",
+   "box": "dialogue",
+   "jp": "#3＜楯岡新十郎＞#0/Nわかりました。/Nお任せください。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:138:005",
+   "off": "0x24a",
+   "max": 252,
+   "speaker": "城門の武士",
+   "box": "dialogue",
+   "jp": "#2＜城門の武士＞#0/Nうむ。/Nでは、頼んだぞ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}

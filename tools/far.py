@@ -10,15 +10,20 @@ from pathlib import Path
 SECTOR = 2048
 
 
-def entries(data):
+def slot_entries(data):
+    """All non-zero (index, sector, byte_size) entries before the first entry's sector.
+    Skips empty mid-table slots such as MG2.FAR slots 3..13 (sector=130, size=0)."""
     end = struct.unpack_from("<I", data, 0)[0] * SECTOR
     out = []
     for pos in range(0, end, 8):
         sector, size = struct.unpack_from("<II", data, pos)
-        if not size:
-            break
-        out.append((sector, size))
+        if size:
+            out.append((pos // 8, sector, size))
     return out
+
+
+def entries(data):
+    return [(sector, size) for _, sector, size in slot_entries(data)]
 
 
 def read(path):

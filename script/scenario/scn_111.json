@@ -1,0 +1,184 @@
+{
+ "source": "SCENARIO.FAR",
+ "entry": 111,
+ "size": 1508,
+ "empty_ff": 1,
+ "entries": [
+  {
+   "id": "scn:111:000",
+   "off": "0xb8",
+   "max": 252,
+   "speaker": "黒ずくめの男",
+   "box": "dialogue",
+   "jp": "#2＜黒ずくめの男＞#0/N計画の方は予定通りに進行して/Nいるのか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:001",
+   "off": "0x104",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nええ、ワタシたちがんばって/Nマス。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:002",
+   "off": "0x144",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "ただ、やはり将軍に近づくのは/N容易ではないのデス。/N分かってもらいたいデス。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:003",
+   "off": "0x19e",
+   "max": 252,
+   "speaker": "黒ずくめの男",
+   "box": "dialogue",
+   "jp": "#2＜黒ずくめの男＞#0/N契約は、契約だ。/N我々は君たちの流儀に合わせて/Nあげているのだが……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:004",
+   "off": "0x208",
+   "max": 252,
+   "speaker": "アルフレッド",
+   "box": "dialogue",
+   "jp": "#2＜アルフレッド＞#0/N要は、期限までに事を済ませて/Nしまえばいいんだろう？/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:005",
+   "off": "0x260",
+   "max": 252,
+   "speaker": "黒ずくめの男",
+   "box": "dialogue",
+   "jp": "#2＜黒ずくめの男＞#0/Nそれで、吉報を心待ちにして/Nいる我が殿が納得すると/N思うのか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:006",
+   "off": "0x2c2",
+   "max": 252,
+   "speaker": "アルフレッド",
+   "box": "dialogue",
+   "jp": "#2＜アルフレッド＞#0/Nふっ、譲り合いと思いやりが/N美徳の国と聞いていたが、/Nなかなか言うじゃないか。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:007",
+   "off": "0x334",
+   "max": 252,
+   "speaker": "黒ずくめの男",
+   "box": "dialogue",
+   "jp": "#2＜黒ずくめの男＞#0/N関係ない。/N……面倒は嫌いだ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:008",
+   "off": "0x376",
+   "max": 252,
+   "speaker": "グレッグ",
+   "box": "dialogue",
+   "jp": "#2＜グレッグ＞#0/Nその件については、/N詳しい書簡を作成する。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:009",
+   "off": "0x3c0",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "それで、我々の仕事ぶりを/N納得してもらえると思う。/N尾張のキングには、/Nそう伝えておいて欲しい。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:010",
+   "off": "0x42e",
+   "max": 252,
+   "speaker": "黒ずくめの男",
+   "box": "dialogue",
+   "jp": "#2＜黒ずくめの男＞#0/N了解した。/Nくれぐれも遅延の/Nなきように……。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:011",
+   "off": "0x480",
+   "max": 252,
+   "speaker": "",
+   "box": "dialogue",
+   "jp": "さらばだっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:012",
+   "off": "0x49a",
+   "max": 252,
+   "speaker": "サテラ",
+   "box": "dialogue",
+   "jp": "#2＜サテラ＞#0/Nふう、あの人どうも苦手デス。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:013",
+   "off": "0x4d4",
+   "max": 252,
+   "speaker": "アルフレッド",
+   "box": "dialogue",
+   "jp": "#2＜アルフレッド＞#0/Nまあ、スパイとなれば/Nあれぐらいでなければ/Nつとまりませんがね。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:014",
+   "off": "0x538",
+   "max": 252,
+   "speaker": "グレッグ",
+   "box": "dialogue",
+   "jp": "#2＜グレッグ＞#0/N我々もぼーっとしてると、/N後ろからばっさり、なんて事に/Nなりかねんからな。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  },
+  {
+   "id": "scn:111:015",
+   "off": "0x5a2",
+   "max": 252,
+   "speaker": "アルフレッド",
+   "box": "dialogue",
+   "jp": "#2＜アルフレッド＞#0/N注意するさ、はははっ。/P",
+   "en": "",
+   "status": "todo",
+   "notes": ""
+  }
+ ]
+}
