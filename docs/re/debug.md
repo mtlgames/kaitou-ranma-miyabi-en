@@ -32,11 +32,22 @@ Dojo: Start opens 記録 / 呼出 / 設定; Square the stat table; R1 the side s
 ## Proof bytes
 
 Script scenes use an opcode hash. The other scenes use one byte that differs from every other non-script scene,
-picked from RAM dumps (not a named variable). If a change to the EXE moves one, dump each scene's RAM at two
-late frames and pick again.
+picked by `tools/debug/flags.py` from RAM dumps of all of them on the original and on the marker build, so it doesn't
+depend on the text. If `check_phase2.py` misses a scene that its picture shows, run flags.py again and put its
+suggestions in `scene_table.py`.
+
+## Scenes for the text boxes
+
+`tools/debug/box_shots.tsv` names a scene, a string and a frame for every box in `docs/boxes.tsv`;
+`tools/box_shots.py` boots them and finds the string in the picture. Warps that are only used there: `town_bag` (the
+bag filled), `dojo_week` (orders given and the turn ended: ticker, week-end balloons), `album_full` and `extra_full`
+(everything unlocked). `tools/debug/shot.py SCENE:FRAMES:MASH` shoots any scene of the marker build,
+`trace.lua` logs the script position, `freeram.lua` finds unused RAM and `guard.lua` watches the font and strings.
+
+A script warped to directly has no window if it relies on the script before it to open one (080, 300, 314): its text
+sits at the top left on the original disc too.
 
 ## Not reached
 
-Week-end events after every member has orders, shop or item lists with items in them, album pictures and the
-extra menu's unlocked entries (need clear data), mode 11's ending flow. Ending scripts and every dialogue
+Mode 11's ending flow. Ending scripts and every dialogue
 string are reachable by script number and `view.py`. Add a scene when a later phase needs one.

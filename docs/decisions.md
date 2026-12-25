@@ -17,3 +17,5 @@ All of D1-D8 came from the owner's standing answers for unattended runs (harness
 | D7 | 2026-12-13 | Existing saves / memory cards / savestates | user supplies, none | None provided; build the debug tool as usual. |
 | D8 | 2026-12-13 | Review agent for independent reviews | this agent, other | Replaced by D9. `claude` (harness setting). Git identity already set; don't change it. |
 | D9 | 2026-12-25 | Review agent for independent reviews | - | `antigravity:gemini-4-neon-high` (harness setting; wins over anything else here). |
+| D10 | 2026-12-25 | Text font and renderer (the agent's default, owner may change it) | 8 px half-width BIOS letters; proportional font | Proportional, Ark Pixel 12px (OFL 1.1): about 40 letters a line instead of 30, and it matches the 16 px line height. |
+| D11 | 2026-12-25 | Item names wider than the bag's 76 px column (the agent's default) | abbreviate; one column; scroll the selected name | Translate in full first. If names don't fit, change the list to one column or scroll the selected name (D4: engine work before abbreviations). |

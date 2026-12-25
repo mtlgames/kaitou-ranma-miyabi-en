@@ -8,4 +8,11 @@ One line each: the reference file it belongs in, then the fact.
 - references/setup.md: `emu.py --selfcheck` presses Start at frame 900 by default; this PS1 game sits on a memory-card message that ignores Start, so selfcheck needs `--frames 1200 --mash-key cross`.
 - scripts/doctor.py: any `$SKILL` in AGENTS.md (even in prose explaining what it means) fails the instructions check; the template's own line 3 trips it, so rephrase it when filling the template.
 - scripts/setup_repo.py: `--rom` takes one file; a multi-file disc (cue + several .bin) needs rom.sha1 written by hand, one line per file.
+- scripts/emu.py + assets/warp.lua.template: the library reads MASH before the warp script runs, so a mash set inside warp.lua never presses anything; queue the presses with L.press.
+- scripts/emu.py: it runs scripts from another folder, so `dofile` of a repo path fails; pass a second `--script` instead.
+- references/platform-ps1.md: armips replaces `equ` names in any letter case, also inside labels (a label `widths` breaks when `WIDTHS` is a -strequ name).
+- references/platform-ps1.md §marker: a script VM can hide jumps in several opcodes; recompute them all before the marker build, or some scripts show no text. Test: grow every message by a different size and compare each jump's target instruction.
+- references/pipeline.md §Marker: finding the marker text in the frame by the font's own pixels (tools/findtext.py) proves 29 boxes in 20 s without anyone reading shots; shoot only the frames near the known one.
+- references/pipeline.md §Marker: overwrite each relocated string's old place with "!": jp_left.py then reports only real leftovers, and a missed pointer shows on screen.
+- references/emulator-qa.md §Debug tool: scene proof bytes picked on the original can depend on the text (cursor position); pick them from dumps of the original and the marker build together.
 - SKILL.md / status.json template: a harness re-runs `check` without a POSIX shell (Windows), so `$SKILL`, `$(...)` and single quotes don't work there; point each check at a `tools/*.py` wrapper that imports `skill.py`.

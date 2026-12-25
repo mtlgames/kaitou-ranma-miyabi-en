@@ -31,6 +31,31 @@ def read(path):
     return [data[s * SECTOR:s * SECTOR + n] for s, n in entries(data)]
 
 
+def rebuild(data, new):
+    """The archive with entries replaced ({slot index: bytes}); later entries move, empty slots keep pointing at the
+    entry that follows them. Unchanged input gives back the same bytes."""
+    slots = [struct.unpack_from("<II", data, pos) for pos in range(0, struct.unpack_from("<I", data, 0)[0] * SECTOR, 8)]
+    last = max(i for i, (_, size) in enumerate(slots) if size)
+    table, body = bytearray(data[:slots[0][0] * SECTOR]), bytearray()
+    first = sector = slots[0][0]
+    for i, (old, size) in enumerate(slots):
+        if i > last and not (size == 0 and old):
+            break
+        blob = new.get(i, data[old * SECTOR:old * SECTOR + size])
+        struct.pack_into("<II", table, 8 * i, sector, len(blob))
+        if i in new:
+            body += blob + b"\0" * (-len(blob) % SECTOR)
+        elif size:
+            span = size + (-size % SECTOR)
+            body += data[old * SECTOR:old * SECTOR + span].ljust(span, b"\0")
+        if i == last:
+            end = len(body) - (-len(blob) % SECTOR)
+        sector = first + len(body) // SECTOR
+    if len(data) % SECTOR:  # the original's last entry isn't padded either
+        del body[end:]
+    return bytes(table + body)
+
+
 def main():
     cmd, path = sys.argv[1], sys.argv[2]
     data = Path(path).read_bytes()

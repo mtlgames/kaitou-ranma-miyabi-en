@@ -11,9 +11,9 @@ Shift-JIS (cp932). Control codes inside strings:
 | `/N` | line break | verified (renderer 0x8001864C) |
 | `/P` | end of message (wait, clear) | verified |
 | `#0`..`#5` | colour | verified in renderer; which colour is which: guess |
-| `&nnn` | follows a choice list; digits (`&060`) | guess: timeout in seconds or frames |
-| `<` + 1 byte | treated like `/` (two bytes) by the glyph-cache pass | guess |
-| single ASCII byte | drawn as its full-width form: code + 0x821F (0x80018A0C) | verified by reading the code, not yet on screen |
+| `&nnn` | pause of nnn frames | verified (0x80018E6C, 0x80019A80) |
+| `<` + digit | letter size: times 1-8 | verified (0x80018E6C) |
+| single ASCII byte | drawn as its full-width form: code + 0x821F (0x80018A0C) | verified by reading the code; the English build replaces it (engine.md) |
 
 `#` followed by 0x32-0x39 is rewritten when a colour flag is set (0x800188F8).
 
@@ -27,13 +27,15 @@ A choice is one message: prompt, then `/N`-separated options, ended by `&060`.
 - Opcodes 0x00-0x23: dispatch table at 0x80084408. 0xFF: message text (handler 0x8002CB80),
   NUL-terminated, NUL-padded to even. 11,257 non-empty messages, 685 KB, about 283,000 full-width characters.
 - Instruction pointer at `gp+0xE24`, opcode `gp+0xE2C`, length `gp+0xE2D` (fetch 0x8002EC8C).
-- Only opcode **0x12** jumps: `ip += s16 at +2`, relative to the start of the 0x12 instruction. Every other
-  handler advances by `length`. All 2,672 jumps (221 backwards) land on instruction boundaries
-  (`tools/check_phase1.py`). So text can change length if those offsets are recomputed.
-- An instruction is at most 255 bytes, so one message is at most 252 bytes of text (guess: longer messages
-  need an engine change or splitting into two messages).
-- Scripts load at 0x800F8000 (ip reset, 0x8002A540); largest today 27,116 bytes. What lies above is not
-  yet checked: **the size limit is unknown** (phase 5).
+- Three opcodes jump, each by an s16 relative to the start of its instruction: **0x12** always (at +2; 2,672 jumps),
+  **0x18** (at +4; 133) and **0x1C** (at +6; 1,907) if a variable matches. A 0x1C with 0x10 at +3 is a switch of
+  (value, jump) pairs from +4. All 4,712 targets are instruction boundaries; `tools/insert.py` recomputes them when
+  text changes length (`tests/test_insert.py` checks every one). Every other handler advances by `length`.
+- 0x14 opens a window, 0x15 empties the backlog, 0x16 after a message makes it a choice, 0x1B sets a variable
+  (0x8009D970 + 2n), 0x23 calls the item, money and place menus (sub-operations at 0x800129E4).
+- An instruction is at most 255 bytes, so one message is at most 251 bytes of text and a NUL.
+- Scripts load at 0x800F8000 (ip reset, 0x8002A540) and may fill the RAM up to 0x80100000: 32,768 bytes. The largest is
+  080 with 27,116.
 
 ## Other text (verified: `tools/extract.py verify`)
 
@@ -66,11 +68,12 @@ zero duplicate Unicode mappings, byte-exact roundtrip verified by `tests/test_ex
 - Glyphs are cached in VRAM one per character (0x80018BAC); string splitter 0x8001864C, glyph pass 0x8001885C.
 - Screen 320x240. Dialogue box (verified, `work/qa/recon7/f012000.png`): 16 px cells, speaker line plus
   3 text lines. The script's longest line is 25 characters (which box that is: unknown).
-- English at 16 px per letter gives about 16 letters per line, so the engine needs a half-width or
-  variable-width renderer (phase 5).
+- The English build draws one-byte, variable-width letters instead: [engine.md](engine.md).
 
 ## Free space
 
 - Disc: rebuilt with mkpsxiso, so archives can grow; each `.FAR` table holds sector and byte size.
+- RAM: 0x800F17E8-0x800F7FFF, after the game's own glyphs, is never touched (`tools/debug/freeram.py` over the debug
+  scenes); the English font and the EXE/MG strings live there.
 - EXE zero runs: 4,203 bytes at 0x80094051, 1,441 at 0x8009CA5F, 1,056 at 0x8009B3CC (**guess**: that
   they are unused at run time is not checked).

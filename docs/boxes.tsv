@@ -1,0 +1,35 @@
+# group	wrap	line_max	shot	note
+dlg_frame	px	0	work/qa/shots/box_dlg_frame.png	240px, last line 232px (wait icon), 4 lines
+dlg_low	px	0	work/qa/shots/box_dlg_low.png	252px, last line 238px (wait icon), 4 lines
+dlg_tall	px	0	work/qa/shots/box_dlg_tall.png	240px, last line 232px (wait icon), 5 lines
+dlg_tall_plain	px	0	work/qa/shots/box_dlg_tall_plain.png	240px, last line 232px (wait icon), 5 lines
+dlg_right	px	0	work/qa/shots/box_dlg_right.png	224px, last line 212px (wait icon), 4 lines
+dlg_right_low	px	0	work/qa/shots/box_dlg_right_low.png	224px, last line 212px (wait icon), 3 lines with the answers that follow it
+dlg_scene_menu	px	0	work/qa/shots/box_choice_scene_menu.png	108px, one string, same window as choice_scene_menu
+dlg_start	px	0	work/qa/shots/box_dlg_start.png	240px, last line 232px (wait icon), 4 lines; drawn in the window the script before it opened
+choice_frame	px	0	work/qa/shots/box_choice_frame.png	240px, 4 lines
+choice_low	px	0	work/qa/shots/box_choice_low.png	252px, 4 lines
+choice_tall	px	0	work/qa/shots/box_dlg_tall.png	240px, 5 lines; one string, same window as dlg_tall
+choice_right_low	px	0	work/qa/shots/box_choice_right_low.png	224px, 3 lines
+choice_scene_menu	px	0	work/qa/shots/box_choice_scene_menu.png	108px, 11 lines; the window is 236px wide, but 11 lines share the 251 bytes of one message
+town_talk	px	0	work/qa/shots/box_town_talk.png	240px, last line 232px (wait icon), 4 lines
+dojo_balloon	px	0	work/qa/shots/box_dojo_balloon.png	106px, 2 lines
+town_balloon	px	0	work/qa/shots/box_town_balloon.png	106px, 2 lines, 3 at most
+memcard	px	0	work/qa/shots/box_memcard.png	190px, 3 lines
+dojo_notice	px	0	work/qa/shots/box_dojo_notice.png	156px, 2 lines
+dojo_prompt	px	0	work/qa/shots/box_dojo_prompt.png	86px, 1 line
+person	px	0	work/qa/shots/box_ticker.png	160px, only seen as the first words of a ticker message
+confirm	px	0	work/qa/shots/box_confirm.png	114px, 1 line
+item_notice	px	0	work/qa/shots/box_item_notice.png	170px, 1 line
+ticker	px	0	work/qa/shots/box_ticker.png	400px, scrolls through a 160px window
+request	px	0	work/qa/shots/box_request.png	112px, 2 lines (the second shares its row with a count: 80px)
+item	px	0	work/qa/shots/box_item.png	76px, 1 line: two columns in the bag, a price beside it in shops
+week_label	px	0	work/qa/shots/box_week_label.png	32px, 1 line in a save slot
+debug_label	px	0	work/qa/shots/box_dlg_frame.png	64px, never seen: only the developers' motion viewer (0x8004D744) draws these
+place	px	0	work/qa/shots/box_place.png	64px, 1 line above a request
+school	px	0	work/qa/shots/box_dlg_frame.png	64px, never seen: no code reads the name field at 0x800908F8
+save_title	px	0	work/qa/shots/box_week_label.png	1px, never drawn by the game: the memory-card title, full-width Shift-JIS, 32 characters
+mg_menu	px	0	work/qa/shots/box_mg_menu.png	250px, 1 line
+mg_help	px	0	work/qa/shots/box_mg_help.png	272px, 10 or 11 strings of 1 line
+mg_help_title	px	0	work/qa/shots/box_mg_help_title.png	224px, 1 line: the yabusame help's title, starts at x 80
+album_title	px	0	work/qa/shots/box_album_title.png	176px, 1 line

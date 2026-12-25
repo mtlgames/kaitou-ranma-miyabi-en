@@ -32,7 +32,6 @@ EXE_BASE = 0x8000F800  # file offset 0x800 loads at RAM 0x80010000
 MG_BASE = 0x80120000
 
 SPEAKER_RE = re.compile(r"^#\d＜([^＞]+)＞")
-CHOICE_RE = re.compile(r"&\d{3}")
 JP_CHAR_RE = re.compile(r"[\u3041-\u309f\u30a1-\u30fa\u4e00-\u9fff]")
 KANA_RE = re.compile(r"[\u3041-\u309f\u30a1-\u30fa]")
 BAD_CHAR_RE = re.compile(r"[\x00-\x1f\x7f\uff61-\uff9f\ue000-\uf8ff]")
@@ -153,6 +152,36 @@ def find_u32_ptrs(data, base, ram_lo, ram_hi, start_off=0):
         val = struct.unpack_from("<I", data, off)[0]
         if ram_lo <= val < ram_hi:
             out.setdefault(val, []).append(off)
+    return out
+
+
+# Message windows that opcode 0x14 opens: (x, y, w, h, framed) -> box name (docs/re/engine.md)
+WINDOWS = {
+    (8, 140, 312, 76, 1): "frame",
+    (16, 152, 288, 76, 0): "low",
+    (8, 136, 296, 96, 1): "tall",
+    (8, 136, 296, 96, 0): "tall_plain",
+    (72, 152, 240, 72, 0): "right",
+    (72, 164, 240, 64, 0): "right_low",
+    (28, 16, 256, 204, 0): "scene_menu",
+}
+
+
+def message_boxes(data):
+    """{message offset: box}: the window last opened before it ("start" = the one the previous script left open);
+    "choice_..." when the player picks one of its lines (opcode 0x16 follows)."""
+    out, window, pos = {}, "start", 0
+    while pos < len(data):
+        op, length = data[pos], data[pos + 1]
+        if op == 0x14 and length == 12:
+            x, y, w, h = struct.unpack_from("<4h", data, pos + 2)
+            if w > 0 or h > 0:
+                window = WINDOWS[x, y, w, h, data[pos + 11]]
+        if op == 0xFF:
+            after = pos + length
+            choice = after < len(data) and data[after] == 0x16
+            out[pos] = f"{'choice' if choice else 'dlg'}_{window}"
+        pos += length
     return out
 
 
@@ -344,18 +373,18 @@ def dump(force=False, tree=TREE):
     TBL_PATH.write_text("\n".join(tbl_lines) + "\n", encoding="utf-8", newline="\n")
 
     # 1. SCENARIO.FAR
+    scripts = far.read(tree / "SCENARIO.FAR")
     for si, size, empty_ff, msgs in scenarios:
-        entries = []
+        entries, boxes = [], message_boxes(scripts[si])
         for k, (off, length, raw, pad) in enumerate(msgs):
             jp, used = codec.decode(raw, length=len(raw))
             assert used == len(raw) and codec.encode(jp) == raw
-            box = "choice" if CHOICE_RE.search(jp) else "dialogue"
             e = {
                 "id": f"scn:{si:03d}:{k:03d}",
                 "off": f"{off:#x}",
                 "max": 252,
                 "speaker": _speaker_of(jp),
-                "box": box,
+                "box": boxes[off],
                 "jp": jp,
                 "en": "",
                 "status": "todo",

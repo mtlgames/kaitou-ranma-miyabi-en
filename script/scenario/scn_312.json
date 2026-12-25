@@ -9,7 +9,7 @@
    "off": "0xaf8",
    "max": 252,
    "speaker": "",
-   "box": "dialogue",
+   "box": "choice_right_low",
    "jp": "#0次の背景へ/N次のキャラへ/N終了",
    "en": "",
    "status": "todo",

@@ -2,10 +2,11 @@
 
     python -X utf8 build.py              # -> build/kaitou_ranma_miyabi_en.{bin,cue}
     python -X utf8 build.py --fresh      # re-extract clean dump before building
-    python -X utf8 build.py --verify     # verify output matches original Track 1 + Track 2 SHA-1
+    python -X utf8 build.py --verify     # no patches: output must match original Track 1 + Track 2 SHA-1
+    python -X utf8 build.py --marker     # -> build/marker.cue, every string shows its id at full box width
 
-Checks the dump in rom/ against rom.sha1 first. Currently an identity build (no patches yet);
-later phases patch staged files in build/disc/tree/ before repacking with mkpsxiso.
+Checks the dump in rom/ against rom.sha1 first, patches the staged files in build/<name>/tree/ (tools/insert.py),
+then repacks with mkpsxiso.
 """
 import argparse
 import hashlib
@@ -19,6 +20,8 @@ ROOT = Path(__file__).resolve().parent
 sys.path.append(str(ROOT / "tools"))
 
 import check_rom  # noqa: E402
+import insert  # noqa: E402
+import marker  # noqa: E402
 
 OUT_NAME = "kaitou_ranma_miyabi_en"
 CLEAN_DIR = ROOT / "work" / "disc"
@@ -139,7 +142,8 @@ def verify_identity(bin_path, tracks=None):
     return want_total
 
 
-def build(out_bin=None, out_cue=None, fresh=False, verify=False):
+def build(out_bin=None, out_cue=None, fresh=False, verify=False, text=None):
+    """text: None = no patches (identity), False = the English in script/, or a function entry -> text."""
     check_rom.check()
     if out_bin is None:
         out_bin = BUILD_DIR / f"{OUT_NAME}.bin"
@@ -149,8 +153,11 @@ def build(out_bin=None, out_cue=None, fresh=False, verify=False):
     if fresh or not (CLEAN_DIR / "layout.xml").is_file() or not (CLEAN_DIR / "tree").is_dir():
         unpack_disc(orig_cue(), CLEAN_DIR)
 
-    layout = stage_tree(CLEAN_DIR, STAGE_DIR)
-    # Future phases patch files in STAGE_DIR / "tree" here (unlink before writing to break hardlinks).
+    stage = STAGE_DIR.with_name(Path(out_bin).stem)  # one per output, so two builds don't share a tree
+    layout = stage_tree(CLEAN_DIR, stage)
+    if text is not None:
+        info = insert.patch_tree(stage / "tree", stage / "asm", text or None)
+        print(f"text: {info['strings']} strings, font and string pool {info['pool']} of {0x8000} bytes")
     pack_disc(layout, out_bin, out_cue)
 
     if verify:
@@ -158,14 +165,29 @@ def build(out_bin=None, out_cue=None, fresh=False, verify=False):
     return Path(out_cue), Path(out_bin)
 
 
+def override_text(spec):
+    """--set ID=TEXT (repeatable): show single strings with other text; the rest keeps its English."""
+    pairs = dict(s.split("=", 1) for s in spec)
+    return lambda entry: pairs.get(entry["id"], entry["en"])
+
+
 def main():
     ap = argparse.ArgumentParser(description="Build Kaitou Ranma Miyabi (PS1) disc image")
     ap.add_argument("--fresh", action="store_true", help="re-extract clean disc into work/disc")
-    ap.add_argument("--verify", action="store_true", help="verify rebuilt image matches original tracks")
+    ap.add_argument("--verify", action="store_true", help="identity build: no patches, output must match the dump")
+    ap.add_argument("--marker", action="store_true", help="every string shows its id at full box width (build/marker.cue)")
+    ap.add_argument("--set", action="append", default=[], metavar="ID=TEXT", help="override single strings (QA)")
     ap.add_argument("--out-bin", type=Path, default=None)
     ap.add_argument("--out-cue", type=Path, default=None)
     args = ap.parse_args()
-    cue, bin_path = build(out_bin=args.out_bin, out_cue=args.out_cue, fresh=args.fresh, verify=args.verify)
+    if args.verify and (args.marker or args.set):
+        ap.error("--verify is the build without patches")
+    text = None if args.verify else override_text(args.set) if args.set else False
+    if args.marker:
+        text = marker.marker
+        args.out_bin = args.out_bin or BUILD_DIR / "marker.bin"
+        args.out_cue = args.out_cue or args.out_bin.with_suffix(".cue")
+    cue, bin_path = build(out_bin=args.out_bin, out_cue=args.out_cue, fresh=args.fresh, verify=args.verify, text=text)
     print(f"built {cue} ({bin_path.stat().st_size} bytes)")
 
 

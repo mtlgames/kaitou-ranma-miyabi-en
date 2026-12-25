@@ -9,7 +9,7 @@
    "off": "0xb0",
    "max": 252,
    "speaker": "楯岡新十郎",
-   "box": "dialogue",
+   "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nダミーかも…。/P",
    "en": "",
    "status": "todo",

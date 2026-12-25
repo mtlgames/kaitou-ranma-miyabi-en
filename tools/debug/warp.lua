@@ -40,10 +40,19 @@ local SCENES = {
   yabusame = { extra = true, sub = 0, keys = { { 6, "circle" } } },
   kenjutsu = { extra = true, sub = 1, keys = { { 6, "circle" } } },
   album = { extra = true, sub = 2, keys = { { 6, "circle" } } },
+  album_full = { extra = true, sub = 2, unlock = true, keys = { { 6, "circle" } } },
+  extra_full = { extra = true, unlock = true, keys = { { 6, "left" }, { 120, "-" }, { 6, "down" }, { 120, "-" },
+    { 6, "left" }, { 120, "-" }, { 6, "right" }, { 120, "-" }, { 6, "right" }, { 120, "-" }, { 6, "down" } } },
   dojo_train = { mode = 1, keys = { { 6, "circle" } } },
   dojo_requests = { mode = 1, keys = { { 6, "right" }, { 20, "-" }, { 6, "circle" } } },
   town_move = { mode = 2, keys = { { 6, "circle" } } },
   town_items = { mode = 2, keys = { { 6, "right" }, { 20, "-" }, { 6, "circle" } } },
+  town_bag = { mode = 2, items = 0, keys = { { 6, "right" }, { 20, "-" }, { 6, "circle" } } }, -- town_items, full
+  dojo_week = { mode = 1, ticker = true, mash = 120, -- give both members orders, end the turn: the week runs
+    keys = { { 6, "circle" }, { 90, "-" }, { 6, "circle" }, { 90, "-" }, { 6, "circle" }, { 240, "-" },
+      { 6, "circle" }, { 90, "-" }, { 6, "circle" }, { 90, "-" }, { 6, "down" },
+      { 40, "-" }, { 6, "circle" }, { 240, "-" }, { 6, "right" }, { 40, "-" }, { 6, "right" }, { 40, "-" },
+      { 6, "circle" } } },
   dojo_end = { mode = 1, keys = { { 6, "right" }, { 20, "-" }, { 6, "right" }, { 20, "-" }, { 6, "circle" } } },
   dojo_stats = { mode = 1, keys = { { 6, "square" } } },
   dojo_sidestats = { mode = 1, keys = { { 6, "r1" } } },
@@ -83,6 +92,12 @@ local function patch()
     for i, w in ipairs(stub) do setword(STUB + 4 * (i - 1), bit.tobit(w)) end
     setword(0x8005D38C, 0x0C000000 + (STUB % 0x10000000) / 4) -- jal STUB
   end
+  if conf.ticker then -- every trained member has news: message 0 when the week brought none (0x80035894)
+    setword(0x800359A0, 0x24020000) -- addiu v0, zero, 0
+  end
+  if conf.unlock then -- the clear-data flag test at 0x8005614C always answers yes (all album pictures)
+    setword(0x80056180, 0x10000002) -- b 0x8005618C
+  end
   if conf.call then -- call a function in place of the new game's two scripts
     setword(SCRIPT0_CALL, 0x0C000000 + (conf.call % 0x10000000) / 4)
     setword(SCRIPTA5_CALL, 0)
@@ -97,7 +112,17 @@ end
 
 -- --var WMASH=40: press circle every 40 frames once the scene's presses are done (walks dialogue).
 local mash = WMASH or (conf and conf.mash)
-if mash then MASH, MASH_KEY = mash, "circle" end
+-- Queued here: the library reads its own MASH before this file runs. The gap varies, so it can't stay out of phase.
+local presses = 0
+if mash then
+  L.on_frame(function()
+    if L.route_done() then
+      presses = presses + 1
+      L.press("-", mash + presses % 4)
+      L.press("circle", 6)
+    end
+  end)
+end
 
 if conf then
   local steps = {}
@@ -141,6 +166,14 @@ L.on_frame(function(n)
     for k = 2, 5 do
       local a = bit.band(p + 0x3C * k, 0x1FFFFF)
       if m[a] == 0xFF and m[a + 1] == 0xFF then m[a], m[a + 1] = k, 0 end
+    end
+  end
+  -- conf.items (or --var WITEMS=<first item id>): 20 items in the bag, halfword ids at *0x8009CAF0 + 0xC.
+  local items = WITEMS or (conf and conf.items)
+  if items and patched and n >= 1700 and n <= 3000 and n % 20 == 0 then
+    local p = word(0x8009CAF0)
+    if bit.band(p, 0x1FFFFF) > 0x10000 then
+      for k = 0, 9 do setword(p + 0xC + 4 * k, (items + 2 * k + 1) * 0x10000 + items + 2 * k) end
     end
   end
   if SCENE_FLAG and n % 10 == 0 then

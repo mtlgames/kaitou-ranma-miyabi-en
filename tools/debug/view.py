@@ -22,7 +22,7 @@ from skill import SCRIPTS  # noqa: E402
 
 HOST = 165  # the script whose scene hosts the messages
 FIRST = 0x72  # offset of its first message
-TAIL = 0x382  # its closing instructions, kept after the injected messages
+TAIL = 16  # its closing instructions (the last bytes, wherever a build's text length puts them), kept after ours
 ROOM = 16 * 1024  # keep the buffer well inside what the largest real script uses (27 KB)
 
 
@@ -69,7 +69,7 @@ def lua_bytes(data):
 
 
 def view_data(strings, tree):
-    tail = far.read(tree / "SCENARIO.FAR")[HOST][TAIL:]
+    tail = far.read(tree / "SCENARIO.FAR")[HOST][-TAIL:]
     patch, starts = b"", []
     for _, text in strings:
         starts.append(FIRST + len(patch))
