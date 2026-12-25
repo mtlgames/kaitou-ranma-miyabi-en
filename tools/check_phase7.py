@@ -7,8 +7,10 @@ usage: python -X utf8 tools/check_phase7.py
    the ranges of docs/write-ranges.tsv and the strings and pointers the extractor knows; in the archives only the
    members that hold a string or a redrawn picture; in a script only message texts and jump distances;
 3. control codes: every built English string keeps the codes of its Japanese;
-4. leftover Japanese: the skill's jp_left.py over the built files (docs/jp-known.txt lists data that only looks it);
-5. tools/check.py (dump hash, tests, translation batches), check_phase6.py (lint, reviews, story pass, pictures);
+4. leftover Japanese: the skill's jp_left.py over the built files (docs/jp-known.txt lists data that only looks it),
+   and over the text the build moved, taken out of the repacked archives;
+5. tools/boxgate.py (the English fits its boxes), tools/check.py (dump hash, tests, lint), check_phase6.py (lint,
+   reviews, story pass, pictures);
 6. every line of docs/polish.md is ticked.
 """
 import re
@@ -21,6 +23,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT), str(ROOT / "tools")]
 
+import boxgroups  # noqa: E402
 import build as builder  # noqa: E402
 import check_phase6  # noqa: E402
 import compose  # noqa: E402
@@ -34,7 +37,6 @@ PY = [sys.executable, "-X", "utf8"]
 OLD = ROOT / "work/disc/tree"
 NEW = ROOT / "build" / builder.OUT_NAME / "tree"
 EXE_LOAD, MG_LOAD = 0x8000F800, 0x80120000
-TEXT_FILES = [insert.EXE, "MG.FAR", "SCENARIO.FAR", "GRAPH.FAR"]
 CODES = re.compile(r"&\d{3}|%[sd]|/P")  # <n (letter size) is the build's to choose: D20
 
 
@@ -148,14 +150,48 @@ def codes():
     return bad
 
 
-def japanese():
-    bad = []
-    for name in TEXT_FILES:
-        r = subprocess.run(PY + [str(Path(SKILL) / "scripts/jp_left.py"), str(NEW / name), "--orig", str(OLD / name), "--sjis",
-                                 *(["--known", "docs/jp-known.txt"] if name == insert.EXE else [])],
-                           cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8", errors="replace")
-        if r.returncode:
-            bad.append(f"{name}: " + (r.stdout + r.stderr)[-800:])
+def messages(script_data):
+    """The message texts of a script."""
+    pos = 0
+    while pos < len(script_data):
+        op, length = script_data[pos], script_data[pos + 1]
+        if op == 0xFF:
+            yield script_data[pos + 2:pos + length].split(b"\0")[0]
+        pos += length
+
+
+def payloads(tree):
+    """{name: NUL-joined text} of everything the build moved: script messages, the dialogue tables' strings and the
+    string pool behind the glyphs in GRAPH.FAR entry 5. The console reads the memory-card title as Shift-JIS, so that
+    one string stays out."""
+    docs = insert.load_docs()
+    graph = far.read(tree / "GRAPH.FAR")
+    tables = b"".join(graph[d["entry"]][int(d["text_start"], 16):] for d in docs if d["source"] == "GRAPH.FAR")
+    glyphs, _ = insert.font_and_codes((OLD / insert.EXE).read_bytes(), far.read(OLD / "GRAPH.FAR")[5])
+    title = [insert.Text().bytes(e) for d in docs if d["source"] == insert.EXE for e in d["entries"]
+             if boxgroups.group(e) == "save_title"]
+    pool = [s for s in graph[5][len(glyphs):].split(b"\0") if s not in title]
+    return {"SCENARIO.FAR messages": b"\0".join(m for s in far.read(tree / "SCENARIO.FAR") for m in messages(s)),
+            "GRAPH.FAR dialogue tables": tables,
+            "GRAPH.FAR:5 string pool": b"\0".join(pool)}
+
+
+def jp_left(label, path, *args):
+    r = subprocess.run(PY + [str(Path(SKILL) / "scripts/jp_left.py"), str(path), "--sjis", *args], cwd=ROOT,
+                       stdin=subprocess.DEVNULL, capture_output=True, text=True, encoding="utf-8", errors="replace")
+    return [] if r.returncode == 0 else [f"{label}: " + (r.stdout + r.stderr)[-800:]]
+
+
+def japanese(tree=NEW):
+    # --orig only where nothing moves: in a repacked archive it compares unrelated offsets and drops every run
+    bad = jp_left(insert.EXE, tree / insert.EXE, "--orig", str(OLD / insert.EXE), "--known", "docs/jp-known.txt")
+    bad += jp_left("MG.FAR", tree / "MG.FAR", "--orig", str(OLD / "MG.FAR"))
+    bad += jp_left("SCENARIO.FAR", tree / "SCENARIO.FAR")
+    for n, (label, text) in enumerate(payloads(tree).items()):
+        path = ROOT / "work" / f"jp_payload_{n}.bin"
+        path.write_bytes(text)
+        bad += jp_left(label, path)
+        bad += jp_left(f"{label} (kanji runs)", path, "--kanji-runs", "--min", "2")
     return bad
 
 
@@ -176,7 +212,7 @@ def main():
     if failed:
         print("FAIL: build\n  the built scripts are the Japanese ones")
     steps = {"writes": writes, "control codes": codes, "Japanese left": japanese,
-             "tests and batches": lambda: script("tools/check.py"),
+             "box gate": lambda: script("tools/boxgate.py"), "tests and lint": lambda: script("tools/check.py"),
              "lint, reviews, story pass, pictures": lambda: script("tools/check_phase6.py"), "polish": polish}
     for name, step in steps.items():
         bad = step()

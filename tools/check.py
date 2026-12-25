@@ -3,7 +3,7 @@
     python -X utf8 tools/check.py
 
 Exits non-zero on the first failing step. Steps whose inputs don't exist yet (no tests/, no
-script/ batches) are skipped with a note, so the check stays green through the early phases.
+script/, no box shots) are skipped with a note, so the check stays green through the early phases.
 """
 import os
 import subprocess
@@ -26,10 +26,14 @@ def main():
         run("tests", py + ["-m", "pytest", "-q", "tests"])
     else:
         print("== tests: none yet (tests/ missing)")
-    if os.path.isfile(os.path.join(ROOT, "tools", "batches.py")) and os.path.isdir(os.path.join(ROOT, "work", "tl")):
-        run("batches", py + ["tools/batches.py", "check"])
+    if os.path.isdir(os.path.join(ROOT, "script")):
+        run("lint", py + ["tools/batches.py", "lint"])
+        if os.path.isdir(os.path.join(ROOT, "work", "qa", "shots")):
+            run("boxes", py + ["tools/boxgate.py"])
+        else:
+            print("== boxes: no shots yet (tools/box_shots.py)")
     else:
-        print("== batches: no translation batches yet")
+        print("== lint: no script yet (script/ missing)")
     print("check: ok")
 
 
