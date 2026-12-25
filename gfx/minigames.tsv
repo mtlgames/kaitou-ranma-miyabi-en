@@ -21,7 +21,6 @@ MG1/0000.000	-	112,16,16,16	digit_y	7
 MG1/0000.000	-	128,16,16,16	digit_y	8
 MG1/0000.000	-	144,16,16,16	digit_y	9
 MG1/0000.000	192,38,16,17	192,38,16,16	pts_y	pts
-MG1/0000.000	192,56,16,17	192,56,16,16	pts_y	pts
 MG1/0000.000	0,64,80,46	0,66,79,42	ready_y	Ready
 MG1/0000.006	0,192,80,32	-	button	Start
 MG1/0000.006	4,224,72,24	-	button_small	Start
@@ -58,8 +57,8 @@ MG2/0001.002	-	0,200,48,24	call	Ready
 MG2/0001.002	-	48,200,24,24	call_left	:
 MG2/0001.002	-	72,200,24,24	call_word	Next
 MG2/0001.002	-	96,200,24,24	call_left	!
-MG2/0001.002	-	120,200,24,24	call_word	Your
-MG2/0001.002	-	144,200,24,24	call_word	rank
+MG2/0001.002	-	120,200,23,24	call_right	Your
+MG2/0001.002	-	146,200,22,24	call_left_word	rank
 MG2/0001.002	-	0,224,24,24	call_cell	5
 MG2/0001.002	-	24,224,24,24	call_cell	3
 MG2/0001.002	-	72,224,24,24	call_word	hits
@@ -123,4 +122,4 @@ MG0/0000@800	67,59,72,12	66,57,74,15	bubble	Shooting Gallery
 MG0/0000@800	67,83,64,12	66,81,66,15	bubble	Photo Studio
 MG0/0000@800	67,107,53,12	66,105,55,15	bubble	Dojo
 MG0/0000@800	139,107,41,12	138,105,43,15	bubble	Exit
-MG0/0000@8a20	162,145,90,20 215,177,17,5	162,143,84,22	plank_dark	Extras Menu
+MG0/0000@8a20	162,145,90,20 215,177,17,5	166,143,90,22	plank_dark	Extras Menu

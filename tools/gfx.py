@@ -519,6 +519,17 @@ def mastery_card(disc):
         sys.exit(f"MG2/0000.{MASTERY:03d}: {moved} quarters of the Full Mastery card found, expected 30")
 
 
+def your_rank_layout(disc):
+    """In the Sword Lesson's 'Your rank' speech balloon (MG2/0000 sub 1), the two 24x24 cells sit 36 px apart for the
+    original kanji (判 定). Put them edge to edge (24 px apart, same midpoint) so 'Your rank' reads with a natural space."""
+    blob = disc.node("MG2", 0).sub(1).blob
+    want = [(0x8C4, bytes.fromhex("200003201818c890"), 0x1D), (0x8D4, bytes.fromhex("2000030e1818c878"), 0x11)]
+    for off, expect, new_hi in want:
+        if blob[off:off + 8] != expect:
+            sys.exit(f"MG2/0000.001+{off:#x}: unexpected bytes {blob[off:off + 8].hex()}, expected {expect.hex()}")
+        blob[off + 3] = new_hi
+
+
 def patch_tree(tree):
     """Redraw everything in gfx/ inside the tree; returns the number of images."""
     disc = Disc(tree)
@@ -527,6 +538,7 @@ def patch_tree(tree):
         names += apply(disc, group)
     names += staff_roll(disc)
     mastery_card(disc)
+    your_rank_layout(disc)
     names += pack_sprites(disc)  # last: it fills the room the other rows leave on the sheets
     for archive, new in disc.changed().items():
         path = Path(tree) / f"{archive}.FAR"

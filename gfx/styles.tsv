@@ -2,7 +2,7 @@ style	font	ink	edge	paper	leading	squeeze	align
 label	PTSansNarrow-Bold.ttf 12	14,12,10,8,6,4,2,1	-	0	0	86	center middle
 label_left	PTSansNarrow-Bold.ttf 12	14,12,10,8,6,4,2,1	-	0	0	84	left middle
 small	PTSansNarrow-Bold.ttf 10	14,12,10,8,6,4,2,1	-	0	0	84	center middle
-stat	PTSansNarrow-Bold.ttf 10	12,9,6,3,2,1	-	0	0	73	left middle
+stat	PTSansNarrow-Regular.ttf 8	6,1	-	0	0	66	center middle
 date	PTSansNarrow-Bold.ttf 13	14,12,10,8,6,4,2,1	-	0	0	88	center middle
 digit	PTSansNarrow-Bold.ttf 15	14,12,10,8,6,4,2,1	-	0	0	100	center middle
 plaque	PTSansNarrow-Bold.ttf 13	11,10,8,7,5,3,1	-	14	0	90	center middle turn
@@ -45,6 +45,8 @@ call_left	Anton-Regular.ttf 17	4,3,2,1	-	0	0	75	left middle
 plank_big	KaushanScript-Regular.ttf 24	3,2,1	-	rows:1,2,3,13	0	80	center middle
 plank	PTSansNarrow-Bold.ttf 15	3,2,1	-	rows:1,2,3,4,13	0	80	center middle
 call_word	PTSansNarrow-Bold.ttf 14	4,3,2,1	-	0	0	80	center middle
+call_right	PTSansNarrow-Bold.ttf 14	4,3,2,1	-	0	0	80	right middle
+call_left_word	PTSansNarrow-Bold.ttf 14	4,3,2,1	-	0	0	80	left middle
 select	Anton-Regular.ttf 14	14,15	-	11	0	85	center middle
 bubble	PTSansNarrow-Bold.ttf 13	12,4,3,2,1	-	15	0	75	center middle
 plank_dark	PTSansNarrow-Bold.ttf 17	4,3,2,1	-	rows:1,2,3,4	0	75	center middle

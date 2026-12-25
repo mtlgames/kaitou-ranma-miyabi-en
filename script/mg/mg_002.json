@@ -23,7 +23,7 @@
    "max": 27,
    "box": "mg_help",
    "jp": "　　　「剣術指南の遊び方」",
-   "en": "      How to Play Sword Lesson",
+   "en": "          How to Play Sword Lesson",
    "status": "done",
    "notes": ""
   },
@@ -213,7 +213,7 @@
    "max": 34,
    "box": "mg_help",
    "jp": "　　　#7×#4ボタン　→　「#7下#4」",
-   "en": "      #7×#4 button  →  \"#7Low#4\"",
+   "en": "      #7×#4  button  →  \"#7Low#4\"",
    "status": "done",
    "notes": ""
   }

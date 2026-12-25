@@ -1,0 +1,23 @@
+# Strings verified unreachable in docs/re/engine.md and docs/re/text.md (id<TAB>reason)
+exe:800123E4	save_title: memory-card block title read as full-width Shift-JIS by the PS1 BIOS console screen, never drawn by the game
+exe:80013974	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:80013980	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:8001398C	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:80013998	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:8009C120	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:8009C128	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:8009C130	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:8009C138	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:8009C140	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:8009C148	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:8009C150	debug_label: drawn only by the developers' motion viewer (0x8004D744)
+exe:8009C2A8	school: no code reads the name field at 0x800908F8
+exe:8009C2B0	school: no code reads the name field at 0x800908F8
+exe:8009C2B8	school: no code reads the name field at 0x800908F8
+exe:8009C2C0	school: no code reads the name field at 0x800908F8
+exe:8009C2C8	school: no code reads the name field at 0x800908F8
+exe:8009C2D0	school: no code reads the name field at 0x800908F8
+scn:131:069	literal /NFACE placeholder in the original script
+scn:131:073	literal /NFACE placeholder in the original script
+scn:131:075	literal /NFACE placeholder in the original script
+scn:131:095	literal /NFACE placeholder in the original script

@@ -98,7 +98,7 @@ def wrap(text, full, last, scale=1):
                 break
             n, cost, _ = best[j]
             if end:
-                cost += STUB_COST if i and px < full * 0.15 else 0
+                cost += STUB_COST if i and (px < full * 0.15 or j - i == 1) else 0
             else:
                 cost += (full - px) ** 2
             options.append((n + 1, cost, j))

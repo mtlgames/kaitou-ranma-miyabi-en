@@ -231,6 +231,24 @@ letter_px:			; not "widths": armips replaces equ names in any case
 	.incbin CODES
 .endarea
 
+; ---- Two-column item bag (two identical copies): shift left into the margin, widen gap and highlight bar (76 px names). ----
+.org 0x800382BC
+	lui	t0,0x4C			; col 0 x = 76 (was 88)
+	lui	t0,0xA0			; col 1 x = 160 (was 168; 8 px gap after 76 px, clears scroll arrow)
+.org 0x800383E0
+	lui	t0,0x4C
+	lui	t0,0xA0
+.org 0x8003841C
+	addiu	a2,zero,0x4E		; highlight width = 78 (was 64)
+.org 0x8003E240
+	lui	t0,0x4C
+	lui	t0,0xA0
+.org 0x8003E364
+	lui	t0,0x4C
+	lui	t0,0xA0
+.org 0x8003E3A0
+	addiu	a2,zero,0x4E
+
 .include "asm/menu.asm"
 
 .close
