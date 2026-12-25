@@ -352,7 +352,7 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nやめて！　あれは愛なんかじゃ/Nないわ。純真だった麗琳は/Nだまされたのよ。/P",
-   "en": "Stop it! Don't call that affection. I, Reirin, was innocent, and I was deceived.",
+   "en": "Stop it! Don't call that affection. I was innocent, and I was deceived.",
    "status": "done",
    "notes": ""
   },
@@ -363,7 +363,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "魔王信長の墓に近づくために、/N麗琳を利用したんだわ。/P",
-   "en": "You used me, Reirin, to get close to the grave of Nobunaga, the Demon King.",
+   "en": "You used me to get close to the grave of Nobunaga, the Demon King.",
    "status": "done",
    "notes": ""
   },
@@ -407,7 +407,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "麗琳は、その一族。/Nそれなのに、/Nこの男を信長の墓に近づけて/Nしまった。/P",
-   "en": "I, Reirin, am of that clan. And yet I let this man come near Nobunaga's grave.",
+   "en": "I am of that clan. And yet I let this man come near Nobunaga's grave.",
    "status": "done",
    "notes": ""
   },

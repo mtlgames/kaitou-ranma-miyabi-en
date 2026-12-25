@@ -99,7 +99,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ふふふっ、いやですわ、/Nわたくしったら、慣用句と/N間違えてしまいましたわ。/P",
-   "en": "Hee hee, oh dear. How silly of me--I mistook it for the figure of speech.",
+   "en": "Hee hee, oh dear. How silly of me--I thought you meant the other kind of stalling.",
    "status": "done",
    "notes": ""
   },
@@ -385,7 +385,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい！/P",
-   "en": "Y-Yes, sir!",
+   "en": "Y-yes!",
    "status": "done",
    "notes": ""
   },
@@ -572,7 +572,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい。/P",
-   "en": "Y-Yes, sir.",
+   "en": "Y-yes...",
    "status": "done",
    "notes": ""
   },

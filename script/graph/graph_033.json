@@ -648,7 +648,7 @@
    "speaker": "真壁重蔵",
    "box": "dojo_dialogue",
    "jp": "#1＜真壁重蔵＞#0/N断る！！　新十郎殿には、/N道場主として、他にやるべき事/Nがあるのではないか？/P",
-   "en": "I refuse!! Shinjuro-dono, does the master of a dojo not have other duties?",
+   "en": "I refuse. Shinjuro-dono, does the master of a dojo not have other duties?",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -900,7 +900,7 @@
    "speaker": "真壁重蔵",
    "box": "dojo_dialogue",
    "jp": "#1＜真壁重蔵＞#0/N断る！/P",
-   "en": "I refuse!",
+   "en": "I refuse.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -928,7 +928,7 @@
    "speaker": "真壁重蔵",
    "box": "dojo_dialogue",
    "jp": "#1＜真壁重蔵＞#0/N断る！/P",
-   "en": "I refuse!",
+   "en": "I refuse.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1068,7 +1068,7 @@
    "speaker": "真壁重蔵",
    "box": "dojo_dialogue",
    "jp": "#1＜真壁重蔵＞#0/N来るな！！/N未熟者の面倒を見るつもりは/Nない。/P",
-   "en": "Stay back!! I will not play nursemaid to a novice.",
+   "en": "Stay back. I will not play nursemaid to a novice.",
    "status": "done",
    "notes": "",
    "pad": 2

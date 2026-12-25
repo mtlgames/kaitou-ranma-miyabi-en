@@ -143,7 +143,7 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0快刀乱麻「剣士列伝」/N瀕死の忍者/N真壁の診察/N盗み聞き　ばれちゃった/N火消しの美憐/Nやり投げ小石川/N無幻塔炎上/N真壁の叫び/Nサテラたちの真意/N大逆転の一発/N戻る",
-   "en": "Lives of the Swordsmen / The Dying Ninja / Examining Makabe / Caught Eavesdropping / Miren the Firefighter / Sana the Javelin Thrower / Phantasm Tower Ablaze / Makabe's Cry / Satella and Company's True Aim / A Shot to Turn the Tables / Back",
+   "en": "Lives of the Swordsmen / The Dying Ninja / Examining Makabe / Caught Eavesdropping / Miren the Firefighter / Sana the Javelin Thrower / Phantasm Tower Ablaze / Makabe's Cry / What Satella's Trio Wants / A Shot to Turn the Tables / Back",
    "status": "done",
    "notes": ""
   },
@@ -231,7 +231,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0サテラたちの真意/P",
-   "en": "Satella and Company's True Aim",
+   "en": "What Satella's Trio Wants",
    "status": "done",
    "notes": ""
   },

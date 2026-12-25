@@ -1232,7 +1232,7 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nすまぬの。/P",
-   "en": "So sorry.",
+   "en": "Forgive me, my dear.",
    "status": "done",
    "notes": ""
   },
@@ -2046,7 +2046,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやめろぉ！　御影！/P",
-   "en": "Stooop! Mikage!",
+   "en": "Stop! Mikage!",
    "status": "done",
    "notes": ""
   },
@@ -2189,7 +2189,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N御影の大馬鹿野郎おお！/P",
-   "en": "Mikage, you stupid fooool!",
+   "en": "Mikage, you damn fool!",
    "status": "done",
    "notes": ""
   },

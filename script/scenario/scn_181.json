@@ -209,7 +209,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕は、淑乃さんは病気で心細く/Nなったりしないと思ってて。/Nだけど、やっぱり……。/P",
-   "en": "I thought you weren't the type to feel forlorn when you're sick, Yoshino-san. But after all...",
+   "en": "I thought you weren't the type to feel forlorn when you're sick, Yoshino-san. But I guess...",
    "status": "done",
    "notes": ""
   },
@@ -220,7 +220,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nやっぱり……なんなんです？/P",
-   "en": "After all... what?",
+   "en": "You guess... what?",
    "status": "done",
    "notes": ""
   },
@@ -231,7 +231,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやっぱり、/N淑乃さんも女の子なんだな、/Nなんて思っちゃって……/P",
-   "en": "After all, you're a girl too, Yoshino-san. That's what I caught myself thinking...",
+   "en": "I guess you really are a girl too, Yoshino-san. That's what I caught myself thinking...",
    "status": "done",
    "notes": ""
   },

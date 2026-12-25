@@ -16,6 +16,7 @@ NAMES = {
     "小石川紗奈": "Sana Koishikawa", "花房美憐": "Miren Hanabusa", "麗琳": "Reirin", "真壁重蔵": "Juzo Makabe",
     "穂村武丸": "Takemaru Homura", "兜山大悟": "Daigo Kabutoyama",
 }
+SCENE_MENU_LINE = 108  # pixels: 11 lines this long fill the 251 bytes of one message
 # every line at full width would overfill the script buffer: only the first line of a message is
 LONG_SCRIPTS = {"054", "077", "078", "079", "080", "090", "103", "313"}
 # one message shows every glyph of the font, and two and three spaces in a row
@@ -54,6 +55,8 @@ def marker(entry, limit=None):
     if entry["jp"] in NAMES:
         return NAMES[entry["jp"]]
     limit, last = (limit, limit) if limit else boxgroups.limit(entry)
+    if boxgroups.group(entry) in ("choice_scene_menu", "dlg_scene_menu"):
+        limit = last = min(limit, SCENE_MENU_LINE)
     head, out = "[" + short_id(entry["id"]) + "]", []
     parts = re.split(r"(/N)", entry["jp"])
     while len(parts) > 1 and not entext.width(re.sub(r"[^ -~]", "x", parts[-1])):

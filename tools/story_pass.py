@@ -31,7 +31,7 @@ STORY = ROOT / "work/qa/story"
 CHAPTERS, REPORTS, VERDICTS, MANIFEST = STORY / "chapters", STORY / "reports", STORY / "verdicts", STORY / "manifest.tsv"
 RULINGS = ROOT / "docs/review-rulings.tsv"
 DOCS = ["docs/story-reviewer-brief.md", "docs/synopsis.md", "docs/style-reference.md", "glossary.md"]
-ID = re.compile(r"\b(?:scn|graph|exe|mg):[0-9A-Fa-f]+(?::\d+)?\b")
+ID = re.compile(r"\b(?:scn|graph|exe|mg):[0-9A-Fa-f]+(?::[0-9A-Fa-f]+)?\b")
 
 
 def run(*cmd, **kw):

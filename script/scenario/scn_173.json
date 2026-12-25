@@ -572,7 +572,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああっと……、僕、そろそろ、/N子供達に挨拶して来ますんで、/Nその話はまた後で……。/P",
-   "en": "Uh, um... I'd better go and say hello to the children now, so let's talk about that later...",
+   "en": "Uh, um... I'd better go and say a few words to the children now, so let's talk about that later...",
    "status": "done",
    "notes": ""
   },
@@ -737,7 +737,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそ…、それじゃあ。/N僕はちょっと子供たちに挨拶/Nしてきますから、/P",
-   "en": "W-Well then, I'll just go and say hello to the children,",
+   "en": "W-Well then, I'll just go and say a few words to the children,",
    "status": "done",
    "notes": ""
   },

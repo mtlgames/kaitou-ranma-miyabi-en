@@ -267,7 +267,7 @@
    "max": 19,
    "box": "mg_menu",
    "jp": "%sのアルバムです。",
-   "en": "%s's album.",
+   "en": "Album: %s.",
    "status": "done",
    "notes": ""
   },

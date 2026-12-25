@@ -55,6 +55,8 @@ VARIABLE = r"%s"  # the name the game fills in
 PRINTF = re.compile(r"%[-+ 0#]*\d*(?:\.\d+)?[cdiouxXeEfgGs]")  # sprintf'd text: EN keeps JP's conversions in order
 HONORIFICS = {"さん": "-san", "様": "-sama", "殿": "-dono", "君": "-kun", "くん": "-kun", "ちゃん": "-chan", "先生": "-sensei"}
 NEWLINE = " / "  # a break that must stay; every other line break is compose.py's
+# Reirin speaks of herself by name, but as "I" where she tells of Mikage and Nobunaga (docs/style-reference.md)
+REIRIN_AS_I = {"scn:100:019", "scn:104:031", "scn:104:032", "scn:104:036"}
 PADS = set()  # codes that draw a blank cell (e.g. "[F4]"): placed freely, and count as blanks in the leading-blank check
 # script/*.csv and *.tsv: this game's header name for each field; a file without the id and jp columns
 # (a name map, a lookup table) is not script and is skipped.
@@ -276,6 +278,8 @@ def problems(entry, en, terms):
     en_terms = " ".join(TOKEN.sub(lambda m: " " if free(m[0]) else m[0], en).replace(NEWLINE, " ").split()).lower()
     for jps, ens, avoid in terms:
         hit = any(has_term(jp_plain, j) for j in jps)
+        if entry["id"] in REIRIN_AS_I and jps == ["麗琳"]:
+            continue
         if hit and not any(" ".join(e.split()).lower() in en_terms for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         # only where the JP names the term: "Gang" the English word is no misspelt Gangr (gloria-union-en)

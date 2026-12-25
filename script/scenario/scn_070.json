@@ -957,7 +957,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "何にせよ、新十郎殿、武丸殿、/Nお手柄だぞ。２人が時間を稼が/Nなければ、奴らは江戸城に侵入/Nしていただろう。/P",
-   "en": "Anyway, well done, Shinjuro-dono, Takemaru-dono. If you two hadn't bought us time, they'd have gotten into Edo Castle.",
+   "en": "Anyway, well done, Shinjuro-dono, Takemaru-dono. If you two hadn't bought time, they'd have gotten into Edo Castle.",
    "status": "done",
    "notes": ""
   },
@@ -968,7 +968,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N偶然ですよ……。/Nそれにこっちは戦いに負けて殺/Nされるところでした。/P",
-   "en": "It was just luck... And I lost the fight. I was about to be killed.",
+   "en": "It was just luck... Besides, we lost the fight and were about to be killed.",
    "status": "done",
    "notes": ""
   },

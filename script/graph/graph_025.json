@@ -40,7 +40,7 @@
    "speaker": "",
    "box": "dojo_line",
    "jp": "何でも仰って/Nください。",
-   "en": "Please, just tell me.",
+   "en": "Please, ask anything of me.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -570,7 +570,7 @@
    "speaker": "",
    "box": "dojo_line",
    "jp": "うん。/Nやってみる。",
-   "en": "Sure, I'll try.",
+   "en": "Sure, Reirin will try.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1614,7 +1614,7 @@
    "speaker": "",
    "box": "dojo_line",
    "jp": "うん。/Nやってみる。",
-   "en": "Sure, I'll try.",
+   "en": "Sure, Reirin will try.",
    "status": "done",
    "notes": "",
    "pad": 2
