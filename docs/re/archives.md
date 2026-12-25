@@ -11,9 +11,11 @@ in 25 of each OP and IMADIO4S).
 
 ## `.FAR` archive (verified: `tools/far.py`)
 
-Table at offset 0: `u32 start_sector, u32 byte_size` per entry, ending at a zero size. The first entry's
-sector marks the table's end. Entries are sector-aligned and contiguous (MG2 has trailing bytes after its
-last entry).
+Table at offset 0: `u32 start_sector, u32 byte_size` per entry, ending at a sentinel `(total_sectors, 0)`
+entry (the first entry's sector marks the table's end). Entries are sector-aligned and contiguous.
+`MG2.FAR` has 27 empty `(130, 0)` entries between entry 2 (sector 123) and two further entries at
+sectors 158 (2,779 bytes) and 160 (5,312 bytes), ending with `(163, 0)` — stopping at the first `size == 0`
+misses those two entries.
 
 | Archive | Entries | Content |
 |---|---|---|
