@@ -18,6 +18,12 @@ Every report line is ticked: fixed, or ruled not a bug with the reason.
   (`tools/compose.py` now keeps a line's leading spaces).
 - [x] dojo menu - "Training" left of the button's middle. Fixed: moved 1 px left instead of 3.
 
+## Script sweep on the release candidate (2026-12-26)
+
+- [x] script_316, other answer: game exception. Not a bug of ours: it is the developers' picture viewer, run only by
+  a debug menu that nothing calls, and it unpacks picture slot 0 (0x80140000) without loading it. The original does
+  the same; its leftover bytes there happen to read as a small size, ours as 2.8 MB.
+
 ## Text
 
 - [x] ch15, dojo, ch17c - dojo menu: "Training" and "Requests" cut by the neighbouring button's frame. Fixed: both
