@@ -16,3 +16,4 @@ One line each: the reference file it belongs in, then the fact.
 - references/pipeline.md §Marker: overwrite each relocated string's old place with "!": jp_left.py then reports only real leftovers, and a missed pointer shows on screen.
 - references/emulator-qa.md §Debug tool: scene proof bytes picked on the original can depend on the text (cursor position); pick them from dumps of the original and the marker build together.
 - SKILL.md / status.json template: a harness re-runs `check` without a POSIX shell (Windows), so `$SKILL`, `$(...)` and single quotes don't work there; point each check at a `tools/*.py` wrapper that imports `skill.py`.
+- references/pipeline.md §Checks: a harness may start `check` with an invalid stdin handle (Windows): any `subprocess` call that redirects stdout/stderr without `stdin=subprocess.DEVNULL` dies with WinError 6. Set it on every such call; children (emu.py, scene_states.py) then inherit a valid one.

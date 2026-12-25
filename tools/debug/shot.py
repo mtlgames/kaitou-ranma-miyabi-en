@@ -39,7 +39,7 @@ def run(spec, a, shots=None):
     if mash:
         cmd += ["--var", f"WMASH={mash}"]
     cmd += getattr(a, "extra", [])
-    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    r = subprocess.run(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True)
     return scene, r.returncode, (r.stdout + r.stderr).strip().splitlines()[-1:]
 
 

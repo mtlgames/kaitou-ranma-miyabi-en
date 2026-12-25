@@ -34,7 +34,7 @@ def dump(job):
                         "--script", str(ROOT / "tools/debug/warp.lua"), "--script", str(ROOT / "tools/debug/ramdump.lua"),
                         "--var", f"SCENE='{scene}'", "--var", f"LAST={last}",
                         "--var", f"DUMP='{(OUT / f'{build}_{scene}').as_posix()}'", "--frames", str(last + LATE)],
-                       cwd=ROOT, capture_output=True, text=True)
+                       cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True)
     return job, r.returncode
 
 

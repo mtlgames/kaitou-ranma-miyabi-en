@@ -79,8 +79,10 @@ def main():
         "smoke": [str(SCRIPTS / "emu.py"), str(cue), "--out", "work/qa/smoke", "--route", "tools/routes/boot.txt", "--smoke"],
         "tests": ["-m", "pytest", "-q", "tests/test_insert.py"],
     }
-    running = {k: subprocess.Popen(PY + v, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, text=True,
-                                   encoding="utf-8", errors="replace") for k, v in steps.items()}
+    # stdin=DEVNULL: the harness starts this check with no valid stdin handle; the children inherit this one
+    running = {k: subprocess.Popen(PY + v, cwd=ROOT, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                                   stderr=subprocess.STDOUT, text=True, encoding="utf-8", errors="replace")
+               for k, v in steps.items()}
     for name, p in running.items():
         out = p.communicate()[0]
         print(f"== {name}: exit {p.returncode}\n{out.strip()[-3500:]}")

@@ -22,7 +22,7 @@ def run(scene, frames, rom):
     subprocess.run([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"), str(ROOT / rom), "--out", str(out),
                     "--script", str(ROOT / "tools/debug/warp.lua"), "--script", str(ROOT / "tools/debug/freeram.lua"),
                     "--var", f"SCENE='{scene}'", "--var", "WMASH=40", "--frames", str(frames)],
-                   cwd=ROOT, capture_output=True, text=True)
+                   cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True)
     log = (out / "log.txt").read_text(encoding="utf-8", errors="replace").splitlines()
     filled = any("FREERAM filled" in x for x in log)
     hits = [x for x in log if "FREERAM HIT" in x]

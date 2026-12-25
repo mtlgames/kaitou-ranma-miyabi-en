@@ -24,7 +24,7 @@ def dump_disc():
     cue = next((ROOT / "rom").glob("*.cue"))
     # Relative -x: the path is written verbatim into layout.xml.
     subprocess.run([str(exe), "-x", "work/disc/tree", "-s", "work/disc/layout.xml", str(cue)],
-                   cwd=ROOT, check=True, stdout=subprocess.DEVNULL)
+                   cwd=ROOT, check=True, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL)
 
 
 def check_scripts():

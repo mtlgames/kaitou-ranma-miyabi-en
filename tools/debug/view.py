@@ -100,7 +100,7 @@ def main():
     r = subprocess.run([sys.executable, "-X", "utf8", str(Path(SCRIPTS) / "emu.py"), str(ROOT / a.rom), "--out", str(out),
                         "--script", str(ROOT / "tools/debug/warp.lua"), "--script", str(data),
                         "--script", str(ROOT / "tools/debug/viewer.lua"), "--var", "SCENE='script_%d'" % HOST,
-                        "--frames", str(frames), "--sheet"], cwd=ROOT)
+                        "--frames", str(frames), "--sheet"], cwd=ROOT, stdin=subprocess.DEVNULL)
     shown = sum(1 for line in (out / "log.txt").read_text(encoding="utf-8").splitlines() if line.startswith("SHOWN"))
     print(f"shown {shown}/{len(strings)} strings -> {out}")
     return r.returncode or (0 if shown == len(strings) else 1)

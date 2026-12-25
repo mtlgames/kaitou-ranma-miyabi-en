@@ -7,5 +7,6 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_rom_hashes():
-    r = subprocess.run([sys.executable, "-X", "utf8", "tools/check_rom.py"], cwd=ROOT, capture_output=True, text=True)
+    r = subprocess.run([sys.executable, "-X", "utf8", "tools/check_rom.py"], cwd=ROOT, stdin=subprocess.DEVNULL,
+                       capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr

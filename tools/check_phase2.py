@@ -29,7 +29,7 @@ def main():
         subprocess.run(py + ["tools/check_phase1.py"], cwd=ROOT, check=True)
     subprocess.run(py + [str(Path(SCRIPTS) / "scene_states.py"), "regen", "tools/debug/scenes.tsv", "--rom", a.rom,
                          "--warp", "tools/debug/warp.lua", "--out", "work/states", "--jobs", a.jobs],
-                   cwd=ROOT, check=True)
+                   cwd=ROOT, check=True, stdin=subprocess.DEVNULL)
     subprocess.run(py + ["tools/debug/view.py", *VIEW_IDS, "--rom", a.rom, "--tree", a.tree], cwd=ROOT, check=True)
     print("phase 2 ok")
 
