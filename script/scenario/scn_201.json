@@ -11,8 +11,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nハーイ、シンジューロー！/Nパーティー、楽しんでますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hi, Shinjuro! Are you enjoying the party?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい、おかげさまで。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, thank you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nあなたの仮装、キュートね。/N日本のオバケですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your costume is so cute! Are you a Japanese ghost?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだなんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What? What's going on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "パーティー客",
    "box": "dlg_frame",
    "jp": "#2＜パーティー客＞#0/N決闘だ！　決闘だぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A duel! It's a duel!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N宴会の席で決闘？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A duel, in the middle of a party?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nノー、困りマス！　フランス人/Nはすぐに決闘するのデス。/N彼らは感情で動きますネ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, no, this is trouble! The French, they always duel right away. They act on their emotions, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nと、止めたほうがいいかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "M-maybe I should stop them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N無意味な諍いで命を粗末にする/Nこと、許しません！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will not allow you to throw your lives away over a pointless quarrel!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ！？/N「紗奈さん……ですよね？」/N「あ、あなたは？」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Ah!? / \"Sana-san... isn't it?\" / \"Wh-who are you?\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nはい。やはり、新十郎様には/N見破られてしまいましたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I should have known you would see through me, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこの二人、なんで決闘なんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why were these two fighting a duel?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nわたくしを、どちらが踊りに/N誘うかで争っていたんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They were quarreling over which of them would ask me to dance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0どちらも、/Nお断りしましたのに。/N話を聞いてくださらなくって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I had already declined both of them. They simply would not listen.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nじゃ、僕が誘ったら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then what if I asked you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nよろこんでお受けしますわ。/Nでも、二人の手当が終わるまで/Nお待ちになってくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I would gladly accept. But please wait until I have finished treating these two.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nええと、わたくしは貴き命を/N愛する者。そう「撫子仮面」/Nとでもお呼びください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me see, I am one who loves precious life. Yes, you may call me... \"Masked Nadeshiko\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N二人も倒しておいて/N「命を愛する」というの/Nですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You knocked out two people, and you say you \"love life\"?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nご安心を。みね打ちです。/Nそれでは、新十郎様、/Nごきげんよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do not worry. I hit them with the back of the blade. And now, Shinjuro-sama, farewell.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N撫子仮面……何者？/Nどうして僕の名を？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Masked Nadeshiko... Who is she? And how did she know my name?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それはそうと、紗奈さんは/Nどこへいったんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come to think of it, where did Sana-san go?",
+   "status": "done",
    "notes": ""
   }
  ]

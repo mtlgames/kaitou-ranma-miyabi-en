@@ -11,8 +11,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/Nいらっしゃいませ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Welcome, welcome.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/Nもう、よろしいですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Will that be all?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/Nどれをご所望ですかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Which one do you desire?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/Nよろしいですかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you quite sure?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you kindly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/Nお客様、/N代金をいただきたく存じます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Honored customer, I should like to receive the payment.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/N道具置き場がいっぱいですな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your storage appears to be full.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/N結構でございます。/N人手は足りておりますので。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, thank you. I have all the help I need.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/Nもうありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is no more work, you see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/Nそうですか。/Nでは、これをお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that so? Then I would ask you to do this one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/Nよろしくお願いいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am most grateful for your help.",
+   "status": "done",
    "notes": ""
   }
  ]

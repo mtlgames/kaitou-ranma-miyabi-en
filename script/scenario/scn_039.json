@@ -11,8 +11,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nふ、ふ、ふ……見たり見たり、/N人の中に鬼っ子が一人……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, heh, heh... I see, I see. Among the humans, one lone oni child...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nむっ……貴様は！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mm... You are...!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N真壁さん、どうしたんです？/N試合が始まりますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's the matter, Makabe-san? The match is about to start.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ここで遅れると/N失格になっちゃうんですから、/N早くっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If we're late now, we'll be disqualified. Hurry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N……あ、ああ。そうだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Ah. Yes. So it is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nいずれまたお会いしようぞ。/N鬼っ子の真壁重蔵どの……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We shall meet again before long, oni child. Juzo Makabe-dono...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nくっ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kh...",
+   "status": "done",
    "notes": ""
   }
  ]

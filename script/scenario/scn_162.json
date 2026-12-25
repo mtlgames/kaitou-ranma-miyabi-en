@@ -11,8 +11,8 @@
    "speaker": "武士",
    "box": "dlg_frame",
    "jp": "#2＜武士＞#0/N御免。/N楯岡道場道場主、/N楯岡新十郎はいるか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon the intrusion. Is Shinjuro Tateoka, master of the Tateoka Dojo, here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい、何でしょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, what is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "武士",
    "box": "dlg_frame",
    "jp": "#2＜武士＞#0/N本日の評定の結果を/N申し伝える。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I bring you the result of today's council review.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "武士",
    "box": "dlg_frame",
    "jp": "#2＜武士＞#0/N評定により、楯岡道場は/N街道場「丁」と評価され、/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the council's review, the Tateoka Dojo has been rated a town dojo of grade D,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0助成金三十両が/N支給されることとなった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and is to be granted a subsidy of thirty ryo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "武士",
    "box": "dlg_frame",
    "jp": "#2＜武士＞#0/N評定では、楯岡道場の存在を/N疑問視する声もあったと聞く。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I hear there were voices on the council questioning whether the Tateoka Dojo should exist at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0街道場としての役割を十二分に/N考えて、精進せよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Think long and hard about the role of a town dojo, and be diligent.",
+   "status": "done",
    "notes": ""
   }
  ]

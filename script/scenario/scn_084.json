@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
-   "en": "",
-   "status": "todo",
+   "en": "Scenario test / M300_0.TXT / \"\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "『塔入り口』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower Entrance'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/N……はぁ、はぁ、後から後から/Nきりがないわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...*Pant, pant*... They just keep coming. There is no end to them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜修兵塾門弟＞/Nさすがに/N息が切れてきたようだな……。/N覚悟！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Running out of breath at last, I see... Prepare to die!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/Nこれが限界ですね。/N新十郎さん、後を頼みます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is my limit. Shinjuro-san, I leave the rest to you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "『塔入り口』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower Entrance'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/N……はあ、はあ、この人たち、/N後から後からきりがないわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...*Pant, pant*... These people just keep coming and coming!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜修兵塾門弟＞/Nさすがに/N息が切れてきたようだな……。/N覚悟！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Running out of breath at last, I see... Prepare to die!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/Nもうダメ。/N……新十郎、ごめん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I can't go on. ...Sorry, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "『塔入り口』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower Entrance'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/N……はぁ、はぁ、この方々、/N後から後から、/Nきりがないですわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...*Pant, pant*... My, these people simply keep on coming, don't they?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜修兵塾門弟＞/Nさすがに/N息が切れてきたようだな……。/N覚悟！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Running out of breath at last, I see... Prepare to die!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/Nああ、もう限界です。/N新十郎さま、ごめんなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I'm at my limit. Forgive me, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "『塔入り口』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower Entrance'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/N……はあ、はあ、こいつら、/N後から後からきりがない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...*Pant, pant*... This lot just keeps on comin'.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜修兵塾門弟＞/Nさすがに/N息が切れてきたようだな……。/N覚悟！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Running out of breath at last, I see... Prepare to die!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nこれまでか。/N……新の字、悪い。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So this is it. ...Sorry, Shinny.",
+   "status": "done",
    "notes": ""
   }
  ]

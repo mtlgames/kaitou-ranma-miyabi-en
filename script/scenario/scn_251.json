@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小石川紗奈は/N医者として活動している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana Koishikawa is working as a doctor.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0この頃、蝦夷で大規模な反乱が/N起こり、幕府は軍を派遣して/Nこれを鎮圧。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Around this time a great rebellion broke out in Ezo, and the shogunate sent an army to put it down.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0紗奈は医師として、/Nその戦場に向かった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana went to the battlefield as a physician.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そして野戦診療所を築き、/N敵味方の区別なく負傷者を/N手当したという。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There, it is said, she set up a field hospital and treated the wounded without asking which side they were on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N怪我をされた方に、/N敵も味方もありません。/N同じ人間ではないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When someone is injured, there is no friend or foe. Are we not all human beings?",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "端島平四郎",
    "box": "dlg_frame",
    "jp": "#2＜端島平四郎＞/N#0新十郎殿、新十郎殿は/Nおられるか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-dono! Is Shinjuro-dono here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0あ、裏の長屋の端島さん。/Nどうしたんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Hashima-san, from the tenement out back. What's the matter?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "端島平四郎",
    "box": "dlg_frame",
    "jp": "#2＜端島平四郎＞/N#0ああ、新十郎殿が道場主に/Nなったと聞いてな。/N売り込みに参ったのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, I heard that you had become the master of this dojo, Shinjuro-dono. So I have come to sell my services.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0売り込み？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your services?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "端島平四郎",
    "box": "dlg_frame",
    "jp": "#2＜端島平四郎＞/N#0ああ、拙者、剣術指南の師範の/N口を探しておってなぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye. I have been looking for a post as a sword instructor, you see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0鉄舟斎殿が出奔した今、/Nよい機会と思ったのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now that Tesshusai-dono has run off, I thought it was a fine opportunity.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0……そうなんですか。/Nた、助かります。/Nよろしくお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Is that so? Th-That'd be a big help. I look forward to working with you.",
+   "status": "done",
    "notes": ""
   }
  ]

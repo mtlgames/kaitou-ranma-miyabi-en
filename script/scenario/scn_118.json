@@ -11,8 +11,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nうわわわー、すっごーい。/Nこんなのまで/Nつくっちゃったんだぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoooa, wooow! You even went and built something like thiiis?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああ、強くなるためには絶対/N必要だと思ったからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. I figured we absolutely needed it if we're going to get stronger.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N楯岡道場の地下にこんなところ/Nがあるなんて、きっとだれも/N知らないでしょうね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am certain nobody knows that there is a place like this beneath the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nここでならどんなにどんちゃん/N騒ぎしたって、近所から苦情も/N来ないだろうね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Down here, we can whoop it up as loud as we like, and the neighbors won't ever complain!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこらっ、神聖な道場で/N宴会だなんて、許すわけ/Nないじゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! There's no way I'm allowing drinking parties in a sacred dojo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nええー、けちー。/N新の字のけちー。いけずー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Awww, spoilsport! Shinny's a spoiiilsport! Meanie!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何て言ったってゆるさない/Nからねー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Say what you like, I'm not going to allow iiit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "で、紗奈さんはどうですか？/Nこの特訓場の感想は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So, how about you, Sana-san? What do you think of this training hall...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nええ、とってもよい感じです。/Nこれなら外に悲鳴が漏れること/Nもありませんしね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I like it very much. After all, no screams will be heard outside from down here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあは、あははは。/Nそ、そうですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahah, ahahaha... Th-That's true, I guess.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0Ａコース/NＢコース/NＣコース/NＤコース",
-   "en": "",
-   "status": "todo",
+   "en": "Course A / Course B / Course C / Course D",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうだい、武丸は。/N身が引き締まる思いだろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you say, Takemaru? Makes you want to stand up straight, doesn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nこんなに立派なものになるとは/N思いも寄らなかったぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I never dreamed it'd turn out as grand as this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "これなら、さぼるのも/Nほどほどにしとかないと/Nもったいないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "With this, it'd be a waste if I didn't keep my slackin' off within reason.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N武丸さん、それはどういう/N意味かしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru-san, just what do you mean by that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nあは、あはは、はははは。/N聞いてたんですか、淑乃さん。/N趣味が悪いなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahah, ahaha, hahahaha! You heard that, Yoshino-san? Eavesdroppin' ain't nice, y'know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうですか、兜山さん。/Nこれで兜山さんの念願も/N叶いましたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you think, Kabutoyama-san? Now your dearest wish has come true.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nなんと、すばらしい/Nこれならもっと修練に身が/N入ると言うものだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why, this is splendid! Now I can throw myself into my training all the more.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ありがとう新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You have my thanks, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいつもだと、この後に……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And what usually comes next is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nさあ、初稽古といこうでは/Nないか。新十郎殿。/Nいざ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, let us have our very first practice here, Shinjuro-dono! Have at you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいざ、って言われてもねえ。/Nとほほお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "\"Have at me\", he says... Oh, brotherrr.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N真壁さんはどうおもいます？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you think, Makabe-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nふむふむ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm, hm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……もしもーし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Hellooo? Anybody home?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N抜け穴を調べてくる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will check the secret passage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあいかわらず、何考えてるか/N分かんないなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As usual, I have no idea what he's thinking...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "抜け穴？　そんなの聞いて/Nないぞお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Secret passage? Nobody told me about thaaat!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうだい、麗琳？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you say, Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nわああああ、すごおおい。/Nこれが新しい秘密基地なのお？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Waaah, amaaazing! Is this our new secret hideooout?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああ、そうだよ。/N飛んだり跳ねたりの多い麗琳に/Nはちょうどいいとおもうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, it sure is. You're always jumping and bouncing around, so I think it's just right for you, Reirin.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nありがとう、新十郎先生。/N麗琳もっともーっともーーっと/Nがんばるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you, Shinjuro-sensei! Reirin will try even, eeeven haaarder!",
+   "status": "done",
    "notes": ""
   }
  ]

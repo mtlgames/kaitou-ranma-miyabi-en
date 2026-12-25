@@ -11,8 +11,8 @@
    "speaker": "め組の仁平",
    "box": "dlg_frame",
    "jp": "#2＜め組の仁平＞#0/N御免ください。/N若様はいらっしゃいますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me. Is the young master in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこんにちは、仁平さん。/N今日は、どうなさいました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Nihei-san. What brings you here today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "め組の仁平",
    "box": "dlg_frame",
    "jp": "#2＜め組の仁平＞#0/N知っていらっしゃいますか？/N例の盗賊団がこの麻布に出没す/Nるようになったのを。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Have ya heard, young master? Those thieves have started turnin' up here in Azabu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N例の盗賊団って？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Which thieves do you mean?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "め組の仁平",
    "box": "dlg_frame",
    "jp": "#2＜め組の仁平＞#0/Nほら、うちの親分がお話した/Nじゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You know, the ones our boss told ya about.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "仮面の盗賊団ではなくて、/Nべっぴんの盗賊団！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not the masked bandits. The gorgeous ones!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ～！　思い出しましたよ。/Nあの美術品ばっかり狙う盗賊/Nですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ohh! Now I remember. The thieves who only go after works of art, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "め組の仁平",
    "box": "dlg_frame",
    "jp": "#2＜め組の仁平＞#0/Nそう、それですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's it, that's them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そいでね、/Nそんな噂が広まったもんだか/Nら、その盗賊を一目見ようと/P",
-   "en": "",
-   "status": "todo",
+   "en": "So, ya see, now that the rumor's gone around, every man in town wants a peek at 'em,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "町の男どもが用もないのに夜/Nの町をうろつくようになっち/Nまったんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and they've all taken to wanderin' the streets at night with no business bein' there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ、/N僕も見てみたいなぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha, I wouldn't mind a look at them myself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "め組の仁平",
    "box": "dlg_frame",
    "jp": "#2＜め組の仁平＞#0/N冗談じゃありませんよ！/N奉行所は本気でその盗賊団を/N捕まえようとしているのに、/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's no joke! The magistrate's men are serious about catching those thieves,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "野次馬が邪魔で思うように/N動けないんですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but they can hardly move for all the gawkers in the way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それでウチに野次馬を取り締/Nまるようにと依頼が来たんで/Nすよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So they've asked us to keep the gawkers in line.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ただ、数が数だけに我々だけ/Nでは手に負えないんで、楯岡/Nのみなさんにも手伝っていた/Nだこうと思いましてね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only there's so many of 'em, we can't handle it alone. We were hopin' you folks at the Tateoka Dojo would lend a hand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですか。わかりました。/Nお手伝いしますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. All right, we'll help you out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "みんなには僕から後で言って/Nおきますから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll tell the others about it later.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "め組の仁平",
    "box": "dlg_frame",
    "jp": "#2＜め組の仁平＞#0/Nそいつぁ、ありがてぇ。/Nそれじゃ、さっそく今夜から/Nよろしく頼みますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Much obliged to ya! We'll be countin' on you from tonight, then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美人だってわかる盗賊って、/Nどんな格好を/Nしているんだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thieves you can tell are beautiful... What in the world do they wear?",
+   "status": "done",
    "notes": ""
   }
  ]

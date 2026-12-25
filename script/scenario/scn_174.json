@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ、すごい人込みだ。/N淑乃さん、見つかるかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, what a crowd. I wonder if I'll be able to find Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0な、なんの音だ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What was that noise?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "花見客",
    "box": "dlg_frame",
    "jp": "#2＜花見客＞#0/N酔っ払いが川に落ちたぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A drunk's fallen in the river!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "酔っ払い",
    "box": "dlg_frame",
    "jp": "#2＜酔っ払い＞#0/Nた、助けてくれ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "H-Help me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nた、大変だ！/Nだれか助けにいかないと……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-This is bad! Somebody has to go and save him...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0って、ど、どうしてみんな僕を/N見るんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, wh-why is everybody looking at me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0他に泳げる人っていないの？/Nわ、わかりましたよ、/N僕が助けに行きますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Isn't there anyone else who can swim? A-All right, all right, I'll go and save him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ええい、こうなりゃヤケだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Argh, here goes nothing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0うーっ、冷たい！/Nさ、つかまって。いきますよ。/Nよし、引っ張りあげて！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, it's cold! Here, hold on to me. Off we go. All right, pull him up!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0わっ！　ブクブクブク……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! *Glub, glub, glub*...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれ、ここはどこだ？/N僕はいったい……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Where am I? What happened to me...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nお目覚めですか、新十郎さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you awake, Shinjuro-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nし、淑乃さん！？/Nそうか、僕は川に落ちた/N酔っ払いを助けに……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yoshino-san!? Oh, right, I went to save that drunk who fell in the river...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ハ、ハクション！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-Achoo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N春とはいっても、水練には/N早すぎですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It may be spring, but it is much too early for swimming practice.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それも二本差しのまま/N飛び込むなんて！/P",
-   "en": "",
-   "status": "todo",
+   "en": "And to jump in with both swords still at your waist!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいやあ、/N「すみません。心配をかけて」/N「大丈夫ですよ」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, well... / \"I'm sorry I made you worry\" / \"I'm all right\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さんには、もう少し/Nしっかりしてもらわないと。/N寒くありません？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You really must be a little more dependable, Shinjuro-san. Are you not cold?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nええ、平気です。/Nこうしてると暖かいから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, I'm fine. It's warm like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N困った道場主さん。しかたない/Nわね、もう少しこのまま花見を/N楽しみますか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a troublesome dojo master. Very well, shall we stay like this a little longer and enjoy the blossoms?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N本当に、/Nしっかりしてください。/N道場主さん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, do pull yourself together, Mister Dojo Master!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nもっ、もちろんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "O-Of course I will.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でも、もうしばらく/Nこうしてていいですか？/Nさ、寒くって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But could we stay like this a little longer? I'm, um, c-cold...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nふふっ、はいはい。/Nしょうのない道場主さんね。/N先が思いやられますわ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh, yes, yes. What a hopeless dojo master you are. I do worry for the future...",
+   "status": "done",
    "notes": ""
   }
  ]

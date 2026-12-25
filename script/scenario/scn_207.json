@@ -11,8 +11,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。/N何でしょうか、紗奈さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes? What is it, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N突然の話で/N申し訳ないのですが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry this is so sudden,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0明日、私の家まで/N来ていただけませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "but could you come to my home tomorrow?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-huh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/N明日？　う～ん、どうしよう？/N「絶対に行きます」/N「ちょっと用事が……」",
-   "en": "",
-   "status": "todo",
+   "en": "Tomorrow? Hmm, what should I do? / \"I'll be there, no matter what.\" / \"I've got something to do...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N絶対に行きますよ。/Nなんだかわからないけど/Nとにかく行きます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll be there, no matter what. I don't know what it's about, but I'll be there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nお待ちしておりますから、/N必ず来てくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall be waiting for you, so please be sure to come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "これは私と新十郎様にとって、/N大切な事ですから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is something important, for me and for you, Shinjuro-sama...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nごめんなさい、紗奈さん。/Nその日はどうしても用事が……/Nまた日を改めて誘って下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, Sana-san. I've got something I really have to do that day... Please ask me again some other day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそう……。/Nどういたしましょう。/N困りましたわあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Whatever shall I do? This is most awkward...",
+   "status": "done",
    "notes": ""
   }
  ]

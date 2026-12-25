@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、美人番付の最終結果/N……どうでした？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, the final results of the Beauty Contest... How did it go?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそれが、あと一息のところで落/Nちてしまって……残念ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I fell at the very last hurdle... It is a pity.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N優勝は誰だったんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who was the winner?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N猫目亭の雪芽さんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyume-san, from the Cat's Eye.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nははあ、雪芽さんか。きっと/N淑乃さんと僅差だったんですね。/N審査員もつらかったろうな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, Fuyume-san. I bet you only just missed it, Yoshino-san. It must've been hard on the judges.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N……なぐさめてくれるなんて/N思ってもみませんでした。/Nありがとう、新十郎さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I never expected you to console me. Thank you, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N小春、美人番付は……と、/Nだめだったみたいだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu, how did the Beauty Contest... Oh. I guess it didn't work out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nおしかったんだけどね……。/Nあーあ、ざーんねん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was so close, though... Aww, what a shaaame.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N優勝はだれだったのさ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So who won?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N猫目亭の千尋ちゃん。でもいい/Nの、美人番付のことは忘れて、/N稽古に打ち込もーっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Chihiro-chan from the Cat's Eye. But that's fine! Forget the Beauty Contest, I'll throw myself into practiiice!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N切り替えが早いのは、/N小春のいいところだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You bounce back fast, Koharu. That's what's good about you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nわかってないわね、/N心の傷が癒えてからよ。/N稽古は来週から。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You just don't get it, do you? That's for after my broken heart heals. Practice starts next week.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様、ご期待に添えず、/N申しわけありませんでした。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama, I have failed to live up to your expectations. I am so very sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nな、何事です、紗奈さん？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What's this about, Sana-san!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N美人番付……おしいところで、/N優勝できなくて。残念です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Beauty Contest... I came so close, and yet I could not win. It is a shame.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあんまり気にしないで/Nくださいよ……ところで、/N優勝はだれだったんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please don't let it bother you too much... By the way, who was the winner?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N猫目亭の若菜さん。可愛いし、/N看板娘で顔もよく知られて/Nいますものね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wakana-san, of the Cat's Eye. She is adorable, and as the face of the shop, everyone knows her, you see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなるほど……知名度の差か。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see... So it came down to who's better known.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nでも、肩の荷がおりました。/N審査にはけっこう神経を/N使いましたから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still, it is a weight off my shoulders. Being judged was rather a strain on the nerves...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nご苦労さまです、紗奈さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You did great, Sana-san. Get some rest.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さん、美人番付の最終審査/Nどうでした……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san, the final round of the Beauty Contest... How was it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N聞かないどくれよ。あんな女に/N負けるなんて、あ～頭痛い。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't ask. Losin' to a woman like that... Ohh, my achin' head.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあんな女って、/Nだれが優勝したんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A woman like what? Who won?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nサテラとかいうイギリス人さ。/Nったく、江戸の美人番付に外国/N人が出るこたないじゃんか。/Pそー思うだろ？　新の字。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Some Englishwoman, Satella or somethin'. Geez, why's a foreigner in Edo's Beauty Contest?/PDon't ya think so, Shinny?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nた、たしかにそうですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That's true, I suppose.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nも～知らない！/N帰ってふて寝でも/Nしよ～っと。んじゃね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahh, I'm through with it! I'm goin' home to sulk in bed. See ya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nちょ、ちょっと美憐さん！/Nまあいいか、あれだけ元気があ/Nれば大丈夫だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "W-Wait, Miren-san! Oh, well. If she's got that much energy, she'll be fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N確か、今日は美人番付の発表日/Nだったよな。麗琳が来ている/Nはずだけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I remember right, they announce the Beauty Contest results today. Reirin should be here somewhere...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あっ、いたいた。/Nお～い、麗琳！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, there she is. Heeey, Reirin!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nあっ、新十郎先生！/Nねぇ、聞いてよ。/N麗琳、優勝じゃないんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, Shinjuro-sensei! Hey, listen to this. Reirin didn't win!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそっ、そうだったんだ。/N残念だったね。/Nそれで誰が優勝したの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "O-Oh, you didn't? That's too bad. So who won?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nあ～っ、先生は麗琳よりも/N優勝した人の方が/N気になるんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aah! So Sensei cares more about the winner than about Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、いや、/Nごめんごめん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no, I... Sorry, sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N優勝したのは/N六尊天満宮の巫女よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The winner was the shrine maiden from Rokuson Tenmangu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "もう、誰があんないるか/Nいないかわからない人に/N票を入れたのかしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, who'd vote for somebody when you can't even tell if she's there or not?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nう～ん、巫女という仕事は/Nあまり外には出ないからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm. Well, shrine maidens don't get out very much in their line of work.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "みんな珍しかったんじゃ/Nないのかな。たぶん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe people just thought she was a rare sight. I guess...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nでも、せっかく、先生が麗琳を/N推薦してくれたのに/N悔しいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But Sensei went and put Reirin's name forward and everything. It's so frustrating!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ、/Nあくまでも遊びだから気にする/Nことないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha, it's only a bit of fun. Don't let it bother you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、真壁さん。/N最終審査どうでした？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Makabe-san. How was the final round?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N優勝はできなかったようだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems I did not win.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、残念でしたねえ。/Nせっかく江戸で評判の美丈夫/Nって、なるところだったのに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, that's too bad. And you were this close to being the most talked-about handsome man in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N気にするな、目立たぬことには/N慣れているし、気も楽だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do not let it trouble you. I am used to going unnoticed. It is easier that way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nでも……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N本当だ、気にしないでくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I mean it. Think nothing of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, sir.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N武丸、どうだい、優勝できた？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So how'd it go, Takemaru? Did you win?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそいつを聞いてくれるな/N新十郎。世の中にはな、/N上には上がいるのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't ask me that, Shinjuro. In this world, there's always somebody better.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれって、よーするに/N優勝できなかったってこと？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So in other words, you didn't win?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそーゆーこった。/Nちぇ、優勝すりゃナンパも楽勝/Nって予定だったのによお！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's about the size of it. Dang, and I had it all planned out! One win, and chattin' up girls would've been a breeze!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなことだろうと思った。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I figured it was something like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nいやあ、残念！/N最後の最後で力及ばなかった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, what a pity! At the very, very end, my strength fell short!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんな、果たし合いみたいに/N言わなくても……。/N相手は美人番付ですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You don't have to make it sound like a duel to the death... It was only a Beauty Contest.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nうーむ。今回は、拙者のような/N武骨な生き方が、今時の流行で/Nないと思い知らされた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm. This has taught me that a rough warrior's life such as mine is no longer in fashion.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいいじゃないですか。剣の道は/N流行なんかで変わらないから/Nこそ意味があるんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong with that? The way of the sword means something precisely because it doesn't change with the fashion.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nふっ。わかってくれるのは、/N武骨にはほど遠い、新十郎殿/Nただ一人か……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh. So the only one who understands me is Shinjuro-dono, who is as far from a rough warrior as can be...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N今日は美人番付の最終発表か。/Nここまで来たんだから、優勝し/Nたい気もするけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So today's the final announcement for the Beauty Contest. I've come this far, so I kind of want to win...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "うーん、残念。失格か……。/Nそれで優勝は……へえ、/N徳山さんか。中年の魅力に/N票が集まったのかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, too bad. I'm out... And the winner is... Huh, Tokuyama-san. I guess his middle-aged charm won the votes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、剣術は顔でする/Nものではありませんよ。/N気を落とさないでくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san, one does not wield a sword with one's face. Please do not be discouraged.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそうそう、新十郎が最終審査/Nまで残ったことじたいが/N奇跡なんだからさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah. It's a miracle you even made it to the final round, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなぐさめになってないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's not making me feel any better.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nやあ、若菜。茶と、団子を/N二つもらえるかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello there, Wakana. Could I have some tea, and two dumplings?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nあ、うえさ……新之助さま。/Nはーい、/N今すぐお持ちしまーす。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Your High-- Shinnosuke-sama! Yeees, I'll bring them right awaaay!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nそれで、忠祐。/N奴らの動きは/Nつかめてきたのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So, Tadasuke. Have you got a handle on what they're up to yet?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N町奉行としても全力を/N挙げて捜査しておりますが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As town magistrate, I am putting all our strength into the investigation.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "やはり、狙いは信長の「魔剣」/Nかと……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They are, I believe, after Nobunaga's 'demon sword', as we thought...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nそうか、やはりな。/N奴らがどのような理由でアレを/N欲しているのかは知らぬが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. So that's it, then. I don't know what reason they have for wanting that thing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "この国の幾多の動乱の裏に/N現れる魔剣……巳鎚。/N信長が使ったあの剣の存在を/N知る者がいるとはな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mizuchi, the demon sword behind so many of this country's upheavals. To think someone knows of the blade Nobunaga used.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N何にしても、ご注意下さい。/Nきっと、奴らは魔剣のありかに/N気づくはずです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In any event, please be on your guard. They are certain to realize where the demon sword lies.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "今までのように剣術大会など/N城内で開くことはおやめ下さい。/Nわざわざ危険を呼び込むような/Nことはないと思います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please hold no more sword tournaments and the like inside the castle. There is no need to go out of our way to invite danger.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nうむむ、わかっておる。/N忠祐、だんだんしゃべり方が/Nじいに似てきたぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mmm, I know, I know. You're starting to talk just like my old steward, Tadasuke.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N上様が、心配事を/N増やすからです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is because Your Highness keeps adding to my worries.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "武芸奨励もよろしいですが……/N聞いておられますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Encouraging the martial arts is all very well, but... Are you listening to me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nはははっ、心配するな忠祐。/Nそのあたりはちゃんと考えて/Nいるさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hahaha, don't worry, Tadasuke. I've given that side of things some proper thought.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nだとよろしいのですが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I should very much like to believe that...",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "よろず屋",
    "box": "dlg_frame",
    "jp": "#2＜よろず屋＞#0/N御免ください。/Nよろず屋でございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Excuse me. It's Yorozuya, from the general store.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "新十郎様は/Nいらっしゃいますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Would Shinjuro-sama be in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは～い。/Nちょっと待ってください！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cominnng! Just a moment, please!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "こんにちは、よろず屋さん。/N今日はどうしましたか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Yorozuya-san. What can I do for you today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "よろず屋",
    "box": "dlg_frame",
    "jp": "#2＜よろず屋＞#0/Nお忙しいとは存じますが、/Nまた、港まで行って/Nいただきたいのですが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know how busy you must be, but I would like you to go to the port for me again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ？/Nまた品物を届けるんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? You want me to deliver something again?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "よろず屋",
    "box": "dlg_frame",
    "jp": "#2＜よろず屋＞#0/Nいえ。/N今度は品物を取りに行って/Nいただきたいのです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. This time I would like you to go and collect some goods.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "私はどうもあそこは苦手で…。/Nでは、よろしく頼みます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm afraid I just can't abide that place... Well then, I leave it to you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ～っ、よろず屋さん！/Nちょっと待ってください！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aah! Yorozuya-san! Please, wait a moment!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あ～あ、受取書を置いて、/N行っちゃったよ。/Nしょうがない。/N行ってあげよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, great. He left the receipt and ran off. It can't be helped. I'll go for him.",
+   "status": "done",
    "notes": ""
   }
  ]

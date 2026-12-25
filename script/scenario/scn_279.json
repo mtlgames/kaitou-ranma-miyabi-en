@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0楯岡新十郎は、/N三顧の礼をもって/N将軍義宗の剣術指南役に/N迎えられた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The shogun Yoshimune, with every courtesy, asked Shinjuro Tateoka again and again to be his sword instructor, until he accepted.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そして剣術のみならず、/N侍としての生き方や/N正しい政治についても/N指導したという。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is said that he taught the shogun not only the sword, but also how to live as a samurai and how to govern justly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0楯岡道場の活人剣は、/Nその後も代々の将軍に/N伝授されることだろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Life-Giving Sword of the Tateoka Dojo will surely be handed down to each shogun yet to come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N上様、江戸市中のことなら/N我らに任せて、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your Highness, please leave the streets of Edo to us,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0たまには書類の決済も/Nしてくださいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and try signing some of your papers once in a while.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0老中方にしかられるのは、/N指南役の僕なんですからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm your instructor, so I'm the one the senior councilors scold, you know.",
+   "status": "done",
    "notes": ""
   }
  ]

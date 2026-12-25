@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N兜山さん、具合はどうです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "How are you feeling, Kabutoyama-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nへっくしょん！/N新十郎殿、戸を閉めろ。/Nクシャミがひどくなる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Achoo! Shut the door, Shinjuro-dono. It makes the sneezing worse.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0へ、へっくしょい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-achoo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N（わあ、つ、唾が……）/Nは、はい。/Nなんだか大変そうですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Ugh, h-he sprayed me...) R-right. It looks like you're having a rough time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/N参ったよ。鼻風邪ってやつか。/Nこの鼻水と涙だ。/N稽古でもさっぱり集中できん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am beaten. A head cold, is it? My nose and eyes will not stop running. I cannot concentrate in practice at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さんに聞いたんですが、/N花粉のせいらしいですよ。/N生活を改めて体質改善を……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I asked Sana-san, and she says it's from pollen. You should change your habits, build up your constitution...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nっくしん！/N理由なんかどうでもいいから、/N何とかしてくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Choo! I do not care about the reason. Just do something!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0これでは稽古にならん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I cannot practice like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさすがの兜山さんも、/N「心頭を滅却すれば……」とは/Nいかないみたいですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So \"clear your mind, and even fire feels cool\" doesn't work here, even for you, Kabutoyama-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nいや、しかしな新十郎殿。/Nこれは心頭を滅却する以前の/N問題だぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now see here, Shinjuro-dono. This is a problem that comes well before any clearing of the mind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0は、はくしょい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-achoo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわわっ、汚いなあ。/Nこれ飲んで早く治して/Nくださいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! That's gross. Take this and hurry up and get better, please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nかたじけない。/Nいやあ、助かった。/Nありがたく頂戴いたすぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am in your debt. Ahh, I am saved. I accept it gratefully.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N粉薬をクシャミで/N飛ばさなきゃいいけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's a powder. I just hope he doesn't sneeze it all away...",
+   "status": "done",
    "notes": ""
   }
  ]

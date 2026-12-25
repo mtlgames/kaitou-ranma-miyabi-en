@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N麗琳、優勝できた？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did you win, Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nうん、優勝したよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, Reirin won!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nたいしたもんだなあ。/N江戸一番の美人は大陸からきた/N女の子ってわけか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's really something. So the greatest beauty in Edo is a girl from the mainland.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N審査の人と約束したんだ。/N優勝したら、新十郎先生と/N一緒の絵にしてもらうって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin made a deal with the judges. If she won, they'd put her and Shinjuro-sensei in the picture together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ！　そっ、そうなの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What!? Th-they would?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0麗琳、くっつぎすぎだよ。/Nちょっと、/Nまずいんじゃないの……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin, you're standing too close. Isn't this kind of a problem...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nいいの。いいの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's fine, it's fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0これで有名になっても/N麗琳には仲良しの人がいるって/Nわかるでしょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now even if Reirin gets famous, everyone will know she already has a special friend.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいや、あのね、麗琳……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, listen, Reirin...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N麗琳が好きだと、先生は困る？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Does it bother you that Reirin likes you, Sensei?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、まあ困りはしないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmmm. Well, no, it doesn't bother me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nなら、こんな絵にしちゃお……/Nチュッ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then let's make it a picture like this... *Mwah!*",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nわわわっ！　よせって！/N僕には道場主の体面って/Nもんが……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Cut that out! I have my dignity as master of the dojo to think of...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ま、いいか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh well, never mind...",
+   "status": "done",
    "notes": ""
   }
  ]

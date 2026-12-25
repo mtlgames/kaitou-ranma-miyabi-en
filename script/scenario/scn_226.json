@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ！　真壁さん。/Nどうしたんです、そのケガ！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Makabe-san! What happened? You're hurt!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N案ずるな……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do not worry...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nか、刀傷じゃないですか？/Nそれに、こっちには/N何かが刺さった跡が！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-aren't those sword cuts? And over here, something stabbed you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N手裏剣だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shuriken.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nただのケンカじゃ、/Nこんなケガしませんよ。/Nいったい……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You don't get hurt like this in an ordinary fight. What on earth...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N昔の私は、あちこちでうらみを/N買っているようだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems the man I was earned grudges in many places.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだ、だからって……はっ！/Nまさか相手の人を……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "E-even so... Oh no! Don't tell me you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nいや、斬ってはいない。/N殺されたように見せかけて/N退散した。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. I cut no one down. I let them think they had killed me, and withdrew.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれで傷を？/N無茶ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And that's how you were wounded? That's crazy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nふっ、活人剣を学ぶ身だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh. I am a student of the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N生意気かも知れないけど、/N僕はそうなる前に事を収めるの/Nが真の活人剣だと思います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This may be cheeky of me, but I think the true Life-Giving Sword settles things before they get that far.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nなるほど……厳しい……/N道場主だな……ぐふっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see... You are a strict... master... Ngh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、すみません。/N今は手当が先でした。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I'm sorry. I should be treating your wounds first.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nしばらく休めば治る。/N薬を……感謝する。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Some rest will heal them. The medicine... I thank you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N道場で待ってます。/N必ず治して、/N稽古に来てくださいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll be waiting at the dojo. Get well, and be sure to come back to practice.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nああ、必ず。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I will.",
+   "status": "done",
    "notes": ""
   }
  ]

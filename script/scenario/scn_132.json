@@ -11,8 +11,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/N失礼しますよ。/N新十郎さんはおられるかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon the intrusion. Would Shinjuro-san be in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、無尽堂さん。/Nえ～っと、今日は返済の日/Nじゃなかったですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Mujindo-san. Ummm, today isn't the day my payment's due, is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nはっはっはっ。ご心配なく。/N確かに今日は返済日では/Nありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha ha. Please, don't be concerned. It is quite true that no payment is due today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "今日はお願いがあって/N参りました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have come today to ask a favor of you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。なんでしょうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure. What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/N先日、港に新たな南蛮船が/N入港しましてね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The other day, you see, a new foreign ship came into port.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そこの船長が江戸を案内して/Nくれる剣士を紹介して欲しい/Nと言ってきたんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Her captain has asked me to introduce a swordsman who could show the visitors around Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-huh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nこの話を聞いて、すぐに私は、/N新十郎さんを思い浮かべ/Nましてね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And the moment I heard this, it was you who came to my mind, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nちょっと待ってください。/Nもしかして、/N僕に外人さんの相手をしろと？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait a minute, please. Are you saying you want me to look after foreigners?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nはい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nむっ、無茶ですよ～。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That's crazyyy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nおや、/N私の頼みを断ると/Nおっしゃるのですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "My, my. Are you saying that you refuse my request?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれはそうですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, of course I am.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だって、僕は外国の言葉を/N話せないんですよ。/Nそれを案内しろなんて/N無理に決まっています。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I mean, I can't speak any foreign languages. There's no way I could ever show them around.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/N大丈夫ですよ。/N誰だって初めてはあるん/Nですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You will be quite all right. There is a first time for everyone, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nでっ、でも……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "B-But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nそうですか。残念です。/N私と新十郎さんとの信頼関係も/Nこれまでですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. How very unfortunate. Then our relationship of trust ends here, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nでは、明日、残っている借金を/N全額、受け取りに参りますので/Nよろしくお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall call tomorrow, then, to collect the whole of the remaining debt. I trust you will have it ready.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nちょっ、ちょっと待ってくだ/Nさい。なんで、いきなりそう/Nなるんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "W-Wait a minute, please! How did we get from there to here all of a sudden?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/N実は鉄舟斎様にお貸しした/Nお金の返済日はとうに過ぎて/Nいるんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The truth is that the money I lent to Tesshusai-sama fell due a long time ago.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ただ、相手が鉄舟斎様でしたか/Nら、期日を都合したのですが、/N頼りない新道場主殿では返済の/N見込みが望めませんので……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It was Tesshusai-sama, so I made allowances. But with such an unreliable new master, I see little hope of being repaid...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわっ、わかりました。/N無尽堂さんの依頼を/Nお受けします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-All right. I'll accept your request, Mujindo-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "僕が道場主としてやっていける/Nことを証明します。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll prove that I can make it as the master of this dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nほほう。これは頼もしいお言葉。/Nそれでは、/Nよろしくお願いしますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho. How very reassuring to hear. Well then, I leave it in your hands.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nと、言ったものの、/N一人じゃ、心細いな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's what I told him, but I'd feel pretty nervous going alone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0誰に一緒に行ってもらおう？/N「琴原に頼む」/N「小春に頼む」/N「一人で行く」",
-   "en": "",
-   "status": "todo",
+   "en": "Who should I ask to come with me? / \"Ask Yoshino\" / \"Ask Koharu\" / \"Go alone\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうだ。淑乃さんに一緒に/N行って貰おう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know. I'll ask Yoshino-san to come with me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N小春なら面白そうだからって/Nついてくるかもしれない。/N小春を誘ってみよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu might come along just because it sounds like fun. I'll try inviting Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N成せば成るだ。/N一人で行こう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Where there's a will, there's a way. I'll go alone.",
+   "status": "done",
    "notes": ""
   }
  ]

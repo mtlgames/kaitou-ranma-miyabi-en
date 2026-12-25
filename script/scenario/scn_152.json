@@ -11,8 +11,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N御免なさいよ。/N新十郎さんはいますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me. Is Shinjuro-san in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこんにちは辰五郎さん。/Nまた仕事ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Tatsugoro-san. Is it another job?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nおや、人の顔を見るなり、/Nいきなり何を言うんですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, now. Is that any way to greet a fella, the second ya see his face?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あっしが用もなしに、/Nここに来ちゃ/Nいけねぇんですかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What, can't I drop by here without a reason?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、そういうつもりじゃ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no, I didn't mean it like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N冗談ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just kiddin'.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それより新十郎さん、/N気がつけば、/Nもう師走じゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, Shinjuro-san, would ya look at that. It's the Twelfth Month already.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですね。/N今年も残すところ、/Nあと一ヶ月。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right. Just one month left in the year.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "元旦には御前試合が/Nあるんですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And then on New Year's Day, there's the Shogun's Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nはははっ、/N新十郎さんは相変わらずだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha ha! You never change, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "町じゃ、年の瀬ということで/Nみんな大忙しだというのに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Here's the whole town run off its feet, with the end of the year comin' up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ、そうですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha, I guess you're right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "淑乃さんも年末年始の準備とか/Nで「忙しい、忙しい」って/Nつぶやきながら/N歩いていますから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san's getting ready for New Year's, too. She walks around muttering, \"So busy, so busy.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N師走というのは/Nそういうもんさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's the Twelfth Month for ya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "まぁ、町が活気づくのは/Nいいんだが、/Nその反面、何かと物騒な事件も/N起こりやすくていけねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, it's nice to see the town so lively, but it brings out all kinds of nasty business, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I suppose it does.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nうちの組でも、/N事件を未然に防ぐために/N夜回り組を組織したんだが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "So us Megumi put together a night patrol, to stop trouble before it starts,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "いまひとつ何かがたりねぇ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but there's still somethin' missing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nまぁ、/Nいろいろと考えてみたんだが。/Nふと、気がついたんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I turned it over in my head every which way, and then it hit me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんですか、それは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What did?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N新十郎さんが/Nいないじゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We ain't got you, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nまぁ、うちの連中もこの町を/N大事に思う気持ちは誰にも/N負けねぇんだが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "See, nobody cares about this town more than my boys do,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "剣術の方はどうも頼りねぇ。/Nそこで新十郎さんに加わって/Nもらえると心強いんですがね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but they ain't much with a sword. It'd be a real comfort to have you along, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nう～ん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N頼みますよ。/N新十郎さんが加わってくれれば/N町人だって安心します。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please. If you join us, Shinjuro-san, the townsfolk will rest easy, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかりました。/N僕も夜回りに加わります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. I'll join the night patrol, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nありがとうございます。/Nそれじゃ、/Nよろしく頼みますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank ya kindly. We'll be countin' on you, then.",
+   "status": "done",
    "notes": ""
   }
  ]

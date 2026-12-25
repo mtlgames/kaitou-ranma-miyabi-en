@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁぁ、もう年の瀬だよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*... It's the end of the year already.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nもう、一年終わりだもんねー。/Nはやいよねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A whole year, over alreadyyy. It went so fast!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nさあ、新十郎さん。/N早くお仕事終わらせて/N帰りましょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now then, Shinjuro-san. Let us finish our work quickly and go home, shall we?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはいはい。/Nだけどなんでみんなして/Nぞろぞろついてきてるんだい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, yes. But why is everybody trooping along after me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N今日はみなさんで会議を/Nするとかで、/N呼ばれたんですけれど…。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was called here because we were all to hold a meeting today, or so I was told...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "H-Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N正月の用意を相談したいって/N言われたら、美憐様としても/Nやるしかないだろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "They said they wanted advice on gettin' ready for New Year's. How could the great Miren say no?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nちがうちがう、/N正月の用意はオマケだ。/N本題が抜けているじゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, no! Getting ready for New Year's is a mere extra. You've left out the main business!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0正月の御前試合の対策を/N考えようって、/Nその話のはずだが？/P",
-   "en": "",
-   "status": "todo",
+   "en": "We were to work out a plan for the Shogun's Tournament at New Year. Was that not it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nははっ、美憐さんの話だから/Nそんなことだろうと思ったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haha, it was Miren-san telling it, so I figured it was something like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあっ、新十郎見てよアレ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Shinjuro, look at that!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nなんですか、すっとんきょうな/N声を上げて？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it, shrieking in such a wild voice?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああっ、お前たちはっ！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aah! It's you people!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nふふっ、ついに見つけたぞ。/N世を騒がす盗賊団め。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haha, found you at last, you thieves who plague the land!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/N貴様らは楯岡道場の……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are from the Tateoka Dojo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N今日こそ逃がしませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Today you shall not get away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N成り行きだけど、おとなしく/N捕まえられてくれないかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "We sort of just ran into you, but... could you maybe let us catch you quietly?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nそんな弱気で、どうすんのさ。/N『賞金首の盗賊団！！/Nおとなしく捕まれー』ってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What good's bein' so timid? Say, 'You thieves with a price on your heads!! Come quietly!'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N盗賊団に賞金なんて/Nかけられてましたっけ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Was there ever a price on the thieves' heads?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nと、とにかく/Nみんな、行くぞっ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-Anyway, let's go, everybody!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/Nこれが、活人剣か……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So this is the Life-Giving Sword...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nさあ、今日は/N正体を見せてもらうぞ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, today you'll show us who you are!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/Nふっ、たわいもない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. Child's play.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nまだまだぁぁっ。/Nおわっちゃいないぜええっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not yet! This isn't over yeeet!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/Nなにいっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nくうっ、貴様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kh! You...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nやはりな、そういうことか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just as I thought. So that's it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N炎羅さん？！/N盗賊団は、まさか修兵塾の？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enra-san?! Then the thieves are... the Shuheijuku?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nま、そういうことだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, that's how it is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0おおかた、盗んだ金や美術品で/N塔や、宗教の法具を/N買っていたんだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd wager you used the stolen money and art to pay for that tower and your religious trinkets.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0所詮、剣に自信がもてないから/N金や道具が必要になって/N来るんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In the end, it's because you have no faith in your swords that you come to need money and tools.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nいや、そういうことでは/N決してない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. That is most certainly not the case.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0我々が目指すものはもっと/N高次なものだ。/N俗世の価値観で/N見てほしくはない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What we aim at is something higher. I will not have it seen through the values of this vulgar world.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/N何が違うものか。/N己の力に自信がないから、/N物に頼ろうとするんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "How is it any different? You have no faith in your own strength, so you try to rely on things!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N本当にそう思うか？/Nならば、正月の御前試合で/N相まみえるとしよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you truly think so? Then let us cross swords at the New Year Shogun's Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0楯岡道場と戦える日を/N楽しみにしているぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I look forward to the day we fight the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわわっ、逃げられたっ？！/N早く奉行所に知らせに/N行かなきゃ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no, they got away?! We have to hurry and tell the magistrate's office!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nいえ、わたしたちの証言では/Nきっと奉行所は動いて/Nくれないでしょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. I doubt the magistrate's office would act on our word alone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0もう師走も末です。/N年を越せばすぐに/N御前試合じゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is already the end of the Twelfth Month. The Shogun's Tournament comes right after New Year.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nそれがどうして関係あるって/Nいうのさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And what's that got to do with it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nええ、修兵塾はいまや押しも/N押されぬ御前試合での/N優勝候補です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, the Shuheijuku are now the undisputed favorites to win the Shogun's Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0御前試合の対戦相手である/N私たちが、修兵塾を盗賊団だと/N訴えたとしたら……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If we, their rivals in the Shogun's Tournament, accused the Shuheijuku of being the thieves...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、そうか！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I get it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nかえって修兵塾を試合に出させ/Nないようにおとしめる行為と/N見られてしまうでしょうね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It would look instead as if we were slandering the Shuheijuku to keep them out of the matches.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nああ、だから奴らは/N逃げも隠れもしないだろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye. That's why they will neither run nor hide.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0御前試合で修兵塾の/N化けの皮をはがしてくれる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "At the Shogun's Tournament, I'll tear the mask off the Shuheijuku!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうだね。/Nきっと僕たちでなきゃ修兵塾を/N止めることはできない……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're right. I'm sure we're the only ones who can stop the Shuheijuku...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nそうだな……。/N頼りにしているぞ、新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's so... I'm relying on you, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええ、多分……。/Nまかせてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, well, probably... Leave it to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nいいねえ、男の友情ってのはさ。/Nこう、きゅーんと憧れるものが/Nあるよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ain't it grand, friendship between men? Kinda tugs at your heart and makes ya envy 'em.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ、じゃ、じゃあ。/N御前試合に合わせてみんな/N体調を万全にね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, w-well then, let's all be in top shape in time for the Shogun's Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0風邪ひかないうちに/N道場に戻るとしよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's get back to the dojo before we catch cold.",
+   "status": "done",
    "notes": ""
   }
  ]

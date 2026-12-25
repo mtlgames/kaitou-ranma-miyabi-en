@@ -11,8 +11,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/Nおや、/N新十郎様ではありませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well now, if it ain't Shinjuro-sama!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "どうぞ、中に入って/N休んでいってください/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please, come on in and rest a while.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/Nおや、お帰りですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, are you leavin' already?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/Nすいません。今は人手が足りて/Nおりやして……。/Nまた今度、お願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, but we've got all the hands we need just now... Do ask us again another time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/N今のだけですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That was the only one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/Nいつも気にかけていただいて/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Much obliged to you for always lookin' out for us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "では、/Nこの依頼をお願いいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then we'd like to ask you to take on this request.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/Nよろしくお願いいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We're much obliged to you.",
+   "status": "done",
    "notes": ""
   }
  ]

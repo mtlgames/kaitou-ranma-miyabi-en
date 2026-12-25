@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいい匂い……味噌の香りって、/Nなんだかほっとするなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Smells good... There's something so soothing about the scent of miso.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nさあ新十郎さん、温かいうちに/N召し上がってくださいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come, Shinjuro-san, please eat while it is warm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N昆布ダシで味噌をといて、/Nアサリとネギの薄切り……/Nこれ、深川鍋ですね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miso in kelp stock, with clams and thin-sliced green onion... This is Fukagawa hotpot, isn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N凝った料理は苦手でも/Nこうした庶民の味には/N結構自信があるんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Elaborate dishes may be beyond me, but I am quite confident with simple, everyday flavors like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕も、こういう料理のほうが/N安心ですよ。/Nでは、いただきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm more at ease with this kind of food, too. Well then, thank you for the meal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nいかがです、お味のほうは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "How do you find the taste?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nう、うまい！　美味しいです。/Nなんかこう、/Nすごく懐かしい感じの味で。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-It's good! It's delicious. It tastes, I don't know, really nostalgic somehow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nそういえば、前に新十郎さんが/N風邪で寝込んだときにも、/N作ってあげましたっけ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come to think of it, I made this for you once before, Shinjuro-san, when you were in bed with a cold.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそうか。僕にとっては、/N淑乃さんの料理が「おふくろの/N味」なのかもしれませんね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right. Yoshino-san, maybe for me, your food is the taste of \"mother's cooking.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nおふくろだなんて、いやな/N新十郎さん。私はどっちかと/Nいえば新十郎さんの……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your mother? Oh, really, Shinjuro-san. If anything, I would rather be your...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ？　なんですって？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What was that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nな、なんでもありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-Nothing. Nothing at all.",
+   "status": "done",
    "notes": ""
   }
  ]

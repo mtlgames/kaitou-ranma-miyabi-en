@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「新十郎バージョン」/N「琴原バージョン」/N「小春バージョン」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Shinjuro version\" / \"Kotohara version\" / \"Koharu version\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさて、僕に割り当てられた/N夜回りの範囲は、確かここまで/Nだったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now then, I think this is as far as my part of the night patrol goes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ここで折り返して、/Nもう一度よく町を警戒しながら/N戻るとしよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll turn around here and keep a good eye on the town again on my way back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおや、何の音だ？/N向こうで誰か戦っているのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm, what's that noise? Is somebody fighting over there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、あっちの方は/N僕の守備範囲じゃないぞ。/N向こうには向こうの夜回りが/Nいるはずだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But that's outside the area I'm supposed to cover. They must have their own night patrol over there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうしようか？/N「放っておく」/N#1「様子を見に行く」&060",
-   "en": "",
-   "status": "todo",
+   "en": "What should I do? / \"Leave it alone\" / #1\"Go and take a look\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N気にはなるけど、下手に手を出/Nして、向こうの夜回りの顔を潰/Nすのも考えものだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It does bother me, but if I butt in, I might make their night patrol lose face.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0第一、その間にこっちで事件が/N起こったら、僕も道場も面目丸/N潰れだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, if something happened here in the meantime, the dojo and I would both be disgraced.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0自分の範囲だけしっかりと警戒/Nすることにしよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll just keep a careful watch on my own area.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N結局、こっちには事件はなかっ/Nたし、怪しい奴もいない。今日/Nはもう切り上げよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In the end, nothing happened over here, and there's nobody suspicious. I'll call it a night.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nたしか、この辺りで騒ぎがあっ/Nたはずなんだけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sure the commotion was somewhere around here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ん……誰かこっちに来るぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm... Somebody's coming this way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいてて……/Nな、何だ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, ow... Wh-what was that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/Nいてて……。/Nそんなところに/N突っ立ってるなよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, ow... Don't just stand around in a place like that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそっちが勝手にぶつかって/Nきたんじゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're the one who ran into me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だいたい、暗い夜道を走る/Nなんて危ないですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, it's dangerous to go running down a dark street at night.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/Nそれもそうだな、悪い悪い。/N怪我はねえか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You got a point there. Sorry, sorry. You ain't hurt, are ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいや、怪我はないよ。/N（どうやら悪い人じゃ/Nないみたいだな……。）/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, I'm not hurt. (He doesn't seem like a bad person...)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0いったい何でまた、そんなに/N急いでいたんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why on earth were you in such a hurry?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/N追われてるんだ。/Nそうだ、あんた、/Nかくまってくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Somebody's after me. Hey, I know. Hide me, will ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N追われてる？/Nいったい何をしたんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "After you? What in the world did you do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/N別に、後ろ暗いことは/Nしてねえよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nothin' I gotta be ashamed of.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それなのにあの炎羅とか/Nいう野郎が……/P",
-   "en": "",
-   "status": "todo",
+   "en": "And still that Enra, or whatever the bastard's called...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0いけねえ、奴が来る。/N俺はこの路地に隠れるから、/Nうまくごまかしてくれよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-oh, here he comes. I'll hide in this alley, so throw him off my trail for me, will ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nもっとちゃんと/N説明してほしいなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd really like a better explanation than that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あ、また誰か来る。/Nあれがその炎羅って人だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, somebody else is coming. So that must be this Enra person.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nおい、そこの男！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こちらに男が一人/N逃げて来たはずだ。/Nどこに行った？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A man should have come running this way. Where did he go?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえ、僕はそんな人、/N見てませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? I haven't seen anybody like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ねじりはちまきをした/N軽薄そうな男なんて、/Nこっちには来てません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Definitely no shifty-looking fellow in a twisted headband came this way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0その人、いったい何を/Nしたんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What did that person do, anyway?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nきさまの知ったことではない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is no concern of yours.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0……きさま、名は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...You. What is your name?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえ、僕？/N僕は楯岡新十郎、楯岡道場の/N道場主です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, me? I'm Shinjuro Tateoka, master of the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今日は奉行所の依頼で夜回りを/Nしているところです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm out on night patrol today, at the request of the magistrate's office.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nふん、楯岡道場、か。/Nまあよい。今日のところは/N勘弁しておいてやる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. The Tateoka Dojo, is it? Very well. I shall let you off for today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはあ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nよく覚えておけ。/N拙者は、四谷修兵塾の炎羅。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Remember this well. I am Enra, of the Shuheijuku in Yotsuya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0拙者をたばかることはできぬ。/N二度目はないと思え。/Nその路地に隠れている男にも/Nよく言っておくんだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You cannot deceive me. There will be no second time. Be sure to tell that to the man hiding in the alley as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはあ、しっかりバレてたよ。/Nたいした眼力だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, he saw right through it. He's got some sharp eyes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0四谷の修兵塾か。/Nあんな人も武芸大会には/N出て来るのかな。/Nなんだか怖いな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Shuheijuku in Yotsuya, huh? I wonder if people like him enter the martial arts tournaments, too. That's kind of scary.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "先刻の男",
    "box": "dlg_frame",
    "jp": "#1＜先刻の男＞#0/N軽薄そうな男で悪かったな。/Nまあいい、とりあえず礼を/N言っておこう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, excuse me for looking shifty. Ah, forget it. I owe ya some thanks, anyhow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいったい、どういうこと/Nなんですか、/N説明してください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What in the world is going on? Please explain.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "先刻の男",
    "box": "dlg_frame",
    "jp": "#1＜先刻の男＞#0/N俺は穂村武丸、材木問屋/N穂村屋のドラ息子さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm Takemaru Homura, the good-for-nothin' son of the timber merchant Homuraya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さっき、昔の知り合いに似た/N奴が道場に入っていくのを/N見かけたんで、その道場を/Nのぞいてみたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A while ago, I saw a man who looked like an old friend of mine go into a dojo, so I took a peek inside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そしたら、今の炎羅が出てきて/Nこっちの弁明も聞かずに斬りか/Nかってきやがった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then out comes that Enra, and he takes a swing at me with his sword without even hearin' me out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nその道場が修兵塾か。/N過激な道場だなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that dojo was the Shuheijuku. What a violent place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N俺も腕におぼえがあるんで、/N得意の二刀流で最初は/N抵抗したんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm pretty handy in a fight myself, so at first I held him off with my famous two-sword style.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N最初に僕が聞きつけた騒ぎは/Nそれだったんだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that was the commotion I heard at first.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nもう少しで炎羅に勝てる/Nところだったんだが、修兵塾の/N門弟どもが加勢に入ってな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was this close to beatin' Enra, but then the Shuheijuku's students joined in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さすがの俺も、二、三十人ほど/N倒したところで逃げだしたって/Nわけだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I took down twenty or thirty of 'em, but then even I had to make a run for it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……どこまで信じていいんだか/Nなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I wonder how much of this I should believe...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ところで、知り合いを見つける/N前は、こんな時間に何をしてた/Nんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, what were you doing out at this hour, before you saw your friend?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N何って、ヤボなこと聞くなよ。/Nお江戸はな、夜でもいろいろ/Nお楽しみのある町なんだぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "C'mon, don't be a square. Edo's got plenty of fun to offer after dark.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あんただって本当は夜遊びの/N帰りじゃないのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're really on your way home from a night on the town yourself, ain't ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N違う。/Nさっきも言ったが、/N今日は夜回りのために……/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am not. I told you, I'm out here today on night patrol...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nへへへ、ま、そういうことに/Nしとこうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heheheh, all right, we'll call it that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それにしても、あんた、/N道場主だって？/Nそいつはちょうどいいや。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But say, did I hear you're a dojo master? That's just perfect.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0俺は二刀流を使うが、/Nちと訳ありで、もう少し/N強くなりてえんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I fight with two swords, but I got my reasons for wantin' to get a bit stronger.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あんたの道場に/N入門させてくんねえかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "How about lettin' me join your dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうちは活人剣、つまり人を/N活かすための道場です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We teach the Life-Giving Sword. In other words, our dojo is about giving people life.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0喧嘩のための武術などは/N教えませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We don't teach martial arts for brawling.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N活人剣か、気に入った！/N大いに気に入ったよ。/Nそれでいいから、教えろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Life-Giving Sword, huh? I like it! I like it a lot. That'll do me fine, so teach me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだか調子がいいなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He sure is a smooth talker.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nここで俺を門弟に入れておけば/Nあんたの道場にも新しい道が/N開けるってもんだぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Take me on as a student now, and a whole new road opens up for your dojo, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何の話だ、そりゃ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What are you talking about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nとにかく、頼むぜ、な、な？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Anyhow, I'm countin' on ya, all right? All right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん……どうしよう。/N「よし、君を門弟にしよう」/N「だめだ、門弟にはできない」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... What should I do? / \"All right, you're my student\" / \"No, I can't take you on\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまあいいか。今は一人でも/N門弟が欲しいし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, well. Right now I'll take any student I can get.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0明日から道場に来てください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please come to the dojo starting tomorrow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそうこなくちゃ。/Nじゃあ、よろしく頼むぜ、/N先生。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now you're talkin'! Then I'm in your hands, teach.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さて、そうと決まったら、/N今夜は遊びに行こう。/Nまだやってる店を知ってるぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, now that's settled, let's go out and have some fun tonight. I know a place that's still open.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやれやれ。こんなことで大丈夫/Nなのかな、本当に。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief. Is this really going to be all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N悪いけど、他を当たって/Nくれないかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, but could you try somewhere else?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそうか、まあしゃあねえな。/N無理を言って悪かった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Well, can't be helped. Sorry for askin' too much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,8 +836,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それじゃ、縁があったらまた/N会おうぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So long, then. If fate allows, we'll meet again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -847,8 +847,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nというわけで、今日から/N楯岡道場の門弟となった/N穂村武丸君だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so, from today, Takemaru Homura-kun here is a student of the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,8 +858,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nいよっ、おはよう。/N楯岡道場の諸君。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mornin', folks of the Tateoka Dojo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,8 +869,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こりゃまたべっぴんさんのいる/N道場で嬉しいねえ。/Nよろしく頼むぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, ain't I lucky! A dojo with such pretty ladies in it. Pleased to meet ya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あ、それで、悪いんだけど、/Nしばらくこの道場にやっかいに/Nなるぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, and sorry, but I'm gonna be stayin' at this dojo for a while.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0実はあんまり遊び過ぎて、/N親父から/N勘当されちまったんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Truth is, I had a bit too much fun, and my old man's gone and disowned me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -902,8 +902,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、この方は徹底的に/N精神を鍛え直す必要が/Nありそうですわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san, it seems this gentleman's spirit needs to be retrained from the ground up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあたしに任せて、/Nしっかりとしごいて/Nあげるから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leave it to me. I'll put him through the wringer good and proper!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそりゃ、ねーだろおお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, c'mon, that ain't faaair!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -935,8 +935,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nうちの道場に割り当てられた/N夜回りの範囲は、確かここまで/Nでしたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I believe this is as far as our dojo's part of the night patrol goes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,8 +946,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ここで折り返して、もう一度/Nよく町を警戒しながら/N戻りましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall turn around here and keep a careful eye on the town again on the way back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあら、あの音は……？/N向こうで誰か戦っているの/Nかしら。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that noise...? Is someone fighting over there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -968,8 +968,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、向こうは楯岡道場の/N守備範囲ではないわ。/Nそれに、向こうには向こうの/N夜回りがいるはず。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But that is outside the Tateoka Dojo's area. And they must have their own night patrol over there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さて、どうしたものかしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, what should I do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nどうしたものかしら？/N「放っておく」/N#1「様子を見に行く」&060",
-   "en": "",
-   "status": "todo",
+   "en": "What should I do? / \"Leave it alone\" / #1\"Go and take a look\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,8 +1001,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N気にはなるけど、下手に手を/N出して、向こうの夜回りの顔を/N潰すのも考えものね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It does bother me, but if I interfere, I might make their night patrol lose face.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,8 +1012,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0第一、その間にこっちで事件が/N起こったら、楯岡道場の面目が/N潰れてしまうわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, if something happened here in the meantime, the Tateoka Dojo would be disgraced.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0自分の範囲だけしっかりと/N警戒することにしましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall just keep a careful watch on our own area.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1034,8 +1034,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N結局、こちらには事件は/Nなかったわ。/N今日はもう切り上げましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In the end, nothing happened over here. I shall call it a night.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,8 +1045,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nそこの怪しい者、またれい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Halt, you suspicious character.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1056,8 +1056,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nなんですか、人を怪しい者呼/Nばわりなんて……/Nあ、あなたは！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you mean by calling a person suspicious...? Y-you are...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1067,8 +1067,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何かあったんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did something happen?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nなになに、どうかしたの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What, what? Is something going on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1089,8 +1089,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうちの淑乃さんがどうか/Nしましたか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is there some problem with our Yoshino-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nこんな夜中に歩いているので、/N怪しい者と思ってな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She was walking about in the dead of night, so I took her for someone suspicious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,8 +1111,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N失礼ね。淑乃さんは、奉行所の/N依頼で夜回りしてたのよ。/Nそっちこそ何なの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "How rude! Yoshino-san was on night patrol for the magistrate's office. And who are you supposed to be?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nたしか、この辺りで騒ぎが/Nあったはずですが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am sure the commotion was somewhere around here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1133,8 +1133,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あ……誰かこっちに来る。/Nちょっと、あぶな……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Someone is coming this way. Wait, look ou--",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,8 +1144,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N痛いじゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That hurt, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,8 +1155,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/Nいてて……。/Nそんなところに/N突っ立ってるなよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, ow... Don't just stand around in a place like that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,8 +1166,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそちらが勝手にぶつかって/Nきたんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are the one who ran into me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1177,8 +1177,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/Nそれもそうだな、悪い悪い。/Nお、よく見たらきれいな/Nお姉さんじゃねえか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You got a point there. Sorry, sorry. Hey, now that I get a good look, you're a real pretty lady.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1188,8 +1188,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0大丈夫かい？/N怪我はねえか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all right? You ain't hurt, are ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1199,8 +1199,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N怪我はないですけど、何で/Nそんなに急いでいたんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am not hurt, but why were you in such a hurry?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1210,8 +1210,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/N追われてるんだ。/Nそうだ、あんた、かくまって/Nくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Somebody's after me. Hey, I know. Hide me, will ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1221,8 +1221,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそれは、あなたが/N追われるようなことをしたから/Nではないのですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Isn't that because you did something to make them come after you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1232,8 +1232,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/N別に、後ろ暗いことは/Nしてねえよ。それなのにあの/N炎羅とかいう野郎が……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nothin' I gotta be ashamed of. And still that Enra, or whatever the bastard's called...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,8 +1243,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0いけねえ、奴が来る。/N俺はこの路地に隠れるから、/Nうまくごまかしてくれよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-oh, here he comes. I'll hide in this alley, so throw him off my trail for me, will ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1254,8 +1254,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N関わりあいにならない方が/Nよさそうな気もしますけど、/Nそうもいきませんね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I feel it would be better to stay out of this, yet I cannot very well do that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1265,8 +1265,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0「窮鳥懐に入れば猟師もこれを/N撃たず」と申しますし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "\"Even a hunter spares the bird that flies to him,\" as they say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1276,8 +1276,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あれがその炎羅って人？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that this Enra person?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nえ、あ、あなたは！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! Y-you are...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,8 +1298,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nどうした、娘。/N死んだ人間でも見たような顔を/Nして。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it, girl? You look as if you had seen a dead man.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあ、あの……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "U-um...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1320,8 +1320,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nこちらに男が一人、逃げて来た/Nはずだ。/Nどこに行った？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A man should have come running this way. Where did he go?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1331,8 +1331,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nし、知りません。/Nその人、何をしたんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-I don't know. What did that person do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1342,8 +1342,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nきさまの知ったことではない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is no concern of yours.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1353,8 +1353,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0……きさま、名は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...You. What is your name?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1364,8 +1364,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N……楯岡道場の琴原淑乃。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Yoshino Kotohara, of the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1375,8 +1375,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今日は奉行所の依頼で夜回りを/Nしているところです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm out on night patrol today, at the request of the magistrate's office.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1386,8 +1386,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nやはりそうか。/Nだが、楯岡道場だと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So it is. But the Tateoka Dojo, you say...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1397,8 +1397,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0まあよい。今日のところは/N勘弁しておいてやる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very well. I shall let you off for today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1408,8 +1408,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0よく覚えておけ。/N拙者は、四谷修兵塾の炎羅。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Remember this well. I am Enra, of the Shuheijuku in Yotsuya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1419,8 +1419,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0拙者をたばかることはできぬ。/N二度目はないと思え。/Nその路地に隠れている男にも/Nよく言っておくんだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You cannot deceive me. There will be no second time. Be sure to tell that to the man hiding in the alley as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1430,8 +1430,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N……隠れていることぐらい/Nお見通しだったのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...So he knew all along that you were hiding.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,8 +1441,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それにしても、今の人は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But that man just now...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "speaker": "先刻の男",
    "box": "dlg_frame",
    "jp": "#1＜先刻の男＞#0/Nありがとうよ。/Nおかげで助かった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks. You really saved my neck.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1463,8 +1463,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあなた、何であの人に/N追われたの？/N説明して。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You there, why was that man after you? Explain yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1474,8 +1474,8 @@
    "speaker": "先刻の男",
    "box": "dlg_frame",
    "jp": "#1＜先刻の男＞#0/N俺は穂村武丸、材木問屋/N穂村屋のドラ息子さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm Takemaru Homura, the good-for-nothin' son of the timber merchant Homuraya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1485,8 +1485,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さっき、昔の知り合いに似た/N奴が道場に入っていくのを/N見かけたんで、その道場を/Nのぞいてみたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A while ago, I saw a man who looked like an old friend of mine go into a dojo, so I took a peek inside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1496,8 +1496,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そしたら、今の炎羅が出てきて/Nこっちの弁明も聞かずに/N斬りかかってきやがった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then out comes that Enra, and he takes a swing at me with his sword without even hearin' me out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1507,8 +1507,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nその道場は、/N修兵塾だったんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that dojo was the Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1518,8 +1518,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N俺も腕におぼえがあるんで、/N得意の二刀流で最初は/N抵抗したんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm pretty handy in a fight myself, so at first I held him off with my famous two-sword style.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1529,8 +1529,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N最初に私が聞きつけた騒ぎが/Nそれね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then that was the commotion I heard at first.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1540,8 +1540,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nもう少しで炎羅に勝てるところ/Nだったんだが、修兵塾の門弟が/N加勢に入ってな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was this close to beatin' Enra, but then the Shuheijuku's students joined in...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1551,8 +1551,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さすがの俺も、二、三十人ほど/N倒したところで逃げだしたって/Nわけだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I took down twenty or thirty of 'em, but then even I had to make a run for it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1562,8 +1562,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N真面目に話してください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please be serious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1573,8 +1573,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nへへへ、まあ門弟が出てきて倒/Nしたってのはともかく、/N他は嘘じゃねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heheheh. Well, forget the part about me beatin' all those students. The rest ain't a lie.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,8 +1584,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それよりあんた、/N道場の人だって？/Nそいつはちょうどいいや。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But say, did I hear you're from a dojo? That's just perfect.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1595,8 +1595,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0俺は二刀流を使うが、/Nちと訳ありで、もう少し強く/Nなりてえんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I fight with two swords, but I got my reasons for wantin' to get a bit stronger.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1606,8 +1606,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あんたの道場に入門させて/Nくれるよう、口をきいて/Nくれねえかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Could ya put in a word for me, so they'll let me join your dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nうちは活人剣、/Nつまり人を活かすための/N道場です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We teach the Life-Giving Sword. In other words, our dojo is about giving people life.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1628,8 +1628,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0喧嘩のための武術などは/N教えませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We don't teach martial arts for brawling.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1639,8 +1639,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N活人剣か、気に入った！/N大いに気に入ったよ。/Nそれでいいから、教えろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Life-Giving Sword, huh? I like it! I like it a lot. That'll do me fine, so teach me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1650,8 +1650,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N調子のいい人ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are quite the smooth talker.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1661,8 +1661,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nここで俺を門弟に入れておけば/Nあんたの道場にもきっと新たな/N展開があるぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Take me on as a student now, and I bet things take a whole new turn for your dojo, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1672,8 +1672,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N何の話です？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What are you talking about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1683,8 +1683,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nとにかく、頼むぜ、な、な？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Anyhow, I'm countin' on ya, all right? All right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1694,8 +1694,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうですね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1705,8 +1705,8 @@
    "speaker": "琴原淑乃",
    "box": "choice_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうですね……。/N「いいでしょう」/N「お断りします」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Let me see... / \"Very well\" / \"I must refuse\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1716,8 +1716,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nでは、道場主の新十郎さんには/N私から話しておきましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I shall speak to Shinjuro-san, the master of our dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,8 +1727,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそうこなくちゃ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now you're talkin'!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1738,8 +1738,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さて、そうと決まったら、/N今夜は遊びに行こう。/Nまだやってる店を知ってるんだ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, now that's settled, let's go out and have some fun tonight. I know a place that's still open.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1749,8 +1749,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nやめておいた方が/Nよかったかしら……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Perhaps I should not have done that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1760,8 +1760,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N悪いですが、他を当たって/Nください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am sorry, but please try somewhere else.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1771,8 +1771,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそうか、まあしゃあねえな。/N無理を言って悪かった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Well, can't be helped. Sorry for askin' too much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1782,8 +1782,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それじゃ、縁があったら/Nまた会おうぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So long, then. If fate allows, we'll meet again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1793,8 +1793,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nわたしに割り当てられた/N夜回りの範囲って、/Nここまでよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My part of the night patrol only goes this far, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1804,8 +1804,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0じゃ、これ以上行く必要/Nないわよね。戻りましょっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So there's no need to go any farther. Time to head baaack!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1815,8 +1815,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあら、何の音？/N向こうで誰か/N戦っているのかしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, what's that noise? Is somebody fighting over there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1826,8 +1826,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、あっちは守備範囲外よ。/N向こうには向こうの夜回りが/Nいるはずだし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But that's outside my area. And they've got to have their own night patrol over there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1837,8 +1837,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、どうしよっかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, but what should I dooo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1848,8 +1848,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nどうしよっかな？/N「放っておく」/N#1「様子を見に行く」&060",
-   "en": "",
-   "status": "todo",
+   "en": "What should I dooo? / \"Leave it alone\" / #1\"Go and take a look\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1859,8 +1859,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nま、いいか。/Nあっちで何が起こってたって、/Nわたしの責任じゃないし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, who cares. Whatever's going on over there, it's not my responsibility.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,8 +1870,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それに、下手に首を突っ込んで/Nその間にこっちで事件が/N起こったら、道場の面目が/N潰れちゃうもんね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, if I stuck my nose in and something happened here in the meantime, the dojo would be disgraced.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1881,8 +1881,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こちらの範囲だけしっかりと/N警戒しとけばいいわよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I only need to keep a careful watch over here, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1892,8 +1892,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N結局、こっちでは事件は/Nなかったし、怪しい者も/Nいないし。そろそろ帰ろっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In the end, nothing happened over here, and there's nobody suspicious. Time to go hooome!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1903,8 +1903,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nそこの怪しい者、またれい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Halt, you suspicious character.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1914,8 +1914,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N何よ、失礼ね。/Nあたしのどこが？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, that's rude! What's suspicious about me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1925,8 +1925,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あたしは、うちの道場が/N奉行所に頼まれたから、/N夜回りしてるのよ。/Nそっちこそ何なの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm on night patrol because the magistrate's office asked our dojo to do it. And who are you supposed to be?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1936,8 +1936,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何かあったのか、小春？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did something happen, Koharu?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1947,8 +1947,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N何事ですか、道場の前で。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is all this, right in front of the dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1958,8 +1958,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nたしか、この辺りで騒ぎが/Nあったはずよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sure the commotion was somewhere around here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1969,8 +1969,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あ……誰かこっちに来るわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Somebody's coming this way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1980,8 +1980,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nいったーい！/Nなんなのよ、もう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Owww! Geez, what was that?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1991,8 +1991,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/Nいてて……。/Nそんなところに突っ立ってる/Nなよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, ow... Don't just stand around in a place like that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2002,8 +2002,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nなによ、そっちが勝手に走って/Nくるから、/Nぶつかったんじゃない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you're the one who came running and bumped into me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2013,8 +2013,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/Nそれもそうだな、悪い悪い。/Nお、よく見たらかわいい/Nお嬢さんじゃねえか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You got a point there. Sorry, sorry. Hey, now that I get a good look, you're a cute little lady.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2024,8 +2024,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0大丈夫かい？/N怪我はねえか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all right? You ain't hurt, are ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2035,8 +2035,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nかわいいお嬢さん？/Nうん、まあ許してあげる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A cute little lady? Well, all right, I forgive you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2046,8 +2046,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、狭いお江戸で、そんなに/N急いでどこへ行くのよ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But Edo's a small town. Where are you rushing off to?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2057,8 +2057,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/N追われてるんだ。/Nそうだ、お嬢さん、/Nかくまって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Somebody's after me. Hey, I know. Hide me, little lady.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2068,8 +2068,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N追われてるって、/Nいったい何をしたのよ？/Nさては泥棒？/P",
-   "en": "",
-   "status": "todo",
+   "en": "After you? What in the world did you do? Don't tell me you're a thief!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2079,8 +2079,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#1＜謎の男＞#0/N別に、後ろ暗いことは/Nしてねえよ。それなのに/Nあの炎羅とかいう野郎が……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nothin' I gotta be ashamed of. And still that Enra, or whatever the bastard's called...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2090,8 +2090,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0いけねえ、奴が来る。/N俺はこの路地に隠れるから、/Nうまくごまかしてくれよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-oh, here he comes. I'll hide in this alley, so throw him off my trail for me, will ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2101,8 +2101,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nなんなのよ、もう。/Nそれじゃ、ぜんぜん/Nわかんないじゃない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Geez, what is this? That doesn't explain anything at all!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2112,8 +2112,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あ、また誰か来る。/Nあれがその炎羅って人ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, somebody else is coming. So that's this Enra person.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2123,8 +2123,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nおい、そこの娘！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You there, girl!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2134,8 +2134,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こちらに男が一人/N逃げて来たはずだ。/Nどこに行った？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A man should have come running this way. Where did he go?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2145,8 +2145,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nああ、その人なら向こうに/N走っていったわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that person? They ran off that way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,8 +2156,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0その人、何をしたの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What did he do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2167,8 +2167,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nきさまの知ったことではない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is no concern of yours.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2178,8 +2178,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0……きさま、名は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...You. What is your name?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2189,8 +2189,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nえ、あたし？/Nあたしは藤城小春、楯岡道場の/N者よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, me? I'm Koharu Fujishiro, of the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2200,8 +2200,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今日は奉行所の依頼で夜回りを/Nしているとこ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm out on night patrol today, because the magistrate's office asked us to.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2211,8 +2211,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nふん、楯岡道場か。まあよい。/N今日のところは勘弁しておいて/Nやる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. The Tateoka Dojo, is it? Very well. I shall let you off for today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2222,8 +2222,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N勘弁って、何を勘弁するのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me off? For what?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2233,8 +2233,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nよく覚えておけ。/N拙者は、四谷修兵塾の炎羅。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Remember this well. I am Enra, of the Shuheijuku in Yotsuya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2244,8 +2244,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0拙者をたばかることはできぬ。/N二度目はないと思え。/Nその路地に隠れている男にも/Nよく言っておくんだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You cannot deceive me. There will be no second time. Be sure to tell that to the man hiding in the alley as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2255,8 +2255,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあらら、しっかりバレてたわ。/N案外鋭い奴。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-oh, he saw right through it. He's sharper than he looks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2266,8 +2266,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0四谷の修兵塾って言ってたけど/Nやっぱり武芸大会に出て来るの/Nかしら。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He said the Shuheijuku in Yotsuya. I wonder if they'll be in the martial arts tournament, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2277,8 +2277,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でもあんな失礼な奴は、/N試合で会ったらこてんぱんに/Nしてやるんだから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But if I meet anybody that rude in a match, I'm going to beat him black and blue!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2288,8 +2288,8 @@
    "speaker": "先刻の男",
    "box": "dlg_frame",
    "jp": "#1＜先刻の男＞#0/Nふう、一時はどうなるかと/N思ったぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phew, I thought I was done for back there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2299,8 +2299,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nちょっと、どういうことなのか/Nちゃんと説明してよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you'd better give me a proper explanation of what's going on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2310,8 +2310,8 @@
    "speaker": "先刻の男",
    "box": "dlg_frame",
    "jp": "#1＜先刻の男＞#0/N俺は穂村武丸、材木問屋/N穂村屋のドラ息子さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm Takemaru Homura, the good-for-nothin' son of the timber merchant Homuraya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2321,8 +2321,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さっき、昔の知り合いに似た/N奴が道場に入っていくのを/N見かけたんで、その道場を/Nのぞいてみたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A while ago, I saw a man who looked like an old friend of mine go into a dojo, so I took a peek inside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2332,8 +2332,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そしたら、今の炎羅が出てきて/Nこっちの弁明も聞かずに/N斬りかかってきやがった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then out comes that Enra, and he takes a swing at me with his sword without even hearin' me out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2343,8 +2343,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nその道場が修兵塾か。/Nやな道場ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that dojo was the Shuheijuku. What a nasty place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2354,8 +2354,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N俺も腕におぼえがあるんで、/N得意の二刀流で抵抗したんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm pretty handy in a fight myself, so I held him off with my famous two-sword style.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2365,8 +2365,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N最初にあたしが聞いた騒ぎは/Nその時の音だったのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that was the noise I heard at first.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2376,8 +2376,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nもう少しで炎羅に勝てるところ/Nだったんだが、修兵塾の門弟/Nが加勢に入ってな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was this close to beatin' Enra, but then the Shuheijuku's students joined in...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2387,8 +2387,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さすがの俺も、二、三十人ほど/N倒したところで逃げだしたって/Nわけだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I took down twenty or thirty of 'em, but then even I had to make a run for it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2398,8 +2398,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N……真面目に話を聞いてた/Nあたしがバカだったわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I was an idiot to take you seriously.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2409,8 +2409,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nまあでも、炎羅も引き下がって/Nくれて助かったぜ。",
-   "en": "",
-   "status": "todo",
+   "en": "Well, anyhow, I'm just glad Enra backed off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2431,8 +2431,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nきっとあいつ、あたしに怖れを/Nなして逃げたのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I bet he was so scared of me that he ran away!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,8 +2442,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ま、あたしはこう見えても楯岡/N道場一の小太刀の使い手/Nだもんね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I may not look it, but I'm the best short sword fighter in the whole Tateoka Dojo, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2453,8 +2453,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそいつはすごい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now that's somethin'!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2464,8 +2464,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0俺は二刀流を使うが、/Nちと訳ありで、もう少し強く/Nなりてえんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I fight with two swords, but I got my reasons for wantin' to get a bit stronger.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2475,8 +2475,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あんたの道場に入門させて/Nくれるよう、口をきいて/Nくれねえかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Could ya put in a word for me, so they'll let me join your dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2486,8 +2486,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nいいけど、うちは活人剣、/Nつまり人を活かすための/N道場よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fine, but we teach the Life-Giving Sword. That means our dojo is about giving people life.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2497,8 +2497,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0喧嘩のための武術なんて/N教えてないからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We don't teach any martial arts for brawling, got it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2508,8 +2508,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N活人剣か、気に入った！/N大いに気に入ったよ。/Nそれでいいから、教えろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Life-Giving Sword, huh? I like it! I like it a lot. That'll do me fine, so teach me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2519,8 +2519,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N調子がいいわねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You sure are a smooth talker.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2530,8 +2530,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nここで俺を門弟に入れておけば/Nあんたの道場にもきっと新たな/N展開があるぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Take me on as a student now, and I bet things take a whole new turn for your dojo, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2541,8 +2541,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N何の話よ、それ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What are you talking about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2552,8 +2552,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nとにかく、頼むぜ、な、な？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Anyhow, I'm countin' on ya, all right? All right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2563,8 +2563,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nんー、どうしよっかなぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, what should I dooo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2574,8 +2574,8 @@
    "speaker": "藤城小春",
    "box": "choice_frame",
    "jp": "#1＜藤城小春＞#0/Nどーしよっかなあ……。/N「いいわよ」/N「だめだめ」&060",
-   "en": "",
-   "status": "todo",
+   "en": "What should I dooo...? / \"All right\" / \"No, no, no\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2585,8 +2585,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nじゃあ、道場主の新十郎には/Nあたしから話しとくね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I'll talk to Shinjuro for you. He's the master of our dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2596,8 +2596,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそうこなくちゃ。/N（道場主を呼び捨て？　どうい/Nう道場だ？）/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now you're talkin'! (She calls the dojo master by his bare name? What kinda dojo is this?)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2607,8 +2607,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さて、そうと決まったら、/N今夜は遊びに行こう。/Nまだやってる店を/N知ってるんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, now that's settled, let's go out and have some fun tonight. I know a place that's still open.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2618,8 +2618,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nんー、やめときゃよかった/Nかしら……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, maybe I shouldn't have done that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2629,8 +2629,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N悪いけど、得体の知れない人を/N勝手に道場に入れるわけには/Nいかないわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, but I can't just let some total stranger into the dojo without asking.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2640,8 +2640,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそうか、まあしゃあねえな。/N無理を言って悪かった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Well, can't be helped. Sorry for askin' too much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2651,8 +2651,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それじゃ、縁があったら/Nまた会おうぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So long, then. If fate allows, we'll meet again.",
+   "status": "done",
    "notes": ""
   }
  ]

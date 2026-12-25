@@ -1,0 +1,27 @@
+# Battle name plates, brush lettering on transparent ground (index 15 = black ink, 14..2 = its soft edge).
+image	clear	box	style	text
+GRAPH/0688	0,0,144,80	-	plate	Shinjuro / Tateoka
+GRAPH/0689	0,0,144,80	-	plate	Yoshino / Kotohara
+GRAPH/0690	0,0,144,80	-	plate	Koharu / Fujishiro
+GRAPH/0691	0,0,144,80	-	plate	Sana / Koishikawa
+GRAPH/0692	0,0,144,80	-	plate	Miren / Hanafusa
+GRAPH/0693	0,0,144,80	-	plate_big	Reirin
+GRAPH/0694	0,0,144,80	-	plate	Juzo / Makabe
+GRAPH/0695	0,0,144,80	-	plate	Takemaru / Homura
+GRAPH/0696	0,0,144,80	-	plate	Daigo / Kabutoyama
+GRAPH/0698	0,0,144,80	-	plate	Mahoro / Mikage
+GRAPH/0700	0,0,144,80	-	plate_big	Enra
+GRAPH/0701	0,0,144,80	-	plate_big	Mayura
+GRAPH/0702	0,0,144,80	-	plate	Crimson / Spy
+GRAPH/0703	0,0,144,80	-	plate	Indigo / Spy
+GRAPH/0704	0,0,144,80	-	plate	Jade / Spy
+GRAPH/0705	0,0,144,80	-	plate_big	Satella
+GRAPH/0706	0,0,144,80	-	plate_big	Alfred
+GRAPH/0707	0,0,144,80	-	plate_big	Greg
+GRAPH/0708	0,0,144,80	-	plate	Kayo / Hasekura
+GRAPH/0709	0,0,144,80	-	plate	Hasekura / Student
+GRAPH/0710	0,0,144,80	-	plate	Gohei / Onizuka
+GRAPH/0711	0,0,144,80	-	plate	Genbukan / Student
+GRAPH/0712	0,0,144,80	-	plate_big	Bandits
+GRAPH/0715	0,0,144,80	-	plate	Dojo / Challenger
+GRAPH/0716	0,0,144,80	-	plate_big	Villain

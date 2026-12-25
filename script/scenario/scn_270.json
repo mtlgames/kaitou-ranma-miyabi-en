@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0真壁重蔵は俳人となった。/N奥の細道へ俳句を/N読む旅に出て、/N行く先々で名句を残している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Juzo Makabe became a haiku poet. He set out on the narrow road to the deep north, and leaves fine verses wherever he goes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それは実は密偵としての/N旅の隠れ蓑だと/N言う者もいるが、/N真相は定かではない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Some say that this is only a cover for his travels as a spy, but the truth is not known.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/N密偵？/N無粋なことを言わないで/Nもらいたい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A spy? Do not say such tasteless things.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0純粋に風流を/N求めての旅だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I travel purely in search of beauty.",
+   "status": "done",
    "notes": ""
   }
  ]

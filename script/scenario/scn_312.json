@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "choice_right_low",
    "jp": "#0次の背景へ/N次のキャラへ/N終了",
-   "en": "",
-   "status": "todo",
+   "en": "Next background / Next character / End",
+   "status": "done",
    "notes": ""
   }
  ]

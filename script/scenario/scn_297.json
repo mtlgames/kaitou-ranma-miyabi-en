@@ -11,8 +11,8 @@
    "speaker": "馳倉嘉代",
    "box": "dlg_start",
    "jp": "#2＜馳倉嘉代＞#0/Nおや、楯岡の坊やじゃないか？/N看板を下ろして、/N入門しに来たのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, if it isn't the Tateoka boy! Come to take down your sign and join my dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_start",
    "jp": "#3＜楯岡新十郎＞#0/Nいえ、今日は試合を/N申し込みに来ました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, I've come to ask you for a match today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "馳倉嘉代",
    "box": "dlg_start",
    "jp": "#2＜馳倉嘉代＞#0/Nふん、いいよ。/N相手をしてあげるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph, fine. I'll take you on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "馳倉嘉代",
    "box": "dlg_tall",
    "jp": "#2＜馳倉嘉代＞#0/Nたまにはこういう日もあるさ。/N次はこう行かないよ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone has days like this. Next time it won't go your way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "馳倉嘉代",
    "box": "dlg_tall",
    "jp": "#2＜馳倉嘉代＞#0/Nどうだい。/N実力の差がわかったかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well? Now do you see the difference between us?",
+   "status": "done",
    "notes": ""
   }
  ]

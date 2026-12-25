@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……遅いなあ、紗奈さん。/N人混みで待ち合わせ場所が/Nわからなくなったのかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Sana-san sure is late. Maybe she can't find our meeting place in this crowd?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0紗奈さんて、意外にボーッとし/Nたところがあるし。なんだか心/N配だ。ちょっと探しにいくか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana-san can be surprisingly absent-minded. I'm kind of worried. I'll go and look for her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nさーて、お立ち会い！/Nええっと、/Nそれからなんでしたっけ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Step right up, everyone! Ummm, now what came after that...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、あの……紗奈さん？/Nなにやってるんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "U-um... Sana-san? What are you doing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nまあ、新十郎様。/Nわたくし、待ち合わせのことを/Nすっかり失念して……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, Shinjuro-sama. Our meeting had completely slipped my mind...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0お許しください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please forgive me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなことより、どうして/N紗奈さんがこんなところで/N油を売ってるんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that. Why are you stalling in a place like this, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nべつに油を売ってなど……/Nあ、はい、そうですね、/Nガマの油を売っています。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am not stalling at all... Oh, yes, I suppose I am minding a stall. Selling toad oil.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ふふふっ、いやですわ、/Nわたくしったら、慣用句と/N間違えてしまいましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hee hee, oh dear. How silly of me--I mistook it for the figure of speech.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだから、そうじゃなくて……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, that's not what I'm asking...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N待ち合わせの場所に急いでいた/Nら、油売りさんが腕にケガを/Nしていたもので……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was hurrying to our meeting place when I came across an oil seller with an injured arm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0止血をして、代わりに/Nわたくしがガマの油を売って/Nあげようかと。つまり、そのう/Nなりゆきで。ごめんなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I stopped the bleeding, and thought I might sell his toad oil for him. So, well, one thing led to another. I'm sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N気にしてませんてば。/Nしかし、いかにも紗奈さん/Nらしいや……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told you, I don't mind. Still, that's just like you, Sana-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nあの、新十郎様、ご迷惑ついで/Nに、刀で紙を切る役を/Nお願いできませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, Shinjuro-sama, while I am troubling you, could I ask you to cut the paper with your sword?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ガマの油売りは紙や腕を切る/N芸当をするのですが、わたくし/N太刀は不得手なもので……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A toad oil seller performs the trick of cutting paper and his own arm, but I'm afraid I am no good with a long sword...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうん、/N「面白そうだ。やってみます」/N「ちょっと、こわいなあ……」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... / \"Sounds fun. I'll give it a try.\" / \"That's a little scary...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nでは、参ります！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then let us begin!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい！/N（紗奈さん、目がマジだよ）/P",
-   "en": "",
-   "status": "todo",
+   "en": "R-right! (Sana-san's got a deadly serious look in her eyes.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nさあてお立ち会い！/Nご用とお急ぎでないかたは/Nゆっくりと聞いておいで！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Step right up, everyone! If you've no errands and no need to hurry, stay a while and listen!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nう、うまいなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sh-she's good.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそんな。ただ以前、ガマの油の/N効用を調べたことがあって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hardly. It is only that I once studied the effects of toad oil.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nさすがは紗奈さんだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's Sana-san for you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nさてお立ち会い！　ガマの油は/N切り傷の薬だが、刃物の切れ味/Nをとめる効能もある！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, step right up! Toad oil is a remedy for cuts, but it also has the power to take the edge off a blade!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nぼ、僕の番か。では切れ味を/Nお見せします。一枚が二枚、/N二枚が四枚、四枚が八枚……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-it's my turn. Now I'll show you how sharp this is! One sheet makes two, two make four, four make eight...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nこの名刀も、ガマの油をぬれば/N……ごらんのとおり腕の皮一枚/N切れなくなるから不思議！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Rub toad oil on this fine blade... and as you see, wonder of wonders, it won't cut even one layer of skin!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N叩いて切れない、引いて切れな/Nいが、油をふけば、このとおり/N切れ味が戻る……エイッ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Strike or pull, it won't cut. But wipe off the oil, and just like that, the edge is back... Hah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N無事に済んでよかった……/N新十郎様のおかげですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm so glad it ended safely... It is all thanks to you, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0わたくしの無茶に/N応えてくださって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You went along with my reckless request...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなあに、思いきって皮一枚だけ/N斬ると、見た目は派手でも傷は/N浅いですからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, if you go for it and cut only the top layer of skin, it looks dramatic, but the wound's shallow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nでも、手当はしておかないと。/Nお礼にもらったこれを塗って、/N包帯を巻いておきますね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It must still be treated, though. I'll put on some of this, which I was given as thanks, and bandage it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれって、さっきのガマの油/N……ホントに効くんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Isn't that the toad oil from before...? Does it really work?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nええ、漢方薬ですもの。それに/Nしても、見事な腕前でしたね…/N…さすがは新十郎様ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, it is a Chinese herbal medicine. But what splendid skill you showed... I expected no less of you, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとんだ夏祭りになっちゃったけ/Nど、まあいいか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This turned into one crazy summer festival, but oh, well...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nでは、参ります！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then let us begin!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, sir!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nさあてお立ち会い！　ご用と/Nお急ぎでないかたはゆっくりと/N聞いといで！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Step right up, everyone! If you've no errands and no need to hurry, stay a while and listen!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nう、うまいなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sh-she's good.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそんな。ただ以前、ガマの油の/N効用を調べたことがあって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, hardly. It is only that I once studied the effects of toad oil.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさすがは紗奈さんだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's Sana-san for you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nさてお立ち会い！　ガマの油は/N切り傷の薬だが、刃物の切れ味/Nをとめる効能もある！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, step right up! Toad oil is a remedy for cuts, but it also has the power to take the edge off a blade!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nぼ、僕の番か。では切れ味を/Nお見せします。一枚が二枚、/N二枚が四枚、四枚が五枚！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-it's my turn. Now I'll show you how sharp this is! One sheet makes two, two make four, four make five!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様、四枚が八枚ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Four make eight, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、そうでした。八枚！/P",
-   "en": "",
-   "status": "todo",
+   "en": "R-right, of course. Eight!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nこの名刀も、あら不思議、ガマ/Nの油をぬれば、ごらんのとおり/N腕の皮一枚切れなくなる！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wonder of wonders! Rub toad oil on this fine blade, and as you see, it won't cut even one layer of skin!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N叩いて切れない、引いて切れな/Nいが、油をふけば、このとおり/N切れ味が戻る……エイッ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Strike or pull, it won't cut. But wipe off the oil, and just like that, the edge is back... Hah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nごめんなさい、ごめんなさい！/Nわたくしが無茶を言ったから！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, I'm so sorry! It is all because I made such a reckless request!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nくっ！　深く斬りすぎた……。/N大丈夫……と言いたいけど、/Nやっぱり痛いよお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh! I cut too deep... I'd like to say I'm fine... but it really does hurt.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nすぐに療養所で手当を！/N本当に申しわけありません！/P",
-   "en": "",
-   "status": "todo",
+   "en": "We must treat it at the clinic at once! I am so terribly sorry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さんのせいじゃありません/Nよ。びくびくしながら斬った/N僕が悪いんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's not your fault, Sana-san. It's mine, for being so nervous when I made the cut.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0落ち着いて、皮一枚斬れば/Nよかっただけなのに……/Nまだまだ修行が足りないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All I had to do was stay calm and cut one layer of skin... I still need a lot more training.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nいいえ、わたくしの責任です。/N治るまでつきっきりで看病/Nさせていただきますから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, the responsibility is mine. I shall stay at your side and nurse you until you have healed...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, sir.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0（とんだ夏祭りになっちゃった/Nけど、紗奈さんの看病は悪くな/Nいな）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(This turned into one crazy summer festival, but being nursed by Sana-san isn't bad at all.)",
+   "status": "done",
    "notes": ""
   }
  ]

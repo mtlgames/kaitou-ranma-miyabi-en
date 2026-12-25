@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0真壁重蔵はその後、/N水戸徳川家に仕え、護衛に、/N探索にと活躍している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Juzo Makabe later entered the service of the Tokugawa of Mito, where he serves with distinction as a guard and a scout.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その際、風車を得物に使った/Nことから「風車の重蔵」の/N異名をとることになる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As he uses toy pinwheels for a weapon, he came to be known as \"Juzo of the Pinwheel\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/Nご隠居。またそろそろ、/N世直しの旅に出ますか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your retired lordship. Is it not time we set out again to right the world's wrongs?",
+   "status": "done",
    "notes": ""
   }
  ]

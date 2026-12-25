@@ -231,4 +231,6 @@ letter_px:			; not "widths": armips replaces equ names in any case
 	.incbin CODES
 .endarea
 
+.include "asm/menu.asm"
+
 .close

@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小春は、/N新十郎と結婚して楯岡小春/Nとなった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu married Shinjuro and became Koharu Tateoka.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0今日は芝居見物、/N明日は買い物と、/N新十郎を町に連れ出しては/N楽しんでいる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A play today, shopping tomorrow: she drags Shinjuro out on the town and has a wonderful time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎は御前試合優勝の/Nおかげか、藤城昌信、つまり/N小春の父にすっかり気に/N入られたようである。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Perhaps thanks to his victory in the Shogun's Tournament, Shinjuro is now a firm favorite of Masanobu Fujishiro, Koharu's father.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nね、ね。新十郎様、/N次は一緒に歌舞伎を見に/N行きましょう。約束よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, Shinjuro-sama! Let's go and see some kabuki together next. Promise!",
+   "status": "done",
    "notes": ""
   }
  ]

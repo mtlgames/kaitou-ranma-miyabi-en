@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0藤城小春は、/N長崎に住む伯父が陰謀に/N巻き込まれたと聞いて、/N助けるために旅に出た。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu Fujishiro heard that her uncle in Nagasaki was caught up in a plot, and set out to save him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0旅の途中「縮緬問屋の御隠居」/Nなる人物の一行と出会い、/N同行することになる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "On the way she met a certain \"retired crepe merchant\" and his party, and joined them on the road.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0旅の道々で、彼らと共に悪を/N懲らしめているようだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems she and her companions are punishing evildoers all along the way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nこんなに悪代官が多いとは/N思わなかったわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I had no idea there were this many crooked magistrates!",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/N失礼しますよ。/N新十郎殿はおられるかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me. Would Shinjuro-dono be at home?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこんにちは無尽堂さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Mujindo-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/N本日は借金返済日でございます。/Nご用意の方はいかがですかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Today is the day your payment falls due. Might I ask whether you have it ready?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい、ここに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, it's right here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nそれでは確かめさせて/Nいただきます。/Nひい、ふう、みい……………。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then allow me to make certain. One, two, three...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "はい、/N確かに三十両いただきました。/Nこの調子でがんばって/Nくださいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, that is thirty ryo exactly. Do keep up the good work.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nそれでは、また来月の支払い、/Nよろしくお願いしますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, I look forward to next month's payment.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir.",
+   "status": "done",
    "notes": ""
   }
  ]

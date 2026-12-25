@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだろう、麗琳の奴/Nあらたまった手紙で/N呼び出しだなんて……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wonder what's going on. It isn't like Reirin to call me out here with a formal letter...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0話すことがあれば道場の中で/Nいくらでも聞いてあげるのに。/Nどうしたっていうんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "If she wants to talk, I'd listen as long as she likes at the dojo. What's gotten into her?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nね、ね、それでね、新十郎先生/P",
-   "en": "",
-   "status": "todo",
+   "en": "And then, and then, you know, Shinjuro-sensei...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nなあ、麗琳。/N一体何が言いたいんだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Say, Reirin. What is it you're really trying to tell me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nえっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N今日、僕を連れだしたのは、/N何か言いたいことがあったから/Nだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You brought me out here today because you had something to say, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N新十郎先生……。/N新十郎先生……あのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sensei... Shinjuro-sensei, um...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎先生、麗琳のこと/Nどう思ってる？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sensei, what do you think of Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nどう思ってるって……/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do I think of you...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N好きか、聞いているよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin is asking if you like her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいきなり何を言い出すんだい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Where did that come from, all of a sudden?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/N麗琳……僕は、/N「麗琳のこと大好きだ」/N「今はそれどころじゃない」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin... I... / \"I like you very much.\" / \"I can't think about that now.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nもちろん、麗琳のことは/N大好きだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course I like you, Reirin. I like you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N「可愛い、門弟の一人だよ」/Nだなんていうんじゃないよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're not going to say, \"You're one of my cute little students,\" are you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、あははは。/N麗琳は僕のこと、そんな風に/N思っていたのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-ahahaha. Is that what you thought of me, Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そんなことあるわけ/Nないじゃないか。/N大好きだよ、麗琳。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course I'm not. I like you very much, Reirin.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N違う違う、麗琳もだったよ。/Nけど、ちょっと新十郎先生の/Nこと信じられなかったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, no, Reirin likes you, too. It's just that she couldn't quite believe you, Shinjuro-sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N御影君とのことがあったから？/N日本人の男は信じられ/Nなかったのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Because of what happened with Mikage-kun? Did you feel you couldn't trust Japanese men?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nそんなんじゃない。/N新十郎先生が親切すぎるから、/N優しすぎるから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's not that. It's because you're too kind, Shinjuro-sensei. Because you're too nice...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0見ず知らずの麗琳に優しすぎる/Nから、不安になったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin was a total stranger, and you were so nice to her that it made her worry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあはっ、どうしてだろ。/Nいつもぼくってこうなんだ。/N活人剣の教えのせいかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haha, I wonder why. I've always been like this. Maybe it's what the Life-Giving Sword teaches.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nどっちでもいいね。/N麗琳、そんな新十郎先生の/Nことが好きになったんだから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It doesn't matter why. That's the Shinjuro-sensei that Reirin came to like.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0「恋は盲目」ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "\"Love is blind,\" right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N麗琳……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N残念だけど、今はそれどころ/Nじゃないんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, but I can't think about that now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nえっ、し、新十郎先生？/Nそれじゃあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Sh-Shinjuro-sensei? Then you mean...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nはやく一人前の道場主として/N認められないと、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Until people accept me as a proper dojo master,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0好きな女の子にも/N恥ずかしくって告白できない/Nからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd be too ashamed to tell the girl I like how I feel.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nあはっ、新十郎先生。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, Shinjuro-sensei!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだから、その答えは御前試合/Nまで待ってもらいたいんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I'd like you to wait for my answer until the Shogun's Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nうんうん、麗琳そういうこと/Nなら、待つよ。/N待ってる、絶対。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, yes! If that's why, Reirin will wait. She'll wait, no matter what!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でもでも……/Nちょっとショーコが欲しいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But, but... Reirin would like just a little bit of proof.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえええーっ、それじゃあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat!? Then you want me to...",
+   "status": "done",
    "notes": ""
   }
  ]

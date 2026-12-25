@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0数年後……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A few years later...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0いつのまにそういう関係に/Nなっていたのか、/N琴原淑乃は道場に戻ってきた/N楯岡鉄舟斎の後妻となった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No one could say when it had begun, but Yoshino Kotohara became the second wife of Tesshusai Tateoka, who had returned to the dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0つまり、/N新十郎の義母となったわけで、/N新十郎もまだまだ淑乃には/N頭が上がりそうにない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This made her Shinjuro's stepmother, and it looks as if he will be bowing his head to Yoshino for a long time yet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、/Nあなたはまだまだ/N精進してください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san, you must keep on applying yourself.",
+   "status": "done",
    "notes": ""
   }
  ]

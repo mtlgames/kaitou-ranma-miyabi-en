@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nもうすぐ僕たちの試合だ。/N緊張するなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's almost time for our match. I'm so nervous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nやあ、新十郎君じゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why, if it isn't Shinjuro-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、この間の……/N僕のことを覚えていて/Nくれたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you're the one from the other day... You remembered me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/N当たり前じゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But of course I did.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この武芸大会で/N試合ができるように/N頑張ろうって誓った仲だろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Didn't we swear to do our best so we could have a match at this martial arts tournament?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそこまで言われると/N困ってしまうな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now you're putting me on the spot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0正直言って僕はまだ大会で/N勝ったためしがないんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To be honest, I've never won at a tournament yet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/N僕たちだって今回が初出場さ。/Nお互い健闘しよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's our first time entering, too. Let's both put up a good fight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nありがとう。/Nええと、まだ名前を/N聞いてなかったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks. Um, I still haven't asked your name, have I?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nああ、ごめん。/N僕は御影真幌（みかげまほろ）/N修兵塾の道場主さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, forgive me. I'm Mahoro Mikage, master of the Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0じゃあ、次は試合で会おう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, next time we meet, it will be in a match.",
+   "status": "done",
    "notes": ""
   }
  ]

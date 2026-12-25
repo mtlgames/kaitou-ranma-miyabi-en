@@ -11,8 +11,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、どうしたんですか？/N紗奈さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, what is it, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N以前にお話ししたかと/N思うんですが、明日は早めに/Nあがらせて頂きたいのです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I believe I mentioned it before, but I would like to leave a little early tomorrow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああ、寺小屋に講義に行かれる/N件ですよね。覚えてますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, because you're giving a lecture at the temple school, right? I remember.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なんでしたら、休んでもらって/Nも構わないですけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You could even take the whole day off, if you like.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nいえいえ、そういう訳には/Nまいりませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no, I'm afraid I couldn't possibly do that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはは……、/N紗奈さんは相変わらず/N真面目ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haha... You're as conscientious as ever, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様は、幼い頃、寺小屋に/N行かれた事は……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama, did you go to temple school when you were little...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええ、それなりに……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, more or less...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0父上との修行が優先だったから/Nそんなに頻繁には通えませんで/Nしたけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Training with my father came first, though, so I couldn't go all that often...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さんは、/N毎日のように通ってた/Nんでしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I bet you went nearly every day, didn't you, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nいえ、そうでもないんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, as a matter of fact, I did not.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nと言うと？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you mean?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N私……何故か、/N寺子屋の先生方から自宅での/N勉強を命じられる事が多くて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For some reason... the teachers very often ordered me to study at home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何か問題でも起こしてた……/N訳ないですよね。/N紗奈さんに限って。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Were you causing some kind of trouble...? No, of course not. Not you, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nええ、特にそういう事は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, nothing in particular...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nあの頃は、教科書を小脇に/N抱えて、寺子屋に行くのが/N本当に楽しみだったんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In those days, I truly looked forward to going to temple school with my textbooks tucked under my arm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0私、大好きだったんですよ、寺/N子屋での「間違い探し」が。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You see, I simply loved the \"spot the mistake\" game we had at temple school.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N「間違い探し」……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "\"Spot the mistake\"...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N寺子屋の先生のおっしゃられる/N事の間違いを見つけて、/Nそれを教えてあげる事です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "One finds the mistakes in what the teacher says, and then one kindly points them out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎様も、/Nやられてましたでしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You must have done it too, Shinjuro-sama?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいや……、/N僕はそういう事は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No... I never really did that sort of thing...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nでも、それじゃあ、新十郎様は/N寺子屋で何を？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But then, Shinjuro-sama, what did you do at temple school?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0「間違い探し」が出来ない/N寺子屋なんて、誰でも知ってる/N事を再確認するだけの場所に/Nなってしまうじゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Without \"spot the mistake\", a temple school would be nothing but a place to go over things that everybody knows already.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいや……、紗奈さんにとっては/N常識でも、他の人にとっては/N高等教養な訳で……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well... what's common sense to you, Sana-san, is higher learning to everybody else...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nはい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I beg your pardon?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあの…、紗奈さん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um... Sana-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0紗奈さんが、質問をしてた/N先生方って、その時とっても/N迷惑そうな顔を/Nしてませんでした？/P",
-   "en": "",
-   "status": "todo",
+   "en": "When you were asking your questions, Sana-san, didn't the teachers look awfully put out?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nえ……？/Nう～ん、そうですねぇ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh...? Hmm, let me see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そう言われてみると、そうかも/Nしれません……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now that you mention it, perhaps they did...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N他に、紗奈さんみたいな/N「間違い探し」をしていた/N生徒っていました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Were there any other pupils who played \"spot the mistake\" like you, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそういえば……、/N私だけだったような……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come to think of it... I believe I was the only one...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N私、寺子屋って、/N先生のおっしゃっている事の……/P",
-   "en": "",
-   "status": "todo",
+   "en": "I always thought that temple school was a place where one spots...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0間違い探しをする場所だと/N思ってました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "the mistakes in what the teacher says.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N『うう、恐るべき生徒だな…、/N自宅に追い帰される訳だ……』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Urgh, what a terrifying pupil... No wonder they sent her home...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ま……まあ、そういう勉強の/Nしかたもあるでしょうけど……/P",
-   "en": "",
-   "status": "todo",
+   "en": "W-well... I suppose that's one way to study...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nどうしましょう……、/N私、先生方をひどく傷つけて/Nしまっていたのかも……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh dear... I may have hurt my teachers terribly...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/N・・・。/N「しょうがないですよ」/N「紗奈さんは悪くない」&060",
-   "en": "",
-   "status": "todo",
+   "en": "... / \"It can't be helped now.\" / \"It's not your fault, Sana-san.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそんな事、いまさら困ってもし/Nょうが無いですよ。気にしない/N気にしない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It can't be helped now, so there's no use worrying. Never mind, never mind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそ……そうですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is... is that so?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nまあ、別にそれで先生方が職を/N失ったとかいう訳じゃないでし/Nょうし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I mean, it's not as if any of the teachers lost their jobs over it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそう言えば、あの寺子屋……/N先生方の顔ぶれが頻繁に/N変わっていましたわ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now that you mention it, the teachers at that temple school... did change rather frequently...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ひょっとして、私の……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Could it be that I...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nきっ、気のせいですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-you're imagining things!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その頃は、江戸の教育事情も/N色々と複雑だったんじゃ/Nないですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sure education in Edo was just, um, complicated in all sorts of ways back then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nう～ん……、/Nまあ、そうかもしれません/Nねぇ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... Well, perhaps you are right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nじゃあ、紗奈さん！　寺小屋で/Nの講義頑張ってください！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, Sana-san! Good luck with your lecture at the temple school!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あ、今の寺子屋では「間違い探/Nし」は廃れてますんで、くれぐ/Nれも生徒に嘘は教えないように/N気をつけてくださいね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, and \"spot the mistake\" has gone out of fashion at temple schools, so please be very careful not to teach the pupils anything false!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nあっ……、はい、解りました。/N充分に気をつけますわ。/Nそれでは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Yes, I understand. I shall be very careful. Now, if you will excuse me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふぅ……、なんとか江戸の教育/N界の平穏を守れたかな……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phew... Did I just save the peace of Edo's schools...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0しかし、型破り過ぎる天才だよ/Nな、紗奈さんって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still, Sana-san's a genius who breaks every mold there is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N気にする事ないですよ。/N偉人の幼少時代って、そういう/Nもんだって聞きますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't let it bother you. I hear that's just what great people are like when they're children.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0紗奈さんみたいな凄い人は、そ/Nれぐらいの事をしても許される/Nんです！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Somebody as amazing as you, Sana-san, can be forgiven for a little thing like that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそれは違いますわ。/N新十郎様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are mistaken, Shinjuro-sama!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0人とは違った資質を持つ人、/N多くの人の注目を集める人こそ/Nその生き方の「質」が問われる/Nのです！/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is precisely those with unusual gifts, who draw many eyes, who are judged by the \"quality\" of how they live!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは……はぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I... I see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N私、面目を潰してしまった/N先生方に謝りに行ってまいり/Nます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall go and apologize to all the teachers whom I made to lose face.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そうしなければ、/N講義など、恥ずかしくて/N出来ません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Until I have done so, I would be too ashamed to give any lecture.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ……紗奈さんちょっと……。/Nああ、一瞬で外に飛び出して行/Nっちゃった……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... Sana-san, wait a... Oh, she shot out the door in the blink of an eye...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なんでこういう時は、異様に素/N早いんだろ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why is she so weirdly quick at times like this...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0先生方って言っても、昔の先生/Nが何人残っているのやら。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All the teachers, she says, but I wonder how many of the old ones are even left.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あっ……、紗奈さんの事だ、そ/Nの先生が見つからないとなった/Nら、全国行脚しかねないぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... Knowing Sana-san, if she can't find them here, she might just go searching all over Japan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こりゃ、とっとと捕まえて、巧/Nく説得しないと……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd better catch her right away and find a good way to talk her out of it...",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nダミーです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is a dummy.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小石川紗奈は、/N女性たちのための/N護身術道場を開いた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana Koishikawa opened a school of self-defense for women.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0万一稽古中に怪我をしても、/N彼女の医術で治してもらえる/Nという安心感から、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Should anyone be hurt in practice, the master herself can heal them. Reassured by this,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0入門希望者は多く、/N道場は繁盛している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "a great many women have asked to join, and the school is thriving.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様、来年の御前試合では/Nぜひうちの道場と/Nお手合わせくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama, do please have a match with our dojo at next year's Shogun's Tournament.",
+   "status": "done",
    "notes": ""
   }
  ]

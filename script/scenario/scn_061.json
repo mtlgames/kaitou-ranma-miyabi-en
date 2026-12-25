@@ -11,8 +11,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nやあ、新十郎君。/N調子の方はどうだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Shinjuro-kun. How are you feeling today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/N御影君。/N「調子ならばっちりさ」/N「ちょっといまいちかな」",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-kun. / \"I'm in top form\" / \"I'm not quite at my best\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん。調子は上々、出番はまだ/Nかと待ってるところさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Great. I'm in top form. I can hardly wait for my turn.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nそれはよかった。じゃあ、試合/Nで会おう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm glad to hear it. Well then, see you in our match.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、君だから言えるけど、/N正直言って調子は今一つだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, I can only say this to you, but honestly, I'm not quite at my best.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nまあ、/N誰だって調子のよくない時は/Nあるよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, everyone has days when they're not at their best, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、自分が苦しい時は/N敵も苦しいって言うよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But they say that when you're having a hard time, so is your enemy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nつまり、頑張れってことだね。/Nありがとう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In other words, hang in there, right? Thanks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nじゃあ、試合で会おう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, see you in our match.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nおい、今、/Nあいつと何を話してたんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, what were you talkin' about with him just now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあいつって、御影君のこと？/Nただ挨拶をしただけだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "With him? You mean Mikage-kun? We just said hello.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0彼はとてもいいひとなんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's a really nice person.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nバカ、/N奴は修兵塾の道場主なんだぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You idiot, he's the master of the Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそりゃ、/N試合では敵味方だけどね。/Nでもいい人はいい人さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, sure, in a match we're on opposite sides. But a nice person is a nice person.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何だい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nいや、何でもない。/Nそれより、試合が始まるぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nah, it's nothin'. Never mind that, the match is startin'.",
+   "status": "done",
    "notes": ""
   }
  ]

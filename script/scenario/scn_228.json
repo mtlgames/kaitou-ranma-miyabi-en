@@ -11,8 +11,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N新十郎先生と２人で/N警備するのは嬉しいなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin's so happy to be on guard duty, just her and Shinjuro-sensei!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、川開きって、/N何をするの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But what do people do at the river opening?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0川を開くってことは、/N水をせき止めるのかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "If they open the river, does that mean they dam up the water?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあはは、そうじゃなくて、/N納涼の季節の開始を祝い、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, no, it's not that. It's an event to celebrate the start of the cool evenings by the river,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0水の事故がないよう願う/N行事だよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and to pray that nobody has an accident in the water.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、本来の意味は/Nあんまり関係なくて、/Nみんな花火を見に/N来てるんだけどね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not that anyone cares much about the real meaning. They all just come to see the fireworks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0中国にも花火はある？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you have fireworks in China, too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nもちろん、花火ぐらいあるよ。/Nそもそも火薬を最初に作ったの/Nは中国人ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course we have fireworks! The Chinese were the ones who invented gunpowder in the first place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0お正月なんか、/N花火で盛大に祝うんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "At New Year, we celebrate with lots and lots of fireworks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうか、じゃあ、/N花火の本場だね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. So China is the home of fireworks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nそうそう。/N日本の花火がどれほどのものか/N知らないけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right. Reirin doesn't know how good Japanese fireworks are supposed to be,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0本場中国のに比べたら……/P",
-   "en": "",
-   "status": "todo",
+   "en": "but next to the real ones from China...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nすごーい！/Nこれが日本の花火？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wooow! These are Japanese fireworks?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あんなにきれいに丸く/N広がるなんて……。/N日本の職人の技術、/Nすごいね。中国よりも上よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They open up so round and pretty... Japanese craftsmen are amazing. They're even better than the ones in China!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N本場の人にほめられるなんて、/Nなんだか嬉しいなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Praise from someone who knows the real thing... That makes me kind of happy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nねえ、先生、見物人が/N「たーまやー」「かーぎやー」/Nって叫んでるのは何？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Sensei, why is everybody shouting \"Tamaaaya!\" and \"Kagiii-ya!\"?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N玉屋と、鍵屋。/N花火を作ってる/Nお店の屋号だよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tamaya and Kagiya. Those are the names of the shops that make the fireworks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0両国の川開きでは、/Nこの２つのお店が、/N花火の腕を競ってるんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "At the Ryogoku river opening, the two shops compete to see whose fireworks are best.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nお店が競い合ってるから、/Nそれで日本の花火技術は/N中国を追い越したのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So Japanese fireworks got ahead of China's because the shops compete with each other.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あ、きれい。/N今のはどっちのお店の花火？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, how pretty! Which shop made that one?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（え？　ええと……そんなこと/N聞かれても僕には見分けつかな/Nいな。適当に答えちゃえ。）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Huh? Um... I can't tell them apart, even if you ask me. I'll just say something.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nああ、/N「あれは、玉屋の花火さ」/N「あれは、鍵屋の花火さ」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that? / \"That's one of Tamaya's.\" / \"That's one of Kagiya's.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nさあ、どっちかな。/Nたぶん玉屋の方だと思うよ。/Nきれいだよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, I wonder which. I think it's probably Tamaya's. It's pretty, isn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "近くにいた人",
    "box": "dlg_low",
    "jp": "#2＜近くにいた人＞#0/Nそう、/Nあっちから打ち上げてるのは、/N玉屋さんさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right you are. The ones goin' up over there are Tamaya's.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0兄ちゃんにも、/Nあのよさがわかるか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So you can see how good they are too, eh, young fella?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0俺も玉屋さんのひいきでね。/N鍵屋なんて、めじゃないぜ。/Nそう思うだろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm a Tamaya man myself. Kagiya ain't even in the running. Don't you think so?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0兄ちゃんも、/N玉屋さんの花火を見て、/Nそのきれいな嬢ちゃんと/Nうまくやりな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You just watch Tamaya's fireworks, young fella, and hit it off with that pretty little miss.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうまくやれって、あの、/N僕たちはそういうことのために/N来てるわけではなくて……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hit it off? Um, that's not really what we came here for...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nきゃは、/Nきれいなお嬢ちゃんだって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eee! He called Reirin a pretty little miss!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0他の人から見ても、麗琳と先生/Nお似合いなのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So even other people think Reirin and Sensei go well together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ありがとう、おじさん。/Nじゃあ、先生、/Nうまくやりましょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you, mister! Well then, Sensei, let's hit it off!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N麗琳までその気になって、/N何しに来たかわかってるの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now you're going along with it, too? Do you remember what we came here to do, Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N警備でしょ、わかってる。/N二人でうまく警備するね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guard duty. Reirin knows. The two of us will hit it off on guard duty!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nかわいい麗琳に/Nそんなにくっつかれたら、/P",
-   "en": "",
-   "status": "todo",
+   "en": "With cute little Reirin hanging on to me like that,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0警備どころじゃないんだけどな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I can't do much guarding at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N麗琳、かわいい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin's cute?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それも嬉しいけど、麗琳、/N「かわいい」よりも「きれい」/Nって言われたいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's nice too, but Reirin would rather be called \"pretty\" than \"cute\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nもちろん、/N麗琳はきれいだよ。/Nあの花火よりも……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course you're pretty, Reirin. Even more than those fireworks...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nきゃー、麗琳、/N今とっても幸せよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eee! Reirin's so happy right now!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあれは、鍵屋の花火だよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's one of Kagiya's.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nすごーい、先生、/N何でも知ってるね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow! You know everything, Sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "近くにいた人",
    "box": "dlg_low",
    "jp": "#2＜近くにいた人＞#0/N兄ちゃんよ、/N適当なこと言うんじゃねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oi, young fella. Don't go talkin' rubbish.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あっちから打ち上げてるのは/N玉屋さんだぜ。/N玉屋さんをひいきにしてる、/Nこの俺に喧嘩売ってるのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "The ones goin' up over there are Tamaya's. I'm a Tamaya man. You pickin' a fight with me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0俺はたが屋だが、/Nお侍なんか怖くねえぜ。/Nどっからでも/Nかかってきやがれ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I may be just a tagaya, but I ain't scared of no samurai. Come at me any way you like!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nたが屋さんというと、/Nたが……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A tagaya? By \"taga\", you mean...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0つまり、/N桶の外側を締める輪っかを/N作る職人さんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you're one of the craftsmen who make \"taga\", the hoops that go around barrels.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0僕は別に喧嘩を売るつもり/Nなんてないですよ。/Nちょっと間違えただけです。/Nごめんなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not trying to pick a fight with you at all. I just made a little mistake. I'm sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0……ごほん。とまあ、/N今のたが屋さんのように、/N血の気の多い人もいるから、/N気をつけないといけない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Ahem. So, as you see, there are hot-blooded people around, like that tagaya just now. We have to be careful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0喧嘩などが起こらないよう、/N僕たちが警備するんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We're on guard so that no fights break out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nはーい、じゃあ、/N先生と２人で/Nしっかり見回りましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeees! Then let's keep a good lookout, Sensei, just the two of us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あ、また花火上がったよ。/Nたーがやー！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, there goes another one! Taaagayaa!",
+   "status": "done",
    "notes": ""
   }
  ]

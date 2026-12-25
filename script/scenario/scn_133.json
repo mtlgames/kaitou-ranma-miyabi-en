@@ -11,8 +11,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/N御免。/Nここの主はいるか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me. Is the master of this place in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。僕がこの楯岡道場の主、/N楯岡新十郎です。/N何か御用ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I'm Shinjuro Tateoka, the master of this Tateoka Dojo. Can I help you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/Nそなたが楯岡新十郎か。/Nでは、奉行所からの通達を/N申し渡す。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So you are Shinjuro Tateoka. Then I shall deliver a notice from the magistrate's office.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N奉行所から？/P",
-   "en": "",
-   "status": "todo",
+   "en": "From the magistrate's office?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/N最近、夜中に不審な輩が現れる/Nという目撃談が江戸中から奉/N行所に届いてな、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of late, reports of suspicious figures at night have reached the magistrate's office from all over Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "大岡様が、民の不安を取り除く/Nため、各道場から一人ずつ剣士/Nを選出して夜の巡回をさせるこ/Nとをお決めになられたのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To set the people at ease, Ooka-sama has decided that each dojo shall choose one swordsman to patrol at night.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nと言うと、/N楯岡道場からも一人、選出しな/Nければいけないのですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that means the Tateoka Dojo has to choose somebody, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/Nそうだ。/N本日の深夜からだ。/Nよろしく頼むぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Correct. It begins late tonight. We are counting on you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさて、誰に行ってもらおうかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, who should I ask to go?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0誰に行ってもらおうかな？/N「琴原に頼む」/N「小春に頼む」/N「自分が行く」",
-   "en": "",
-   "status": "todo",
+   "en": "Who should I ask to go? / \"Ask Yoshino\" / \"Ask Koharu\" / \"Go myself\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうだ。/N淑乃さんにお願いしよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know. I'll ask Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N小春なら大丈夫かな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I guess Koharu would be all right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nみんなにも/N予定があることだし、/Nここは僕が行こう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone else has plans of their own, so I'll go this time.",
+   "status": "done",
    "notes": ""
   }
  ]

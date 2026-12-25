@@ -11,8 +11,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N新十郎殿……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-dono...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N真壁さん？！/N起きていいんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe-san?! Are you all right to be up?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nああ、もう完治した。/N世話になった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I am fully healed. I am in your debt.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N記憶のほうは、/Nまだ戻らないんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your memory still hasn't come back, has it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N甲賀の忍、真壁重蔵の名。/N死の匂いと血まみれの手……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The name of Juzo Makabe, Koga ninja. The smell of death. Hands covered in blood...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0どうやら、拙者が血に染まった/N人生を歩んで来たことだけは/N確からしい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have walked through life stained with blood. That much seems certain.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nと、とにかく、無理しないで/Nゆっくり休んでください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-Anyway, please don't push yourself. Get plenty of rest.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nしばらく拙者をこの道場に/Nおいてもらえまいか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Would you let me stay at this dojo for a time?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N記憶が戻るまで、/Nどうぞごゆっくり。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please, stay as long as you like, until your memory comes back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0道場も人が大勢いた方が/Nにぎやかですからね/P",
-   "en": "",
-   "status": "todo",
+   "en": "The dojo's livelier with lots of people around, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N門弟として楯岡道場に/N入門させて欲しいのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wish to enter the Tateoka Dojo. As a student.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0活人剣を学ぶことで、/N過去を清算できればと……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If learning the Life-Giving Sword would let me settle my past...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nう～ん。/Nちょっと……/N考えさせてもらえませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmmm. Could you... let me think about it for a bit?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0うわわっ、なんだ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, what's that?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ！　な、なんですか？/N淑乃さんや紗奈さんまで！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Wh-What are you doing? Even you, Yoshino-san, Sana-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nあいたたた！/Nご、ごめんなさいね。/N心配だったものだから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, ow, ow! I-I'm so sorry. It's just that I was worried...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nねえ、新十郎、真壁さんも/N入れてあげようよ。お願いっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Shinjuro, let Makabe-san join too! Pleeease?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nそうさ、減るもんじゃなし。/Nこんないい男もったいないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, it ain't like it costs ya anything. Be a waste to turn away a fine fella like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nあの、その……/Nこの方の記憶の回復にも/N役立つと思いますし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, well... I believe it would help him recover his memory, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N……わ、わかりました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...A-All right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0人を活かすのが活人剣の極意/Nなら、真壁さんの道を手伝って/Nあげるのも役目だよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If the heart of the Life-Giving Sword is giving people life, helping Makabe-san on his way is our job, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/Nかたじけない、新十郎殿。/N兄……いや、姉弟子がた……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am grateful, Shinjuro-dono. And to my brother... no, sister students...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0よろしくお願いいたす。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am in your care.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nこちらこそ、よろしく。/N忍術、教えてね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nice to have you with us! Teach me ninjutsu, will you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/Nそ、それは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nあ～ん、あたいにも！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, teach me too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N念のため言っとくけど、うちは/N剣術の道場なんですからね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just so we're clear, this is a sword dojo, you know!",
+   "status": "done",
    "notes": ""
   }
  ]

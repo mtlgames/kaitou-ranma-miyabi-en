@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0麗琳は、/N江戸に中国語塾を開いた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin opened a Chinese language school in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そして「江戸前留学」/Nという宣伝で生徒を/N集めている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She draws in students with the slogan \"Study abroad without leaving Edo!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そこには、漢詩の好きな者など/N中国文化に興味を持つ者が/N集合して、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Lovers of Chinese poetry and others with an interest in Chinese culture gather there,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0単なる語学塾を越えた塾に/Nなっているそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and they say it has become much more than a language school.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nニーハオ！/N文化の交流はまず言葉から。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ni hao! If you want to share a culture, start with the words!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0今日も元気に麗琳と/N勉強しましょうね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's all study hard with Reirin again today!",
+   "status": "done",
    "notes": ""
   }
  ]

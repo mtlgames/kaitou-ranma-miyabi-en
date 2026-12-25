@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0花房美憐はその後、/N禁令を破って海外に渡る。/Nそして、海賊になった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren Hanafusa later broke the ban on travel and went overseas. And then she became a pirate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0琉球、清国、ルソン、/Nシャムなどで派手に暴れ、/P",
-   "en": "",
-   "status": "todo",
+   "en": "She ran riot in the Ryukyus, Qing China, Luzon and Siam,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0さらには遠く印度、欧羅巴、/N亜米利加にまで遠征したと/N伝えられる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and it is said that her raids took her as far as India, Europe and even America.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N世界の海はあたいの海だ！/N誰もあたいを縛ることなんて/Nできないよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Every sea in the world's my sea! Ain't nobody can tie me down!",
+   "status": "done",
    "notes": ""
   }
  ]

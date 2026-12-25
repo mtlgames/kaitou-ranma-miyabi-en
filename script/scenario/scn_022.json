@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふっ、/Nちょっと寄り道して/N帰ろうかなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, maybe I'll take a little detour on the way home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "怪しい人影",
    "box": "dlg_frame",
    "jp": "#2＜怪しい人影＞#0/N貴様は楯岡道場の……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are from the Tateoka Dojo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N黒ずくめの男達！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "The men in black!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "怪しい人影",
    "box": "dlg_frame",
    "jp": "#2＜怪しい人影＞#0/N死ねいっ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Die!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "怪しい人影",
    "box": "dlg_frame",
    "jp": "#2＜怪しい人影＞#0/Nちいっ、甘く見たか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tch, I took you too lightly...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何の目的があるんだ！！/N今日こそ正体を教えて/Nもらうぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What are you after?! Today you're going to tell me who you are!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "怪しい人影",
    "box": "dlg_frame",
    "jp": "#2＜怪しい人影＞#0/Nそういうわけにはいかん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That I cannot do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわわっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wa-waaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何なんだ一体、/Nあの連中は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who on earth are those people...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "謎の声",
    "box": "dlg_frame",
    "jp": "#2＜謎の声＞#0/Nなかなかやりますわね。/Nわたしたちの出る幕も/Nありませんでしたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're rather good, aren't you? There was no need for us to step in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだ、だれだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-Who's there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "謎の声",
    "box": "dlg_frame",
    "jp": "#2＜謎の声＞#0/Nいいことを教えてあげるわ。/Nここ三ヶ月ばかりの/N材木の動きを追ってみなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me tell you something useful. Trace where the timber has gone these past three months.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そうすればきっと、巷を騒がす/N事件の接点が見つかるはずよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do that, and I'm sure you'll find what ties together the incidents troubling the town.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまた火事かっ！！/Nまさかっ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Another fire?! It can't be...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "謎の声",
    "box": "dlg_frame",
    "jp": "#2＜謎の声＞#0/Nそういうこと、気をつけなさい。/Nそれじゃあね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's how it is, so do be careful. Bye, now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまって、君たちは例の盗賊団と/Nどういう関係なんだ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait! What do you have to do with that gang of thieves?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "謎の声",
    "box": "dlg_frame",
    "jp": "#2＜謎の声＞#0/Nふふっ、内緒！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heehee, it's a secret!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ、速いっ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, she's fast!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "怪しい人影",
    "box": "dlg_frame",
    "jp": "#2＜怪しい人影＞#0/Nとどめだっ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is the end!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nそうはいかないぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no, you don't!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "怪しい人影",
    "box": "dlg_frame",
    "jp": "#2＜怪しい人影＞#0/Nちいっ、また貴様らか。/Nひけいっ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tch, you people again? Fall back!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/N行っちゃったか……。/Nアンタだいじょうぶかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guess they're gone... Hey, you all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああ、なんとかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, just about.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nしかし弱いね。そんなこっちゃ/Nいつまでたっても奴らを/N捕まえる事なんてできないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You sure are weak, though. At this rate, you'll never catch that lot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nぐっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Urk.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nそうだ、ひとついいことを/N教えてあげるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right. Let me tell you something useful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0連中を追うなら、/Nここ三ヶ月ばかりの/N材木の動きを追ってみる/Nことだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you're after that lot, try tracing where the timber's gone these past three months.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そうすればきっと、巷を騒がす/N事件の接点が見つかるはず/Nだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do that, and I bet you'll find what ties together the incidents troubling the town.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまた火事かっ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Another fire?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nそういうこと、/N気をつけるこったね。/Nそれじゃあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's how it is, so watch yourself. See you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまって、君たちは例の盗賊団と/Nどういう関係なんだ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait! What do you have to do with that gang of thieves?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nふふっ、内緒だよっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heheh, that's a secret!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ、速いっ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, she's fast!",
+   "status": "done",
    "notes": ""
   }
  ]

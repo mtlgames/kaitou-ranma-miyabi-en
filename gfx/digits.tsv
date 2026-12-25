@@ -1,0 +1,12 @@
+# The big brush numerals: 1-10 were kanji tiles; the tenth is used for the digit 0 (asm/menu.asm). Then the month and week kanji.
+image	clear	box	style	text
+GRAPH/0000	80,80,16,16	-	digit	1
+GRAPH/0000	96,80,16,16	-	digit	2
+GRAPH/0000	64,96,16,16	-	digit	3
+GRAPH/0000	80,96,16,16	-	digit	4
+GRAPH/0000	96,96,16,16	-	digit	5
+GRAPH/0000	160,96,16,16	-	digit	6
+GRAPH/0000	176,96,16,16	-	digit	7
+GRAPH/0000	192,96,16,16	-	digit	8
+GRAPH/0000	160,112,16,16	-	digit	9
+GRAPH/0000	176,112,16,16	-	digit	0

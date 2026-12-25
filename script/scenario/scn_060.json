@@ -11,8 +11,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N武丸さん！/Nまったく、/Nどこへ行ったのかしら……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru-san! Honestly, where could he have gone...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N武丸がどうかしたんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did Takemaru do something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さんからも/Nひとこと言ってください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please have a word with him yourself, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0道場に居候するなら、/N部屋ぐらい自分で/N片づけるように。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If he is going to live here as a freeloader, he should at least tidy up his own room.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あ、小春ちゃん、/N武丸さんを見なかった？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Koharu-chan, have you seen Takemaru-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N道場の稽古とかの後は/N毎日どこかに出かけてる/Nみたいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He goes out somewhere every day once practice and all that is over, I think.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0たぶん、遊び歩いてるんじゃ/Nない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's probably out having fun, don't you think?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ところで淑乃さん、/N何か持ってるみたいだけど、/Nそれは何？/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, Yoshino-san, it looks like you're holding something. What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあんまり散らかっていたので、/N武丸さんの部屋を片づけたら/N出てきた物です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru-san's room was such a mess that I tidied it up, and this turned up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0昔の手紙のようですね。/N捨てていいものかどうか/N聞こうと思ったんですけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems to be an old letter. I wanted to ask him whether I could throw it away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nひょっとして恋文かしら？/Nねえ、あたしに見せて！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, could it be a love letter? Hey, let me see!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおいおい、ちょっと待て。/N「勝手に見るんもんじゃない」/N「僕にも見せてよ」",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, wait a second. / \"You can't just go and read it\" / \"Let me see it too\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだめじゃないか、/N他人の手紙を/N勝手に読むなんて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You shouldn't do that. You can't just read other people's letters.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうですよ、小春ちゃん。/Nそれにこれは恋文なんかじゃ/Nありません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right, Koharu-chan. Besides, this is no love letter.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、何で知ってるん/Nですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "How do you know that, Yoshino-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあ、いえ、/N男の人の字のようでしたし……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no, it's just that it looked like a man's handwriting...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N……淑乃さーん……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Yoshino-saaan...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nだから、捨てていいものか/N分からなかったので/Nちょっとだけ見たの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I didn't know whether it could be thrown away, so I took just a little look.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ちょっとだけよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only a little one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nで、誰からの何の手紙なの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So, who's it from, and what's it about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nどうやら、お友達の、/Nお別れの挨拶のようでしたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seemed to be a friend saying goodbye.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この人は、遠く中国に渡った/Nみたいですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It appears this person went all the way to China.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N中国って、清のことね？/Nそれで、それで？/P",
-   "en": "",
-   "status": "todo",
+   "en": "China? You mean the Qing, right? And then? And then?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいい加減にしなよ、小春。/N他人の過去を詮索するなんて/N悪趣味だよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's enough, Koharu. It's bad taste to go prying into somebody's past.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、珍しくいいことを/N言いますね。/Nこの話はここまでにしましょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For once you say something sensible, Shinjuro-san. Let's leave the matter there, shall we?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nつまんないの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're no fun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、その手紙ちょっと/N貸して。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, lend me that letter for a second.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なになに……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, let's see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#5『拝啓　穂村武丸殿。/N冬の寒さが身にしみる季節と/Nなりましたが……』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Dear Takemaru Homura-dono, The season has come when the winter cold pierces to the bone...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0最初の方は型通りの/N時候の挨拶だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The first part's just the usual greeting about the weather.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0……この辺はとばして、と……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I'll skip this bit, and...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なになに、#5『君がこの手紙を/N読む頃、僕は中国に向かう船の/N上にいるはずです。』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, #5'By the time you read this letter, I should be aboard a ship bound for China.'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0中国ってのは、清のことかな。/Nこれは要するに別れの挨拶の/N手紙だね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "By China, I guess he means the Qing. So basically, it's a farewell letter.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0武丸に、外国に渡った友人が/Nいるとは意外だね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I never expected Takemaru to have a friend who went overseas.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nおやめなさい、新十郎さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please stop that, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0門弟の手紙を勝手に読むなんて/N道場主のすることでは/Nありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reading a student's letter without permission is not something a dojo master does.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそうだけどさぁ、/Nかたいこと言わないでよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, yeah, but don't be so stuffy about it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それに、道場主が門弟の過去を/N把握しておくのも悪くないと/N思うわよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, I don't think it's a bad idea for a dojo master to know about his students' pasts.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N誰にだって、人に触れられたく/Nない過去があるものです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone has something in their past that they do not want others to touch.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0とにかく、/Nこの話はもうおしまい。/Nいいですね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "In any case, this conversation is over. Is that clear?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはーい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, ma'am...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N手紙は私から武丸さんに/N返しておきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will return the letter to Takemaru-san myself.",
+   "status": "done",
    "notes": ""
   }
  ]

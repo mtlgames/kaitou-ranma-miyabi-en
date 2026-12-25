@@ -11,8 +11,8 @@
    "speaker": "明石政二郎",
    "box": "dlg_frame",
    "jp": "#2＜明石政二郎＞/N#0楯岡新十郎殿は/Nこちらにおられるか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is Shinjuro Tateoka-dono here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0あ、はい、私ですが？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, yes, that's me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "明石政二郎",
    "box": "dlg_frame",
    "jp": "#2＜明石政二郎＞/N#0拙者、明石政二郎と申す。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My name is Seijiro Akashi.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この道場で/N剣術指南の師範として/N雇ってもらいたいのだが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I would like you to hire me as a sword instructor at this dojo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0師範ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "As an instructor?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "明石政二郎",
    "box": "dlg_frame",
    "jp": "#2＜明石政二郎＞/N#0ああ、拙者、この江戸で/N名をあげようと思っていたのだが/Nうまくいかなくてな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye. I had meant to make a name for myself here in Edo, but it has not gone well...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "この楯岡道場で師範として/Nやっていけるなら、きっと名を/Nあげることができるのではと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I could make my way as an instructor at this Tateoka Dojo, I am sure I could make that name for myself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "いかがなものだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0そうなんですか。/Nそれは、こちらも助かります。/Nよろしくお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that so? Well, that'd be a help to us, too. I look forward to working with you.",
+   "status": "done",
    "notes": ""
   }
  ]

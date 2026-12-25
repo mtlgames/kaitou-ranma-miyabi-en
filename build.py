@@ -21,6 +21,7 @@ sys.path.append(str(ROOT / "tools"))
 
 import check_rom  # noqa: E402
 import compose  # noqa: E402
+import gfx  # noqa: E402
 import insert  # noqa: E402
 import marker  # noqa: E402
 
@@ -159,6 +160,7 @@ def build(out_bin=None, out_cue=None, fresh=False, verify=False, text=None):
     if text is not None:
         info = insert.patch_tree(stage / "tree", stage / "asm", text or None)
         print(f"text: {info['strings']} strings, font and string pool {info['pool']} of {0x8000} bytes")
+        print(f"graphics: {gfx.patch_tree(stage / 'tree')} images redrawn")
     pack_disc(layout, out_bin, out_cue)
 
     if verify:

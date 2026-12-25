@@ -11,8 +11,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N誰かおるか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is anyone here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、大岡様。/Nどうしたんです、こんなところ/Nに？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Ooka-sama. What brings you to a place like this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nこの前手続きをした、/N麗琳という中国人のことで/N話があってまいった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have come to speak with you about Reirin, the Chinese girl whose papers you filed the other day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N麗琳に何か用？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you want something from Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nうむ、言いにくいが、麗琳殿に/Nはここを出てもらわねば/Nならないかもしれない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. It is hard to say this, but Reirin-dono may have to leave this place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nえー、どうして？/N麗琳、新十郎先生のこの道場に/Nいたいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat, why? Reirin wants to stay here at Shinjuro-sensei's dojo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとにかくここで立ち話も何です/Nから、中にどうぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, let's not stand around out here. Please, come inside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N江戸は、いや、日本は外国人に/N対して厳しいところでな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Edo... no, all of Japan is a harsh place for foreigners.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "上様は、いずれはもっと外国に/N門戸を開くべきだと考えては/Nいる。この大岡もそう思うが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "His Highness believes that in time we should open our gates wider to other lands. I, Ooka, think so as well, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N今すぐそうするわけには/Nいかないの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And you can't just do that right now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N残念ながら、幕府の中には/Nそれに反対する者もいる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Unfortunately, there are some within the shogunate who oppose it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "外国人の居留は、出島だけに/N制限すべきだという意見も/N根強いのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Many still hold firmly that foreigners should be allowed to live on Dejima and nowhere else.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nどうしてなの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why's that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N異国の間者が入り込むことを/N怖れているのだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They are afraid that foreign spies will slip into the country.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そういう者が麗琳殿のことを/N知ってな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Some of those men have learned of Reirin-dono,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "この大岡に、町奉行として/N麗琳殿を退去させるように/N言ってきたというわけだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and they came to tell me, Ooka, that as town magistrate I should have Reirin-dono removed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nひどーい、/N麗琳、スパイと違うよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's so meeean! Reirin's not a spy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nわかっている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だが、それを他の者に納得/Nさせるためには、しっかりと/Nした身元証明が必要だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But to convince the others, we need solid proof of who she is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕が保証人になります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll vouch for her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N謝謝！　新十郎先生。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Xiexie, Shinjuro-sensei!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N申し訳ないが、若い新十郎殿の/N保証では、少々……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My apologies, Shinjuro-dono, but the word of one as young as you is a little...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、せめて父上がいてくれ/Nたらなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, if only my father were here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nそうだな、鉄舟斎殿が/N身元引受人ならば/Nよかったのだが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. If Tesshusai-dono could have vouched for her, all would have been well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nあ、それなら、/N鉄舟斎様に書いてもらった/N紹介状があるね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, if that's all, Reirin has a letter of introduction that Tesshusai-sama wrote for her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれ？/N父上を知っているのかい、/N麗琳？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? You know my father, Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nあれれぇ。/N麗琳、新十郎先生にこのこと/N言うの忘れてたみたい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-oh. It looks like Reirin forgot to tell you about that, Shinjuro-sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "麗琳、中国で鉄舟斎様に/N会ったの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin met Tesshusai-sama in China.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そこで日本に渡るのなら、って/N新十郎先生のこと教えて/Nもらったのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And he said, if Reirin was going over to Japan, she should go to you, Shinjuro-sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "紹介状もそのとき書いて/Nもらったのよ。/Nこれなら問題ない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's when he wrote the letter of introduction, too. Is everything all right now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそういうものがあるなら、/N早く出してよ。はあ、なんか/Nどっと疲れた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you've got something like that, show it to us sooner. *Sigh*... I'm worn out all of a sudden.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nうむ、これなら問題はない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, with this there is no problem.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "外国嫌いの幕閣たちも、高名な/N鉄舟斎殿が身元保証人とあれば/N麗琳殿を無理に江戸から/N出すことはできまい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "With the renowned Tesshusai-dono to vouch for her, even the councilors who hate foreigners cannot force Reirin-dono out of Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nよかった。じゃあ、麗琳、ここ/N出ていかなくていいのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, good. Then Reirin doesn't have to leave here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nそういうことだ。/Nでは拙者はこれで失礼する。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is so. Now I shall take my leave.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "麗琳殿、新十郎殿、今日は/N不愉快な思いをさせてしまい/Nすまなかった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin-dono, Shinjuro-dono, I am sorry to have given you such an unpleasant day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nお役目なんだから、/N何も謝ることはないのに……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's only doing his duty. There's no need for him to apologize...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あ、そうだ。麗琳。/Nどうして父上のことを/N知っているんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that's right. Reirin, how do you know my father?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N鉄舟斎様とは、/N中国で会ったのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin met Tesshusai-sama in China.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N中国ぅ？/N父上はいったい、何を/Nしてるんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Chinaaa? What in the world is my father doing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nそれは……今は言えない。/Nいずれわかる時が来るね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's... something Reirin can't tell you now. You'll find out when the time comes.",
+   "status": "done",
    "notes": ""
   }
  ]

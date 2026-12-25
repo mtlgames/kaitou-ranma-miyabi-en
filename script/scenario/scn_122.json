@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0思い出の絵巻/Nおはなしのできごと/N人物の思い出/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Memory Scrolls / Story Events / People's Memories / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0おはなしの絵巻/N#0快刀乱麻「大江戸剣客伝」/N#0快刀乱麻「剣士列伝」/N#0快刀乱麻「修兵塾の魔剣」/N#0快刀乱麻「小さな異邦人」/N#0戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Story Scrolls / #0Swordsmen of Great Edo / #0Lives of the Swordsmen / #0The Demon Sword of the Shuheijuku / #0The Little Foreigner / #0Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0快刀乱麻「大江戸剣客伝」/N徳山新之助登場/N品定めをする外国人/N団子のお味は？/Nどきどき小春/N美憐登場/Nナース小石川/N兜山の入門/N御影の一撃/N御前試合　優勝/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Swordsmen of Great Edo / Enter Shinnosuke Tokuyama / Foreigners Sizing Things Up / How Are the Dumplings? / Koharu's Heart Races / Enter Miren / Nurse Sana / Kabutoyama Joins the Dojo / Mikage Strikes / Shogun's Tournament Champion / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0徳山新之助登場/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enter Shinnosuke Tokuyama",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0品定めをする外国人/P",
-   "en": "",
-   "status": "todo",
+   "en": "Foreigners Sizing Things Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0団子のお味は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "How Are the Dumplings?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0どきどき小春/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu's Heart Races",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美憐登場/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enter Miren",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ナース小石川/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nurse Sana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0兜山の入門/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kabutoyama Joins the Dojo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0御影の一撃/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage Strikes",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0御前試合優勝/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shogun's Tournament Champion",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0快刀乱麻「剣士列伝」/N瀕死の忍者/N真壁の診察/N盗み聞き　ばれちゃった/N火消しの美憐/Nやり投げ小石川/N無幻塔炎上/N真壁の叫び/Nサテラたちの真意/N大逆転の一発/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Lives of the Swordsmen / The Dying Ninja / Examining Makabe / Caught Eavesdropping / Miren the Firefighter / Sana the Javelin Thrower / Phantasm Tower Ablaze / Makabe's Cry / Satella and Company's True Aim / A Shot to Turn the Tables / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0瀕死の忍者/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Dying Ninja",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0真壁の診察/P",
-   "en": "",
-   "status": "todo",
+   "en": "Examining Makabe",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0盗み聞き　ばれちゃった/P",
-   "en": "",
-   "status": "todo",
+   "en": "Caught Eavesdropping",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0火消しの美憐/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren the Firefighter",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0やり投げ小石川/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Javelin Thrower",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0無幻塔炎上/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phantasm Tower Ablaze",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0真壁の叫び/P",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe's Cry",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0サテラたちの真意/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella and Company's True Aim",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0大逆転の一発/P",
-   "en": "",
-   "status": "todo",
+   "en": "A Shot to Turn the Tables",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0快刀乱麻「剣士列伝」/N魔王　御影真幌/N炎羅　対　楯岡鉄舟斎/N義宗危機一髪/N魔剣の力/N無幻塔から脱出/N傷ついた三忍者/N戻る/NＢコースラスト（仮）",
-   "en": "",
-   "status": "todo",
+   "en": "The Demon Sword of the Shuheijuku / Demon King Mahoro Mikage / Enra vs. Tesshusai / Yoshimune in Peril / Power of the Demon Sword / Escape from Phantasm Tower / Three Wounded Ninja / Back / Course B Last (Temporary)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0魔王　御影真幌/P",
-   "en": "",
-   "status": "todo",
+   "en": "Demon King Mahoro Mikage",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0炎羅　対　楯岡鉄舟斎/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enra vs. Tesshusai",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0義宗危機一髪/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshimune in Peril",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0魔剣の力/P",
-   "en": "",
-   "status": "todo",
+   "en": "Power of the Demon Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0無幻塔から脱出/P",
-   "en": "",
-   "status": "todo",
+   "en": "Escape from Phantasm Tower",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0傷ついた三忍者/P",
-   "en": "",
-   "status": "todo",
+   "en": "Three Wounded Ninja",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0華麗なる追撃/P",
-   "en": "",
-   "status": "todo",
+   "en": "A Splendid Pursuit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0快刀乱麻「小さな異邦人」/N新十郎と御影/N大団円/N御影の勝利/N政権・魔剣の起源/N活人剣/Nばっどえんでぃんぐ一/Nばっどえんでぃんぐ二/N小鳥と魔由羅/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "The Little Foreigner / Shinjuro and Mikage / Happy Ending / Mikage's Victory / Holy and Demon Sword Origins / The Life-Giving Sword / Bad Ending 1 / Bad Ending 2 / The Little Birds and Mayura / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎と御影/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro and Mikage",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0大団円/P",
-   "en": "",
-   "status": "todo",
+   "en": "Happy Ending",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0御影の勝利/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage's Victory",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0政権・魔剣の起源/P",
-   "en": "",
-   "status": "todo",
+   "en": "Holy and Demon Sword Origins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0活人剣/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Life-Giving Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ばっどえんでぃんぐ一/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bad Ending 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ばっどえんでぃんぐ二/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bad Ending 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小鳥と魔由羅/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Little Birds and Mayura",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0人物の絵巻/N#0琴原淑乃/N#0藤城小春/N#0小石川紗奈/N#0花房美憐/N#0穂村武丸/N#0兜山大悟/N#0真壁重蔵/N#0楯岡新十郎/N#0麗琳/N#0戻る",
-   "en": "",
-   "status": "todo",
+   "en": "People Scrolls / #0Yoshino Kotohara / #0Koharu Fujishiro / #0Sana Koishikawa / #0Miren Hanafusa / #0Takemaru Homura / #0Daigo Kabutoyama / #0Juzo Makabe / #0Shinjuro Tateoka / #0Reirin / #0Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0「琴原淑乃」/N思い出のできごと/Nその後の琴原淑乃/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino Kotohara / Memories / What Became of Yoshino / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0琴原淑乃「思い出のできごと」/N少女時代の思い出/Nひざまくら/N花火見物/N一緒に盆踊り/N月夜の思い出/N闘牛士琴原/N懐かしい味/N美人番付　優勝/N芝居見物/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino Kotohara: Memories / Memories of Girlhood / Lap Pillow / Watching the Fireworks / Bon Dancing Together / Moonlit Memories / Yoshino the Matador / A Taste of Home / Beauty Contest Winner / At the Theater / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0少女時代の思い出/P",
-   "en": "",
-   "status": "todo",
+   "en": "Memories of Girlhood",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ひざまくら/P",
-   "en": "",
-   "status": "todo",
+   "en": "Lap Pillow",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0花火見物/P",
-   "en": "",
-   "status": "todo",
+   "en": "Watching the Fireworks",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0一緒に盆踊り/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bon Dancing Together",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0月夜の思い出/P",
-   "en": "",
-   "status": "todo",
+   "en": "Moonlit Memories",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0闘牛士琴原/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino the Matador",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0懐かしい味/P",
-   "en": "",
-   "status": "todo",
+   "en": "A Taste of Home",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美人番付　優勝/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest Winner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0芝居見物/P",
-   "en": "",
-   "status": "todo",
+   "en": "At the Theater",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0琴原淑乃「その後の琴原淑乃」/N義賊　琴原淑乃/N教師　琴原淑乃/N隠密　琴原淑乃/N義母　琴原淑乃/N結婚　琴原淑乃/N同行　琴原淑乃/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "What Became of Yoshino Kotohara / Yoshino the Noble Thief / Yoshino the Teacher / Yoshino the Spy / Yoshino the Stepmother / Married to Yoshino / Traveling with Yoshino / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0義賊　琴原淑乃/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino the Noble Thief",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0教師　琴原淑乃/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino the Teacher",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0隠密　琴原淑乃/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino the Spy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0義母　琴原淑乃/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino the Stepmother",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0結婚　琴原淑乃/P",
-   "en": "",
-   "status": "todo",
+   "en": "Married to Yoshino",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0同行　琴原淑乃/P",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling with Yoshino",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0「藤城小春」/N思い出のできごと/Nその後の藤城小春/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu Fujishiro / Memories / What Became of Koharu / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0藤城小春「思い出のできごと」/N疑似恋愛/N馬とお姫様/N花火見物/N駄菓子と小春/N月より団子より/N小悪魔小春/N失敗作と出前/N美人番付　優勝/N小春のお見合い/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu Fujishiro: Memories / Pretend Romance / The Horse and the Princess / Watching the Fireworks / Koharu and the Sweets / Better than Moon or Dumplings / Little Devil Koharu / Failed Dish, Delivery / Beauty Contest Winner / Koharu's Marriage Meeting / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0疑似恋愛/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pretend Romance",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0馬とお姫様/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Horse and the Princess",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0花火見物/P",
-   "en": "",
-   "status": "todo",
+   "en": "Watching the Fireworks",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0駄菓子と小春/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu and the Sweets",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0月より団子より/P",
-   "en": "",
-   "status": "todo",
+   "en": "Better than Moon or Dumplings",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小悪魔小春/P",
-   "en": "",
-   "status": "todo",
+   "en": "Little Devil Koharu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0失敗作と出前/P",
-   "en": "",
-   "status": "todo",
+   "en": "Failed Dish, Delivery",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美人番付　優勝/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest Winner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小春のお見合い/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu's Marriage Meeting",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0藤城小春「その後の藤城小春」/N世直し小春/N学者小春/N姐さん小春/N美容師小春/N結婚小春/N同行小春/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "What Became of Koharu Fujishiro / Koharu Rights the World / Koharu the Scholar / Big Sis Koharu / Koharu the Hairdresser / Married to Koharu / Traveling with Koharu / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0世直し小春/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu Rights the World",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0学者小春/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu the Scholar",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0姐さん小春/P",
-   "en": "",
-   "status": "todo",
+   "en": "Big Sis Koharu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美容師小春/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu the Hairdresser",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0結婚小春/P",
-   "en": "",
-   "status": "todo",
+   "en": "Married to Koharu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,8 +836,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0同行小春/P",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling with Koharu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -847,8 +847,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0「小石川紗奈」/N思い出のできごと/Nその後の小石川紗奈/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Sana Koishikawa / Memories / What Became of Sana / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,8 +858,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0小石川紗奈「思い出のできごと」/N神童小石川/N花火学/Nガマの油売り/N月世界旅行/N撫子仮面/N計算と愛情/N美人番付　優勝/N小石川の招待/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Sana Koishikawa: Memories / Sana the Child Prodigy / The Science of Fireworks / The Toad Oil Seller / A Trip to the Moon / Masked Nadeshiko / Calculation and Love / Beauty Contest Winner / Sana's Invitation / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,8 +869,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0神童小石川/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Child Prodigy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0花火学/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Science of Fireworks",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ガマの油売り/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Toad Oil Seller",
+   "status": "done",
    "notes": ""
   },
   {
@@ -902,8 +902,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0月世界旅行/P",
-   "en": "",
-   "status": "todo",
+   "en": "A Trip to the Moon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0撫子仮面/P",
-   "en": "",
-   "status": "todo",
+   "en": "Masked Nadeshiko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0計算と愛情/P",
-   "en": "",
-   "status": "todo",
+   "en": "Calculation and Love",
+   "status": "done",
    "notes": ""
   },
   {
@@ -935,8 +935,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美人番付　優勝/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest Winner",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,8 +946,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小石川の招待/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana's Invitation",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0小石川紗奈「その後の小石川紗奈」/N看護婦小石川/N研究者小石川/N師範小石川/Nアイドル小石川/N小石川結婚/N小石川同行/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "What Became of Sana Koishikawa / Sana the Field Nurse / Sana the Researcher / Sana the Instructor / Sana the Idol / Married to Sana / Traveling with Sana / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0看護婦小石川/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Field Nurse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0研究者小石川/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Researcher",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,8 +1001,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0師範小石川/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Instructor",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,8 +1012,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0アイドル小石川/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Idol",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小石川結婚/P",
-   "en": "",
-   "status": "todo",
+   "en": "Married to Sana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1034,8 +1034,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小石川同行/P",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling with Sana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,8 +1045,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0「花房美憐」/N思い出のできごと/Nその後の花房美憐/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Miren Hanafusa / Memories / What Became of Miren / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1056,8 +1056,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0花房美憐「思い出のできごと」/N美憐のいたずら/N美憐と花火/N美憐と御輿/N男は狼なのよ/Nカウボーイ美憐/Nテキにカツ/N美人番付　花房/Nウェディングドレス/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Miren Hanafusa: Memories / Miren's Mischief / Miren and the Fireworks / Miren and the Portable Shrine / Men Are Wolves / Cowgirl Miren / A Winning Steak / Beauty Contest: Miren Wins / Wedding Dress / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1067,8 +1067,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美憐のいたずら/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren's Mischief",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美憐と花火/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren and the Fireworks",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1089,8 +1089,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美憐と御輿/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren and the Portable Shrine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0男は狼なのよ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Men Are Wolves",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,8 +1111,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0カウボーイ美憐/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cowgirl Miren",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0テキにカツ/P",
-   "en": "",
-   "status": "todo",
+   "en": "A Winning Steak",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1133,8 +1133,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美人番付　花房/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Miren Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,8 +1144,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ウェディングドレス/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wedding Dress",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,8 +1155,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0花房美憐「その後の花房美憐」/N大親分　花房/N飛行士　花房/N海賊　花房/Nロッカー　花房/N結婚　花房/N同行　花房/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "What Became of Miren Hanafusa / Miren the Big Boss / Miren the Aviator / Miren the Pirate / Miren the Rocker / Married to Miren / Traveling with Miren / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,8 +1166,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0大親分　花房/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren the Big Boss",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1177,8 +1177,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0飛行士　花房/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren the Aviator",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1188,8 +1188,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0海賊　花房/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren the Pirate",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1199,8 +1199,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ロッカー　花房/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren the Rocker",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1210,8 +1210,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0結婚　花房/P",
-   "en": "",
-   "status": "todo",
+   "en": "Married to Miren",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1221,8 +1221,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0同行　花房/P",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling with Miren",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1232,8 +1232,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0「穂村武丸」/N思い出のできごと/Nその後の穂村武丸/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru Homura / Memories / What Became of Takemaru / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,8 +1243,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0穂村武丸「思い出のできごと」/N美人番付　武丸/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru Homura: Memories / Beauty Contest: Takemaru Wins / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1254,8 +1254,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美人番付　武丸/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Takemaru Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1265,8 +1265,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0穂村武丸「その後の穂村武丸」/N若旦那　武丸/N講釈師　武丸/N顔役　武丸/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "What Became of Takemaru Homura / Takemaru the Young Master / Takemaru the Storyteller / Takemaru the Local Boss / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1276,8 +1276,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0若旦那　武丸/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru the Young Master",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0講釈師　武丸/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru the Storyteller",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,8 +1298,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0顔役　武丸/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru the Local Boss",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0「兜山大悟」/N思い出のできごと/Nその後の兜山大悟/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Daigo Kabutoyama / Memories / What Became of Kabutoyama / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1320,8 +1320,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0兜山大悟「思い出のできごと」/N美人番付　兜山/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Daigo Kabutoyama: Memories / Beauty Contest: Kabutoyama Wins / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1331,8 +1331,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美人番付　兜山/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Kabutoyama Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1342,8 +1342,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0兜山大悟「その後の兜山大悟」/N傘職人　兜山/N探検家　兜山/N仕官　兜山/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "What Became of Daigo Kabutoyama / Kabutoyama, Umbrella Maker / Kabutoyama the Explorer / Kabutoyama the Retainer / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1353,8 +1353,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0傘職人　兜山/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kabutoyama, Umbrella Maker",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1364,8 +1364,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0探検家　兜山/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kabutoyama the Explorer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1375,8 +1375,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0仕官　兜山/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kabutoyama the Retainer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1386,8 +1386,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0「真壁重蔵」/N思い出のできごと/Nその後の真壁重蔵/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Juzo Makabe / Memories / What Became of Makabe / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1397,8 +1397,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0真壁重蔵「思い出のできごと」/N美人番付　真壁/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Juzo Makabe: Memories / Beauty Contest: Makabe Wins / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1408,8 +1408,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美人番付　真壁/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Makabe Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1419,8 +1419,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0真壁重蔵「その後の真壁重蔵」/N花屋　真壁/N俳人　真壁/N風車の真壁/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "What Became of Juzo Makabe / Makabe the Florist / Makabe the Haiku Poet / Makabe of the Pinwheel / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1430,8 +1430,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0花屋　真壁/P",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe the Florist",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,8 +1441,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0俳人　真壁/P",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe the Haiku Poet",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0風車の真壁/P",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe of the Pinwheel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1463,8 +1463,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0「楯岡新十郎」/N思い出のできごと/Nその後の楯岡新十郎/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro Tateoka / Memories / What Became of Shinjuro / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1474,8 +1474,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0楯岡新十郎「思い出のできごと」/N美人番付　新十郎/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro Tateoka: Memories / Beauty Contest: Shinjuro Wins / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1485,8 +1485,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美人番付　新十郎/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Shinjuro Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1496,8 +1496,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0楯岡新十郎「その後の楯岡新十郎」/N剣豪新十郎/N将軍指南役　新十郎/N長者　新十郎/N道場主　新十郎/N放浪新十郎/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "What Became of Shinjuro Tateoka / Shinjuro the Great Swordsman / Shinjuro, Shogun's Instructor / Shinjuro the Millionaire / Shinjuro the Dojo Master / Shinjuro the Wanderer / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1507,8 +1507,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0剣豪新十郎/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro the Great Swordsman",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1518,8 +1518,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0将軍指南役　新十郎/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro, Shogun's Instructor",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1529,8 +1529,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0長者　新十郎/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro the Millionaire",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1540,8 +1540,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0道場主新十郎/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro the Dojo Master",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1551,8 +1551,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0放浪新十郎/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro the Wanderer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1562,8 +1562,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0「麗琳」/N思い出のできごと/Nその後の麗琳/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin / Memories / What Became of Reirin / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1573,8 +1573,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0麗琳「思い出のできごと」/Nカルチャーショック/N射的は素敵/Nホームシック/Nシンデレラ麗琳/N満願全席/N美人番付　麗琳/N麗琳告白/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin: Memories / Culture Shock / Fun at the Shooting Gallery / Homesick / Cinderella Reirin / The Manchu-Han Feast / Beauty Contest Winner Reirin / Reirin's Confession / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,8 +1584,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0カルチャーショック/P",
-   "en": "",
-   "status": "todo",
+   "en": "Culture Shock",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1595,8 +1595,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0射的は素敵/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fun at the Shooting Gallery",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1606,8 +1606,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ホームシック/P",
-   "en": "",
-   "status": "todo",
+   "en": "Homesick",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0シンデレラ麗琳/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cinderella Reirin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1628,8 +1628,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0満願全席/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Manchu-Han Feast",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1639,8 +1639,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美人番付　麗琳/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest Winner Reirin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1650,8 +1650,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0麗琳告白/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin's Confession",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1661,8 +1661,8 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0麗琳「その後の麗琳」/N通詞麗琳/N教師麗琳/N革命家麗琳/N軽業師麗琳/N麗琳結婚/N麗琳同行/N戻る",
-   "en": "",
-   "status": "todo",
+   "en": "What Became of Reirin / Reirin the Interpreter / Reirin the Teacher / Reirin the Revolutionary / Reirin the Acrobat / Married to Reirin / Traveling with Reirin / Back",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1672,8 +1672,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0通詞麗琳/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin the Interpreter",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1683,8 +1683,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0教師麗琳/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin the Teacher",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1694,8 +1694,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0革命家麗琳/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin the Revolutionary",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1705,8 +1705,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0軽業師麗琳/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin the Acrobat",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1716,8 +1716,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0結婚麗琳/P",
-   "en": "",
-   "status": "todo",
+   "en": "Married to Reirin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,8 +1727,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0同行麗琳/P",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling with Reirin",
+   "status": "done",
    "notes": ""
   }
  ]

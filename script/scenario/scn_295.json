@@ -11,8 +11,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/Nいらっしゃいませ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Welcome to my shop.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/Nお帰りですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Are you leaving us?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/N何にいたしましょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What may I get for you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/Nこちらでございますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Would it be this one?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/N代金が足りないようですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems you are a little short of the price.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/N道具置き場がいっぱいですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your storage is full, I see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/N信頼できる方のみに/Nお願いしておりますので、/Nご遠慮願いたい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I entrust my work only to people I can rely on, so I must ask you to refrain.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/Nもうありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is no more, I'm afraid.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/Nでは、新十郎さま。/Nこれをやって/Nいただけますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very well, Shinjuro-sama. Would you do this one for me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "越後屋",
    "box": "dlg_start",
    "jp": "#2＜越後屋＞#0/Nよろしくお願いいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am much obliged to you.",
+   "status": "done",
    "notes": ""
   }
  ]

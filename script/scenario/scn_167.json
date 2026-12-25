@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいよいよ今週で今年も/N終わりか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So this is it. The last week of the year...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そして、/N新年早々には、御前試合が/N待っているんだよなぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And then, first thing in the new year, the Shogun's Tournament is waiting for us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "僕の道場主としての/Nこの一年間は意味があったん/Nだろうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did this one year I spent as master of the dojo mean anything?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "その答えは/N御前試合の結果として現れるの/Nかもしれない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe the Shogun's Tournament will give me the answer.",
+   "status": "done",
    "notes": ""
   }
  ]

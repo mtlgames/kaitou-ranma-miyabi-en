@@ -11,8 +11,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/N失礼しますよ。/N新十郎さんはおられるかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon the intrusion. Would Shinjuro-san be in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、無尽堂さん。/N…………。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Mujindo-san. ...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nはっはっはっ。/N私が来た理由は、/Nもうおわかりのようですな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha ha. I see you already know why I have come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "今回は港での積み荷の整理を/Nお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This time, I would like you to sort some cargo down at the port.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nでは、/Nよろしくお願いしますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, I leave it in your hands.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとほほほっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*...",
+   "status": "done",
    "notes": ""
   }
  ]

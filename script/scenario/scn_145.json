@@ -11,8 +11,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/N御免ください。/Nどなたか、いらっしゃいませ/Nんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Excuse me. Is anyone at home?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、雪芽さん。/Nどうなさいました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Fuyume-san. What brings you here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/N先ほどお城から、/N夜会で召し上がるお団子の/N注文がありまして。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We have just had an order from the castle, for dumplings to serve at an evening gathering.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N夜会ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "An evening gathering?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nええ。それで夜に出来たての/Nお団子を届ける事になったん/Nですけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. So we are to deliver them at night, freshly made,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "私たちだけじゃ心細いので、/N楯岡道場の門弟の方について/Nきて欲しいんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but we'd feel uneasy going all by ourselves. We were hoping one of the Tateoka Dojo's students might come with us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ。/Nそんなのおやすい/Nご用ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha, is that all? Consider it done.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you so much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "では、今日のお仕事が終わっ/Nたら、お店まで来ていただけ/Nますか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then please come by our shop once today's work is finished.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。/Nいいですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure. That's fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nよろしくお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We'll be counting on you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nう～ん。/N誰に行ってもらおうかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... Who should I send?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「琴原淑乃」/N「藤城小春」/N「小石川紗奈」/N他の人にする",
-   "en": "",
-   "status": "todo",
+   "en": "\"Yoshino Kotohara\" / \"Koharu Fujishiro\" / \"Sana Koishikawa\" / Someone else",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「花房美憐」/N「穂村武丸」/N「楯岡新十郎」/Nやっぱり前の三人から選ぶ",
-   "en": "",
-   "status": "todo",
+   "en": "\"Miren Hanafusa\" / \"Takemaru Homura\" / \"Shinjuro Tateoka\" / Go back to the first three",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さんにお願いしよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll ask Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし、小春に行ってもらおう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'll have Koharu go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さんなら間違いないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "With Sana-san, we can't go wrong.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし、美憐さんだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, Miren-san it is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N武丸ならいいかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I guess Takemaru would do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕が出よう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll do it myself.",
+   "status": "done",
    "notes": ""
   }
  ]

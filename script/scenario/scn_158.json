@@ -11,8 +11,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/N失礼しますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nむ、無尽堂さん…。/P",
-   "en": "",
-   "status": "todo",
+   "en": "M-Mujindo-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nわかっていらっしゃいますね。/N本日中に荷物を持って出ていっ/Nてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You do understand, I trust. Kindly take your belongings and be gone before the day is out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N無尽堂さん、/Nそこを何とか‥‥。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mujindo-san, please, isn't there some way...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/N見苦しいですよ、新十郎さん。/Nあなたも武士の子なら、潔く、/Nあきらめたらどうですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is unbecoming, Shinjuro-san. You are a samurai's son. Why not give up with good grace?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "なにも命までいただこうという/Nのではないのですから、裸一貫/Nからやり直せばいいではないで/Nすか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is not as though I were asking for your life. Why not start over with nothing but the skin on your back?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それが若さというものですよ。/Nはっはっはっはっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is what youth is for. Ha ha ha ha.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとほほほっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*...",
+   "status": "done",
    "notes": ""
   }
  ]

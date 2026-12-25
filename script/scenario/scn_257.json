@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0花房美憐は、/N世のため人のために、/Nある渡世人一家の親分を/Nぶちのめした。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For the good of the world and its people, Miren Hanafusa beat the stuffing out of the boss of a certain gang.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ところがこの後、/N美憐はこの一家の他の連中に/Nすっかり心服され、/P",
-   "en": "",
-   "status": "todo",
+   "en": "But then the rest of the gang were completely won over by Miren,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0懇願されてそこの親分に/Nされてしまった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and begged and pleaded until they had made her their new boss.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0彼女が親分ならば、/N非道なことはせず、/N任侠という言葉の似合う/N一家になることだろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "With her in charge there will be no more dirty work, and the gang should come to deserve the name of honorable outlaws.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N……そんなつもりじゃなかった/Nんだけどな。ま、いっか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...That ain't what I was after, y'know. Ah, what the heck.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0おまえら、カタギの衆に/N迷惑かけるんじゃねえぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You lot! Don't go makin' trouble for honest folk!",
+   "status": "done",
    "notes": ""
   }
  ]

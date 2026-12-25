@@ -11,8 +11,8 @@
    "speaker": "炎羅",
    "box": "dlg_tall",
    "jp": "#2＜炎羅＞#0/Nお前は楯岡道場……。/N面白い、/N貴様の実力を試してやる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are from the Tateoka Dojo... Interesting. I will test your strength.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "さぁ、剣を抜け！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, draw your sword!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "炎羅",
    "box": "dlg_tall",
    "jp": "#2＜炎羅＞#0/N勝負！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fight me!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "炎羅",
    "box": "dlg_tall",
    "jp": "#2＜炎羅＞#0/Nくっ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "炎羅",
    "box": "dlg_tall",
    "jp": "#2＜炎羅＞#0/Nふふふふっ。/N活人剣、恐るるに足らん！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh heh... The Life-Giving Sword is nothing to fear!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "炎羅",
    "box": "dlg_tall",
    "jp": "#2＜炎羅＞#0/N逃げるか……。/N剣士とは名ばかりの軟弱者め！/Nさっさとここから去れ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You run... A weakling, and a swordsman in name only! Out of my sight, now!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_tall",
    "jp": "#1＜琴原淑乃＞#0/Nお待たせしました。/N今日はどこへ行きましょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry to have kept you waiting. Where shall we go today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_tall",
    "jp": "#1＜藤城小春＞#0/Nお待たせ、新十郎。/N今日はどこに行こうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry to keep you waiting, Shinjuro! Where should we go today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_tall",
    "jp": "#1＜小石川紗奈＞#0/Nお待たせしました、新十郎様。/N今日はどちらへ/N行かれるのですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am sorry to have kept you waiting, Shinjuro-sama. Where are we going today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "花房美憐",
    "box": "dlg_tall",
    "jp": "#1＜花房美憐＞#0/Nごめんな、待たせちゃって。/N今日はどこに行こうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, I kept ya waitin'. Where'll we go today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "麗琳",
    "box": "dlg_tall",
    "jp": "#1＜麗琳＞#0/N先生、おはようございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good morning, Sensei!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_tall",
    "jp": "#1＜真壁重蔵＞#0/N…………。/Nでは、参ろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "... Then let us go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_tall",
    "jp": "#1＜穂村武丸＞#0/Nすまない。待たせたな。/Nで、今日はどこに行くんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, kept you waitin'. So, where're we off to today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_tall",
    "jp": "#1＜兜山大悟＞#0/N待たせたな、新十郎殿。/Nでは、参ろうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have kept you waiting, Shinjuro-dono. Shall we be off, then?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_tall",
    "jp": "#1＜琴原淑乃＞#0/Nお見事でした、新十郎さん。/Nでも、あなたの実力なら、/Nもっと早く倒せましたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well done, Shinjuro-san. But with your ability, you could have won faster than that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "藤城小春",
    "box": "dlg_tall",
    "jp": "#1＜藤城小春＞#0/Nすごいじゃん、新十郎。/N格好良かったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That was great, Shinjuro! You looked really dashing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_tall",
    "jp": "#1＜小石川紗奈＞#0/Nすごかったです。新十郎様。/N私はこんなに強い人の門弟だっ/Nたんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That was amazing, Shinjuro-sama. To think that I am the student of someone so strong.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "楯岡道場の一門であることを/N誇りに思いますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am proud to be a member of the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "花房美憐",
    "box": "dlg_tall",
    "jp": "#1＜花房美憐＞#0/Nやるじゃないか、新の字。/Nそれでこそ、道場主だね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not bad, Shinny! Now that's what I call the master of a dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "麗琳",
    "box": "dlg_tall",
    "jp": "#1＜麗琳＞#0/Nお疲れさまでした、先生。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good work, Sensei!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_tall",
    "jp": "#1＜真壁重蔵＞#0/N……では、参ろうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Then let us go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_tall",
    "jp": "#1＜穂村武丸＞#0/N町中で派手にやったな。/N勝ててよかったじゃねぇか。/Nさぁ、行こうぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That was some show you put on in the middle of town. Good thing you won, eh? C'mon, let's go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_tall",
    "jp": "#1＜兜山大悟＞#0/Nまずまずだったな、新十郎殿。/Nだが、油断はしないことだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not bad at all, Shinjuro-dono. But do not let your guard down.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_tall",
    "jp": "#1＜琴原淑乃＞#0/Nお見事でした。今、新十郎さん/Nの姿が鉄舟斎様の姿と/N重なって見えましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well done. Just now, Shinjuro-san, I thought I saw Tesshusai-sama standing in your place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "藤城小春",
    "box": "dlg_tall",
    "jp": "#1＜藤城小春＞#0/Nふふふっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heeheehee!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "こんなに強い人と一緒にいられ/Nるなんて、みんな羨ましがる/Nだろうな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I get to be with someone this strong! Everybody's gonna be so jealous, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_tall",
    "jp": "#1＜小石川紗奈＞#0/Nとっても格好よかったです。/Nあの、新十郎様、/N腕を組んでもいいですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You were simply splendid. Um, Shinjuro-sama, may I take your arm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "花房美憐",
    "box": "dlg_tall",
    "jp": "#1＜花房美憐＞#0/N新の字、お疲れさま。/Nさすがはあたいが見込んだ男/Nだけあるね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nice work, Shinny. That's the man I had my eye on, all right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "麗琳",
    "box": "dlg_tall",
    "jp": "#1＜麗琳＞#0/N先生、先生。/Nすごく格好良かったです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sensei, Sensei! You looked so dashing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "麗琳も先生ぐらい強くなれる/Nかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you think Reirin can get as strong as you, Sensei?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_tall",
    "jp": "#1＜真壁重蔵＞#0/Nでは、参ろうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then let us go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_tall",
    "jp": "#1＜穂村武丸＞#0/Nいい勝負だったな。/Nそれでこそ楯岡道場の主だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That was a good fight. Now that's the master of the Tateoka Dojo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_tall",
    "jp": "#1＜兜山大悟＞#0/Nお見事！/N拙者は楯岡道場に入門したこと/Nを誇りに思うぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Splendid! I am proud to have joined the Tateoka Dojo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_tall",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N勝ったからといって調子に/N乗ってはいけませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san. You mustn't let it go to your head just because you won.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "今のは単に相手が/N弱かっただけですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your opponent was simply weak, that's all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "藤城小春",
    "box": "dlg_tall",
    "jp": "#1＜藤城小春＞#0/Nまあまあかな。/Nでも、私なら、/Nもっと簡単に倒していたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not bad, I guess. But I would've beaten them way more easily.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "麗琳",
    "box": "dlg_tall",
    "jp": "#1＜麗琳＞#0/Nあんな勝ち方じゃ自慢になら/Nないよ、先生。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Winning like that is nothing to brag about, Sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "それより早く出かけよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that, let's hurry up and go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_tall",
    "jp": "#1＜真壁重蔵＞#0/Nやはり、/N結果がすべてなのだろうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is the result all that counts, after all?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_tall",
    "jp": "#1＜穂村武丸＞#0/Nまぁ、勝って当然だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you were bound to win that one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_tall",
    "jp": "#1＜兜山大悟＞#0/N情けない戦い方だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A pitiful way to fight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_tall",
    "jp": "#1＜琴原淑乃＞#0/N情けないですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "How pitiful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "藤城小春",
    "box": "dlg_tall",
    "jp": "#1＜藤城小春＞#0/N情けない新十郎は嫌いだよ。/Nじゃあね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't like you when you're pathetic, Shinjuro. Bye.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_tall",
    "jp": "#1＜小石川紗奈＞#0/N今の新十郎様は私の知っている/N新十郎様ではありません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are not the Shinjuro-sama I know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "花房美憐",
    "box": "dlg_tall",
    "jp": "#1＜花房美憐＞#0/Nあ～あ、/Nこれが楯岡道場の主なんて…、/Nあたしゃ恥ずかしいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sheesh. And this is the master of the Tateoka Dojo... I'm ashamed of ya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "麗琳",
    "box": "dlg_tall",
    "jp": "#1＜麗琳＞#0/N先生、カッコ悪ぅ～。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sensei, that was so patheeetic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_tall",
    "jp": "#1＜穂村武丸＞#0/Nおいおい、大勢の人の前で/N勝負を逃げるなんて何事だ！/Nそれでも楯岡道場の主かよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, what're you doin', runnin' from a fight with everybody watchin'!? And you call yourself master of the Tateoka Dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_tall",
    "jp": "#1＜兜山大悟＞#0/Nそれでいいのか？/N新十郎殿！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you content with that, Shinjuro-dono!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_tall",
    "jp": "#1＜琴原淑乃＞#0/N活人剣の極意は戦わずして勝つ/Nことです。/Nよく我慢しましたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The secret of the Life-Giving Sword is to win without fighting. You did well to hold back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "藤城小春",
    "box": "dlg_tall",
    "jp": "#1＜藤城小春＞#0/N無茶をしないでくれて/Nよかった。新十郎に何か/Nあったら、私……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm glad you didn't do anything crazy. If something happened to you, Shinjuro, I'd...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_tall",
    "jp": "#1＜小石川紗奈＞#0/N名誉よりも/N私との待ち合わせを/N選んでくださったのですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You chose our appointment over your honor, didn't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "嬉しいです……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That makes me so happy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "花房美憐",
    "box": "dlg_tall",
    "jp": "#1＜花房美憐＞#0/N戦いを避ける剣士か。/Nちょっと矛盾しているけど、/Nあたいはそこが好きなんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A swordsman who steers clear of fights, eh? Don't quite add up, but that's what I like about ya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "麗琳",
    "box": "dlg_tall",
    "jp": "#1＜麗琳＞#0/N先生って、優しいんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're so kind, Sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "今の人を怪我させるのが/Nいやで、わざと降参したん/Nでしょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You didn't want to hurt that person, so you gave up on purpose, didn't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_tall",
    "jp": "#1＜穂村武丸＞#0/Nまぁ、しゃあないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah well, can't be helped.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_tall",
    "jp": "#1＜兜山大悟＞#0/N戦わずして勝つ。/Nそれが活人剣の真髄。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To win without fighting. That is the essence of the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_tall",
    "jp": "#3＜楯岡新十郎＞#0/Nとほほ、行っちゃった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, brother... Now I'm all on my own.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_tall",
    "jp": "#3＜楯岡新十郎＞#0/Nどこに行こうかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Where should I go?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_tall",
    "jp": "#3＜楯岡新十郎＞#0/N修兵塾へ行こう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go to the Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_tall",
    "jp": "#3＜楯岡新十郎＞#0/N養生所へ行こう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go to the clinic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_tall",
    "jp": "#3＜楯岡新十郎＞#0/N虎徹さんの所へ行こう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go to Kotetsu-san's place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_tall",
    "jp": "#3＜楯岡新十郎＞#0/N六尊天満宮へ行こう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go to Rokuson Tenmangu.",
+   "status": "done",
    "notes": ""
   }
  ]

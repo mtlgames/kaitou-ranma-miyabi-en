@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0どのテストを行う？/Nバストアップ/Nフェイス",
-   "en": "",
-   "status": "todo",
+   "en": "Which test do you want to run? / Bust / Face",
+   "status": "done",
    "notes": ""
   },
   {

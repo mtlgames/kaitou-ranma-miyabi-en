@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "あれ？/N珍しいな……。/N境内に人が……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? That's unusual... There's someone in the shrine grounds...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "巫女さん……じゃ無いよな。/N修験者みたいな服装だけど、/Nそんな感じでも無いし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not a shrine maiden... I don't think. The clothes look like a mountain ascetic's, but that doesn't seem right either...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "凄いな、辺りが鳥だらけだ。/N何か話し掛けてるみたい/Nだけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, there are birds all over the place. It looks like someone's talking to them...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "うかつに近づいてあの鳥たちを/N驚かせちゃうのもなんだから、/N日を改めて来ようっと……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd hate to go blundering in and scare those birds. I'll come back another day...",
+   "status": "done",
    "notes": ""
   }
  ]

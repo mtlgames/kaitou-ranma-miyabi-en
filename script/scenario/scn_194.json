@@ -11,8 +11,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N新十郎！/Nやったわ、優勝よ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro! I did it! I won!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nほ、本当！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "R-really!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nホントだよ！/N審査の時、どうしてたか教えて/Nあげる……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Really! Let me tell you what I did in front of the judges...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ごにょごにょごにょ……。/Nって感じかなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Psst, psst, psst... Something like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえええー、まさか。/N小春がそんなことを？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat? No way. You did that, Koharu?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nうふふふっ！/N表彰式に来てみればホントか/Nウソかわかるから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hee hee hee! Come to the award ceremony and you'll see if it's true or not.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよ、よし。/N小春の晴れ舞台見に行くよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-all right. I'll come and see your big moment, Koharu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nまあ、新十郎様。/N江戸一番の美人に会った感想は/Nいかがなものかしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why, Shinjuro-sama. How does it feel to meet the most beautiful girl in Edo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nええっ、本当に小春なの！？/N（そっか……よく考えたら/N大旗本のお姫様なんだっけ。）/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat, is that really you, Koharu!? (Oh, right... Come to think of it, she's a great hatamoto's princess.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0いつもの小春と正反対だね。/N本物は町娘も顔負けなくらい、/Nお転婆で活発なのにさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're the exact opposite of the usual Koharu. The real one is such a lively tomboy, she puts the town girls to shame.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだから、来ちゃだめだったの。/N新十郎がいたら、/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's why I couldn't have you come and watch. If you'd been there, Shinjuro,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0いつものあたしに戻っちゃう/Nもん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd have gone right back to being my usual self.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nははは、たしかにそうかも。/Nでも、いつもの小春のままでも/N優勝してたと思うけどな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hahaha, you just might have. But I think you'd have won as the usual Koharu, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nえ……。/Nね、ねえねえ、新十郎、/Nホントにそう思う？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh...? H-hey, hey, Shinjuro, do you really think so?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうん。いつものほうが、/Nずっと自然だもの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. You're much more natural the way you always are.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nふうん。新十郎がそんなふうに/N思っててくれたなんて……/Nうれしいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ohhh. I never knew you thought of me that way, Shinjuro... That makes me happy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえ、なんだって？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What was that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nううん、なんでもなーい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, nooothing.",
+   "status": "done",
    "notes": ""
   }
  ]

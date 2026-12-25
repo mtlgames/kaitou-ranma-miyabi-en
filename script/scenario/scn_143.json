@@ -11,8 +11,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N御免ください。/N新十郎さんは/Nいるかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me. Is Shinjuro-san in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、辰五郎さん。/Nどうなさいました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Tatsugoro-san. What brings you here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N今日は頼み事をしに/Nきたんでさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've come to ask a favor today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何でしょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N放火を防ぐために、町火消しが/N夜回りをしてるんだけどよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Us town firemen have been makin' the rounds at night to keep the arsonists off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0仁平の奴が風邪で/N寝込んじまってな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Trouble is, that Nihei's gone and got himself laid up with a cold.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかりました。/Nそれで僕が仁平さんの代わりに/N巡回をすればいいんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I understand. So you'd like me to go on patrol in Nihei-san's place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nおっ。察しがいいねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oho, you catch on quick.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "手前勝手な頼みだが、なんとか/Nやってもらえないかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know it's a lot to ask, but could ya see your way to doin' it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええ、大丈夫ですよ。/N僕にも何かができないかと/N思っていたところですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, no problem. I was just wondering if there wasn't something I could do, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nありがてえ。/Nそれじゃ、/Nよろしく頼みますぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Much obliged. We'll be countin' on you, then.",
+   "status": "done",
    "notes": ""
   }
  ]

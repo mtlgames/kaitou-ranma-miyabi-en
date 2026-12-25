@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0麗琳は新十郎と結ばれた。/Nこの時代としては珍しい、/N国際結婚である。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin and Shinjuro were married. It is an international marriage, a rare thing in this day and age.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0人目も気にせず猫のように/Nじゃれつく麗琳には、/N新十郎も調子が/N狂うようだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin plays around him like a kitten, no matter who is watching, and it seems to throw Shinjuro off his stride.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N新十郎、ウォアイニー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro, wo ai ni!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0これ、中国語で/N「あなたを愛してます」/Nって意味ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's Chinese. It means \"I love you\".",
+   "status": "done",
    "notes": ""
   }
  ]

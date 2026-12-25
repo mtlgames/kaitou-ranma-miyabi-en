@@ -22,8 +22,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nふふふ……まだおりましたのか。/N活人剣の道場に/N人殺しの忍びが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh heh... So you are still here? A murderous ninja, in the dojo of the Life-Giving Sword...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N拙者には……/N拙者のやり方がある。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have... my own way of doing things.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nおやおや、/Nまさか本気で活人剣を学ぶ/Nおつもりか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "My, my. Surely you do not truly mean to learn the Life-Giving Sword?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そのこと、/Nそなたの主が知れば……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Were your master to hear of that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N貴様、どこまで知っている？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You. How much do you know?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nわらわは人の心に触れるだけ。/N嘘つきの真壁殿に、/Nカマをかけたまでじゃ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do but touch the hearts of men. I was merely baiting a hook for Makabe-dono, the liar.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nそうか、貴様は……！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Then you are...!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、そこの修兵塾の人、/N試合前にもめ事は困ります！/N真壁さん、早くこっちへ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You there, from the Shuheijuku! No trouble before the match, please! Makabe-san, over here, quick.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nとんだ邪魔が入り申したな。/Nでは、またの機会にゆるりと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a tiresome interruption. Another time, then, and at our leisure.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何者なんです、あの女の子？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who is that girl?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nやつは……鬼だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She is... an oni.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nへっ？　なんですって？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What did you say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nまだ、/N生き残りがいたのか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So there was still... a survivor...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんのことです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What are you talking about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N時がきたら必ず説明する……。/N用心しろ。あの敵は手強い。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will explain when the time comes... Be careful. That enemy is formidable.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、そうですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, I guess so.",
+   "status": "done",
    "notes": ""
   }
  ]

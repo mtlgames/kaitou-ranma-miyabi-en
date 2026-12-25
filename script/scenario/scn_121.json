@@ -11,8 +11,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nやーん、ゆうしょう/Nゆうしょーう。/Nやったね、淑乃さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yaaay! We won, we wooon! We did it, Yoshino-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N『日頃の修練が実を結んだ/N結果ですわ』/Nて、いいたいんだろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "'This is the fruit of our daily training.' That's what you wanna say, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあはっ、先に言われてしまい/Nましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahah, you took the words right out of my mouth.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nふふふっ、これで楯岡道場が/N江戸一番ってことだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh heh, so now the Tateoka Dojo's number one in all of Edo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ぱーっとお祝いしようじゃないか。/N新の字？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's celebrate, and let's do it big! What do ya say, Shinny?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえええっと、そうだな。/Nホント、みんなにはよくやって/Nもらったから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ummm, let's see. You've all really worked so hard for me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "この間、福引きでもらった/N温泉旅行の券があるんだけど、/Nこれ使っちゃおう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I won some tickets for a hot spring trip in a raffle the other day. Let's go ahead and use them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N話せるじゃん、新十郎。/Nだから大好き。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now you're talking, Shinjuro! That's why I like you so much!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N疲労も溜まっていた/Nことですし、温泉はちょうど/Nいいと思います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We have all been building up fatigue, so I think a hot spring would be just the thing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0Ａコース/NＢコース/NＣコース/NＤコース",
-   "en": "",
-   "status": "todo",
+   "en": "Course A / Course B / Course C / Course D",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/N紗奈殿、/Nいいことをいうではないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now that is a fine thing to say, Sana-dono!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれじゃあ、決まりっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then it's settled!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nふう、疲労回復には温泉が/Nもってこいだな。/N新十郎殿？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whew, nothing beats a hot spring for shaking off fatigue. Eh, Shinjuro-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/Nふむ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいいんですよね、真壁さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're all right with this, aren't you, Makabe-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/N穏行の術……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The art of concealment...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nそうだろそうだろ、紗奈さん。/Nさああ、おんせんおんせーん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right, that's right, Sana-san! C'mon, hot spring, hot spriiing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nなんか、よこしまな情熱を/N感じる……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sensing some kind of wicked enthusiasm here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nどーせ、こんなこったろうと/N思ったんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I had a feelin' it'd turn out like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N温泉？　麗琳行ったこと/Nないんだあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A hot spring? Reirin's never been to one...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "ねねね、新十郎先生も一緒に/Nいくんでしょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, hey, you're coming with us too, right, Shinjuro-sensei?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、ああ。/Nそれじゃあ、きまりっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sure. Then it's settled!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nわああ、なんだかすっごい/N疲れがとれる気がするよお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Waaah, it feels like all the tiredness is just melting awaaay!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "みんな、鍛えてるから筋肉/Nムキムキかと思ったけど/N綺麗で驚いちゃったよお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone trains so hard, Reirin thought you'd be all bulgy muscles. But you're all so pretty, what a surprise!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nこの温泉は、美肌と疲労回復、/N胃腸病に効能があるそう/Nですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They say this hot spring is good for the skin, for fatigue, and for ailments of the stomach and bowels.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0湯当たりしないようにして、/Nたくさん入った方がよさそう/Nですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We should soak for as long as we can, while taking care not to get dizzy from the heat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N淑乃さん、今まで気がつか/Nなかったけどすっごい綺麗な/N肌してるんだねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, I never noticed till now, but you've got real pretty skin!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nあはっ、急に何を言い/N出すんですの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahah, what brought that on all of a sudden?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nあたいは、こんなくせっ毛だし/N肌だって色濃いしさ……。/Nあこがれちやうんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, look at me, with this frizzy hair and tanned skin... I kinda envy ya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだけどだけど、/N美憐の体つきって/Nあこがれちゃうなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But, but, Miren, I wish I was built like you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0私ももうちょっと大人になれば/N美憐みたいになれるかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "When I'm a little more grown up, do you think I'll be like Miren?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nどーだろねえ。/Nあたいと小春ちゃんじゃ/N鍛え方が違うからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who knows? You and me don't train the same way, Koharu-chan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nそうなんだ……。/N紗奈さん、なんとかならない/Nのお？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Sana-san, isn't there anything you can dooo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそうですわねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, let me see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そういうとき、西洋では/N『まっさーじ』というのを行うと/Nよいと聞きましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've heard that in the West, they do something called a 'massage' in such cases.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nあはは紗奈さん。くすぐったいよ。/Nちょっとそこは、あ～ん、/Nもうやぁだ、やめてよぉ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, Sana-san, that tickles! Hey, not my sides! Come ooon, cut it ouuut!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nどうして混浴の旅館を/N選ばなかったんだろう……。/N失敗したああ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why didn't I pick an inn where everybody shares one bath...? I really blew iiit.",
+   "status": "done",
    "notes": ""
   }
  ]

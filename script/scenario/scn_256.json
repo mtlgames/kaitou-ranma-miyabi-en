@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小石川紗奈は/N新十郎の修行の旅に/N同行した。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana Koishikawa went with Shinjuro on his training journey.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0荒稽古のしすぎで/N生傷の絶えぬ新十郎を、/Nその医術で支えたのは/N言うまでもない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro trained so roughly that he was never without a fresh wound. Needless to say, it was her medicine that kept him going.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N旅もいいものですね。/N江戸にはない珍しい薬草や/N鉱物も見つかりますし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling has its charms, does it not? One finds rare herbs and minerals that do not exist in Edo.",
+   "status": "done",
    "notes": ""
   }
  ]

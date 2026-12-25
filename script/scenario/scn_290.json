@@ -11,8 +11,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nいらっしゃいませ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Welcome.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nお帰りになりますか？",
-   "en": "",
-   "status": "todo",
+   "en": "Are you leaving?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/N何にいたしましょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What can I get for you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nこちらでよろしいですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is this the one you want?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nお金が足りないですな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You don't have enough money, I'm afraid.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/N道具置き場が/Nいっぱいですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your storage is full, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/N何を売って/Nいただけるのですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What would you like to sell me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nこちらでよろしいですね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is the one, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nあいにく仕事はないねぇ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, I'm afraid I've no work for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nもう他に仕事はありません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There's no other work left.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nでは、/Nこれをお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I'd like you to do this one, please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "よろず屋",
    "box": "dlg_start",
    "jp": "#2＜よろず屋＞#0/Nそれでは、よろしく。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, I'm counting on you.",
+   "status": "done",
    "notes": ""
   }
  ]

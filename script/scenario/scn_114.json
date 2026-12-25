@@ -11,8 +11,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/N異国の間者殿。/N当神社になんの御用かえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "My dear foreign spies. What is your business at this shrine?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nカンジャ？/Nワタシ達は病気では/Nありませんよ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Spice? But we are not selling any spice, you know?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nただ、ジンジャにお参りに/N来ただけね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We only came to pray at the shrine, yes...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nふっ、ここに祀られているのが/N誰なのか、ご存じなので/Nあろうな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. You do know, I trust, who it is that is enshrined here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/N第六天魔王、織田信長。/N日本のみならず、中国すら/N焦土とした覇王だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nobunaga Oda, the Demon King of the Sixth Heaven. The conqueror who scorched not only Japan, but even China.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/N調査は済ませてあるという/Nことかえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You have already finished your little inquiry, is that it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/N鬼すら意のままに操った/Nという魔力にあやかりにね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We came for a share of the magic that is said to have bent even the oni to his will.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nワタシの国で、コボルトや/Nオークは、もう見ることが/Nできないね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In my country, one cannot see kobolds and orcs anymore.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だから、ニホンの鬼が見られる/Nここに来ようと思ったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So we thought we would come here, where one can see the oni of Japan, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nコボルトやオークは私の国での/N鬼の呼び方だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kobolds and orcs are what we call oni in my country.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "私もただの一度も見たことは/Nないけどね。だが日本の鬼は、/Nとてもチャーミングのようだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not that I have ever seen a single one. But the oni of Japan, it seems, are very charming.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nな、何と申した？！/N貴様ら、事と次第によっては/N生きて帰さぬ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What did you say?! Depending on your answer, you shall not leave here alive!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nきれいな巫女さんを拝ませて/Nもらいに来ただけさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We only came to admire the beautiful shrine maiden.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nば、ばかな事を……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "D-Do not be absurd...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/N私達は参拝客なんだよ。/Nもうちょっと笑ってくれた方が/Nうれしいんだけどな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We are visitors to your shrine, you know. I'd be happier if you smiled for us a little.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nか、勝手にするがよい！！/Nわらわは何も知らん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "D-Do as you please, then!! It is no concern of mine.",
+   "status": "done",
    "notes": ""
   }
  ]

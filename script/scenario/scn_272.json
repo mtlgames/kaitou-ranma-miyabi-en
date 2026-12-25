@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0麗琳は、通詞（通訳）として/N幕府に仕えている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin serves the shogunate as an interpreter.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0単に言葉を翻訳するだけでなく/N日本と中国の修好、/P",
-   "en": "",
-   "status": "todo",
+   "en": "She does more than translate words. She works for friendship between Japan and China,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ひいては日本の国際化のために/N活動しているのである。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and, beyond that, to open Japan to the world.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nこれからは、日本も/N世界に目をむけなきゃね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "From now on, Japan has to look at the rest of the world, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0麗琳、そのための/Nお手伝いするよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin will help you do it!",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0何にでも興味を示して/Nやりたがる藤城小春は、/N今度は髪結いになるのだと/N言い出した。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu Fujishiro, who takes an interest in everything and wants to try it all, announced that she would now be a hairdresser.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0やってみると/N小春にはその才能があり、/N髪結いは大繁盛。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When she tried it, Koharu proved to have a gift for it, and business is booming.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0今までにない髪型を/N発案しては江戸に新たな/N流行をもたらしている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She thinks up hairstyles no one has ever seen, and sets one new fashion after another in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nはーい、私のお店にようこそ。/Nどんな髪型になさいます？/Nこれなんかおすすめですよぉ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hiii, welcome to my shop! How would you like your hair done? I really recommend this one!",
+   "status": "done",
    "notes": ""
   }
  ]

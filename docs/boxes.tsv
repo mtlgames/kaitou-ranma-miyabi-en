@@ -5,13 +5,13 @@ dlg_tall	px	0	work/qa/shots/box_dlg_tall.png	240px, last line 232px (wait icon),
 dlg_tall_plain	px	0	work/qa/shots/box_dlg_tall_plain.png	240px, last line 232px (wait icon), 5 lines
 dlg_right	px	0	work/qa/shots/box_dlg_right.png	224px, last line 212px (wait icon), 4 lines
 dlg_right_low	px	0	work/qa/shots/box_dlg_right_low.png	224px, last line 212px (wait icon), 3 lines with the answers that follow it
-dlg_scene_menu	px	0	work/qa/shots/box_choice_scene_menu.png	108px, one string, same window as choice_scene_menu
+dlg_scene_menu	px	0	work/qa/shots/box_choice_scene_menu.png	236px, one string, same window as choice_scene_menu
 dlg_start	px	0	work/qa/shots/box_dlg_start.png	240px, last line 232px (wait icon), 4 lines; drawn in the window the script before it opened
 choice_frame	px	0	work/qa/shots/box_choice_frame.png	240px, 4 lines
 choice_low	px	0	work/qa/shots/box_choice_low.png	252px, 4 lines
 choice_tall	px	0	work/qa/shots/box_dlg_tall.png	240px, 5 lines; one string, same window as dlg_tall
 choice_right_low	px	0	work/qa/shots/box_choice_right_low.png	224px, 3 lines
-choice_scene_menu	px	0	work/qa/shots/box_choice_scene_menu.png	108px, 11 lines; the window is 236px wide, but 11 lines share the 251 bytes of one message
+choice_scene_menu	px	0	work/qa/shots/box_choice_scene_menu.png	236px, 11 lines; all lines share the 251 bytes of one message (compose.py checks that)
 town_talk	px	0	work/qa/shots/box_town_talk.png	240px, last line 232px (wait icon), 4 lines
 dojo_balloon	px	0	work/qa/shots/box_dojo_balloon.png	106px, 2 lines
 town_balloon	px	0	work/qa/shots/box_town_balloon.png	106px, 2 lines, 3 at most

@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
-   "en": "",
-   "status": "todo",
+   "en": "Scenario test / M300_0.TXT / \"\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/N淑乃さん、/Nこの場はお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, please handle things here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/Nわかりました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Understood.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜修兵塾門弟＞/Nあ、こら、待て！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you! Stop!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/N新十郎さんの邪魔は/Nさせませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will not let you get in Shinjuro-san's way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/Nあなたがたの相手は私です！/N新十郎さん、/Nさあ、早くお行きなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am your opponent! Now, Shinjuro-san, hurry on ahead.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/N小春、この場は頼むぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu, take care of things here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/Nまーかせて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leeeave it to me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜修兵塾門弟＞/Nあ、こら、待て！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you! Stop!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/Nおっと、/N新十郎の邪魔はさせないわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not so fast! You're not getting in Shinjuro's way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/Nあんたたちの相手は/Nこのわたしよ！/Nかかってきなさい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm your opponent! Come and get me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/Nでは、紗奈さん。/Nこの場はあなたの長刀で/N防いでください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then, Sana-san, please hold them here with your naginata.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/Nはい。/Nでは新十郎さまも/Nお気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Do take care, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜修兵塾門弟＞/Nあ、こら、待て！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you! Stop!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/Nいけません、/N新十郎さまの邪魔は/Nさせませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no. I can't let you get in Shinjuro-sama's way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/Nみなさまのお相手は、/Nこの小石川紗奈がつとめさせて/Nいただきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I, Sana Koishikawa, shall have the pleasure of being your opponent.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/N美憐さん、/Nこいつらを頼みます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san, please take care of this lot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nおう、やってやるぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, I'm on it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜修兵塾門弟＞/Nあ、こら、待て！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you! Stop!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nおっと、邪魔はさせねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not so fast. You ain't gettin' in his way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nさあ、どっからでも/Nかかってきやがれ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "C'mon, come at me any way you like!",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nやあ新十郎くん。ミス小春は/Nどちらかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good evening, Shinjuro-kun. And where might Miss Koharu be?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまだ着替えてるみたいです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I think she's still getting changed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nシンジューローの仮装、/Nキュートね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your costume is so cute, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ぶ厚いピンクの唇、/Nとっても可愛いデス。/Nじゃーね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Those thick pink lips are very, very adorable. Bye-bye!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nサテラさん、忙しそうだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella-san sure looks busy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nとりっくおあとりー！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Trick or treeee!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nわわっ、な、なんだ！/Nおのれ、妖怪めっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Waaah! Wh-what the!? Back, you foul monster!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nきゃははは、やーね、新十郎！/Nあたしよ、こ・は・る。/Nとりっくおあとりー！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahahaha! Oh, Shinjuro, you goof! It's me! Ko-ha-ru! Trick or treeee!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nトックリがどうしたって？/Nお経かなにか？　それにその格/N好、妖怪かと思ったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Trickle what? Is that a sutra or something? And that getup! I took you for a monster.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nえへへ、でんえもんの仮装よ。/Nでんえもんって、西洋の鬼/Nみたいなものなんだって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh, I'm dressed up as a Den'emon. They say a Den'emon's a kind of Western oni.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nふーん。日本語みたいだな。/Nで、トックリの呪文は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh. Sounds almost Japanese. So what's that trickle spell for?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N「お菓子かイタズラか？」って/N意味で、家に来て叫んだ子供に/Nお菓子をあげるんだって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It means \"Sweets or a prank?\" Children come to your house and yell it, and you give them sweets.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nおや、子供あつかいは大きらい/Nじゃなかった？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? I thought you hated being treated like a child.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nお子様してれば……/Nアルが寄ってこないでしょ。/Nそれで、どっちにする？/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I act like a little kid... Al won't come near me, see? So, which will it be?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0お菓子？　それともイタズラ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sweets? Or a prank?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそれじゃあ、/N「じゃあ、お菓子にしよう」/N「イタズラでいいよ」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Well, in that case... / \"All right, sweets it is.\" / \"A prank is fine by me.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nわーい、お菓子ね。/Nでんえもん小春は獅子屋の/Nようかんなら手を打つわよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yaaay, sweets! Den'emon Koharu will settle for sweet bean jelly from Shishiya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいいよ。乱稽古で僕から/N三本取れたら、/Nごちそうするよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure. If you can score three hits on me in free sparring, it's my treat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nよーし、その賭けのった！/Nエイッ、ヤッ！　ターッ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "All riiight, you're on! Hah! Yah! Taaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N痛っ！　ず、ずるいや。/N不意打ちなんてさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ow! N-no fair! That was a sneak attack!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N三本は三本よ。/N獅子屋の栗ようかん、/Nいただきーっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Three hits is three hits. One Shishiya chestnut bean jelly, coming my waaay!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0一緒に食べようね、新十郎。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's eat it together, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_low",
    "jp": "#2＜アルフレッド＞#0/Nいやはや、お熱い。/Nどうやら、私の入りこむ余地は/Nなさそうですな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My, my, such warmth. It would appear there is no room here for me to squeeze in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nふむふむ、イタズラね。/N新十郎、ちょっと目をつぶって/Nくれる？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, hmm, a prank, is it? Shinjuro, could you close your eyes for a second?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあのね、小春。イタズラされる/Nとわかってて、目をつぶる人が/Nいると思ってるの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Look, Koharu. Who'd close his eyes when he knows he's about to be pranked?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nいいから、目をつぶるの！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that, just close your eyes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nわ、わかったよお。/Nほら、つぶったぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-all right, all right. There, they're closed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N（チュッ！）/Nはいっ、イタズラおしまいっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Smooch!* There! Prank over!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nな、なななな！？/Nこ、小春、い、今のは！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-wh-wh-whaaat!? K-Koharu, wh-what was that!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだから、イタズラだってば。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told you. It was a prank.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、ああ、そう……。/Nこんなイタズラをするなんて、/N可愛い悪魔だね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "O-oh, right... Playing a prank like that... You're a cute little devil, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nまーね、えへへ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I sure am! Heh heh.",
+   "status": "done",
    "notes": ""
   }
  ]

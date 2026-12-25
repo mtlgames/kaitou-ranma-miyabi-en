@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
-   "en": "",
-   "status": "todo",
+   "en": "Scenario test / M300_0.TXT / \"\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/Nあなたのお相手は私よ。/N新十郎さん、/N御影はきっと上です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am your opponent. Shinjuro-san, Mikage must be above.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/Nわかった。/N淑乃さん、気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Be careful, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/Nおのれ、わらわを無視して/N行く気かえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wretch! You mean to walk past as if I were not here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/N邪魔はさせません。/Nあなたの相手は、私です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will not let you interfere. Your opponent is me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/Nふん、我が鬼力の恐ろしさを/N思い知るがよい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. Learn, then, how terrible my oni power is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/Nあんたなんかわたしで充分よ。/N新十郎、御影はきっと上よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm plenty for the likes of you. Shinjuro, Mikage's gotta be upstairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/Nわかった。/N小春、気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Be careful, Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/Nおのれ、わらわを無視して行く/N気かえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wretch! You mean to walk past as if I were not here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/Nあんたの相手は、わたしだって/N言ってるでしょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told you, I'm your opponent!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/N小娘め、我が鬼力の恐ろしさを/N思い知るがよい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Little girl, learn how terrible my oni power is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/Nあなたのお相手はわたくしが/Nいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall be your opponent.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "新十郎さま、御影さんはきっと/N上ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama, Mikage-san must be upstairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/Nわかった。/N紗奈さん、気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Be careful, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/Nおのれ、わらわを無視して行く/N気かえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wretch! You mean to walk past as if I were not here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/Nあなたのお相手は、わたくしだ/Nと言ったはずです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do believe I said that I am your opponent.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/N小娘め、我が鬼力の恐ろしさを/N思い知るがよい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Little girl, learn how terrible my oni power is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nてめえなんざあたいで充分だ。/N新の字、早く上へ行け！/N御影はきっと上だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm plenty for you. Shinny, get upstairs, quick! Mikage's gotta be up there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/Nわかった。/N美憐さんも気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. You be careful too, Miren-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/Nおのれ、わらわを無視して行く/N気かえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wretch! You mean to walk past as if I were not here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nてめえの相手は、あたいだって/N言ってるだろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I said I'm your opponent, didn't I?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/N小娘め、我が鬼力の恐ろしさを/N思い知るがよい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Little girl, learn how terrible my oni power is.",
+   "status": "done",
    "notes": ""
   }
  ]

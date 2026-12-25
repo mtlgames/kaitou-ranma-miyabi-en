@@ -11,8 +11,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_low",
    "jp": "#1＜兜山大悟＞#0/Nうまいうまい。/Nどんどんもってきてくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good, good! Keep it coming!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nすごい食べっぷりね。/Nなんかあきれちゃう……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, look at him eat. I don't even know what to say...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nああ、まったくだ。/Nこんなやつ飼ってると、/N楯岡道場は破産しちまうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You said it. Keep feedin' this one and the Tateoka Dojo'll go bust.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_low",
    "jp": "#1＜兜山大悟＞#0/Nもぐもぐ……。/N何か言ったかな……。/N花房美憐殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Munch, munch*... Did you say something, Miren Hanafusa-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nあっ、えっ何でもない、/N何でもない。/Nゆっくり食べてていいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Oh, nothin', nothin' at all! Take your time and eat up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_low",
    "jp": "#1＜兜山大悟＞#0/Nああ、腹が減っては/N戦はできぬってな。/Nおかわりもらえるかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye, you can't fight on an empty stomach, as they say! May I have another bowl?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0えええーと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Errr, Miss...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N小石川紗奈です。/Nわかりましたわ、/Nすぐに持って参ります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana Koishikawa. Certainly, I shall bring it right away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0急いで食べ過ぎるとのどに/N詰まって危ないですよ。/Nね、大悟さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you eat too quickly, it may stick in your throat, and that is dangerous. Isn't it, Daigo-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_low",
    "jp": "#1＜兜山大悟＞#0/Nだ、大悟さん？！/Nむぐぐっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "D-Daigo-san?! *Mmgh!*",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nあー、兜山が白目むいて/Nひっくり返ったぁ～。/Nこらーしっかりしろー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aah, Kabutoyama's eyes rolled back and he's keeled over! Hey, pull yourself together!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nはあ、なんかとっても/Nにぎやかになって/Nよかったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*... Well, it's gotten really lively around here. That's nice.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0うんうん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yep, yep.",
+   "status": "done",
    "notes": ""
   }
  ]

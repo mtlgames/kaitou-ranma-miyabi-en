@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさあて、ここの仕事は/N一段落ついたかなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I guess that about wraps up the work here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nハロー、シンジューロー/N元気してるー？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Shinjuro! Are you keeping well?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、サテラさん。/Nどうですか、調子は。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Satella-san. How are things?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N最近、材木の荷下ろしが/N多くてうるさいデスね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Lately they unload so much timber. It is very, very noisy, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nへえー、/N最近火事続きですからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh. Well, there've been a lot of fires lately.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそうそう、うるさくなって/N二、三日すぎると火事が/N起こること多いネ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, yes! It gets noisy, and two or three days later there is often a fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれも妙な話ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's a strange story, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N需要と供給ってやつねー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is what we call supply and demand, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N需要と供給、か。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Supply and demand, huh...",
+   "status": "done",
    "notes": ""
   }
  ]

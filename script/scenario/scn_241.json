@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0琴原淑乃は、/Nその腕と度胸を買われ、/N公儀の隠密となった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino Kotohara's skill and nerve won her a post as a secret agent of the shogunate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0現在、尾張家の動向を探るため/N名古屋に潜入中である。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She is now undercover in Nagoya, watching the movements of the house of Owari.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N尾張徳川家の野望は/N私がとめてみせます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will put a stop to the ambitions of the Owari Tokugawa.",
+   "status": "done",
    "notes": ""
   }
  ]

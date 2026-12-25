@@ -11,8 +11,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N……と、いうわけだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...And that is how it stands.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N江戸城に流れる竜脈を断つ？/Nそうか、あの塔は魔剣の封印を/N破るものだったのか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cut the dragon vein that runs to Edo Castle? So that's it. The tower is meant to break the demon sword's seal...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、本当にそんなこと/N可能なんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But is something like that really possible?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nわからん。/Nただ、鬼の力は本物だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do not know. But the oni's power is real.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N修兵塾の魔由羅さんか……。/N鬼が本当にいたなんて、/Nまだ信じられませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mayura-san of the Shuheijuku... I still can't believe that oni really exist.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「分岐１」/N「分岐２」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Branch 1\" / \"Branch 2\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N魔由羅は、楯岡道場と活人剣を/N試すと言った。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mayura said she would test the Tateoka Dojo and the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0新十郎殿の判断を仰ぎたい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I ask for your decision, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええっと……。/N「え？　そ、そうですね……」/N「もう決めてあります」",
-   "en": "",
-   "status": "todo",
+   "en": "Um, well... / \"Huh? Oh, r-right...\" / \"I've already decided.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえ？　そ、そうですね……/N決めはしたんですけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Oh, r-right... I did make up my mind, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0わわっ、なんだ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wawah, what the--?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nんもう。/Nしゃんとしとくれよ、新の字。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, c'mon. Pull yourself together, Shinny.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nわっ！/Nな、なんだよ四人そろって……/N今の聞いてたの？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Wh-what are all four of you doing here...? Were you listening?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nええ、聞いていましたとも。/Nどう頼んだものかで/N悩んでたんでしょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, we most certainly were. You were fretting over how to ask us, weren't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうっ。読まれてる……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Urk. She sees right through me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nみんな楯岡道場の門弟なのよ、/N助太刀するに決まってるじゃ/Nありませんか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We are all students of the Tateoka Dojo. Of course we are going to fight at your side.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nまあ、あたいたちはね、/N新の字のそーゆーとこが/N好きなんだからさ……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, y'know, Shinny, that's just the kinda thing we like about ya...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0水くさいこと言わずにさ。/N手伝わせておくれよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So don't treat us like strangers. Let us lend ya a hand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nありがとう……みんな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you... everyone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nええ、/Nもう決めてあります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I've already decided.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0真壁さんと僕の二人で、/N夢幻塔に乗り込む……/Nそれしかないでしょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe-san and I will storm the Phantasm Tower, just the two of us... There's no other way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/N廊下にいる面々が、/N承知するとは思えんが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I doubt that those in the hallway will agree to that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nへっ？　廊下って……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? In the hallway...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0わわっ、なんだ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wawah, what the--?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだめっ！/N二人だけでなんて、/N絶対に行かせないんだから！/P",
-   "en": "",
-   "status": "todo",
+   "en": "No! Just the two of you? There's no way I'm letting you go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nわっ、小春！？/Nそれにみんなまで……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, Koharu!? And everyone else too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0今の話、四人そろって/N聞いてたの？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Were all four of you listening just now?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様、皆で参りましょう。/Nわたくしたち、そのために/N活人剣を学んだのですもの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let us all go together, Shinjuro-sama. That is why we learned the Life-Giving Sword, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいや、しかしですね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, yes, but you see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N新十郎！　連れてかないと……/N泣いちゃうから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro! If you don't take us... I'll cry...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nわ、わかった、わかったよ。/Nみんなで夢幻塔に乗り込もう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-all right, all right. We'll storm the Phantasm Tower together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nさすがは新十郎様ですわ。/Nそう仰ってくださると/N思っていました！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's our Shinjuro-sama. I just knew you would say so!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nいざ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then let us go...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N待ってください。/N彼らの不意を突きましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please wait. Let's catch them off guard.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nふむ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕らが塔の襲撃をあきらめたと/N思わせるんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We'll make them think we've given up on attacking the tower.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そして塔の完成直前に/N乗り込む……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then, just before it's finished, we storm in...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N決行は後日……心得た。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We strike at a later date... Understood.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N鬼のことは、いずれ説明すると/N約束していたな……。/Nそのときが来たようだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I promised to explain about the oni one day... It seems that time has come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N鬼のこと……？/Nああ、武術大会の時の話か。/P",
-   "en": "",
-   "status": "todo",
+   "en": "About the oni...? Oh, what you said at the martial arts tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N幕府を開いて間もなく、/N家康は、配下の忍びに鬼狩りを/N命じた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Soon after he founded the shogunate, Ieyasu ordered his ninja to hunt the oni.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0拙者の祖父の代の話だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That was in my grandfather's day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0信長の家臣団にいた鬼の働きを/N目の当たりにした彼は、/N天下をとった後も、鬼の存在を/N恐れたのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He had seen with his own eyes what the oni among Nobunaga's retainers could do. Even after he took the realm, he feared them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだか、今日の真壁さん、/N口数が多いような……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe-san sure is talkative today...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nふむ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N家族を皆殺しにされた魔由羅は/N復讐のため修兵塾に/N加わったのだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mayura's family was slaughtered. She joined the Shuheijuku for revenge...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N悲しい話だな……/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a sad story...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、最も憎むべき忍者の/N真壁さんに、/Nどうして修兵塾の情報を？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you're a ninja, Makabe-san. She must hate you most of all. Why would she tell you about the Shuheijuku?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N理由は……活人剣だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The reason is... the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええっ？！　なんで？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat?! How come?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nあの鬼は、己でも気づかぬ内に/N希望を抱いているのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Without knowing it herself, that oni has begun to hope.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0忍びまで改心させた/N活人剣にな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To hope in the Life-Giving Sword, which reformed even a ninja.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あいつは言った……/N楯岡道場と/N活人剣を試すのだと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She told me... that she would test the Tateoka Dojo and the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0拙者は、/N新十郎殿の判断を/N仰ぐつもりだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I mean to leave the decision to you, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   }
  ]

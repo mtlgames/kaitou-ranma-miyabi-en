@@ -1,0 +1,153 @@
+# The menu words. id = record in the sprite table; ids from 460 are new (asm/text.asm draws them: the date).
+id	width	sheets	style	text
+324	40	0001	label	Training
+325	32	0001	label	Reading
+326	32	0001	label	Rest
+327	32	0001	label	End
+328	32	0001	label	OK
+329	34	0001	label	Cancel
+330	34	0001	label	Support
+331	64	0001	label	Text Speed
+332	48	0001	label	Vibration
+333	48	0001	label	Volume
+334	48	0001	label	Voices
+335	48	0001	label	Effects
+336	48	0001	label	Music
+337	64	0001	label	Sound Output
+338	64	0000	label	Stereo
+339	64	0000	label	Mono
+340	32	0000	label	On
+341	32	0000	label	Off
+342	32	0000	label	Recall
+343	36	0000	label	Settings
+344	32	0000	label	Save
+346	64	0002 0003	label	Yorozuya
+347	64	0002 0003	label	Megumi
+348	64	0002 0003	label	Work Site
+349	72	0002 0003	label	Tateoka Dojo
+350	64	0002 0003	label	Masuya
+351	64	0002 0003	label	Echigoya
+352	64	0002 0003	label	Bunkado
+353	72	0002 0003	label	Hasekura Dojo
+354	64	0002 0003	label	Sensoji
+355	64	0002 0003	label	Cat's Eye
+356	64	0002 0003	label	Genbukan
+357	64	0002 0003	label	Clinic
+358	72	0002 0003	label	Kotetsu's Forge
+359	64	0002 0003	label	Tenmangu
+360	64	0002 0003	label	Shuheijuku
+361	64	0002 0003	label	Seiyodo
+362	64	0002 0003	label	Mujindo
+363	64	0002 0003	label	Foreign Ship
+364	64	0002 0003	label	Edo Castle
+365	48	0002 0003	label	Room One
+366	48	0002 0003	label	Room Two
+367	50	0002 0003	label	Room Three
+368	48	0002 0003	label	Room Four
+369	48	0002 0003	label	Garden
+370	48	0002 0003	label	Kitchen
+371	48	0002 0003	label	Dojo Hall
+372	48	0002 0003	label	Entrance
+373	48	0002 0003	label	Azabu
+374	52	0002 0003	label	Nihonbashi
+375	48	0002 0003	label	Asakusa
+376	48	0002 0003	label	Shinjuku
+377	48	0002 0003	label	Shinagawa
+378	80	0002 0003	label_left	Shinjuro Tateoka
+379	80	0002 0003	label_left	Yoshino Kotohara
+380	80	0002 0003	label_left	Koharu Fujishiro
+381	80	0002 0003	label_left	Sana Koishikawa
+382	80	0002 0003	label_left	Miren Hanafusa
+383	80	0002 0003	label_left	Reirin
+384	80	0002 0003	label_left	Takemaru Homura
+385	80	0002 0003	label_left	Juzo Makabe
+386	80	0002 0003	label_left	Daigo Kabutoyama
+387	32	0002 0003	label	Reward
+388	18	0002 0003	stat	Vigor
+389	17	0002 0003	stat	Wits
+390	18	0002 0003	stat	Charm
+391	18	0002 0003	stat	Health
+392	19	0002 0003	stat	Muscle
+393	18	0002 0003	stat	Speed
+394	22	0002 0003	stat	Respect
+395	48	0002	label	Tokuyama
+396	48	0002	label	Hashima
+397	48	0002	label	Ashiya
+398	52	0002	label	Tsukishima
+399	48	0002	label	Akashi
+400	48	0002	label	Sayama
+401	32	0002	label	Vigor
+402	34	0002	label	Respect
+403	32	0002	label	Wits
+404	32	0002	label	Charm
+405	32	0002	label	Muscle
+406	32	0002	label	Speed
+407	32	0002	label	Health
+408	36	0002	label	Success
+409	62	0002	label	Great Success
+410	32	0002	label	Failure
+411	54	0002	label	Great Failure
+412	38	0002	label	Overwork
+413	32	0002	label	Result
+414	32	0002	label	Income
+415	32	0002	label	Rating
+416	42	0002	label	Students
+417	32	0002	label	Funds
+418	16	0002	label	A
+419	16	0002	label	B
+420	16	0002	label	C
+421	16	0002	label	D
+422	40	0002	label	Training
+423	38	0002	label	Requests
+424	32	0002	label	Move
+425	32	0002	label	Items
+426	38	0002	label	Practice
+427	34	0002	label	Journey
+428	48	0002	label	Instructor
+429	21	0002	small	Teach
+430	21	0002	small	Train
+431	21	0002	small	Drill
+432	21	0002	small	Trip
+433	21	0002	small	Read
+434	21	0002	small	Rest
+435	21	0002	small	Hurt
+436	21	0002	small	Jail
+437	21	0002	small	Duty
+438	21	0002	small	Gone
+439	42	0003	label	Tea Party
+440	38	0003	label	Special
+441	36	0003	label	Cooking
+442	32	0003	label	Gift
+443	34	0003	label	Promise
+444	40	0003	label	Meditate
+445	32	0003	label	Buy
+446	32	0003	label	Sell
+447	32	0003	label	Work
+448	32	0003	label	Meal
+449	32	0003	label	Accept
+450	32	0003	label	Decline
+451	34	0003	label	Rebuild
+452	32	0003	label	First
+453	32	0003	label	Second
+454	32	0003	label	Captain
+455	32	0003	label	Switch
+456	48	0003	label	Help Out
+457	50	0003	label	Underground
+458	48	0003	label	Tea Room
+459	48	0003	label	Funds
+460	40	0002 0003	date	January
+461	42	0002 0003	date	February
+462	34	0002 0003	date	March
+463	28	0002 0003	date	April
+464	24	0002 0003	date	May
+465	28	0002 0003	date	June
+466	26	0002 0003	date	July
+467	36	0002 0003	date	August
+468	50	0002 0003	date	September
+469	42	0002 0003	date	October
+470	50	0002 0003	date	November
+471	50	0002 0003	date	December
+472	38	0002 0003	date	Week 1
+473	38	0002 0003	date	Week 2
+474	38	0002 0003	date	Week 3
+475	38	0002 0003	date	Week 4

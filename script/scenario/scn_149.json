@@ -11,8 +11,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/N御免。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon the intrusion.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nお役目ご苦労様です。/Nまた急務ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you for your hard work, sir. Another urgent job, I take it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/Nうむ。今宵から一週間、/N楯岡道場の門弟を率いて/N深夜の巡回を行って欲しい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed. For one week, starting tonight, I want you to lead the students of the Tateoka Dojo on late-night patrols.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N例の盗賊団ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's those bandits, isn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/Nそうだ。/N我々はまだ、奴らを一人も/N捕らえていないのでな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is. We have yet to capture a single one of them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "今回、/Nなんとしてでも捕らえて、/Nその目的を知りたいのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This time we must catch one, whatever it takes, and learn what they are after.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかりました。/Nお任せください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Please leave it to us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "僕らも何組かに分かれて/N巡回を行います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We'll split up into groups and patrol, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/Nうむ。/N頼んだぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good. I am relying on you.",
+   "status": "done",
    "notes": ""
   }
  ]

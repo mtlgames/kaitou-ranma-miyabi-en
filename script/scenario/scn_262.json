@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0花房美憐は、/N新十郎の旅に同行している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren Hanafusa is traveling with Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0彼女にかかっては、/N修行の旅も物見遊山/Nになってしまう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In her hands, even a training journey turns into a sightseeing trip.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0しかし、/Nそれはそれでよいかと思う/N新十郎であった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But Shinjuro has come to think that there is nothing wrong with that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N新の字、次は伊勢に行こうよ。/Nお伊勢参りで、/N修行の成就を願うんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go to Ise next, Shinny. We'll visit the Grand Shrine and pray for your trainin' to go well.",
+   "status": "done",
    "notes": ""
   }
  ]

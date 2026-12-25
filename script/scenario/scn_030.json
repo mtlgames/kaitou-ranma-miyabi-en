@@ -11,8 +11,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nやあ、/N待たせたな、新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, sorry to keep you waiting, Shinjuro-dono!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうしたんですか、こんな/Nへんぴなところに/N呼び出して。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's the matter? Why did you call me out to such a remote place?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nああ、そのことだが……。/Nアレを見てみろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye, about that... Take a look at that thing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nアレって言うと……/Nあ、こっちのほうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That thing? You mean... Oh, over this way?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこれはいったい？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What on earth is this?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nこれは、/N修兵塾が一生懸命になって/N作っている物、だそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This, I'm told, is what the Shuheijuku are working so hard to build.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こんなへんてこな塔を/Nへんぴなところに作って……/N連中がなにを考えているのか/N拙者にはわからん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Such a weird tower, in such a remote place... What they're thinking is beyond me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまあ、たしかにこりゃ/Nへんてこですねえ。/N修練にも使えそうもないし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, it sure is weird. It doesn't look like it'd be any use for training, either.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nああ、奴らはどうかしてると/N思うな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye, I think they've lost their senses.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なにやらこの塔で力をつける/Nような事を言っているが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They say something about gaining power from this tower, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁぁ、それって/N本気で信じているんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat? Do they seriously believe that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0これで連中が何のために/N材木問屋に接触しているのか/N答えは出たわけさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "At any rate, that answers why they've been dealing with the timber merchant.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなるほど、これだけ大きな/N建物を造っていれば、/N材木の手配も大変ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. If they're putting up a building this big, getting all the timber must be hard work.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nそういうことだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's how it is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だが、これだけの建物。/N一介の町道場である修兵塾が/N作るだけの財力を持ち合わせて/Nいることの方がおかしい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But look at the size of it! It's odd that a mere town dojo like the Shuheijuku has the money to build it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0逆に謎は深まってしまった/Nようだ。/N新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems the mystery has only deepened, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I guess so...",
+   "status": "done",
    "notes": ""
   }
  ]

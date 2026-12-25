@@ -11,8 +11,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nええと……お塩を一匁半に、/Nお酒とお醤油が二対五で/N砂時計を三回分だけ煮て……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me see... One and a half monme of salt, sake and soy sauce at two to five, simmer for three turns of the hourglass...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nわわわっ！　何事ですか！？/N天秤に薬ビンに計量用のさじ、/N砂時計にギヤマンの容器？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! What's all this!? Scales, medicine bottles, measuring spoons, an hourglass, glass vessels?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0なんだか、うちの台所に/N小石川の療養所が引っ越して/Nきたみたいだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's as if the Koishikawa Clinic had moved into our kitchen.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様、もう少しお待ちに/Nなってくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please wait just a little longer, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ええと、一人前だから、五で/N割って……。それから、と。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me see, this is for one person, so I divide by five... And next...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあの、紗奈さんは、料理をして/Nるんですよね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, Sana-san, you are cooking, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nもちろんです。/Nすぐに、滋養強壮に効く薬膳/N料理をごちそう致しますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course. I shall soon treat you to a medicinal dish that is most nourishing and invigorating.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N細かく計算したり、正確に量を/N計ったり……なんだか、/N薬を作ってるみたい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All this fine calculating and exact measuring... It's more like you're making medicine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N私、お料理を美味しく作ろうと/N思うと、正確に計算しないと/N気がすまないんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When I want my cooking to taste good, I cannot be satisfied unless I calculate it precisely.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N料理って、計算より気持ちなの/Nではと思うんですけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd have thought cooking was more about feelings than calculation...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nあら、気持ちは計算できないけ/Nれど、計算には私の愛が込めら/Nれるじゃありませんか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, one cannot calculate feelings, but I can put my love into a calculation, can I not?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえ、ええ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-yes, I guess so.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nさあ、できました。/Nご試食くださいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There, it is done. Please, have a taste.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nでは、（ちょっと恐いけど）い/Nただきます。モグモグ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then (it's a little scary, but) I'll dig in. Munch, munch...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nいかがです？　新十郎様の/Nお口に合いましたでしょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "How is it? Is it to your taste, Shinjuro-sama?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N美味しい！　完璧ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's delicious! It's perfect!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N嬉しい！　ありがとうござい/Nます。一生懸命、計算した/Nかいがありましたわ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm so happy! Thank you. All that careful calculation was worth it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nなるほど、計算に愛を込めるっ/Nて、こういうことか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. So that's what it means to put love into a calculation.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -1,0 +1,13 @@
+# Sheets 0000 and 0001 besides the words of sprites.tsv: the dojo's name plate, the weekday reel of the training week,
+# the counter for people (dropped: "Students 16") and the ryo sign after sums, now a koban, the oval gold coin.
+image	clear	box	style	text
+GRAPH/0001	3,98,18,60	-	plaque	Tateoka Dojo
+GRAPH/0000	146,5,12,14	-	weekday	M
+GRAPH/0000	146,29,12,14	-	weekday	T
+GRAPH/0000	146,53,12,14	-	weekday	W
+GRAPH/0000	146,77,12,14	-	weekday	T
+GRAPH/0000	146,101,12,14	-	weekday	F
+GRAPH/0000	146,125,12,14	-	saturday	S
+GRAPH/0000	146,149,12,14	-	sunday	S
+GRAPH/0000	136,24,8,16	-	label
+GRAPH/0000	200,176,8,16	-	label	px:........|........|........|..1111..|.1....1.|.1.33.1.|.1....1.|.1.33.1.|.1....1.|.1.33.1.|.1....1.|.1.33.1.|..1111..

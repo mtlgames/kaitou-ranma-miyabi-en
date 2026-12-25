@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうも、昨日騒がしいと/N思ったら火事があったんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that's what all the noise was yesterday. There was a fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nよお、新十郎殿。/N情報が早いな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey there, Shinjuro-dono. You're quick to hear the news.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれを言ったら新之助さん/Nだって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I could say the same about you, Shinnosuke-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それにしても、また火事ですか。/N最近多いですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still, another fire? There've been a lot of them lately.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N新十郎さんもそう思うだろ。/Nここのところ不審火がやたら/N多くてな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You think so too, eh, Shinjuro-san? We've had no end of suspicious fires of late.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こっちは大忙しだぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They're running us off our feet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N不審火、ですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Suspicious fires, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N俺はこの件に作為的なものが/Nあるとにらんでいる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you ask me, there's somebody's hand behind this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何かつかんでいるんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Have you found something out?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nいろいろ調べてはいるが、/Nまだなんともいえんな。/Nだがな、俺はこう思うんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've been looking into it, but I can't say anything for sure yet. Here's what I think, though.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0巷を騒がす美術品ねらいの/N盗賊団と不審火はなんらかの/N関連があると。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The thieves after works of art that have the town in an uproar, and these fires... They're connected somehow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nまったく、故意でやってる奴が/Nいるとしたら……/N許すことはできないですぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Damn it all, if somebody's doing this on purpose... there ain't no forgiving that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nあとひとつ……/Nいや、これはまだ確証が/Nないからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And one more thing... No, I've no solid proof of that yet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それはともかく、一歩間違えば/N江戸の街そのものがなくなり/Nかねない事だからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Be that as it may, one wrong step and the whole city of Edo could be wiped out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's true.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0僕たちもはやく盗賊団を/N捕まえられるように/N努力しますから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We'll do our best to catch those thieves soon, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nああ、頼みますぜ。新十郎さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, we're counting on you, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N俺も継続して調べてみる。/N何かわかったら報告する。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll keep digging as well. If I learn anything, I'll let you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この火事で誰が得をするのか、/Nそのあたりをよく考えていくと/N真相に迫れると思う。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who stands to gain from these fires? Think hard about that, and I'd say we'll get close to the truth.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですね、/N注意してみます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're right. I'll keep my eyes open.",
+   "status": "done",
    "notes": ""
   }
  ]

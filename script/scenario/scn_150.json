@@ -11,8 +11,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_frame",
    "jp": "#2＜大工の棟梁＞#0/N御免よ！/N新十郎さんはいるかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey there! Is Shinjuro-san around?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは～い。/N今、行きます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cominnng! I'll be right there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あっ、棟梁じゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, it's you, boss.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_frame",
    "jp": "#2＜大工の棟梁＞#0/Nよう。ちょっと、/N仕事を頼みたいんだが、/Nいいかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey. I've got a bit of a job for ya, if you don't mind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何でしょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_frame",
    "jp": "#2＜大工の棟梁＞#0/N俺が請け負っている現場に、/N深夜、誰かが入り込んでいる/Nようなんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Seems somebody's been sneakin' into the site I'm workin' on, in the dead of night.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "完成前に何かがあっては/N俺の責任になっちまう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If anything happens before it's finished, it'll be on my head.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nつまり、僕に現場まできて、/N見張りをしろと…。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So you want me to come to the site and stand guard...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_frame",
    "jp": "#2＜大工の棟梁＞#0/Nそう。/N頼むよ。新十郎さん。/Nこのとおり！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's it. Please, Shinjuro-san. I'm beggin' ya!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "昼間に木を担いで、/N夜に見張りをしてたら/N身がもたねぇ！/N頼むよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haulin' lumber all day and standin' guard all night? My body won't take it! Please!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれは僕も一緒なのに‥。/Nまぁ、いいか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mine won't, either... Oh, well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "いいですよ。/N困った人がいたら助ける。/Nそれが活人剣ですものね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. If someone's in trouble, you help them. That's the Life-Giving Sword, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_frame",
    "jp": "#2＜大工の棟梁＞#0/Nありがてぇ！/Nじゃ、/N今夜からよろしく頼むぜ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Much obliged! I'm countin' on ya from tonight, then!!",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/N気づかれてない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Has anyone noticed us?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "忍者若菜",
    "box": "dlg_frame",
    "jp": "#2＜忍者若菜＞#0/Nうん、だいじょぶだいじょぶ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nope, we're fiiine, we're fiiine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nなんだか狭いですわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's rather cramped in here, isn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nしょうがないじゃない、/N天井裏に三人なんて/N入り過ぎなんだから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What d'ya expect? Three's way too many for one ceiling...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nしっ、何か気配がしない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shh! Don't you sense something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nおどかすなよ、/Nなにもいないぜ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't scare me like that. There's nothing here, see?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "忍者若菜",
    "box": "dlg_frame",
    "jp": "#2＜忍者若菜＞#0/Nやだっ、お姉ちゃん。/Nお尻さわらないでよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eeek! Sis, stop poking meee!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nしないしない、/N何でそんなことしなきゃ/Nいけないんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not, I'm not! Why the heck would I do that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "忍者若菜",
    "box": "dlg_frame",
    "jp": "#2＜忍者若菜＞#0/N絶対さわったああ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You did so poke meee...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nしっ、静かに。/N何か話しているわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shh, be quiet. They're talking about something.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nええ、分かっています。/N……そうですね。深川界隈で/N火事があることでしょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I understand. ...Let me see. There will be a fire in the Fukagawa area, I should think.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nやだっ、千尋。/Nどこに手を回してるのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Stop that, Chihiro! Where do you think you're putting your hand?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nえっ、どこって？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Whaddya mean, where?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nとぼけないでよ。/Nいま、わたしの胸元に手を/N入れてきたでしょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't play innocent. You were tugging at my collar just now, weren't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nするかよお。そんなこと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Like I'd do a thing like thaaat!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nふふっ、人が悪いですな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Chuckle*. You are a wicked man.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "火事とけんかは江戸の花、/Nといいますからね。/N偶然火事が起こってしまう/Nだけのこと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fires and brawls are the flowers of Edo, as they say. A fire will simply happen to break out, by chance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nあっ、だめだってば。/Nそんなとこ、やめなさい/N千尋！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, I told you, no! Stop that this instant, Chihiro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/N知らないよおおお、/N無実だぁぁぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't know what you're talking abooout! I'm innoceeent!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nそう、偶然火元の家が盗賊に/N襲われている、/Nそれだけですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, and the house where it starts just happens to be raided by bandits. That's all it is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あなただって、偶然火事の/N直前に大量に材木を買い付けて/Nいるだけじゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why, you yourself merely happen to be buying up a great deal of timber right before the fire, don't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "忍者若菜",
    "box": "dlg_frame",
    "jp": "#2＜忍者若菜＞#0/Nあはっ、やめてよお、/Nお姉ちゃん。/Nうなじに息吹きかけないでよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahah, stop iiit, Sis! Don't blow on the back of my neck!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nするかぁぁぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not doing iiit!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "忍者若菜",
    "box": "dlg_frame",
    "jp": "#2＜忍者若菜＞#0/Nでもでも、真ん中にいるの/N千尋お姉ちゃんじゃない。/N他に誰がするって言うのよお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But, but, you're the one in the middle, Chihiro! Who else could it beee?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N……たしかに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ネズミにしては、/N大きい気配ですな。/N調べてみましょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's rather a large presence for a mouse. Shall I take a look?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nやばっ、撤収するわよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-oh. We're pulling out!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "忍者若菜",
    "box": "dlg_frame",
    "jp": "#2＜忍者若菜＞#0/Nはーい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeees.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nはい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nふむ、やはりネズミだった/Nようですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, so it was only a mouse after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "わざわざほこりまみれに/Nなることもない。/Nすておきましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There's no need to go and get myself covered in dust. Let's leave it be.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nふっ、/N拙者の気配に気づかぬとは……/Nまだまだ未熟。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm. To miss my presence... You have much to learn.",
+   "status": "done",
    "notes": ""
   }
  ]

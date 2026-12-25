@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さん、美人番付は……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana-san, how did the Beauty Contest go...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N優勝しました。だから、/N今日は療養所に戻らないと/Nいけないんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I won. And so I must go back to the clinic today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはあ？/Nなんか話がつながらないん/Nですけど……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Um, I don't quite see the connection...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nふふっ、理由は一緒に来て/Nいただければわかりますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, if you come along with me, you will see why.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N看病する紗奈さんを/N絵にするわけか……。/Nなるほど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So they're drawing you while you nurse people, Sana-san... I get it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N審査のとき、/Nお仕事の話をしたら、/Nこうなってしまって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When I spoke of my work in front of the judges, this is what came of it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそれで、療養所に患者が/N押しかけたんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And that's why all these patients came pouring into the clinic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそうなんです。/Nみなさん、仮病が多くて/N困ってしまいますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is right. So many of them are only pretending to be ill. It is quite a nuisance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N病人を介抱してる紗奈さんは/Nたしかに江戸一番の美人です/Nもの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, when you're caring for the sick, Sana-san, you really are the most beautiful woman in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0療養所の天使ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're the angel of the clinic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nまあ、新十郎様までそんな……/Nわたくしは、いつも通り自然に/Nしているだけなのに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, not you too, Shinjuro-sama... I am only being myself, the same as always.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだから、いいんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And that's just what's so good about it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそんなものでしょうか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that how it works, I wonder...",
+   "status": "done",
    "notes": ""
   }
  ]

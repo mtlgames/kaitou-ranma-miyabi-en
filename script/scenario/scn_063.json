@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何だろう、いい匂いだな？/N何か作ってるのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's that? Something smells good. Are you cooking something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N何でも、淑乃さんが/Nいつもがんばってるみんなに/N差し入れをしたいんですって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san says she wants to treat everybody, 'cause we're always working so hard.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さんが、料理を？/N大丈夫かなぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san is cooking? I hope this'll be all right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nさあ、たんと召し上がれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Here you are. Please, eat as much as you like.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとってもおいしそうな匂いが/Nしているけど……/P",
-   "en": "",
-   "status": "todo",
+   "en": "It does smell really delicious, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なんだか悪い予感がするのは/Nなぜだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "why do I have a bad feeling about this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも食べてあげないと/Nせっかく作ってくれた/N淑乃さんに悪いしなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still, she went to all that trouble. It'd be mean to Yoshino-san not to eat it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N何をぶつぶつ言ってんだ？/Nそれ、いらないなら、/N俺にくれないか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What're you mumblin' about? If you don't want that, how about givin' it to me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nって言いながら、/Nもう食べてるじゃないか。/Nなんて門弟だ。返せ、こら。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You say that, but you're already eating it! What kind of student are you? Hey, give it back!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nむぐむぐ、ごっくん。/Nもう食っちゃったもんね。/Nあ、淑乃さんおかわりね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Munch, munch, gulp.* Too late, already ate it. Oh, Yoshino-san, seconds, please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええい、お返しだ、/N武丸の分のシジミのみそ汁は/N僕がもらったぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, this is payback! I'm taking your clam miso soup, Takemaru!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ずずずー。んーうまい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Sluuurp*... Mmm, that's good.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N二人とも、/Nいい加減にしてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is quite enough, both of you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0新十郎さんまでなんですか、/Nお行儀の悪い。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Even you, Shinjuro-san? Such bad manners.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、ごめん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nだいたい、食事を横から/N奪われるというのは、/N隙のある証拠ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, having your meal snatched from under your nose is proof that you let your guard down.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0私の父は、食事の時でも/Nけっして隙を見せたり/Nしませんでしたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My father never once let his guard down, not even at meals.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そんなことでは、父に/N勝てないではないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "At this rate, you will never beat my father.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえ？　淑乃さんのお父上って、/N確か……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Yoshino-san, isn't your father...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあ、つまりその、/N私の父を越えられないって/Nことです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that is... I only meant that you will never surpass my father.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそういう意味か。そうだよね。/Nだって、淑乃さんのお父上は/Nもう亡くなっているんだから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that's what you meant. Of course. I mean, your father has already passed away, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそうか。そいつはお気の毒に。/N親父さんは何で亡くなったん/Nだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "That so? Sorry to hear it. What did your old man die of?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N剣の果たし合いで……/N父も剣術家でしたから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In a duel with swords... My father was a swordsman too, you see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nああ、すまねえ。/N話したくなけりゃ、/N別にいいんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, sorry. You don't have to talk about it if you don't want to.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あ、もう一杯おかわり。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, and another bowl, please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N居候は、３杯目は/Nそっと出すもんじゃないのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Isn't a freeloader supposed to look sorry when he asks for thirds?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nなあ、お勝手の棚の上に/N置いといたシジミ。/N誰か知らないかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Say, there were some clams I left on the kitchen shelf. Anybody seen 'em?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ばあやに頼まれて買って/N置いたんだけどついうっかり/N持って帰るの忘れちまってさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I bought 'em for my old nurse, but it slipped my mind and I forgot to take 'em home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0もう古くなっちまってたから/N捨てようと思ってたんだけ/Nど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They'd gone old on me, so I was meanin' to throw 'em out...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええ？　え？/Nそれってもしかして……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What? You don't mean...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そうだ、武丸のせいですっかり/N忘れてたけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right. Takemaru made me forget all about it, but",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なぜかこんなことになるような/N気がしてたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "somehow I had a feeling it would turn out like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ああ、世界が揺れてるう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ohh, the world is spinniiing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あららららぁ、/Nひょっとしてこれはぁ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa-oa-oa-oa... Could this beee...?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nしっかりして、新十郎さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on, Shinjuro-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nどうしちゃったの、新十郎。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong with you, Shinjuro?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N新の字ってば。冗談だろ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Shinny. You're kiddin', right?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれ？　ここ、どこ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Where am I?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0まさか、あの世ってことは/Nないよな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This can't be the next world, can it...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0おーい、みんな！/N小春、美憐さん、淑乃さん、/N武丸！　誰かいないのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heeey, everyone! Koharu, Miren-san, Yoshino-san, Takemaru! Isn't anybody here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なんか、心細くなってきたぞ。/Nまさか本当に……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm starting to feel kind of lonely. Don't tell me I really am...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、淑乃さん！　よかった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Yoshino-san! Thank goodness.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうして黙ってるんです？/N淑乃さん……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why aren't you saying anything? Yoshino-san...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N彼女は複雑な思いなんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Her feelings are complicated, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、御影君……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Mikage-kun...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N８年前、琴原淑乃の父/N琴原遼雲は楯岡鉄舟斎との/N立合で亡くなった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eight years ago, Yoshino Kotohara's father, Ryoun Kotohara, died in a bout with Tesshusai Tateoka.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0つまり君の父上は、/N彼女にとって父の仇。/N君はその仇の息子なんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In other words, your father is the man who killed hers. And you are that enemy's son.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0しかし一方で、/N鉄舟斎は親を亡くした彼女を/N影ながら援助してくれた/N恩人でもあったみたいだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And yet it seems Tesshusai was also her benefactor. He helped her from the shadows after she lost her father.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうしてそれを……御影君？/P",
-   "en": "",
-   "status": "todo",
+   "en": "How do you know that... Mikage-kun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nいずれ、/N君が僕の仲間になったら/Nわかるよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You'll understand one day, when you've joined me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、待ってよ、御影君！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, wait, Mikage-kun!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N……御影君！/Nあれ……なーんだ、夢か。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Mikage-kun! Huh...? Oh, it was just a dream.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0夢なら、御影君がいろいろ/N知っていても不思議はないや。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If it was a dream, no wonder Mikage-kun knew all those things.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N気がつかれましたわ。/Nもう大丈夫。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you're awake. You'll be all right now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕は一体……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What happened to me...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nあなたは重い食あたりで/N倒れてしまわれたのです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You collapsed with a severe case of food poisoning.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0丸一日寝込んでいたんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You were in bed for one whole day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなに……。/Nで、つかぬ事を伺いますが、/Nあなたは誰？/P",
-   "en": "",
-   "status": "todo",
+   "en": "That long...? Um, I hope you don't mind my asking, but who are you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nあっ、わたくし小石川療養所の/N小石川紗奈と申します。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, my name is Sana Koishikawa, from the Koishikawa Clinic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、療養所の……/Nそうか、そうですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, from the clinic... Right, of course you are.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小石川さんが天使に見えたり/Nしたんだけど、/N本物の天使だったら僕、/N死んじゃってるんですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For a moment you looked like an angel to me, Koishikawa-san. But if you were a real one, I'd be dead, wouldn't I?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nいやですわ。/Nそんな縁起でもない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, please. Do not say such unlucky things.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それに天使だなんて、/Nまだ熱がおありなのでは/Nありませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And an angel, of all things... Are you quite sure you do not still have a fever?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ、/Nそんなことはないですよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, no, I'm fine, really...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nでは、そろそろわたくしは/Nおいとまさせていただきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, I am afraid I must be taking my leave.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0夜更けになると最近は何かと/N物騒ですからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It has been rather dangerous late at night recently, you see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですね。/N女一人でこんな時間出るくのは/N危険ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's true. It isn't safe for a woman to go out alone at this hour.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0僕が送っていければいいんだ/Nけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wish I could walk you home, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nまだ起きあがっては/Nいけませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You must not get up yet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0このくらいの刻限なら/Nまだ平気です。それに……。/Nわたくし、とても面白いことを/N思いついてしまいました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's still early enough to be safe. Besides... I've just had a very interesting idea.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "H-Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nお薬を出しておきましたから、/N栄養のある消化のよいものと/N一緒に召し上がって下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have left you some medicine. Please take it with something nourishing and easy to digest.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nはあい。わかりました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, ma'am. I will.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,8 +836,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそれでは、また参ります。/N安静にしていて下さいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall come again, then. Please get plenty of rest.",
+   "status": "done",
    "notes": ""
   }
  ]

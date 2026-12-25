@@ -11,8 +11,8 @@
    "speaker": "サテラ",
    "box": "dlg_start",
    "jp": "#2＜サテラ＞#0/Nハーイ、シンジューロウ。/Nご機嫌いかが？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hiii, Shinjuro! How are you today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_start",
    "jp": "#3＜楯岡新十郎＞#0/Nサテラさん。/N今日は試合をして/Nいただけますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella-san, would you have a match with me today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "サテラ",
    "box": "dlg_start",
    "jp": "#2＜サテラ＞#0/Nオウ！/Nエキシビジョンマッチですか。/Nいいですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! An exhibition match, yes? That is fine!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "サテラ",
    "box": "dlg_tall",
    "jp": "#2＜サテラ＞#0/Nさすがですね。/Nでも、次は負けないからネ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very, very impressive! But next time I will not lose, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "サテラ",
    "box": "dlg_tall",
    "jp": "#2＜サテラ＞#0/Nまたいい試合をしましょう！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let us have another good match!",
+   "status": "done",
    "notes": ""
   }
  ]

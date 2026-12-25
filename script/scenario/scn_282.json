@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0楯岡新十郎は、/N自分がまだまだ未熟で/Nあることを悟った。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro Tateoka realized that he still had a very long way to go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0彼は道場の借金を精算し、/N道場を閉じて、/Nいつ果てるとも知れぬ/N修行の旅に出たのだった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He paid off the dojo's debts, closed its doors, and set out on a training journey with no end in sight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N次に江戸に戻るのは、/N活人剣を極めた時だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The next time I come back to Edo, I'll have mastered the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それまでみんな、達者でな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Until then, take care, everyone.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
-   "en": "",
-   "status": "todo",
+   "en": "Scenario test / M300_0.TXT / \"\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/N淑乃さん、こいつらの相手を/N頼みます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, please deal with them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/Nわかりました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Understood.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "江戸城を狙ったり、/N江戸に火を放ったこの方々は/N許せません。/N成敗させていただきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "These people attacked Edo Castle and set fire to Edo. I cannot forgive them. They will be punished.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/N新十郎さん、私のことは/N気にせず存分に戦って/Nください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san, do not worry about me. Fight with all you have.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/Nすまない、淑乃さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/N小春、/Nこいつらの相手をしてくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu, deal with them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/N任せて！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leave it to me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "江戸城を狙ったり、/N江戸に火を放ったこいつらを/N許しはしないんだから！/P",
-   "en": "",
-   "status": "todo",
+   "en": "They attacked Edo Castle and set fire to Edo. No way am I forgiving them!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/N新十郎は、先に行って。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You go on ahead, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/N頼んだ、小春。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm counting on you, Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/N紗奈さん、こいつらの相手を/Nお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana-san, would you deal with them, please?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/N任せてください！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please leave it to me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "江戸城を狙ったり、/N江戸に火を放ったこの方々を/N許しはいたしません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "These people attacked Edo Castle and set fire to Edo. I'm afraid I cannot forgive them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/N新十郎さま、お気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do take care, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/Nすまない、紗奈さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/N美憐さん、こいつらを頼む。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san, take care of this lot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nあいよっ。任せときな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure thing. Leave 'em to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "江戸城を狙ったり、/N江戸に火を放ったこいつらは/N絶対許せねぇと/N思ってたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They attacked Edo Castle and set fire to Edo. I've been sayin' all along there's no forgivin' that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nさあ、早く行け、新の字！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now get goin', Shinny!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜楯岡新十郎＞/Nすまない、美憐さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, Miren-san.",
+   "status": "done",
    "notes": ""
   }
  ]

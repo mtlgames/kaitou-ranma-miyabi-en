@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0花房美憐は、一躍江戸の英雄、/Nいや日本の英雄となった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren Hanafusa became the hero of Edo overnight. No, the hero of all Japan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0なんと空を飛んだのである。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For, believe it or not, she flew.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ちなみに、フランスの/Nモンゴルフィエ兄弟の/N熱気球初飛行は、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Incidentally, the first hot-air balloon flight of the Montgolfier brothers in France",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0これよりも数十年後の/Nことである。/P",
-   "en": "",
-   "status": "todo",
+   "en": "would not take place until several decades after this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美憐は世界で初めて空を飛ぶと/Nいう快挙をなしとげたのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren had achieved the splendid feat of being the first person in the world to fly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nひゃっほう！/N空を飛ぶってのは/N最高に気持ちがいいね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yahoo! Ain't nothin' feels better than flyin'!",
+   "status": "done",
    "notes": ""
   }
  ]

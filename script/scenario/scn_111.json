@@ -11,8 +11,8 @@
    "speaker": "黒ずくめの男",
    "box": "dlg_frame",
    "jp": "#2＜黒ずくめの男＞#0/N計画の方は予定通りに進行して/Nいるのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is the plan proceeding on schedule?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nええ、ワタシたちがんばって/Nマス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, we are working very, very hard.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ただ、やはり将軍に近づくのは/N容易ではないのデス。/N分かってもらいたいデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But it is not easy to get close to the shogun, you see. We would like you to understand that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "黒ずくめの男",
    "box": "dlg_frame",
    "jp": "#2＜黒ずくめの男＞#0/N契約は、契約だ。/N我々は君たちの流儀に合わせて/Nあげているのだが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A contract is a contract. We have been accommodating you by following your customs...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/N要は、期限までに事を済ませて/Nしまえばいいんだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So long as the job is done by the deadline, that's all that matters, isn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "黒ずくめの男",
    "box": "dlg_frame",
    "jp": "#2＜黒ずくめの男＞#0/Nそれで、吉報を心待ちにして/Nいる我が殿が納得すると/N思うのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And you think that will satisfy our lord, who is waiting eagerly for good news?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nふっ、譲り合いと思いやりが/N美徳の国と聞いていたが、/Nなかなか言うじゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh. I'd heard this was a country where give-and-take and consideration are virtues. You don't mince words, do you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "黒ずくめの男",
    "box": "dlg_frame",
    "jp": "#2＜黒ずくめの男＞#0/N関係ない。/N……面倒は嫌いだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is irrelevant. ...I dislike complications.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nその件については、/N詳しい書簡を作成する。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall draw up a detailed letter on the matter.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それで、我々の仕事ぶりを/N納得してもらえると思う。/N尾張のキングには、/Nそう伝えておいて欲しい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That should satisfy him as to the quality of our work. Kindly tell the King of Owari so.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "黒ずくめの男",
    "box": "dlg_frame",
    "jp": "#2＜黒ずくめの男＞#0/N了解した。/Nくれぐれも遅延の/Nなきように……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Understood. See to it that there are no delays...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "さらばだっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Farewell!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nふう、あの人どうも苦手デス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phew. I am not at all comfortable with that man.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nまあ、スパイとなれば/Nあれぐらいでなければ/Nつとまりませんがね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, a spy who was any less than that wouldn't last long in the job.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/N我々もぼーっとしてると、/N後ろからばっさり、なんて事に/Nなりかねんからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If we stand about daydreaming, we too may find ourselves cut down from behind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/N注意するさ、はははっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll be careful. Hahaha!",
+   "status": "done",
    "notes": ""
   }
  ]

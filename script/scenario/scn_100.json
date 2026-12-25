@@ -11,8 +11,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N先生、あれほど言ったのに/N引き受けてしまったのね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "After all those warnings, Sensei still went and took the job...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "でも、修兵塾のこと調べられる/Nね。麗琳が挫けたら鉄舟斎様に/N申しわけないもの……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But now Reirin can look into the Shuheijuku. If Reirin lost heart here, she could never face Tesshusai-sama...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nやあ、麗琳。/N遅かったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Reirin. You're late.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N遅刻はしてないわ。時間を/N聞いてないもの。塔は知ってた/Nからこれでも早いほうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am not late. Nobody told me a time. I knew where the tower was, so this is early, if anything.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nそっか。ごめん、ごめん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Sorry, sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "仕事は簡単だよ。/Nこの塔の建設を邪魔する者が/Nいたら、排除してくれれば/Nそれでいい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The job is simple. If anyone tries to interfere with the building of this tower, just get rid of them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N仕事の前に話しておくよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is something I want to say before the job.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N何だい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nなんで楯岡道場に仕事を？/N先生に何を吹き込んでいるの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why give this job to the Tateoka Dojo? What ideas are you putting into Sensei's head?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "警備なら修兵塾の門下生を/N使えばいいでしょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you need guards, you could just use the students of the Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N彼らは彼らで、やらせることが/Nあってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have other work for them to do, you see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "僕もこれからその打ち合わせ/Nなんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm off to a meeting about that now myself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "その間、この塔を頼めるのは/N新十郎君の道場しか/Nないのさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Until I'm back, I can trust this tower to no one but Shinjuro-kun's dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nやはりあなたはあのままね……/N恐ろしいこと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So you really are still as you were then... How frightening.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "鉄舟斎様がおっしゃった/Nとおりだわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is just as Tesshusai-sama said.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N御影は御影だよ……確かに/N前とは少し違うかもね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage is Mikage... though I may indeed be a little different from before.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "でも、大陸での僕との思い出を/N大切に思ってくれるなら、/N邪魔しないでほしいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But if you treasure your memories of me on the continent, I'd rather you didn't get in my way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nだから。大切だから、日本まで/Nきたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is why. I treasure them, and so I came all the way to Japan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あなたの正体は新十郎先生にも/N言ってない……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I haven't told anyone what you truly are, not even Shinjuro-sensei...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "でも、あなたが魔王なら麗琳は/Nあなたを倒す。「巳鎚」を渡しは/Nしないよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But if you are the Demon King, I, Reirin, will defeat you. I will not let you have Mizuchi...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nもっと思い出話をしたいが、/N時間がない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd like to talk more about old times, but I'm afraid I have no time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "大事な打ち合わせがあるんで/N失礼するよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have an important meeting, so please excuse me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "塔の警備はよろしく頼むよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I leave the guarding of the tower to you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nどうすればいいよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What am I supposed to do...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N戻って来ないなー。いつまでこ/Nこで見張ってればいいの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's not coming baaack. How long does Reirin have to keep watch here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N誰っ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who's there!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "忍者Ａ",
    "box": "dlg_frame",
    "jp": "#2＜忍者Ａ＞#0/N見つかってしまいましたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems we have been found.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "忍者Ｂ",
    "box": "dlg_frame",
    "jp": "#2＜忍者Ｂ＞#0/Nあんたのせいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is your fault.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "忍者Ｃ",
    "box": "dlg_frame",
    "jp": "#2＜忍者Ｃ＞#0/Nだってだって、何でここに麗琳/Nさんがいるのよぉ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But, but, why is Reirin-san heeere?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N女の人ね？/Nなんで麗琳のこと/N知ってるのっ！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're women, aren't you? How do you know about Reirin!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "忍者Ａ",
    "box": "dlg_frame",
    "jp": "#2＜忍者Ａ＞#0/Nそれは……武芸大会で見たこと/Nがあって……/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is... I once saw you at the martial arts tournament...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nへえ、日本の人に名前を知られ/Nるなんて、麗琳すこしは有名に/Nなったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, people in Japan know Reirin's name! So Reirin's gotten a little bit famous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "塔を建てるのを/N邪魔してたのでしょう？/N麗琳はなにも見ていないから、/Nどうぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You were getting in the way of the tower being built, right? Reirin didn't see a thing, so go right ahead.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "忍者Ｂ",
    "box": "dlg_frame",
    "jp": "#2＜忍者Ｂ＞#0/Nやだ、別に邪魔なんて/Nしてないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, come on, we're not getting in anyone's way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "忍者Ｃ",
    "box": "dlg_frame",
    "jp": "#2＜忍者Ｃ＞#0/Nただ様子とか、構造とかを/N探りに来ただけだもん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We only came to find out what it's like in there and how it's built and stuff.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "忍者Ｂ",
    "box": "dlg_frame",
    "jp": "#2＜忍者Ｂ＞#0/Nあんた、喋りすぎだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You talk too much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N……どっちにしろ、好きにして/Nいいよ。止めないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Either way, do what you like. Reirin won't stop you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "忍者Ｃ",
    "box": "dlg_frame",
    "jp": "#2＜忍者Ｃ＞#0/N話がわかるぅ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're so understaaanding!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "忍者Ａ",
    "box": "dlg_frame",
    "jp": "#2＜忍者Ａ＞#0/Nありがとうございます。/Nそれでは遠慮なく……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much. Then we shall take you up on that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nごほっ、ごほっ……/Nんもう、花火はお正月に/N使うものよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Cough*, *cough*... Geez, fireworks are for New Year's!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N警備の交代に来たぞ。/Nん？　どうした、/N何かあったのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have come to relieve you. Hm? What is it? Did something happen?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nあ、炎羅とかいう人ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you're that Enra person.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nははあ、おおかた、/N曲者を見つけたが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hah. Most likely you found an intruder,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "逃げられたってところだな。/N図星だろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "but let him escape. Have I hit the mark?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "しょせん、活人剣などその程度/Nのものよ。我らの剣なら、確実/Nに曲者を殺したところだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is all the Life-Giving Sword is worth. Our sword would have killed the intruder without fail.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "まあ、塔は無事なようだから、/Nよしとしようか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, the tower appears unharmed. I shall let it pass.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N殺すだなんて……/N乱暴で頭の悪い人の/Nすることよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Killing people... Only violent, stupid people do that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nまだいたのか？/Nもう帰っていいぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still here? You may go home now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N御影は来ないのね……。/Nそれなら麗琳、帰るよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So Mikage's not coming... Then Reirin's going home.",
+   "status": "done",
    "notes": ""
   }
  ]

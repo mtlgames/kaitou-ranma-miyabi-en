@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「新十郎バージョン」/N「琴原バージョン」/N「小春バージョン」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Shinjuro version\" / \"Kotohara version\" / \"Koharu version\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおつかれさまでした。/Nさあ、ここらで一休み/Nしましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You must be tired. Come on, let's take a break around here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ここのお団子は美味しいって/N評判なんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The dumplings here are supposed to be delicious, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0雪芽さん、こちらの方たちに/Nお団子とお茶を下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyume-san, dumplings and tea for these people, please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N歩くのも疲れたでしょう？/Nここらあたりで一休み/Nしましょうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You must be tired from all this walking. Shall we take a little rest around here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですね。/Nあ、ちょうどいいや。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good idea. Oh, this is just the place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ここのお茶屋さんのお団子は/N美味しいって評判なんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The dumplings at this teahouse are supposed to be delicious, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0雪芽さんこんにちわー、/Nこちらの方たちにお団子と/Nお茶を下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello there, Fuyume-san! Dumplings and tea for these people, please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nはー、歩くのも/N疲れちゃったわねー。/Nここらでそろそろ休まない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phewww, all this walking's worn me out. Can't we take a break around here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそれはグッドアイデアだと/N思いマス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I think that is a very good idea!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですね。/Nあ、ちょうどいいや。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good idea. Oh, this is just the place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ここのお茶屋さんのお団子は/N美味しいって評判なんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The dumplings at this teahouse are supposed to be delicious, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0雪芽さんこんにちわー、/Nこちらの方たちにお団子と/Nお茶を下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello there, Fuyume-san! Dumplings and tea for these people, please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nオダンゴ？　Ｗｈａｔ’ｓ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Dumplings? What are those?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nはい、異人さん。/Nこれがお団子ですよ。/Nどうぞ召し上がれ、うふふっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Here you are, dear visitors. These are dumplings. Please, help yourselves, heehee.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/Nおいしいデス。/Nさあ、みんなも食べるデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is delicious! Come, everyone, you must eat too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "グレッグ",
    "box": "dlg_low",
    "jp": "#2＜グレッグ＞#0/N私はこのようなものは……/Nあ……美味しい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do not usually care for this sort of... Oh... It is delicious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0こりゃ、うまいですな。/Nアルも食べてみないか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is really quite good. Will you not try some, Al?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_low",
    "jp": "#2＜アルフレッド＞#0/Nそんなものより/N私はこちらのお嬢さんと/Nお話が……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that. I would much rather talk with this young lady...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0初めまして、/N私はアルといいます。/N美しいお嬢さん、/Nお名前は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "How do you do? My name is Al. And what might your name be, beautiful lady?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_low",
    "jp": "#2＜大河内雪芽＞#0/Nえ、私、雪芽（ふゆめ）です。/Nお美しいだなんて、いやですわ、/N異人さん。お世辞ばっかり。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, me? I'm Fuyume. Beautiful? Oh, stop it, sir. You're such a flatterer.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_low",
    "jp": "#2＜アルフレッド＞#0/Nいえいえ、/N日本人の美徳だからと/N謙遜することはありません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not at all. I know modesty is a Japanese virtue, but there is no need for it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0なぜなら/N本当に美しいのですから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For you truly are beautiful...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nひょっとして、/Nこの人っていつも/Nこうなんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, is he always like this, by any chance?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/Nそうなのデス。/Nとっても困っていマス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, he is. It is very, very troublesome for us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_low",
    "jp": "#2＜大河内雪芽＞#0/Nアルさん、ですか……。/Nどこからいらしたんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Al-san, is it...? And where have you all come from?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_low",
    "jp": "#2＜アルフレッド＞#0/Nわたしたち、イングランドから/N日本の剣士と手合わせする/Nためにやってきました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We have come from England to cross swords with the swordsmen of Japan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0日本の武士の噂は我が国でも/N有名ですから。/N一度、見てみたいと/N思っていたのですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The samurai of Japan are famous in our country too. I have always wanted to see them for myself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_low",
    "jp": "#2＜大河内雪芽＞#0/Nそうなんですかぁ。/Nそれなら、武芸大会にも/N参加されるといいですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that sooo? Then you ought to enter the Martial Arts Tournament too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/Nそのハナシは将軍ヨシムネから/N聞いてマス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We have heard about that from Shogun Yoshimune.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0この間、謁見したときに/N「今度の武芸大会に是非出て/Nくれ」といわれました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When we met him the other day, he told us, \"By all means, enter the next Martial Arts Tournament.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ニホンの将軍は、/N武芸が大好きの様ネ。/Nとっても気に入りマシタ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The shogun of Japan loves the martial arts very, very much, yes? I have taken a great liking to him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_low",
    "jp": "#2＜大河内雪芽＞#0/Nええ、いまの将軍様は武芸を/N奨励しているんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, our present shogun encourages the martial arts.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0平和な時代だからこそ、/N日頃の鍛錬が大事だって、ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He says that daily training matters all the more because these are peaceful times.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0だから道場や稽古場も/Nとってもにぎわってたくさんの/N武道家が江戸には/Nいるんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So the dojos and practice halls are all bustling, and there are ever so many martial artists in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/Nふええ、そうなんデスか。/N街の人々にも/N将軍は人気あるんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ohhh, is that so? Then the shogun is popular with the townspeople too, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_low",
    "jp": "#2＜大河内雪芽＞#0/N異人さんの剣法は/Nどんなものなんでしょうね。/N新十郎さま？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wonder what the swordsmanship of these foreign visitors is like. Don't you, Shinjuro-sama?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nさ、さあ。/N『この人たちも武芸大会に/N出るだって？』/P",
-   "en": "",
-   "status": "todo",
+   "en": "W-Who knows? 'These people are entering the Martial Arts Tournament too?'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0『そうでなくても強そうな/N道場ばかりだっていうのに、/N僕たち勝てるのかなぁ……』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'The other dojos all look tough enough as it is. Do we even stand a chance...?'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nふふふ、次の武芸大会/N期待しておりますぞ。/N楯岡道場の新十郎殿……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh, we expect great things of the next Martial Arts Tournament. And of Shinjuro-dono of the Tateoka Dojo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nなんたってサテラは、/Nイギリスの騎士団の中でも/N随一の高速剣の使い手だから/P",
-   "en": "",
-   "status": "todo",
+   "en": "After all, Satella has the fastest sword in the whole English order of knights.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あまりなめてかからない方が/Nいいと思うよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wouldn't take her too lightly if I were you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nそういうアルも近衛小隊に/Nスカウトされたほどの腕前/Nなのだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And were you not good enough to be scouted by the Royal Guard yourself, Al?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ここらで思いっきり日本の/N剣士に胸を借りては/Nいかがかな？/Nそうだろう？　新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why not test yourself to the full against the swordsmen of Japan? Would you not agree, Shinjuro-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとほほほ、/Nなんか僕ら全然勝ち目/Nないんですけどー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, brother... It sounds like we haven't got a hope of winning.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nサテラ、/Nそろそろおいとますると/Nしよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella, it is about time we took our leave.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nあら、もうこんな時間？/Nそろそろいきましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, is it that late already? Yes, let us be going.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nそれじゃあ、アルフレッドさん。/Nまた近くに来たときには/N寄って下さいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Goodbye, then, Alfred-san. Do drop in again when you're in the neighborhood.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nああ、毎日でも通わせて/Nもらいますよ。/N雪芽さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I'll gladly come every single day, Fuyume-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nこの６日間ありがとう、/Nシンジューロー。/Nまたよろしくデスー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you for these six days, Shinjuro. I hope we shall meet again very, very soon!",
+   "status": "done",
    "notes": ""
   }
  ]

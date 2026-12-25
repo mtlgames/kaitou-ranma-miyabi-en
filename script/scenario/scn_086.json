@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
-   "en": "",
-   "status": "todo",
+   "en": "Scenario test / M300_0.TXT / \"\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "『塔二階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, Second Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/N……この女、手強いわ。/N試合の時よりずっと強い……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...This woman is formidable. Far stronger than at the tournament...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/Nほほほほ。/Nこの塔によって我が力は/N数段上がっておるのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho ho ho. This tower has raised my power by several degrees.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/Nそれほどの力を持ちながら、/Nなぜあなたは御影の手下に/N甘んじているの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "With such power, why do you content yourself with being Mikage's underling?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/N御影殿とは、徳川の世を潰すと/Nいう共通の目的のため、/N手を組んでおるのにすぎぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-dono and I have merely joined hands for a common end: to crush the world of the Tokugawa.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "つまり主従ではなく、同盟者と/Nいったところよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not master and servant, then, but allies, one might say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "さあ、遊びはしまいじゃ。/Nそろそろ地獄へ行きやれ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come, playtime is over. Off to hell with you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/N……ここまでか。/N新十郎さん、後を頼みます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...So this is as far as I go. Shinjuro-san, I leave the rest to you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "『塔二階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, Second Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/N……この女、手強い。試合の時/Nよりずっと強いじゃない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...This woman's tough. She's way stronger than at the tournament!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/Nほほほほ。/Nこの塔によって我が力は/N数段上がっておるのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho ho ho. This tower has raised my power by several degrees.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/Nそれほどの力を持ちながら、/Nなんであなたは御影の手下に/N甘んじてるのよ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you're that strong, why do you put up with being Mikage's underling?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/N御影殿とは、徳川の世を潰すと/Nいう共通の目的のため、/N手を組んでおるのにすぎぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-dono and I have merely joined hands for a common end: to crush the world of the Tokugawa.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "つまり主従ではなく、同盟者と/Nいったところよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not master and servant, then, but allies, one might say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "さあ、遊びはしまいじゃ。/Nそろそろ地獄へ行きやれ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come, playtime is over. Off to hell with you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/N……もうダメ……。/N……新十郎、ごめん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I can't go on... ...Sorry, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "『塔二階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, Second Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/N……この人、手強いですわ。/Nなんだか試合の時より/Nずっと強いような……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...She is quite formidable. Far stronger than at the tournament, it seems to me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/Nほほほほ。/Nこの塔によって我が力は/N数段上がっておるのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho ho ho. This tower has raised my power by several degrees.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川淑乃＞/Nそれほどの力を持ちながら、/Nなぜあなたは御影の配下に/N甘んじているのですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "With such power, why ever are you content to serve under Mikage?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/N御影殿とは、徳川の世を潰すと/Nいう共通の目的のため、/N手を組んでおるのにすぎぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-dono and I have merely joined hands for a common end: to crush the world of the Tokugawa.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "つまり主従ではなく、同盟者と/Nいったところよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not master and servant, then, but allies, one might say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "さあ、遊びはしまいじゃ。/Nそろそろ地獄へ行きやれ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come, playtime is over. Off to hell with you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/N……ここまでのようです。/N新十郎さん、すみません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...This is as far as I can go. I'm so sorry, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "『塔二階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, Second Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/N……何なんだ、この女。/N試合の時より強えじゃねえか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...What's with this woman? She's stronger than at the tournament!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/Nほほほほ。/Nこの塔によって我が力は/N数段上がっておるのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho ho ho. This tower has raised my power by several degrees.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美＞/Nそれほどの力を持ってるなら、/Nなんであんた御影の手下やって/Nるのさ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you're that strong, what're you doin' playin' Mikage's flunky?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜魔由羅＞/N御影殿とは、徳川の世を潰すと/Nいう共通の目的のため、/N手を組んでおるのにすぎぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-dono and I have merely joined hands for a common end: to crush the world of the Tokugawa.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "つまり主従ではなく、同盟者と/Nいったところよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not master and servant, then, but allies, one might say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "さあ、遊びはしまいじゃ。/Nそろそろ地獄へ行きやれ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come, playtime is over. Off to hell with you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/N……ちっ、もうダメだ。/N新の字、すまねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Tch, I'm done for. Sorry, Shinny.",
+   "status": "done",
    "notes": ""
   }
  ]

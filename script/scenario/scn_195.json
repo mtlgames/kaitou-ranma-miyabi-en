@@ -11,8 +11,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nはぁぁ……。/Nどうしようかな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haaah... What am I going to do...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれ、小春。/N今日はずいぶんと静かだねぇ。/N何か悪い物でも食べたの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Koharu. You're awfully quiet today. Did you eat something bad?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nもう、ちゃかさないでよね。/N人が真剣に悩んでるのに……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, don't make fun of me. I've got a serious problem here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nん……？/N悩みって……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm...? What kind of problem...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nお見合い……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A marriage meeting...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何だ、別に悩む事でもないじゃ/Nない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that all? That's nothing to worry about, is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0いつもなら破談にした事を嬉々/Nとして喋ってくれる小春が、一/N体どうしたんだか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're usually so happy to tell me how you wrecked another one. What's gotten into you, Koharu...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nいよいよ本命が現れちゃったの/Nよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This time, the one they really want has turned up...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0藤城家にとって、是が非でも実/N現させたい政略結婚の相手がね/N……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A political marriage the Fujishiro family wants to bring about at any cost...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nで、でもまたどうせ破談だろ？/N確か前にもこんな話があったけ/Nど、結局破談になって……/P",
-   "en": "",
-   "status": "todo",
+   "en": "B-but it'll just fall through again, right? There was talk like this before, and in the end it fell through...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N今回はそうならないかも……。/N家の人たちも、いつになく真剣/Nそうだったし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This time, maybe it won't... Everyone at home seemed more serious than I've ever seen them...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nでも、まだ小春はそんな歳じゃ/N……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But Koharu, you're not even old enough to...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nしばらくは、許婚でいいって…/N…。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They said just being engaged would be enough for now...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N新十郎！！。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nせっかくお城から離れて、この/N道場に来たのに！/P",
-   "en": "",
-   "status": "todo",
+   "en": "And after I finally got away from the castle and came to this dojo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0お姫様の衣装を脱ぎ捨てて、男/Nの人と一緒に剣を振るう日々を/N過ごしているのに！/P",
-   "en": "",
-   "status": "todo",
+   "en": "After I threw off my princess's robes to spend my days swinging a sword alongside the men!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0どうして、もとの『旗本の娘』/Nって立場に戻らなきゃいけない/Nの！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why do I have to go back to being \"the hatamoto's daughter\" again!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0どうして……/Nどうしてなの……。/N私はずっとここに居たいのに！/Nどうして……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why...? Tell me why... I just want to stay here forever! So why...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそれは・・・、/N「人にはそれぞれ立場がある」/N「身分は乗り越えられる」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Well... / \"Everyone has their own station.\" / \"Rank can be overcome.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nしかたないよ小春……。/N人にはそれぞれの立場がある。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It can't be helped, Koharu... Everyone has their own station.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小春の本来の立場は、旗本のお/N姫様なんだから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And yours, Koharu, is by rights that of a hatamoto's princess...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nでも……でも……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But... But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそして、小春の立場は、自分の/Nわがままで好き勝手に変えられ/Nるものじゃ無い……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And your station isn't something you can change as you please, Koharu, just because you want to...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0藤城家の皆の事を考えなきゃ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You have to think of everyone in the Fujishiro family.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nわかってる……、わかってるけ/Nど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know that... I know, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nただ……、またいつもみたく。/Nあっさりと話が元の木阿弥にな/Nるような事があったら、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only... if it goes the way it always does, and the whole thing just comes to nothing again,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0道場にまだ暫くは/N居て欲しいんだけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd like you to stay at the dojo a while longer.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N…………。/Nありがとう、新十郎……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "... Thank you, Shinjuro...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（こんなしおらしい小春……、/N初めてだな。なんとも不思議な/N気分だ……）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(I've never seen Koharu so meek before... It's a strange feeling, somehow...)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N身分の差なんて、乗り越えちゃ/Nえばいいさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A difference in rank? We'll just have to overcome it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nそんなの、やろうとしたわよ！/Nだから、楯岡道場に居るんじゃ/Nない！でも……、結局……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I tried to do that! That's why I'm here at the Tateoka Dojo! But... in the end...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N今までは、小春が僕らの所に降/Nりてこようとするから無理があ/Nったんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Up to now, Koharu, you were trying to come down to where we are. That's why it didn't work.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0今度は、僕が小春の所まで昇っ/Nてゆく。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This time, I'll climb up to where you are, Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nえ……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nさすがに今は、戦場で名を馳せ/Nて、家臣や大名になる事は出来/Nないけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course, these days I can't make my name on a battlefield and become a great vassal or a daimyo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0御前試合とかで百戦無敵とか評/Nされれば、将軍おかかえの剣客/Nぐらいにはなれるだろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But if I'm called unbeatable at the Shogun's Tournament and so on, I could at least be the shogun's own swordsman, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0楯岡家が柳生様ぐらいの名門に/Nなれば、藤城家ともどうにか釣/Nり合いがとれるんじゃないかな/N……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "If the Tateokas became as great a house as the Yagyu, we might just be a match for the Fujishiros, don't you think...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nし……新十郎……、わ……わた/Nしは別にそんな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sh... Shinjuro... I... I never meant for you to...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nとにかく……、小春なりに落ち/Nついて考えてみてよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway... calm down and think it over in your own way, Koharu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0出来ればその話、暫く待っても/Nらえると嬉しいんだけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And if you can, I'd be glad if you had them wait a while on that match...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nう……うん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A... all right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（ううっ……。勢い余って、と/Nんでも無い事を口走っちゃたよ/Nうな気が……）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Urgh... I have a feeling I got carried away and blurted out something outrageous...)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nあの……あのね、新十郎？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um... Listen, Shinjuro?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ……？/Nな、なに……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh...? Wh-what is it...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nもう少し、このままでいて……/Nいいかな……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Could we stay... just as we are, for a little longer...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nう……うん…………。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y... yeah......",
+   "status": "done",
    "notes": ""
   }
  ]

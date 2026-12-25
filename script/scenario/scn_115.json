@@ -11,8 +11,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nゴメンクダサーイ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hellooo, is anybody there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nあら、いらっしゃいませ、/Nサテラさん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My, welcome, Satella-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nおじゃまするネ。/Nお団子とお茶を下さいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am coming in, yes? Some dumplings and tea, please!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nはいはい……/Nしばらくお待ち下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, of course... Please wait just a moment.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nんー、やっぱりここのお団子は/Nおいしいデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mmm, the dumplings here really are delicious!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nそういっていただけると/N光栄ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm honored to hear you say so.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それにしても今日はいつも/Nご一緒の男の方が/Nいらっしゃいませんのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, the gentlemen who always come with you aren't here today, are they?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nええ、アルはきっとどこかで/N女の子を口説いてるはずデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, Al must be off somewhere sweet-talking the girls.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "グレッグは船で番をしていマス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Greg is keeping watch on the ship.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nふうん、そうなんですかあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, is that so?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nときに、雪芽さんはご存じ/Nデスか？　巷を騒がす美女/N盗賊団のことを。/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, Fuyume-san, do you know about them? The beautiful thieves the whole town is talking about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/N美女盗賊団、ですって？/Nなんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beautiful thieves, you say? What might they be?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N最近、巷を騒がせている美術品/N専門の盗賊団……あれは三人の/N美少女なんだそうデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The gang that has been stealing works of art around town lately... They say it is three beautiful girls!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nま、ま、まさかあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "S-S-Surely not!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N何人も目撃者がいるそうデス。/Nなんだか憧れちゃうと/Nおもいませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "There are many, many witnesses, they say. Do you not admire them just a little?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "高価で美しい美術品だけを狙う/N怪盗、美少女三姉妹。/N絵になると思いません？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phantom thieves who take only costly, beautiful works of art, three lovely sisters. It is like a picture, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nあは、あははは。/Nきっと何かの見間違いなんじゃ/Nありませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahah, ahahaha. Surely someone must have been seeing things?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "泥棒さんが現れるのって、/N夜なんでしょ？/N暗くて男女の区別も/Nつかないんじゃないですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "The thieves come at night, don't they? In the dark, could anyone even tell a man from a woman?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nどうなんでしょうねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wonder about that, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nきっと噂に尾ひれが付いて/N大きくなってしまった/Nだけですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sure it's only a rumor that has grown and grown in the telling.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "サテラさん。/Nお団子、もう一ついかが/Nですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella-san, may I offer you another dumpling?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nあはっ、よいデスね。/Nください、ください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahah, that is a good idea! Yes, please, please!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それにしても、不思議な話だと/N思いませんデスか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But all the same, do you not think it is a very, very strange story?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nあは、はーい。いまお団子/Nお持ちしますから。/N待っててくださいねー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahah, coming! I'll bring you your dumplings right away. Please wait just a momeeent!",
+   "status": "done",
    "notes": ""
   }
  ]

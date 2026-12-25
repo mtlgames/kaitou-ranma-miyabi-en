@@ -11,8 +11,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nヤッホー、新十郎！/Nあたしに用ってな～に？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoo-hoo, Shinjuro! What did you want me fooor?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうむ……小春、ちょっと話があ/Nる。そこに座りなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahem... Koharu, there is something we must discuss. Sit down there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nなによ、気持ち悪い。/N新十郎のくせに、あたしに/Nお説教する気？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's with you? That's creepy. You think you can lecture me, Shinjuro?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nご、ごめんごめん。/N真面目な話をしたかった/Nだけなんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "S-sorry, sorry. I just wanted to have a serious talk.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nふ～ん、ならよし。/N聞いたげるとしますか。/Nで、なんなの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmmm, all right, then. I guess I'll hear you out. So, what is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N小春さ、稽古のたびに「自分に/N合う小太刀がない」ってぼやい/Nてるだろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu, you know how you grumble at every practice that there's no short sword that suits you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nうん。長さが合うと重いし、/N重さが手頃だと今度は刀身が/N短くて間合いがとりにくいの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. If the length's right, it's heavy. If the weight's right, the blade's too short to keep my distance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0色々ためしたけど、/Nどれも今一つなのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've tried all sorts, but none of them is quite right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だから、あたしにも軽く扱えて/N太刀筋に合うような/N小太刀がないかなあって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I keep wondering if there's a short sword even I can handle easily, one that fits my style.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこれなんかどうだ？/N小春の理想に近いと/N思うんだけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "How about this one? I think it's pretty close to your ideal, Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なんでも、かの巴御前が/N自ら名工に指示して作らせたと/Nいう、/P",
-   "en": "",
-   "status": "todo",
+   "en": "They say the famous Tomoe Gozen herself gave a master smith instructions to make it,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0女性専用の小太刀なんだ。/N（ウソくさいけどね……）/P",
-   "en": "",
-   "status": "todo",
+   "en": "a short sword just for women. (Sounds pretty fishy, though...)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nふうん。どれどれ……エイッ！/Nヤアッ！　トオッ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmmm. Let's have a look... Hah! Yah! Taaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわたたた！　あ、危ないなあ、/Nいきなり……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, whoa! W-watch it! Don't just start swinging...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nわお！　すごい、これよ、この/N感じよ！　こんな小太刀が/N欲しかったの！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow! Amazing! This is it, this is the feeling! I've always wanted a short sword like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよかった。小春にあげるから、/N大事に使っておくれよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm glad. It's yours, Koharu, so take good care of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nうん。ありがとう、新十郎。/Nでもさ、この小太刀どしたの？/N買ったの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will. Thank you, Shinjuro. But where'd you get this short sword? Did you buy it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん。小春にぴったりだと、/N思ってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. I thought it'd be just right for you, Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあたしのこと気にかけてくれて/Nたんだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So you were thinking about me...",
+   "status": "done",
    "notes": ""
   }
  ]

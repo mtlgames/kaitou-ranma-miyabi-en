@@ -11,8 +11,8 @@
    "speaker": "芦屋雪乃介",
    "box": "dlg_frame",
    "jp": "#2＜芦屋雪乃介＞/N#0ごめんください。/N楯岡新十郎君は/Nどなたですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me. Which one of you is Shinjuro Tateoka-kun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0あ、あ、芦屋雪之介さんでは/Nないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Y-You're Yukinosuke Ashiya-san, aren't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "売れっ子の女形の芦屋さんが、/Nどうして、こんなところへ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's a popular star of women's roles like you doing in a place like this, Ashiya-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "芦屋雪乃介",
    "box": "dlg_frame",
    "jp": "#2＜芦屋雪乃介＞/N#0最近の楯岡道場の活躍を/N耳にしてね。/N君に会ってみたかったんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've been hearing how well the Tateoka Dojo is doing lately. I wanted to meet you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0そっ、そうですか。/Nあっ、いや、どうも、/Nはじめまして、楯岡新十郎です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "O-Oh, really? Ah, I mean, how do you do? I'm Shinjuro Tateoka.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "芦屋雪乃介",
    "box": "dlg_frame",
    "jp": "#2＜芦屋雪乃介＞/N#0あはははっ。よかったよ。/N体躯のいい無骨な剣士/Nじゃなくて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahahaha! What a relief. You're not some big, burly brute of a swordsman.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0はぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-huh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "芦屋雪乃介",
    "box": "dlg_frame",
    "jp": "#2＜芦屋雪乃介＞/N#0実は頼み事があって来たんだ。/N時々でいいんだけど、僕の所へ/N稽古に来て欲しいんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The truth is, I've come to ask you a favor. Just now and then, I'd like you to come to my place for lessons.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0はぁ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "芦屋雪乃介",
    "box": "dlg_frame",
    "jp": "#2＜芦屋雪乃介＞/N#0僕の舞踊の稽古場に/N嫌がらせにくる輩がいてね。/N実に困っているんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There are some fellows who keep coming to my dance studio to harass us. It's really quite a nuisance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0そういうことは奉行所に/Nお願いした方がいいんじゃ/Nないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wouldn't it be better to ask the magistrate's office about something like that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "芦屋雪乃介",
    "box": "dlg_frame",
    "jp": "#2＜芦屋雪乃介＞/N#0うん。前に一度、警備を/Nつけてもらったことが/Nあったんだけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, well, they did give us some guards once before,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "物々しくて稽古に/N身が入らなくってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but it was all so stern and solemn that none of us could concentrate on our lessons.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それよりも弟子の中に剣士が/Nいてくれた方がいいと/N思ったんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I thought it would be nicer to have some swordsmen among my pupils instead.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0僕が舞踊ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You want me to learn to dance?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "芦屋雪乃介",
    "box": "dlg_frame",
    "jp": "#2＜芦屋雪乃介＞/N#0君だけではなく、門弟の方にも/N来てもらって構わないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not only you. Your students are welcome to come, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "もちろん、授業料は破格に/Nするから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course, I'll give you a very special price on the lessons.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0……わかりました。/Nこちらこそ、/Nよろしくお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...All right. I look forward to working with you, too.",
+   "status": "done",
    "notes": ""
   }
  ]

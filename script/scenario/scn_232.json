@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうわあ、すごいや！/N見たこともない御馳走が、/Nこんなに……？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, this is incredible! I've never seen a feast like this... And there's so much of it!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nどんどん食べて、先生。/N餃子、焼売、春巻……まだまだ/Nいろいろ作るからね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eat up, Sensei! Dumplings, shumai, spring rolls... And Reirin's going to make lots more!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nみんな中国の料理か……、/Nもぐもぐ……うーん、うまい！/Nこりゃ、料理屋が開けるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's all Chinese food... *Munch munch*... Mmm, delicious! You could open a restaurant!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0驚いたな、麗琳に/Nこんな才能があったとは……。/Nきっと、/Nいいお嫁さんになれるね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm amazed. I had no idea you had a talent like this, Reirin... I'm sure you'll make a good wife someday.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nえへへ、そお？/Nじゃ、次はいよいよ、/N特製の中華饅頭を……熱っ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heehee, you think so? Then next up is Reirin's special steamed buns... Ow, hot!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだ、大丈夫かい？！/N火傷しなかった？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-are you all right!? You didn't burn yourself, did you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nへーき、へーき。/Nはい、ふかふかのお饅頭、/N熱いうちに食べてね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin's fine, Reirin's fine! Here you go, nice fluffy buns. Eat them while they're hot!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ、５個も？/Nた、食べ切れるかな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, five of them? I-I wonder if I can finish these...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N食べて！/N先生、ほめてくれたでしょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eat! You said you liked Reirin's cooking, Sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0麗琳の得意料理、/N全部食べてもらうんだもん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "So Reirin's going to make you eat every single dish she's good at!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nええっ、まだ作るの？/Nこれって……もしかして？/N満漢全席ってやつ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What, you're still cooking? Is this, by any chance... a Manchu-Han Imperial Feast?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nそうよ、/Nまだまだ続くからね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right! And there's lots and lots more to come!",
+   "status": "done",
    "notes": ""
   }
  ]

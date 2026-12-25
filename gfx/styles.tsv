@@ -1,0 +1,50 @@
+style	font	ink	edge	paper	leading	squeeze	align
+label	PTSansNarrow-Bold.ttf 12	14,12,10,8,6,4,2,1	-	0	0	86	center middle
+label_left	PTSansNarrow-Bold.ttf 12	14,12,10,8,6,4,2,1	-	0	0	84	left middle
+small	PTSansNarrow-Bold.ttf 10	14,12,10,8,6,4,2,1	-	0	0	84	center middle
+stat	PTSansNarrow-Bold.ttf 10	12,9,6,3,2,1	-	0	0	74	left middle
+date	PTSansNarrow-Bold.ttf 13	14,12,10,8,6,4,2,1	-	0	0	88	center middle
+digit	PTSansNarrow-Bold.ttf 15	14,12,10,8,6,4,2,1	-	0	0	100	center middle
+plaque	PTSansNarrow-Bold.ttf 13	11,10,8,7,5,3,1	-	14	0	90	center middle turn
+weekday	PTSansNarrow-Bold.ttf 15	15	-	7	0	100	center middle
+saturday	PTSansNarrow-Bold.ttf 15	10	-	7	0	100	center middle
+sunday	PTSansNarrow-Bold.ttf 15	7	-	14	0	100	center middle
+plate	KaushanScript-Regular.ttf 38	14,12,10,8,6,4,2,15	-	0	37	72	center middle
+plate_big	KaushanScript-Regular.ttf 50	14,12,10,8,6,4,2,15	-	0	0	70	center middle
+quote	PTSansNarrow-Bold.ttf 15	14,12,10,8,6,4,2,1	-	0	14	80	left middle
+art	PTSansNarrow-Bold.ttf 12	14,12,10,8,6,4,2,1	-	0	0	80	left middle
+artname	PTSansNarrow-Bold.ttf 16	14,12,10,8,6,4,2,1	-	0	14	80	left middle
+artbig	PTSansNarrow-Bold.ttf 20	14,12,10,8,6,4,2,1	-	0	0	80	left middle
+card	PTSansNarrow-Bold.ttf 14	14,12,10,8,6,4,2,1	-	15	0	70	center middle turn
+card_vs	KaushanScript-Regular.ttf 38	14,12,10,8,6,4,2,1	-	15	0	100	center middle
+banner	Anton-Regular.ttf 26	rows:5555555552eddb999999bbdde2555555:7	-	0	0	70	center middle
+turn	PTSansNarrow-Bold.ttf 14	15	-	0	0	100	center middle
+job	PTSansNarrow-Regular.ttf 14	2,4,6,8,10,12,14,15	-	0	0	100	left middle
+person	PTSansNarrow-Bold.ttf 14	2,4,6,8,10,12,14,15	-	0	0	100	left middle
+firm	PTSansNarrow-Regular.ttf 12	2,4,6,8,10,12,14,15	-	0	0	100	left top
+titlemenu	PTSansNarrow-Bold.ttf 15	15,13,11,9,7,5,3,2	-	0	0	85	center middle
+loading	KaushanScript-Regular.ttf 22	14,12,10,8,6,4,2,1	-	0	0	75	left middle
+gameover	Anton-Regular.ttf 62	#f62008	-	32768	0	80	center middle
+gameover_sub	PTSansNarrow-Bold.ttf 26	#f6f6f6	-	32768	0	70	center middle
+theend	KaushanScript-Regular.ttf 22	#7b5a31	-	#eee6cd	0	75	center middle
+letter	PTSansNarrow-Regular.ttf 11	#3a2a2a	-	dark:165:1	12	70	left middle
+caption	PTSansNarrow-Bold.ttf 13	#202020	-	#ffffff	14	80	center top
+rank	KaushanScript-Regular.ttf 66	14	3 15	0	0	80	center middle
+digit_y	Anton-Regular.ttf 11	11,9,7,5,3,1	1 14	0	0	100	center middle
+pts_y	PTSansNarrow-Bold.ttf 11	11,9,7,5,3,1	1 14	0	0	80	center middle
+ready_y	Anton-Regular.ttf 28	11,9,7,5,3,1	2 14	0	0	80	center middle
+button	Anton-Regular.ttf 21	3,2,1	2 4	rows:1,2,3,4,5,6,7,8	0	85	center middle
+button_small	Anton-Regular.ttf 15	3,2,1	1 4	rows:1,2,3,4,5,6,7,8	0	85	center middle
+game_title_small	KaushanScript-Regular.ttf 38	#000000	2 #9cb4d5	dark:70:5	0	80	left middle
+game_title	KaushanScript-Regular.ttf 76	#000000	2 #9cb4d5	-	0	80	center middle
+game_title_black	KaushanScript-Regular.ttf 54	#000000	-	dark:110:3	0	80	center middle
+digit_s	PTSansNarrow-Bold.ttf 15	4,3,2,1	1 5	0	0	80	center middle
+call	Anton-Regular.ttf 17	4,3,2,1	-	0	0	75	center middle
+call_cell	Anton-Regular.ttf 15	4,3,2,1	-	0	0	75	center middle
+call_left	Anton-Regular.ttf 17	4,3,2,1	-	0	0	75	left middle
+plank_big	KaushanScript-Regular.ttf 24	3,2,1	-	rows:1,2,3,13	0	80	center middle
+plank	PTSansNarrow-Bold.ttf 15	3,2,1	-	rows:1,2,3,4,13	0	80	center middle
+call_word	PTSansNarrow-Bold.ttf 14	4,3,2,1	-	0	0	80	center middle
+select	Anton-Regular.ttf 14	14,15	-	11	0	85	center middle
+bubble	PTSansNarrow-Bold.ttf 13	12,4,3,2,1	-	15	0	75	center middle
+plank_dark	PTSansNarrow-Bold.ttf 17	4,3,2,1	-	rows:1,2,3,4	0	75	center middle

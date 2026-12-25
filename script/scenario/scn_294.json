@@ -11,8 +11,8 @@
    "speaker": "女将",
    "box": "dlg_start",
    "jp": "#2＜女将＞#0/Nいらっしゃい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Welcome, dear.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "女将",
    "box": "dlg_start",
    "jp": "#2＜女将＞#0/Nお帰りですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Are you leaving?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "女将",
    "box": "dlg_start",
    "jp": "#2＜女将＞#0/N何にします？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What will you have?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "女将",
    "box": "dlg_start",
    "jp": "#2＜女将＞#0/Nお客さん。/Nお代をいただかないと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, dear customer, I can't let you have it without the money.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "女将",
    "box": "dlg_start",
    "jp": "#2＜女将＞#0/Nごめんなさいね。/N今、間に合っているのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, dear. We have all the help we need right now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "女将",
    "box": "dlg_start",
    "jp": "#2＜女将＞#0/Nもうないの。/Nごめんなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There isn't any more. I'm sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "女将",
    "box": "dlg_start",
    "jp": "#2＜女将＞#0/Nあら、ちょうどいいわ。/Nこれをしてもらおうかしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that's perfect timing. Perhaps I could have you do this one?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "女将",
    "box": "dlg_start",
    "jp": "#2＜女将＞#0/Nじゃ、お願いね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I'll leave it to you, dear.",
+   "status": "done",
    "notes": ""
   }
  ]

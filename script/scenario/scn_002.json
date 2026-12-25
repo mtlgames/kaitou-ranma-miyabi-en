@@ -11,8 +11,8 @@
    "speaker": "謎の声",
    "box": "dlg_frame",
    "jp": "#1＜謎の声＞#0/N新十郎？！/Nしんじゅーろーってばー！！/Nいないのおおお？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro?! Hey, Shin-juuu-rooo!! Aren't you hooome?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはて、表からだな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, that's coming from out front...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0誰だろう、こんな時間に？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who could it be at this hour?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nおひさしぶりっ、新十郎。/N相変わらずぱっとしない/N顔してるじゃないの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Long time no see, Shinjuro! I see your face is as dull as ever.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは？/N#5『誰だ？　見覚えがないなあ。/Nはてな……？』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? #5'Who's this? I don't remember ever seeing her. Hmm...?'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nとにかく、上がらせてもらう/Nわよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, I'm coming in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、あのー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "U-Um, excuse me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N鉄舟斎のおじさまがいなく/Nなったのに、割とこぎれいに/Nしてるじゃない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're keeping the place pretty tidy, considering Uncle Tesshusai's gone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあのー、どこかでお会いした/Nことありましたっけ……？/N心当たりがないのですけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, have we met somewhere before...? I'm afraid I can't quite place you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nええええーっ、わたしのこと/N忘れちゃったって言うの？/Nアタマ、ぶつけたりしてない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaaat? You're telling me you forgot who I am? Did you hit your head or something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ぼーっとした顔は相変わらず/Nだけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You've got the same old dopey look on your face, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この藤城小春様と遊んだ/Nあの夏のこともぜーんぶ/N忘れちゃったっていうの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You mean you forgot aaall about that summer you spent playing with the great Koharu Fujishiro?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N小春……小春……藤城……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu... Koharu... Fujishiro...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ああああああ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0三年前によく道場に遊びに/N来てた旗本藤城家の/Nお嬢様の……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The young lady of the Fujishiro family, the hatamoto! You used to come to the dojo to play, three years ago...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nやーっと思い出したみたいね。/Nこんな可憐で可愛い小春様を/N忘れるなんて……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Finally! It's all coming back to you. How could you forget someone as sweet and cute as the great Koharu...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0慣れない道場主の心労で/N記憶喪失にでもなっちゃった/Nんじゃないの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe the strain of being a dojo master made you lose your memory, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nごめんごめん、/N本当に忘れてたんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, sorry. I really had forgotten.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それに、あのころはまだ……/Nこんなにちっちゃかったじゃ/Nないか。/N想像できないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, back then you were still... only about this big! How was I supposed to guess?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nへへーん。/Nそーでしょそーでしょ。/Nきれーになったでしょ。くふふ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heheeen! I know, I know. I've gotten so pretty, haven't I? Teehee.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それにひきかえ新十郎は……/Nちょっとはたくましくなった？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And then there's you, Shinjuro... Did you get a teeny bit tougher?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、新十郎さんは/Nいらっしゃるかしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san? Are you there, Shinjuro-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あら、小春ちゃんじゃないの。/Nお久しぶり。元気にしてた？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, if it isn't Koharu-chan. It has been a long time. Have you been well?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあっ、淑乃さん。/Nご無沙汰してます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Yoshino-san! Sorry I haven't been by in so long.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nでも、いきなり道場に来たり/Nなんて、/Nどういう風の吹き回しなの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But what brings you to the dojo so suddenly?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nわたしをこの道場の/N門弟にしてよ。/N今日はそのために来たの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Make me a student at this dojo. That's what I came for today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nぶっ、いきなり何を言い出す/Nんだい？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pfft! Where did that come from?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nだって、天下に名だたる楯岡/N道場が人数不足で御前試合にも/N出られないなんてねー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I mean, the world-famous Tateoka Dojo, too short of people to enter the Shogun's Tournament?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そんな恥ずかしい話聞いたら/Nいてもたっても/Nいられなくなっちゃってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When I heard something that embarrassing, I just couldn't sit still.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ね、この小春様が頼りない/N新十郎の役に立って/Nあげようって言ってるのよ。/N断る理由なんて無いわよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "See, the great Koharu is offering to help out poor, hopeless Shinjuro. You've got no reason to say no, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふむふむ……/N「ありがとう、小春」/N「なるほどね、小春」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, hmm... / \"Thank you, Koharu.\" / \"So that's it, Koharu.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nありがとう、小春。/Nたすかったよおおおお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you, Koharu. You're a lifesaverrr!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nなんて情けない声を出してる/Nのよ、新十郎。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't make such a pathetic noise, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0道場主になったんだから、/Nもっとしゃきっとしなさいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're the master of the dojo now, so stand up straight and act like it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふえええーい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeeeees, ma'am...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそれに……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And besides...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなるほどね。/Nうれしいよ、小春。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that's it. I'm happy, Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0僕のことをそんなに気にかけて/Nてくれたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I didn't know you cared about me that much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nば、ばかっ。/Nそんなんじゃないわよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "D-Dummy! It's not like that at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0父上がお世話になった/N鉄舟斎様の道場が危機だと/Nなれば、捨て置けないでしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Father owes Tesshusai-sama a lot. I can't just stand by when his dojo's in trouble, can I?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そういうことだから、/Nご、誤解しないでよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that's all it is. D-Don't get the wrong idea, got it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああ、そういうことにして/Nおくよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, let's just say that's how it is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nだから、ちがうんだってばー。/Nなんだか性格変わってない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told you, it's not like thaaat! Hey, has your personality changed or something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0昔はもっと押しが弱かったと/N思うんだけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm pretty sure you used to be more of a pushover...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさあ、心境の変化かな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who knows? Maybe I've had a change of heart.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だけど、この道場に来た/N理由って、ほんとうにそれだけ/Nなのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But is that really the only reason you came to this dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそれなんだけどさぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, about that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0最近、街を歩いてるとナンパ/Nされたりすることも/N増えちゃって困ってるのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Lately, whenever I walk around town, boys keep coming up and pestering me. It's such a pain.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だけど、天下に名だたる名門/N楯岡道場の門弟となれば……。/N恐れをなして寄ってこない/Nはずだわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But if I'm a student of the famous, world-renowned Tateoka Dojo... they'll be too scared to come near me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そうでしょ、新十郎？/N良い考えだと思わない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right, Shinjuro? Don't you think that's a great idea?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はぁ……。/N#5『今や名門というのは当て/Nはまんないんだけどな』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, I guess... #5'I don't think \"renowned\" really fits us these days, though.'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N決めたっ。明日から遊びに/N来るから、よろしくね。/N道場主さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then it's settled! I'll be coming over to play from tomorrow, so be nice to me, Mister Dojo Master!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええええーっ。/Nそ、そんな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaaat? B-But that's...",
+   "status": "done",
    "notes": ""
   }
  ]

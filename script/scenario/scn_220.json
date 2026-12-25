@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおい、武丸、見舞いにきたよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Takemaru! I came to see how you're doing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nし、新十郎。頼むから、/N大きな声出さねえでくれ。/N頭がガンガンする……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sh-Shinjuro. I'm beggin' you, keep your voice down. My head's poundin'...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さんたちと夜遊びし過ぎて/N稽古を休んでるんだ。/N同情はできないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're missing practice because you were out all night with Miren-san and the others. You'll get no sympathy from me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N言ってくれるねえ。/Nけどよ、美憐の奴も/Nくたばってんだろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ouch, that's harsh. But hey, Miren's gotta be flat on her back, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0俺ばっか責めんなよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So don't go blamin' just me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nところが、美憐さんは/N筋金入りの遊び人なのさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's the thing. Miren-san is a hardened pleasure-seeker.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0徹夜で遊んでも/N平気で稽古にくるもの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She can play till dawn and still turn up for practice like it's nothing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N本当かよ。/Nあいつの身体は/N何でできてやがんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You serious? What the heck is she made of?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N疲労回復の特効薬があるのさ。/N南蛮渡来のね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She has a wonder drug that cures fatigue. It's from overseas.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ほら、美憐さんはこれを使って/Nいるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Here, this is what Miren-san takes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nありがとよ、新十郎。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そーか、美憐のやつ、/N道理で遊び倒しても次の日は/Nケロッとして……/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that's it. No wonder Miren can go wild all night and be right as rain the next day...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ぐええっ！/Nに、苦っ、なんて苦さだ。/Nう～ん、まずい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bleeegh! B-bitter! How can anything be this bitter!? Urgh, it's awful!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nもう一杯？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Another cup?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N冗談じゃねえや！/N治った、もう治ったよ！/N元気ハツラツだよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "No way! I'm cured, all right? Cured! Full of beans!",
+   "status": "done",
    "notes": ""
   }
  ]

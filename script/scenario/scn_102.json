@@ -11,8 +11,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nもうじき試合だ。/N炎羅、魔由羅。/N準備はよろしいか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's nearly time for the match. Enra, Mayura. Are you ready?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nああ、もちろんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Of course.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nほほほほほほ。/N今日こそわらわの悲願は/N達成されるであろうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho ho ho ho! Today, at long last, my dearest wish shall be fulfilled.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nん？　誰か来る。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Someone is coming.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N御影殿。貴殿たち修兵塾には/N先日の江戸城襲撃、並びに/N市中への放火の疑いがある。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-dono. Your Shuheijuku is suspected of the recent raid on Edo Castle, and of setting fire to the city.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N証拠もないのにそのようなこと/Nを言われるのは、迷惑千万。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To be accused of such things without proof is a great nuisance.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nほんに。/N名奉行が聞いて呆れるわえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Truly. And they call you a wise magistrate. How laughable.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N今は証拠はないが、/N真実がそうであれば、/N必ず証拠はあがるものだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have no proof now. But if it is the truth, proof will surely come to light.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nどうやら、この程度の言では、/N納得して引き下がりそうも/Nないですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems a few words like these won't persuade you to withdraw.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "よろしい。ではこうしよう。/N今日の御前試合で我らが/N他の道場に遅れをとるような/N事があれば、その罪認めよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very well. Let us say this. If any other dojo bests us in today's Shogun's Tournament, we will admit our guilt.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N勝ちを極めたときには、/N見逃せと申すか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And if you prevail, you would have me let you go?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N見逃せとは心外な。/N我々は過去も未来も事実は一つ/Nということを示すだけ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let us go? How unkind. We will simply show that in past and future alike, there is only one truth.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "過去の我らの潔白。/N未来の我らの勝利。/Nふふふふっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Our innocence in the past. Our victory in the future. Heh heh heh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nふう。まあ、よかろう。/Nその言、しかと相違ないな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*. So be it. You will stand by those words?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N二言はない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I never go back on my word.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そちらこそ、/N我らが優勝したら二度と/Nその話を蒸し返さないで/Nいただきたい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For your part, if we win, please never bring this matter up again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nよかろう。/N今の話、楯岡道場の/N新十郎殿にも伝えておく。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very well. I shall tell Shinjuro-dono of the Tateoka Dojo what was said here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nご随意に。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As you please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N……邪魔をしたな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Pardon the intrusion.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nまあ、どうせ優勝は拙者たちに/N決まっておるがな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, the victory is certain to be ours in any case.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N……というわけだ。/N新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...And that is how matters stand, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nつまり修兵塾は勝ったら無実、/N負ければ有罪ってことじゃない/Nですか？　無茶ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So if the Shuheijuku wins, they're innocent, and if they lose, they're guilty? That's absurd!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N確かに無茶な話だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is indeed absurd.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だが……剣は嘘は言わぬ。/N新十郎殿の父上、鉄舟斎殿の/N言葉だがな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But... a sword does not lie. Those are the words of your father, Tesshusai-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "では、頼んだぞ、新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am counting on you, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんな、勝手に頼まれたって/N困るよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you can't just count on me without asking...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "僕は御影君を信じている。/N御影君、御影君はいないか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I believe in Mikage-kun. Mikage-kun! Are you there, Mikage-kun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N呼んだかい、新十郎君。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did you call me, Shinjuro-kun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N話がある。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We need to talk.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N何だい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこの間の大火事、火をつけたの/Nは君たち修兵塾なのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "That great fire the other day... Was it you and the Shuheijuku who set it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N違うんだろう？/N答えてくれ！　御影君！/P",
-   "en": "",
-   "status": "todo",
+   "en": "It wasn't, was it? Answer me, Mikage-kun!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕が聞いているのは、違うのか/Nそうなのかだ！　答えられない/Nのか、御影君！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm asking you whether it was or it wasn't! Can't you answer me, Mikage-kun!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N新十郎君。/N大岡殿から話は聞いている/Nはずだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-kun. Ooka-dono must have told you what we agreed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "君も僕も剣士だ。百の言葉を/N並べるより、剣を交えることで/N解り合えるはずだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You and I are both swordsmen. We'll understand each other better by crossing blades than by trading a hundred words.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "まず今日の試合のことを考えた/Nまえ。話はそれから聞く。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For now, think about today's match. We'll talk after that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N待ってくれ、御影君！/N僕は、僕は君だけは信じていた/Nんだぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, Mikage-kun! I... You were the one person I believed in!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "…問いたいことは剣で問え、か。/N僕にできるだけのことは/Nしてやるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...If I have questions, ask them with my sword, huh? I'll give it everything I've got.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N……はい、どうも。/N料理屋の仕出しって高いのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Yes, thank you. Geez, restaurant catering's expensive.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0お代は藤城の屋敷に/Nツケといて……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Put it on the Fujishiro mansion's tab, and...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N小春、なにやってんの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu, what are you doing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N新十郎！　い、いつの間に！？/Nあのね、違うのよ、これはね、/Nこれは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro! H-how long have you been there!? Listen, it's not what it looks like! This is, um... This is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N料理屋の出前……だよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A delivery from a restaurant... right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだって、だって……/Nお料理、失敗しちゃったんだ/Nもの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But, but... I tried to cook, and it all went wrong.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだからって、/N料理屋に頼まなくっても/Nいいんじゃないの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Even so, you didn't have to go and order from a restaurant, did you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nちがうの！　あたしは、新十郎/Nに美味しいものを食べさせて/Nあげたかったの！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's not it! I wanted you to have something delicious to eat, Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、それは嬉しいよ。だけど、/N小春の作った失敗作ってのは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "W-well, I'm glad to hear it. But Koharu, where's the failed dish you made?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだめー。ぜ～ったいにマズい/Nもの。砂糖と塩をまちがえたし/N煮物も焦がして……/P",
-   "en": "",
-   "status": "todo",
+   "en": "No waaay! It's sure to be awful. I mixed up the sugar and the salt, I burned the stew...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ご飯なんか、水が多すぎて/Nおかゆよ、おかゆ。/Nおまけに……/P",
-   "en": "",
-   "status": "todo",
+   "en": "And I put so much water in the rice, it's gruel! Gruel, I tell you! And on top of that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N待った！　小春は一生懸命作っ/Nたんだろ。だったら、たとえま/Nずくたって、美味しいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on! You worked hard to make it, didn't you, Koharu? Then even if it's awful, it's delicious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nな、なに矛盾したこと/N言ってんのよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-what are you talking about!? That doesn't make any sense!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そこまで言うなら、/N一口でも食べてみなさいよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you're so sure, then go ahead and try a bite!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nでは、苦心作をいただきますか/N……うぐっ！　ほ、ほらね、ま/Nずいけど美味しいよ。うぷ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I'll just help myself to your hard work... Urgh! S-see? It's awful, but it's delicious. Urp.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだから駄目って言ったのに！　/Nかっこつけちゃって、/Nもう、新十郎の、馬鹿……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told you not to! Always trying to look good... Geez, Shinjuro, you dummy...",
+   "status": "done",
    "notes": ""
   }
  ]

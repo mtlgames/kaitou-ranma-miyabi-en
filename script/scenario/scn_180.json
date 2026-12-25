@@ -11,8 +11,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nどうしたの、新十郎さん。/Nなにか困ったことでも？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it, Shinjuro-san? Is something troubling you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0まさか、また借金取りでも/N来たんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do not tell me the debt collectors have come again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nち、違いますよ。/N（ああ、心配かけてるなあ）。/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-No, it's not that. (Ugh, I've got her worried.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ちょっと渡したいものが/Nあるんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There's something I'd like to give you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0淑乃さん、この鉄扇に/N見覚えないですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, do you recognize this iron fan?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0琴原家にゆかりの品だと/N思うんだけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I think it has some connection to the Kotohara family...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nたしかにこの家紋は琴原家の/Nものですね。どこでこれを？/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is indeed the crest of the Kotohara family. Where did you get this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N道具屋で見かけたんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I came across it in a secondhand shop.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nまあ、新十郎さんたら。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinjuro-san, honestly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今は、道場の経営が/N苦しいんだから無駄遣いは/Nひかえてもらわないと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The dojo is struggling to make ends meet just now. You really must refrain from wasting money.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうっ。ごめんなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Urk. I'm sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも今回は無駄遣いじゃ/Nありませんよ。/N鉄扇をよく見てください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But this time it wasn't a waste. Please take a good look at the fan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N漢文の銘が刻んであるわ……。/N「剣を以て自他を活かす、/Nこれ武の正道なり。遼雲」/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is an inscription... \"To give life to self and others by the sword: this is the true way of war. Ryoun\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0琴原……遼雲……まさか！？　/Nでは、これは父上の……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ryoun... Kotohara... It cannot be!? Then this was Father's...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕も、そう思います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I think so, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N思い出したわ……/P",
-   "en": "",
-   "status": "todo",
+   "en": "I remember now...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0父上が、これを剣に見立てて/N幼い私に剣術を教えてくれた/Nのを……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When I was little, Father used this in place of a sword to teach me swordsmanship...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nしかし、道具屋に売ったのは/N誰なんだろう。（そいつは/N活人剣を捨てたってことか？）/P",
-   "en": "",
-   "status": "todo",
+   "en": "But who could've sold it to that shop? (Does that mean they gave up the Life-Giving Sword?)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nいいじゃありませんか、/N新十郎さん。大事なのは父上の/N形見が私の元に帰ったこと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Does it matter, Shinjuro-san? What is important is that Father's keepsake has come back to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なにもかも、新十郎さんの/Nおかげですわ。/N本当にありがとう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I owe it all to you, Shinjuro-san. Thank you, truly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどういたしまして。/N（よかった……やっぱり無駄遣/Nいじゃなかったな）/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're welcome. (Phew... So it wasn't a waste of money after all.)",
+   "status": "done",
    "notes": ""
   }
  ]

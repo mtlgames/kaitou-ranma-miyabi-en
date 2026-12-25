@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあれ、麗琳、何してるの、/Nそんなところで？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Reirin, what are you doing out there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N麗琳ね、/N嫦娥（じょうが）を/N見ていたの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin was looking at Chang'e.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あ、嫦娥っていうのは/Nお月様の別名ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Chang'e is another name for the moon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそうか、今日は十五夜、/Nお月様がきれいだものね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right, it's the harvest moon tonight. It's beautiful, isn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nきれいだからってのもあるけど/Nなんていうか、/N月を見ると麗琳、安心するの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is beautiful, but it's not only that. How can Reirin say it? Looking at the moon makes her feel safe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nどういうこと？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you mean?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N日本は何もかも中国と違うね。/N食べ物も建物も気候も、/Nそれに風景も。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everything in Japan is different from China. The food, the buildings, the weather, even the scenery.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でも、お月様だけは、/N日本で見ても、/N故郷とおんなじ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But the moon is the same in Japan as it is back home...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（……そうか、麗琳はたった/N一人で異国に来てるんだ。/N心細くて当然だよな。）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(...Of course. Reirin came to a foreign country all by herself. No wonder she feels lonely.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でも、そこだと寒いだろ。/N秋の夜はけっこう冷えるよ。/Nほら……/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you must be cold out there. Autumn nights get pretty chilly. Here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nあ、新十郎先生、/N自分の羽織を麗琳に……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinjuro-sensei, you're giving Reirin your own coat...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ありがとう。/Nとってもあったかいです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you. It's very warm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でも、これだと/N先生の方が寒いんじゃ……/P",
-   "en": "",
-   "status": "todo",
+   "en": "But now won't you be the one who's cold, Sensei...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕なら鍛えてるから、/Nだいじょう……/Nぶ、ぶあっくしょん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm in good shape, so I'll be fi... f-f-fachoo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N羽織はやっぱり、/N先生が着ていてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You'd better wear the coat after all, Sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でも、/N気持ちはとっても嬉しいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But it was a very kind thought, and it makes Reirin happy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎先生、知ってる？/N日本じゃ、月の模様は/N兎さんだそうだけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did you know, Shinjuro-sensei? In Japan they say the pattern on the moon is a rabbit,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0中国では蝦蟇（がま）なの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but in China it's a toad.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nガマガエル？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A toad?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nこんな話があるの。/N昔、中国に嫦娥っていう/N女神がいたのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There's a story about it. Long ago, in China, there was a goddess called Chang'e.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その嫦娥の旦那の神様が、/Nある時、神々の中で/N一番偉い天帝を/N怒らせてしまったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "One day Chang'e's husband, who was also a god, angered the Heavenly Emperor, the greatest of all the gods.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そのため、/N夫婦は神の籍を剥奪されて、/P",
-   "en": "",
-   "status": "todo",
+   "en": "For that, husband and wife were struck off the register of the gods,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0地上で、/N命に限りのある人間として/N暮らさなきゃ/Nいけなくなったの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and they had to live on the earth as human beings, whose lives come to an end.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N奥さんにしてみりゃ、/Nとんだとばっちりだね。/N悪いのは旦那だけなのに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That was rough on his wife. She got dragged into it when only her husband was to blame.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nそうね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She did.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でも、西王母っていう女神が、/Nこの夫婦を哀れに思って/N霊薬をわけてくれた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But a goddess called the Queen Mother of the West took pity on the couple and shared her elixir with them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その薬を一粒飲めば、/N不死になれる。/N二粒飲めば、/N天に帰ることもできるの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you took one pill, you would never die. If you took two, you could even go back to heaven.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でも……、/N薬は二粒しかなかったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But... there were only two pills.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎先生なら、/Nこんな時、どうする？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What would you do, Shinjuro-sensei?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそうだなあ、もし僕が/Nその旦那の立場だったら/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me think. If I were in the husband's place...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/N・・・、/N「二人で一粒ずつ飲むよ」/N「二粒とも妻にあげるな」&060",
-   "en": "",
-   "status": "todo",
+   "en": "... / \"We'd take one each.\" / \"I'd give both to my wife.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕なら夫婦で仲良く/N一粒ずつ飲むと思うな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I think we'd take one each, as a happy couple.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0天には帰れないけど、/N二人して不死になるなら、/N悪くないじゃない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We couldn't go back to heaven, but if we'd both live forever, that's not so bad.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nそうでしょ、/Nそう考えるのが普通よね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right. That's what anyone would think.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0嫦娥の旦那さんもそう思って、/N吉日に二人して/N薬を飲むことにしたの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Chang'e's husband thought so, too. They decided to take the pills together on a lucky day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でも、嫦娥は天上の生活が/N忘れられなかった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But Chang'e could not forget her life in heaven.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0で、吉日の前に/N旦那の分の薬も盗んで、/N二粒とも飲んでしまったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So before the lucky day came, she stole her husband's pill and swallowed them both.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0嫦娥には、/Nすぐにその罰があったわ。/N天に帰る途中、/N月で一休みしたら、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Chang'e was punished for it right away. On her way back to heaven, she stopped to rest on the moon,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0嫦娥の身体は/N醜く変身してしまったの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and her body changed into something ugly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0嫦娥は蝦蟇にされたのよ。/Nそれで、中国ではね。/N月の別名を嫦娥ともいうの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Chang'e was turned into a toad. And that's why, in China, Chang'e is another name for the moon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N人間の欲望の恐ろしさを/N感じる話だね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A story like that shows you how scary human greed can be.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あ、でも人間じゃなくて/N神様の話か。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, but it's about gods, not humans.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nきっと、/N昔の人が戒めのために作った/N話なのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "People must have made it up long ago, as a warning.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0麗琳も、月を見ると、/Nこの話思い出すの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin remembers the story, too, whenever she looks at the moon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0思い出して、/N嫦娥みたいにならないよう/N自分を戒めるね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She remembers it, and warns herself not to become like Chang'e.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ね、新十郎先生、/N日本ではお月様には/Nどんな話があるの？/Nお返しに麗琳に教えてよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Shinjuro-sensei, what stories do you have about the moon in Japan? It's your turn to tell Reirin one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N日本の、月の話？/N何かあったかな……そうだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A Japanese story about the moon? Let's see, is there one...? Oh, I know!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0じゃあ、/Nかぐや姫の話をしてあげよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll tell you the story of Princess Kaguya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0昔、昔、/Nあるところに竹取りのおきなが/N……あれ？　麗琳？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Once upon a time, there was an old bamboo cutter... Huh? Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nすー、すー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Zzz... Zzz...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nやれやれ、麗琳、/N自分で話をせがんでおいて/N寝ちゃったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief, Reirin. You beg me for a story, and then you fall asleep.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0まだまだ子供だな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She's still such a child...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0このままじゃ、/N風邪をひいちゃうよ。/Nしょうがない、/N僕が運んであげよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She'll catch a cold like this. Oh well, I'll carry her inside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕ならその薬、/N二粒とも嫦娥にあげるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd give both of the pills to Chang'e.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0だって、地上に落とされたのは/N旦那の方なんだろ。/N嫦娥まで天にいられないなんて/Nかわいそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I mean, the husband was the one who got thrown out, right? It's sad if Chang'e can't be in heaven because of him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N新十郎先生は、優しいね。/N先生のその優しさが、麗琳、/N大好きよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're so kind, Shinjuro-sensei. Reirin loves how kind you are!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nわっ、/N急に抱きついてこないでよ。/Nそれで、嫦娥はどうなったの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Don't hug me out of nowhere! So, what happened to Chang'e?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nそれでね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you see...",
+   "status": "done",
    "notes": ""
   }
  ]

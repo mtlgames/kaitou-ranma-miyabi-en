@@ -11,8 +11,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nほら、新十郎、急いで！/N花火が始まっちゃう！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, Shinjuro, hurry! The fireworks are gonna start!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあのねえ、小春。僕らは仕事で/Nきてるんだ。遊んでるわけには/N……わわっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Listen, Koharu. We're here to work. We can't go playing arou-- Whoa!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nだから急ぐの！　警備なら絶好/Nの場所で花火が見れるでしょ。/Nふふっ、楽しみ……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's why we've gotta hurry! Guards get to see the fireworks from the very best spot, right? Hee hee, I can't wait...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやれやれ。ま、少しは花火見物/Nもいいか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief. Well, I guess it won't hurt to watch the fireworks a little...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nきゃ～！　上がった上がった！/Nああもう……花火って、ホント/Nにきれいだよね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eeee! There they go, there they go! Ohh, geez... Aren't fireworks just so pretty?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/N・・・、/N「うん、そうだね」/N「花火もきれいだけど……」&060",
-   "en": "",
-   "status": "todo",
+   "en": "... / \"Yeah, they are\" / \"The fireworks are pretty, but...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N感激……こんなに楽しい花火見物/N生まれて初めてよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm so happy... I've never had this much fun watching fireworks in my whole life!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（仕事だってば！）/Nたしかにきれいだけど、ちょっ/Nと大げさすぎない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "(We're working, remember!?) They sure are pretty, but aren't you overdoing it a bit?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだって……あたし、大川の花火/Nをこんなに近くで見たの初めて/Nなんだもん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But... it's the first time I've ever seen the Okawa fireworks from this close.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0川開きって、去年までは家から/N見物するしかなかったの。/N肩がこるばっかりで、あんまり/Nいい思い出がないのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Until last year, I could only watch the river opening from our house. It was so stuffy, I don't have many good memories of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそっか。小春って、/N一応、箱入り娘だもんね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right. You are a sheltered young lady, Koharu. Technically.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだから、警備の相棒にあたしを/N選んでくれて、すごく嬉しかっ/Nたんだよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I was really, really happy when you picked me to be your partner on guard duty...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0花火を楽しめたのも、新十郎の/Nおかげ。/Nありがと……新十郎。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And it's thanks to you I got to enjoy the fireworks, Shinjuro. Thank you... Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nどういたしまして。/N「本当に楽しそうだな……連れ/Nてきてよかった」/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're welcome. \"She really does look like she's having fun... I'm glad I brought her.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nえっ？　なになに？　んもう、/N新十郎ったら……照れてないで/N大きな声で言ってよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What, what? Oh, Shinjuro, you... Don't be shy, say it out loud!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nな、なんだよ、急に……。/Nなにを大声で言えっての？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What's this all of a sudden...? Say what out loud?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N「花火もきれいだけど浴衣姿の/N小春のほうがきれいだ」って/N言ったんでしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You said, \"The fireworks are pretty, but Koharu in her yukata is even prettier,\" didn't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕は「花火もきれいだけど警備/Nの仕事も忘れずにね」って言お/Nうと……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was going to say, \"The fireworks are pretty, but don't forget we've got guard duty, too\"...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nちっ！　あ～そうですか。/Nはいはい、警備ね。/Nわかってますよ～だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tch! Oh, is that sooo? Yeah, yeah, guard duty. I know, I knooow!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nな、なんで怒るのさ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-Why are you mad?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nなんでもないってば。あ～あ、/N新十郎に甘いセリフを期待した/Nあたしが馬鹿だったのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I said it's nothing! Ahh, silly me, hoping for sweet words from Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ま、そーいう真面目なとこも悪/Nくないんだけど……ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, that serious side of yours isn't so bad, either... I guess.",
+   "status": "done",
    "notes": ""
   }
  ]

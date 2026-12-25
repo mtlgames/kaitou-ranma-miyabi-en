@@ -11,8 +11,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/N御免。/N新十郎殿はいるか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon the intrusion. Is Shinjuro-dono here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい、/Nなんでしょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, what is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/Nなんでしょう、ではない！！/N今、自分が置かれている状況を/Nわかっているのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do not \"what is it\" me!! Do you understand the position you are in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nと、言いますと？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, meaning what?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/Nなに暢気なことを‥。/P",
-   "en": "",
-   "status": "todo",
+   "en": "How can you be so carefree...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "自分がこれまで/N何をしてきたか、/Nわかっていないのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you not realize what you have been doing all this time?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-huh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/N馬鹿者！！/Nお前の楯岡道場に対する/N幕府の評価は最低だぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You fool!! The shogunate's opinion of your Tateoka Dojo could not be lower.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "このままの評価では、/N次の評定で間違いなく/N取りつぶされるぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If it stays this low, the dojo will certainly be abolished at the council's next review.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええ～っ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/N尊敬する鉄舟斎様のご子息だか/Nらこそ、こうして職務を越えて/N忠告をしに来たのだが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are the son of Tesshusai-sama, whom I respect. That is why I went beyond my duties to come and warn you,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "無駄足だったかもしれんな‥。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but it seems I may have wasted my time...",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nして、雪芽。/N調査の進行状況は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, Fuyume? How goes the investigation?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/N例の材木問屋、仕入れの流れに/N不自然な点が多すぎますね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That timber merchant's purchases have far too many oddities.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0放火のある直前に限って荷が/N港に着いています。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cargo reaches the port just before each arson, and only then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nやはりな……。/N千尋、例の道場の件は/Nどうなっている？/P",
-   "en": "",
-   "status": "todo",
+   "en": "As I thought... Chihiro, what of that dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_frame",
    "jp": "#2＜大河内千尋＞#0/Nなにやら、怪しげな建物を/N四谷界隈に建設中です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They're putting up some kind of shady building over in Yotsuya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0道場でもなく、城でもなく、/Nまったく謎です。そこに/N怪しげな物を持ち込んでいる/Nのも確認済みです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's no dojo and it's no castle. A total mystery. We've also confirmed they're carrying shady goods into it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N怪しいもの？/N爆薬や大砲のたぐいか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shady goods? Explosives, cannon, that sort of thing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_frame",
    "jp": "#2＜大河内千尋＞#0/Nいえ、なにやら邪教で用いる/Nような書物や偶像です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, more like books and idols for some heretical cult.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0南蛮からの物も、/N見受けられました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We also spotted some things from overseas.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nなるほどな、怪しいことは/N怪しいが……/N接点にはならないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Shady it certainly is... but it doesn't give us our link.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0継続して調査してくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Keep looking into it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_frame",
    "jp": "#2＜大河内千尋＞#0/Nははっ、上様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, Your Highness.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N若菜……お前は……/Nお前の話はまた今度聞く。/N今日は帰っていいぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wakana... You... I'll hear your report another time. You may go home for today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nええーっ、せっかく今日は/N新しくかけられたお芝居の/N話をしようと思ったのに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat? But I was going to tell you all about the new play they just put on!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nだから、それはまだ俺も観て/Nおらんのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As I keep saying, I haven't seen that one yet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0話の筋を教えおったら打ち首/Nだからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Give away the plot and it's off with your head.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nふええええー、つまんなーい。/Nとっても面白いのに、/Nとくにどんでん返しが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Waaaah, you're no fuuun! It's really, really good, and the big twist is just...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nよいよい、下がれ。/Nくれぐれも敵に/N悟られるなよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, yes, you may go. And take great care the enemy doesn't catch on to you.",
+   "status": "done",
    "notes": ""
   }
  ]

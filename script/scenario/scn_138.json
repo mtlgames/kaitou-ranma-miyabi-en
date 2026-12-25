@@ -11,8 +11,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/N御免。/N新十郎殿はおられるか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me. Is Shinjuro-dono in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまた事件ですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Has something happened again?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/Nそうだ。再び、あの不審な輩が/N出没したという噂が飛び交うよ/Nうになってな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Correct. Rumors have begun to fly that those suspicious figures have appeared once more.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "今回は前回よりも警備を強化す/Nることとなり、道場に在籍する/N剣士全員で巡回にあたってもら/Nう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The guard is to be stronger than last time. Every swordsman enrolled in your dojo will take part in the patrol.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかりました。/Nお任せください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Please leave it to us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/Nうむ。/Nでは、頼んだぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good. We are counting on you, then.",
+   "status": "done",
    "notes": ""
   }
  ]

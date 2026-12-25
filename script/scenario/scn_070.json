@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N雪芽さんたちの護衛、本当に武/N丸さんで大丈夫ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Will it really be all right to have you escort Fuyume-san and her sisters, Takemaru-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nなんだよ、信用ねえなあ。/N俺の腕は知ってるだろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What, you don't trust me? You know how good I am.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいや、武芸は信用してますけど/N武丸さんの場合、女性を送ら/Nせるのは別の意味で不安が。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, I trust your skills, but with you, Takemaru-san, seeing ladies home worries me in a different way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそりゃねえぜ。/Nそれじゃ、ちょっくら/N行ってくらあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, that's cold, pal. Well, I'll be off for a bit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、さっきのは冗談だけど/Nなんだか妙な予感がするな……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, I was only joking just now, but I've got a strange feeling about this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0念のためにさりげなくついて行/Nこう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll tag along on the quiet, just in case.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nすみません、こんな時間につき/Nあわせてしまって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry to make you come along at an hour like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nなあに、いいってことよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, think nothin' of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "俺でよけりゃ、/Nいちいち道場なんか通さずに/Nいつでも声をかけてくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you'll have me, there's no need to go through the dojo every time. Just call me whenever you like.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "君たちのためなら、/Nどこにだってお供しちゃうぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For you girls, I'll go along anywhere.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "俺は君たちのためなら、江戸川/Nの水を飲み干すことだってでき/Nるんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For you girls, I'd drink the Edo River dry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_frame",
    "jp": "#2＜大河内千尋＞#0/Nきゃはは、またまたぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, there you go again!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/N武丸さんは、女性なら誰にだっ/Nてそういうこと言うって、美憐/Nさんが言ってましたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san said you tell that to every single woman you meet, Takemaru-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N心外だなあ。俺は……おっと、/Nもう江戸城だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now that hurts. I'd never... Whoops, here's Edo Castle already.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nじゃあ、あたしたちは、中にお/N団子を届けてきまーす。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All riiight, we'll go in and deliver the dumplings!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N俺はここで待ってるから、早く/N戻ってきてくれよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll be waitin' here, so hurry on back to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよかった。どうやら無事に着い/Nたみたいだ。/N考えすぎだったかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank goodness. Looks like they got here safely. Maybe I was worrying too much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、はたから見ると僕って、/N危ない奴みたいかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But to anybody watching, do I look like some kind of creep?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0……なんか、空しくなってきた/Nぞ。もう帰ろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I'm starting to feel pathetic. I'm going home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N何でえ、てめえら！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who the heck are you lot!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N！　武丸の声だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "! That's Takemaru's voice!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうした？/N大丈夫か、武丸！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What happened? Are you all right, Takemaru?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "カゲ達",
    "box": "dlg_frame",
    "jp": "#2＜カゲ達＞#0/N…………そこをどけ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "......Stand aside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nいやなこった。誰がてめえら/Nみてえな怪しい奴らを江戸城に/N入れてやるもんか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not a chance. Like I'd let a shady bunch like you into Edo Castle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうしました、武丸さん。こい/Nつらはいったい……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong, Takemaru-san? Who are these people...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nおう、新十郎。/Nこいつら、江戸城を狙う/N曲者だぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Shinjuro. This lot are intruders, and they're after Edo Castle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "カゲ達",
    "box": "dlg_frame",
    "jp": "#2＜カゲ達＞#0/N邪魔だ、そこをどけ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are in the way. Stand aside!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし！/N「おのれ、通すものか！」/N「相手は大勢だ、逃げよう」",
-   "en": "",
-   "status": "todo",
+   "en": "All right! / \"Curse you, you won't get past!\" / \"There's too many! Let's run!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこんな怪しい人をお城に通した/Nとあっては道場主として名折れ/Nだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I let anyone this suspicious into the castle, I'd be a disgrace as a dojo master.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそういうこと。いっちょう派手/Nにやってやろうぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's the way. C'mon, let's give 'em a real show.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "カゲ達",
    "box": "dlg_frame",
    "jp": "#2＜カゲ達＞#0/N見上げた根性と/N言いたいところだが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Such nerve would deserve our praise...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "たった２人でこれだけの/N大人数を相手にするとは、/N愚かな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To face so many with just the two of you... Fools.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N（だめだ、相手は多すぎる。僕/Nだけなら、戦う覚悟もできるん/Nだけど……）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(It's no use, there are too many of them. If it were just me, I could bring myself to fight, but...)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0（武丸は……大丈夫かな。）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Takemaru... I wonder if he'll be all right.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N武丸、相手が多すぎる。/Nここはひとまず逃げよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru, there are too many of them. Let's run for now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N……それはそうだがよ。/N敵に背を見せるのは俺の性分が/N許さねえんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Can't argue with that. But showin' my back to an enemy just ain't in my nature.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0俺だけでも奴らを止めるために/N戦ってやるぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll fight to stop 'em, even if it's just me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nしかたがない、僕も戦うよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I've got no choice. I'll fight too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "カゲ達",
    "box": "dlg_frame",
    "jp": "#2＜カゲ達＞#0/N話はすんだか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you finished talking?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "たった２人でこれだけの/N大人数を相手にするとは、/N愚かな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To face so many with just the two of you... Fools.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕は左側から来る敵と戦います/Nから、武丸さんは右の敵をお願/Nいします！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll take the ones coming from the left. You take the right, please, Takemaru-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nよしきた。任せとけ。/Nさあ、俺の二刀流をくらいたい/Nのはどいつだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You got it. Leave it to me. Now then, who wants a taste of my two swords?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nふう、新十郎、そっちは/N大丈夫か？/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Phew*... Shinjuro, you all right over there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕なら、大丈夫。それより、気/Nをつけて！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm fine. Never mind me, be careful!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N連れの心配をしている暇はない/Nぞ。次は俺が相手だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You have no time to fret over your friend. Now you face me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nおい、それありかよ。こっちは/Nまだ今の疲れが残ってるんだ。/N卑怯だぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you call that fair? I'm still worn out from the last one. That's foul play!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N崇高な目的の前には、卑怯も妥/N協もあるものか！　行くぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Before a noble cause, there is no foul play and no compromise! Have at you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N次は俺が相手だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now you face me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nはあ、はあ、きりがねえぜ。/N新十郎、そっちは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Huff*... *huff*... There's no end to 'em. Shinjuro, how about you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……なんとか……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...More or less...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N安心しろ、二人仲良くあの世へ/N送ってやる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't worry. We will send you both to the next world together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#3#3＜楯岡新十郎＞#0#0/Nだ、だめだ。/Nもう手が上がらないや……/N。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-it's no use. I can't even lift my arms anymore...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0？！/N武丸？/N返事をしてよ、武丸！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "?! Takemaru? Answer me, Takemaru!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N……くっ……ここまでか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Ngh... So this is as far as I go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/Nちょうど、新十郎の方も倒れた/Nようだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems Shinjuro has fallen now as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N……新十郎！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/Nよくも我らの邪魔を/Nしてくれたな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "How dare you get in our way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "おかげで、魔剣を探す時間が/Nなくなってしまったぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks to you, we have no time left to search for the demon sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N……魔剣だと……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...A demon sword, you say...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0……まさかきさまら……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Don't tell me you're...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/Nおっと、口が滑った。/Nまあいい。　どうせ貴様は/N死ぬのだからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oops, a slip of the tongue. No matter. You are about to die anyway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N……魔剣は江戸城にあるという/Nのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...You mean the demon sword's in Edo Castle?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N……ほう、貴様、魔剣を知って/Nいるのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Oh? So you know of the demon sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N……魔剣……そうか、あいつが/N江戸に戻って来たのは、そのた/Nめだったのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...The demon sword... I see. So that's why he came back to Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/Nおっと、おしゃべりをしている/N暇はない。死ね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "But enough. We have no time to chat. Die!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N……ちきしょう……意識が遠く/Nなってきやがった……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Damn it... Everything's fadin'...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/Nぐわっ。何やつだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Gwah! Who goes there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "謎の声",
    "box": "dlg_frame",
    "jp": "#2＜謎の声＞#0/Nその者を殺させはせぬ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will not let you slay him!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "別の声",
    "box": "dlg_frame",
    "jp": "#2＜別の声＞#0/Nうえさ……/Nあ、いえ。ここは私たちに/Nお任せください！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your High--... Ah, no. Please leave this to us!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/Nむむ、まずい。/N人が来てしまったぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Blast. Someone has come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0これ以上ここで騒ぎを/N起こすのはまずい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We cannot risk any more commotion here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今日の作戦は中止だ。/N引き上げるぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tonight's mission is off. Withdraw!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N作戦が失敗したのは貴様の/Nせいだ。/N覚えておれ、楯岡新十郎！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Our mission failed because of you. You will pay for this, Shinjuro Tateoka!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "謎の声",
    "box": "dlg_frame",
    "jp": "#2＜謎の声＞#0/N……くっ、花火で目をくらませ/Nて逃げおったか……用意周到な/N奴らだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Tch. They blinded us with fireworks and fled... They came well prepared...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N……うう……なぜだ。/Nおまえはなぜそんな考えに/N染まっちまったんだ……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Ngh... Why? Why'd you let ideas like that take hold of you...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,8 +836,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nしっかりしろ、大丈夫か？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pull yourself together! Are you all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -847,8 +847,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nあっ、新之助さん。/N……俺は、いったい……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinnosuke-san. ...What happened to me...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,8 +858,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そうだ、新十郎は？/N新十郎は無事なのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, what about Shinjuro? Is Shinjuro safe?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,8 +869,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N安心しろ。/N新十郎殿も無事だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't worry. Shinjuro-dono is safe, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……うーん。/Nあれ、どうして僕は生きてるん/Nだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Nnngh. Huh? How come I'm alive?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、新之助さん。そうか、新之/N助さんが僕たちを助けてくれた/Nんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinnosuke-san. I see, so you're the one who saved us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -902,8 +902,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N俺は別に何もしていないよ。/Nなにやら騒がしかったので/N来てみただけだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I didn't do a thing. I heard a commotion and came to have a look.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "俺が来た時には、騒ぎはもう/N終わって、曲者どもは/N引き上げていくところだった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the time I got here, the commotion was already over and the intruders were pulling out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれ？　気絶している時に、新/N之助さんの声を聞いたような気/Nがしたんだけどな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? I thought I heard your voice while I was out cold, Shinnosuke-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -935,8 +935,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれに、他の声もなんだか聞き/N覚えがあったような……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And the other voice sounded kind of familiar, too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,8 +946,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nゴホッ。ああ、夢でも見たので/Nはないか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Cough!* Ah, perhaps you were dreaming?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "何にせよ、新十郎殿、武丸殿、/Nお手柄だぞ。２人が時間を稼が/Nなければ、奴らは江戸城に侵入/Nしていただろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, well done, Shinjuro-dono, Takemaru-dono. If you two hadn't bought us time, they'd have gotten into Edo Castle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -968,8 +968,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N偶然ですよ……。/Nそれにこっちは戦いに負けて殺/Nされるところでした。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It was just luck... And I lost the fight. I was about to be killed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあんなに殺気を帯びた剣ははじ/Nめて見ましたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've never seen swords so full of bloodlust before.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "逃げ出したい気持ちでいっぱい/Nだったんですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All I wanted to do was run away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,8 +1001,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ふふっ、お上の方へは俺が報告/Nしておいてやろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh. I'll report this to the authorities for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,8 +1012,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれなら、奴らの目的も報告し/Nてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then please report what they were after, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N気絶する前にちょっと聞いたん/Nですが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "I overheard a bit before I blacked out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1034,8 +1034,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "奴ら、魔剣がどうとか/N言ってました。それが狙いだっ/Nたみたいです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They said something about a demon sword. I think that's what they were looking for.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,8 +1045,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N魔剣だと……？/Nまさかあの……/P",
-   "en": "",
-   "status": "todo",
+   "en": "A demon sword...? It can't be that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1056,8 +1056,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N……なに、知っているのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...What, you know about it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1067,8 +1067,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N……江戸城の地下には魔剣が/N封じてあるという伝説を聞いた/Nことがあるが……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I have heard a legend that a demon sword lies sealed beneath Edo Castle, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そんなあるのかどうか/N定かでないものを狙って/N来るとは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "to come after a thing like that, when nobody knows if it even exists...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nいったい何者なんだろうな？/Nとりあえず、貴重な情報だ。/N報告しておこう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just who are they, I wonder? Anyway, that's valuable information. I'll pass it on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,8 +1111,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0お、どうやら、待ち人達が/N戻ってきたようだぞ。がん/Nばって護衛してあげてくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, it looks like the ladies you're waiting for are back. Do your best as their escort.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0じゃあ、俺はこれで。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I'm off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1133,8 +1133,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nお待たせしました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you for waiting.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,8 +1144,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nあれ？/N何で新十郎様がいるのぉ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Why is Shinjuro-sama heeere?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,8 +1155,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれはつまりその……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, um, that's, you see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,8 +1166,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あれ？　武丸さんが雪芽さんた/Nちの護衛だってことをなんで新/N之助さんが知ってるんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Why does Shinnosuke-san know that Takemaru-san is escorting Fuyume-san and her sisters?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1177,8 +1177,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N確かにあの男も謎だよな。/N魔剣のことも知ってたみたいだ/Nし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, that man's a mystery, all right. Seems he knew about the demon sword, too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1188,8 +1188,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_frame",
    "jp": "#2＜大河内千尋＞#0/N何ぶつぶつ言ってるの？/N早く帰ろうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What are you mumbling about? Let's hurry up and go home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1199,8 +1199,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nねえ、武丸さん。/N今度江戸川の水飲み干して見せ/Nてね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heeey, Takemaru-san. Let me see you drink the Edo River dry sometime!",
+   "status": "done",
    "notes": ""
   }
  ]

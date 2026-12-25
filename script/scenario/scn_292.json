@@ -11,8 +11,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_start",
    "jp": "#2＜大工の棟梁＞#0/Nおや、/N新十郎さんじゃないですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, if it ain't Shinjuro-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "どうしたんですか？/Nこんなところで。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What brings you to a place like this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_start",
    "jp": "#2＜大工の棟梁＞#0/Nもうお戻りになるんで？",
-   "en": "",
-   "status": "todo",
+   "en": "Headin' back already?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_start",
    "jp": "#2＜大工の棟梁＞#0/Nどうするんだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So, what'll it be?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_start",
    "jp": "#2＜大工の棟梁＞#0/Nそれでいいんだね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're happy with that one, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_start",
    "jp": "#2＜大工の棟梁＞#0/Nありがとよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks a lot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_start",
    "jp": "#2＜大工の棟梁＞#0/Nお金が足りないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You ain't got enough money.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_start",
    "jp": "#2＜大工の棟梁＞#0/N新十郎さんに、/N力仕事は無理だよ。/N力がついたら手伝ってくれよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heavy work's too much for you, Shinjuro-san. Come lend us a hand once you've built up some muscle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_start",
    "jp": "#2＜大工の棟梁＞#0/Nもうないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There ain't any more.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_start",
    "jp": "#2＜大工の棟梁＞#0/N手伝ってくれるって？/Nそいつは助かる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You'll lend us a hand? That's a big help.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "大工の棟梁",
    "box": "dlg_start",
    "jp": "#2＜大工の棟梁＞#0/Nそれじゃ、/Nよろしく頼むぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right then, I'm countin' on you.",
+   "status": "done",
    "notes": ""
   }
  ]

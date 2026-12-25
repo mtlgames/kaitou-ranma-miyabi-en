@@ -11,8 +11,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N火事か。/N近いな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A fire. It is close...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N二手に別れて正解でしたわ。/N新十郎様、急ぎましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We were right to split into two groups. Let us hurry, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん。今夜こそ盗賊どもの/N狙いを突き止めてやる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right. Tonight we're going to find out what those thieves are after.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nんっ……あそこだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mm... There!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだめだ、遠すぎる。/N追いつけないよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's no good, they're too far away. We can't catch up!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nおまかせください。/Nここは、わたくしが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please leave this to me. I shall see to it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さんが？　どうするの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You, Sana-san? What are you going to do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nでは参ります。/Nえいやあっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Here I go, then. Eiyaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "盗賊",
    "box": "dlg_low",
    "jp": "#2＜盗賊＞#0/Nウギャッ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Gyaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nよかった。/Nうまくいきましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, good. That went nicely.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nな、薙刀を投げて、/N足にからませるとは！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sh-She threw her naginata and tangled up his legs with it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/Nふむ……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ！/Nあいつ、何か落としたぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! He dropped something!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "盗賊",
    "box": "dlg_frame",
    "jp": "#2＜盗賊＞#0/Nこ、これは渡すわけにいかん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-This I cannot hand over!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおっと、渡すもんかっ！/N「紙の右側をつかむ」/N「紙の左側をつかむ」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no, you're not getting it! / \"Grab the right side\" / \"Grab the left side\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N渡しはしないぞっ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I won't let you have it!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0や、破れた！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-It tore!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "盗賊",
    "box": "dlg_frame",
    "jp": "#2＜盗賊＞#0/N半分あれば事足りる。/Nさらばだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Half will be enough. Farewell!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまた逃げられたかっ！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "They got away again!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nまた逃がしてしまいましたね。/Nがっかりですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We have let them escape again. How disappointing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだけど、あいつらが探していた/Nものがわかったよ。/Nほら、これだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But now we know what they were looking for. Look, this is it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N古い巻物の/N切れ端みたいですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It appears to be a scrap of an old scroll.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nフムフム……それで、なんと書/Nいてあるのデスカ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, hmm... And what does it say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ！/Nサテラさん、いつの間に？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Satella-san, when did you get here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N盗賊団を追っていたのヨ。/N我々も江戸の平和のために/Nお手伝いしたいデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We were chasing the thieves. We too want to help keep the peace of Edo, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nで、スクロールには/N何と書かれているのかね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, what is written on the scroll?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこりゃ難しいな……。/N紗奈さん、お願いできます？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, this is hard to read... Sana-san, could you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nあ、はい。ええと……/Nなにかの兵法書の様ですわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, yes. Let me see... It appears to be some manner of treatise on warfare.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#5『聖剣と魔剣について』#0/Nと、ありますわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "'On the Holy Sword and the Demon Sword'#0 is what it says.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nしめたっ！/Nついに魔剣の情報が！/N追っていた甲斐が……あっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! News of the demon sword at last! It was worth the chase... Ah.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい？　今、なんと？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon? What did you just say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nな、なんでもありまセン！/Nワタシたちは魔剣のことなんか/Nちっとも知らないデス！/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-Nothing at all! We do not know the least little thing about any demon sword!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nと、とにかく、/N読んでみてくれぬか、紗奈殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-At any rate, would you read it, Sana-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nは、はい。/N#5『魔剣とは、恐るべき破壊力を/N秘めた殺人剣なり……』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes. #5'The demon sword is a Death-Dealing Sword that holds a fearsome power to destroy...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N殺人剣？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A Death-Dealing Sword?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N封印を破って魔剣をふるえば、/Nその威力は都を滅ぼすほどだ、/Nと記されていますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It says that if one breaks the seal and wields the demon sword, its might could destroy the capital.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#5『応仁の乱を起こした魔剣を/N手にし、信長は自ら魔王に/Nならんと欲した。/P",
-   "en": "",
-   "status": "todo",
+   "en": "'With the demon sword that caused the Onin War in hand, Nobunaga sought to make himself Demon King.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#5日本国はおろか、/N大陸を手中にせんと……』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not Japan alone, but the continent too, he meant to make his own...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそれで、魔剣はどこへ？/NＷｈｅｒｅ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And where is the demon sword? Where?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N#5『聖剣とは……/P",
-   "en": "",
-   "status": "todo",
+   "en": "'The holy sword is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#5恐るべき魔剣に対抗し、/Nこれを葬り去ることのできる/N唯一の活人剣なり……』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "the one Life-Giving Sword able to stand against the fearsome demon sword and lay it to rest...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ！　活人剣ですって？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What?! A Life-Giving Sword?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nはい。聖剣の力を導き出すには/N活人剣を極めねばならない……/Nと、あります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. To draw out the power of the holy sword, one must master the Life-Giving Sword... so it says.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#5『魔剣を手にした信長、/N大陸を凌駕せんとするとき、/N聖剣これを破る。#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "'When Nobunaga, demon sword in hand, was about to overrun the continent, the holy sword defeated him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#5その後、聖剣の行方は/Nようとして知れぬ』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thereafter, the whereabouts of the holy sword were never known.'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N活人剣が聖剣とやらの力を/N導くだって？　初耳だな。/N父上からも聞いたことないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Life-Giving Sword draws out this holy sword's power? That's news to me. Father never told me that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N聖剣はどうでもいいのデス。/N魔剣の行方は？　Ｗｈｅｒｅ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "The holy sword does not matter. Where is the demon sword? Where?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nサテラさん、やけに熱心だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella-san sure is worked up about this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nええと、/Nちょっとまってくださいね。/Nふむふむふむ、と。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me see, one moment, please. Hmm, hmm, hmm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0信長公は大陸で聖剣に破れ、/N日本に帰国した武将たちが/N魔剣を日本に持ち帰ったと、/N書かれていますわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Lord Nobunaga fell to the holy sword on the continent, and his generals brought the demon sword to Japan, it says.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#5『将軍家に献上されし魔剣、/N江戸城内に厳重に封印さる。/N唯一、封印を破る法は……』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "'The demon sword was presented to the shogun and sealed away deep within Edo Castle. The only way to break the seal is...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふ、封印を破る法は……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-the way to break the seal is...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N破れててわかりません。/N残念ですわぁ/P",
-   "en": "",
-   "status": "todo",
+   "en": "The rest is torn off, so I can't tell. What a pity.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/N肝心の部分が奴らの手に？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "So they have the part that matters?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/N違うな、アルフレッド。/N我々は、魔剣が江戸城にあると/Nわかれば充分なのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, Alfred. The demon sword is in Edo Castle. For us, knowing that is enough.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nサンキュー、シンジューロー！/N感謝デス！　チュッ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you, Shinjuro! I am so grateful! *Smooch!*",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあわわわわ、ま、参ったな。/N今のは英国式のあいさつ/Nですよね？　紗奈さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-whoa! W-well, gosh. That's just an English-style greeting, right? Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nし、知りません！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-I'm sure I wouldn't know!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N新十郎殿、/N盗賊団の企みは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-dono, what the bandits are plotting...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、魔剣か……/N火事場泥棒と江戸城の襲撃には/N関係があったんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, a demon sword... So the looting at the fires and the raid on Edo Castle were connected.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N巻物の内容が事実ならば、/Nですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If what the scroll says is true, that is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0魔剣だなんて/N講談みたいなお話が/N本当にあるんでしょうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A demon sword sounds like something from a storyteller's tale. Could it really exist?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、それもそうですね。/Nでも、きっと何かあるはず。/N油断は禁物ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, you have a point. But I'm sure there's something to it. We'd better stay on our guard.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#5『サテラさんたちも/N魔剣を探してたな……/Nよくわからない人たちだなあ』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Satella-san and her friends were after the demon sword too... I just can't figure those people out.'",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nあーあ、ついに始めちゃったね。/Nでも、さすがはお姉の内偵通り、/N回船問屋か……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, boy, they've finally gone and started. A shipping agent, huh... Just like Sis found out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "よく燃えるねえ。/Nちょっとやりすぎなんじゃ/Nないのかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Look at it burn. Aren't they overdoing it a bit?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/N消しに行っては/Nあげないのかい？/Nクノイチのお嬢さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Won't you go and put it out for them, my dear kunoichi?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nだ、だれだいっ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-Who's there?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nさあてね。私の記憶が確かなら/Nどこかで会っているんじゃ/Nないのかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who indeed? If my memory serves me correctly, we have met somewhere before.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nお、おまえは……！！/Nここで一体何をしている？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You're...!! What the heck are you doing here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/N目的は同じだったって事だ。/N私も連中を追っていたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It means that we share the same goal. I have been following them, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "狙いは、魔剣「巳鎚」。/Nそうだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "They are after the demon sword, Mizuchi. Am I right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nい、いったい何者だい？/N事と次第によっては、あんたを/N斬らなきゃならないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-Who are you, anyway? Depending on your answer, I might have to cut you down.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nふっ、今日はそういう予定では/Nないのでな。/N剣を納めてもらおう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm. That is not on my schedule for today. Kindly put away your sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0よけいな詮索はお互いしない/Nようにしよう。/Nここで命のやりとりをした/Nところで何も得る物はない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let us each mind our own business. We have nothing to gain by risking our lives here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それに、みてみるがいい。/N連中を……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, take a look at them, over there...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N火事と喧嘩は江戸の華ってね！/Nめ組のみんな、しっかりやっと/Nくれよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fires and brawls are the flowers of Edo, they say! Go to it, all you Megumi boys!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_low",
    "jp": "#2＜忍者千尋＞#0/N美憐……何やってるんだ。/Nあんなところで？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren... What's she doing? In a place like that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "グレッグ",
    "box": "dlg_low",
    "jp": "#2＜グレッグ＞#0/N楯岡道場も、この件に/N感づきつつある。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Tateoka Dojo is beginning to catch on to this affair, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "正体がばれないように/Nせいぜい注意するんだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You had better take good care that they don't find out who you are.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_low",
    "jp": "#2＜忍者千尋＞#0/Nあんたに言われたかないよっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't need to hear that from you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "部外者がこれ以上火遊びすると/Nやけど位じゃすまないからね。/N気をつけな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If an outsider keeps playing with fire, a little burn's gonna be the least of it. Watch yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "グレッグ",
    "box": "dlg_low",
    "jp": "#2＜グレッグ＞#0/Nまた団子でもいただきに/N参ろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall drop by for your dumplings again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_low",
    "jp": "#2＜忍者千尋＞#0/Nまったく、どうしてこう/Nややこしい奴ばっかり/Nなんだろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, why does it always have to be such complicated people?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "さっぱりわかんないや。/Nとにかく戻ってお姉に/N報告するかぁ‥…。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't get it one bit. Anyway, I'd better go back and report to Sis...",
+   "status": "done",
    "notes": ""
   }
  ]

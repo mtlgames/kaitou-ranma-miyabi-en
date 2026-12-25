@@ -11,8 +11,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N先生、用事ってなあに？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What did you want to see Reirin about, Sensei?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N麗琳は、/N日本の歴史に興味があるって/N言ってたよね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin, you said you were interested in Japanese history, didn't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nうん。/N日本の王・ノブナガのことを/N詳しく知りたいの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I want to learn everything about Nobunaga, the king of Japan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0大陸に攻めてきた/N魔王のこと……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Demon King who attacked the mainland...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだと思ったから、文化堂で/Nこれを手に入れてきたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I thought so. That's why I got you this at Bunkado.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N古い本……？/Nなんですか、これ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "An old book...? What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N信長公記といって、/N織田信長に仕えた人の書いた/N日記だよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's called 'The Chronicle of Lord Nobunaga'. It's a diary by a man who served Nobunaga Oda.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0大陸での戦いのことも/N書いてあると思う。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I think it covers the fighting on the mainland, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N謝謝！　先生、ありがとう！/Nこれで、あいつの弱点がわかる/Nかも知れないよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Xiexie! Thank you, Sensei! With this, I might find out his weakness...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあいつ？　弱点？/Nなんの話だい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "His? Weakness? What are you talking about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nな、なんでもないよ。/N信長の戦いを、試合の参考に/Nするという意味ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-nothing! Reirin just means she'll use Nobunaga's battles to get ready for her matches.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふむ……。/Nたしかに桶狭間の戦いとか、/N鉄砲の利用とか、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... It's true, there's the Battle of Okehazama, and the way he used guns...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0学ぶところは多いね。でも、/N奇抜すぎて、うちの剣法には、/Nあまり向いてない気も/Nするけどなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There's a lot to learn from him. But he's so unconventional that I'm not sure he's a good fit for our style...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nと、とにかく読んでみるよ。/N麗琳、とても楽しみね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-anyway, Reirin will read it! She can't wait.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれなら良かったけどさ……。/N（変わった趣味だよなあ、/N　麗琳って……）/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, as long as you like it... (Reirin sure has unusual tastes...)",
+   "status": "done",
    "notes": ""
   }
  ]

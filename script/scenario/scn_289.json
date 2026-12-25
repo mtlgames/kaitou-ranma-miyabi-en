@@ -11,8 +11,8 @@
    "speaker": "武士",
    "box": "dlg_tall",
    "jp": "#2＜武士＞#0/N何か用か。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is your business?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "武士",
    "box": "dlg_tall",
    "jp": "#2＜武士＞#0/Nんっ？/N今日はいかがなされた？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What brings you here today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "武士",
    "box": "dlg_tall",
    "jp": "#2＜武士＞#0/Nもう用事はないな。",
-   "en": "",
-   "status": "todo",
+   "en": "You have no further business, then?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "武士",
    "box": "dlg_tall",
    "jp": "#2＜武士＞#0/Nお主に任せられる仕事はない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is no job I can entrust to you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "武士",
    "box": "dlg_tall",
    "jp": "#2＜武士＞#0/N他にはない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is nothing else.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "武士",
    "box": "dlg_tall",
    "jp": "#2＜武士＞#0/Nそうか、/Nこれならばどうだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Then what of this one?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "武士",
    "box": "dlg_tall",
    "jp": "#2＜武士＞#0/Nよろしく頼むぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I leave it in your hands.",
+   "status": "done",
    "notes": ""
   }
  ]

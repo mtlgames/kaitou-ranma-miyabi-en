@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎と結婚した紗奈は、/N江戸でも一番の良妻として/N評判が高い。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana, now married to Shinjuro, has a name as the best wife in all Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0万事控えめで、/Nさりげなく夫を立て、/N健康管理に気を使う紗奈は、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Modest in all things, Sana quietly gives her husband the credit and keeps a careful eye on his health.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎にとってもはや/Nなくてはならない/N存在である。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro can no longer do without her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様、/N稽古のしすぎは身体に/Nよくありませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama, too much practice is not good for the body.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ほどほどになさって/Nくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do keep it within reason, won't you?",
+   "status": "done",
    "notes": ""
   }
  ]

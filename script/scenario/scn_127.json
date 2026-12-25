@@ -11,8 +11,8 @@
    "speaker": "狭山沖次",
    "box": "dlg_frame",
    "jp": "#2＜狭山沖次＞/N#0失礼、新十郎殿は/Nおられるか？？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Excuse me, is Shinjuro-dono here??",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0あ、鍛冶の狭山さん。/Nどうしたんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Sayama-san, the blacksmith. What's the matter?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "狭山沖次",
    "box": "dlg_frame",
    "jp": "#2＜狭山沖次＞/N#0新十郎殿の道場で/N剣術指南の師範を/N探していると聞いてな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I heard that your dojo is looking for a sword instructor, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0売り込みに参ったのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I have come to sell my services.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0売り込み？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your services?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "狭山沖次",
    "box": "dlg_frame",
    "jp": "#2＜狭山沖次＞/N#0ああ、拙者、/N昔は剣士だったのだがな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye. I used to be a swordsman myself, long ago, you see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "狭山沖次",
    "box": "dlg_frame",
    "jp": "#2＜狭山沖次＞/N#0楯岡道場の人たちの姿を見たら/N久しく消えていた剣士の魂が/N騒ぎ出してな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When I saw the people of the Tateoka Dojo, the swordsman's soul I thought long gone began to stir in me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "狭山沖次",
    "box": "dlg_frame",
    "jp": "#2＜狭山沖次＞/N#0これもまた、よい機会では/Nないかと思ったのだが、/Nいかがなものだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I thought that this, too, might be a fine opportunity. What do you say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0……そうなんですか。/Nとても助かります。/N是非、よろしくお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Is that so? That'd be a really big help. By all means, I look forward to working with you.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#5『深夜　建設現場……』#0/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Late at night, at the building site...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nおじゃまさせてもらう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon the intrusion.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nき、貴様っ。/Nどうやってここへ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You! How did you get in here?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/N表にいる礼儀を知らない/N人たちにはちょっと眠って/Nもらっている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The ill-mannered people out front have been put to sleep for a while.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N死にたいようだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems you wish to die.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nやめろ、炎羅。/Nなんだ、話があるなら/N聞いてやってもいいぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Stop it, Enra. Well? If you have something to say, I don't mind listening.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nそう願いたい。/N貴公と戦う気はない。/N今日は交渉に来たのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I would appreciate that. I have no wish to fight you. I have come today to negotiate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nほう、どんな交渉かな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? And what sort of negotiation would that be?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あいにくと、/N貴様らと交渉するような/N美味しいネタは持ち合わせて/Nいないつもりだが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm afraid I don't believe I have any tasty morsels to bargain over with the likes of you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/N貴公ら、/N捜していた魔剣とやらは、/N見つかったかね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This demon sword you gentlemen were looking for. Have you found it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nぐっ、それは……。/Nまだ、この塔が未完成ゆえ、/N場所の特定までは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh, that is... The tower is still unfinished, so we haven't pinpointed the place yet...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nそんなところだと思ったよ。/Nそれで、奴の暗殺はどうする/Nつもりだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I thought as much. Then what do you intend to do about that man's assassination?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nああ、それは必ず決行する。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that will be carried out without fail.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/N君たちにがんばって計画を/N実行してもらわないと、/Nわたしも困るのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you do not put in the effort and execute your plan, I too shall be inconvenienced.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0約束しているお方が/Nいるのでね。/N彼には死んでもらわないと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is a certain party to whom I have made a promise. The man must die.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N尾張か……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Owari, is it...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nふふっ、鋭いな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh. You are sharp.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N英吉利（イギリス）軍は/N汚いやり方が好みの/Nようだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The English military does seem to have a taste for dirty methods.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nなんとでも言ってくれ。/N内政へのおおっぴらな干渉は/N本国でも御法度なのさ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Say what you like. Meddling openly in domestic politics is forbidden in my country, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今の将軍にがんばられると/N我々の国が権益を増す/N機会を失ってしまう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If the present shogun does too well, our nation will lose its chance to expand its interests.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それは我々としても/N好ましくない、/N由々しき事態なのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For us, that is an undesirable and most serious state of affairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N正確には、君たちの国の/N言いなりになる政権でないと、/N困るということだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "To be exact, you need a government that does whatever your country tells it. Isn't that so?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0げせんな……。/N僕が君たち外国人と敵対して/Nいるのを知って、/N言っているのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't understand... Are you saying this knowing that I am an enemy of you foreigners?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nああ、だから今日は交渉に/N来たと言った。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. That is why I said I have come today to negotiate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0別に君の好き嫌いはどう/Nだってかまわない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your likes and dislikes are of no importance to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0我々にだけ友好的であれば/N政権が誰であろうと/N関係ないんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As long as it is friendly to us alone, we do not care who governs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nなるほどな、/N西洋人の合理主義か。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. So that's Western rationalism, is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nひとつ、/Nいいことを教えてやろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me tell you one useful thing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0新年の御前試合、将軍義宗が/N観戦するそうだ。/Nそして、優勝者は将軍直々に/N表彰される。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shogun Yoshimune will attend the New Year Shogun's Tournament and honor the winner in person.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この意味が分からぬ貴公では/Nあるまい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are not a man who would miss what that means.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N御前試合か……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Shogun's Tournament...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/N影ながら、御前試合での/N君たちの勝利、/N応援させてもらおう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "From the shadows, I shall be cheering for your victory in the Shogun's Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さらばだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Farewell.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N自分の手を汚すつもりはないと/Nいうことか。/Nどこまでも汚い奴だ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So he doesn't mean to dirty his own hands. What a thoroughly filthy man...",
+   "status": "done",
    "notes": ""
   }
  ]

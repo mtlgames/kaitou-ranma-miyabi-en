@@ -11,8 +11,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N話があると聞いたが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I hear you wish to speak with me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N仕事の依頼が来たんですけど、/N先方が真壁さんを/N指名してるんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We've had a job request, but the client is asking for you by name, Makabe-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nほう、拙者を？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? For me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N社殿の屋根掃除なんで、/N身軽な人を頼みたいんだと/N思うんだけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's cleaning the roof of a shrine, so I guess they want someone light on his feet, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nなにか問題がある……と？/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is... some problem?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……実は、/N依頼主が六尊天満宮なんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...The thing is, the client is Rokuson Tenmangu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あそこの巫女さん、/Nなんだか不気味だったから……。/N盗賊団の罠かも知れないし……/Nどうします？　断ります？/P",
-   "en": "",
-   "status": "todo",
+   "en": "That shrine maiden there was kind of creepy... And it might be a trap set by the bandits... What do you say? Should we turn it down?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nふむ……。/Nやらせてもらおう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm... I will do it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……わかりました。/N無茶はしないでくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...All right. Just don't do anything reckless.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nああ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   }
  ]

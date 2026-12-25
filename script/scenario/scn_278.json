@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0楯岡新十郎の名は、/N江戸随一の剣豪として、/N津々浦々にまで知れ渡った。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The name of Shinjuro Tateoka became known in every corner of the land as that of the greatest swordsman in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0全国から弟子志願者と挑戦者が/N殺到したが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Would-be students and challengers poured in from all over the country,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎はよほど気に入った者/N以外、そういう手合いは/N相手にしなかった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but Shinjuro would have nothing to do with such people, unless he took a real liking to them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そして、修行を続けると同時に/N剣術家がどうあるべきかを/N思索、それを一冊の書に/Nまとめた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He went on with his training, and at the same time pondered what a swordsman ought to be. His thoughts he gathered into a book.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その著書を『活人書』という。/N『五輪書』や『葉隠』と並ぶ/Nこの名著は、将軍義宗により/N武士道の教書に指定された。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This was 'The Life-Giving Book', a classic on a par with 'The Book of Five Rings' and 'Hagakure'. The shogun Yoshimune made it a bushido textbook.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0剣豪楯岡新十郎の名は、/N『活人書』と共に/N長く後世に伝えられる/Nことになる……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Together with 'The Life-Giving Book', the name of the great swordsman Shinjuro Tateoka would long be remembered...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N剣の道は人を斬るに非ず。/N人を活かすが/N真の剣の道なり。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The way of the sword is not to cut people down. To give people life is the true way of the sword.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0琴原淑乃は、/Nしつけのなっていない/N近頃の少年少女たちを嘆いて、/N礼儀作法の先生となる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Dismayed at the ill-bred boys and girls of today, Yoshino Kotohara became a teacher of manners.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0彼女の指導は子供たちにも/N親にも好評で、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Children and parents alike speak highly of her lessons.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0この分だと彼女の教室は/N楯岡道場より繁盛する/Nかもしれない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "At this rate, her classes may well do better business than the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nみなさんの周りに礼儀の/Nなっていない人がいたら、/N私のところによこしてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If there is anyone around you who has no manners, please send them to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0私が厳しく指導して/N差し上げます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall instruct them very strictly.",
+   "status": "done",
    "notes": ""
   }
  ]

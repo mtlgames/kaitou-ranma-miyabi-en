@@ -11,8 +11,8 @@
    "speaker": "月島影綱",
    "box": "dlg_frame",
    "jp": "#2＜月島影綱＞/N#0楯岡新十郎殿。/N……おられるか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro Tateoka-dono. ...Is he here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0はい、なんでしょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, what can I do for you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "月島影綱",
    "box": "dlg_frame",
    "jp": "#2＜月島影綱＞/N#0ああ、今日は売り込みに/N参ったのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, I have come today to sell my services.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0売り込み？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your services?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "月島影綱",
    "box": "dlg_frame",
    "jp": "#2＜月島影綱＞/N#0拙者、楯岡の道場について/N見聞きし目が覚めたのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What I have seen and heard of the Tateoka Dojo has opened my eyes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0目が覚めた？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Opened your eyes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "月島影綱",
    "box": "dlg_frame",
    "jp": "#2＜月島影綱＞/N#0ああ、ここでなら拙者の剣の腕も/N生かすことができると思ってな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye. I thought that here, my skill with the sword could be put to good use, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "よい機会と思ったのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I thought it was a fine opportunity.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "どうだろう、ひとつ、/N拙者を師範にやとわないか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you say? Won't you hire me as an instructor?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0……なるほど、わかりました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I see. All right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0とても助かります。/Nこちらこそ、/Nよろしくお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That'd be a really big help. I look forward to working with you, too.",
+   "status": "done",
    "notes": ""
   }
  ]

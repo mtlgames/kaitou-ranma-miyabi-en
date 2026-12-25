@@ -11,8 +11,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nさあさ、新の字、熱いうちに/Nおあがりよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "C'mon, Shinny, eat up while it's hot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうわ、すっごくいい匂い！/N驚いたな、美憐さんがこんなに/N料理が上手とは知らなかった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, that smells so good! What a surprise. I had no idea you were such a good cook, Miren-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nだろうね、台所に立つ気に/Nなったの初めてだもの。/Nけど、なかなかのできだろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll bet. It's the first time I ever felt like standin' in a kitchen. But it came out pretty good, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0異国船のコックに頼んで西洋/N料理の特訓を少々してね。/N手なんかほら、このとおり/N傷だらけだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I got a foreign ship's cook to give me some special trainin' in Western cookin'. Look at my hands, all cut up like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nますます驚いた。努力より遊び/Nの美憐さんが、どうしてそこま/Nで……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now I'm even more surprised. You always pick fun over effort, Miren-san, so why go that far...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nき、決まってるじゃないのさ。/Nあんたに……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-ain't it obvious? For you, I...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕に……？　なんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "For me...? What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nう、美味いもん作ったげたかっ/Nたの！　それだけ！　ったく、/N野暮を言わせんじゃないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I w-wanted to make you somethin' tasty! That's all! Sheesh, don't make me spell it out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ほらほら、前置きはいいから/N食べてみておくれよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "C'mon, c'mon, enough talk, just try it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい。てり焼きと揚げ物の/N二品か……いただきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-all right. One teriyaki dish and one fried dish, huh... Let's eat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N……ど、どうだい？　味は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...S-so, how is it? How's it taste?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nもぐもぐ……うまい！　これは/Nうまいよ！　変わった味だけど/Nすごく美味しいですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Munch, munch... Good! This is good! It's an unusual flavor, but it's really delicious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nそうかい。よかった……/N頑張ったかいがあったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah? I'm glad... All that hard work was worth it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこちらこそ、ごちそうさまでし/Nた。ところで、なんて料理なん/Nです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I should be thanking you. That was a real feast. By the way, what are these dishes called?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nびふてきとかつれつってのさ。/N「テキにカツ」なんて、縁起の/Nいい料理だろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Steak and a cutlet. With your honor at steak, you'll cut 'em all down! Lucky food, ain't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0いや～、江戸で牛肉と豚肉を/N手に入れんのには苦労したよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Boooy, gettin' hold of beef and pork in Edo sure was a chore.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nちょっ、これ獣の肉だったの？/N食べちゃいけないんだぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "H-hey, this was animal meat? We're not supposed to eat that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nでもさ、美味しかったろ。なら/Nいいじゃん。牛肉なんか将軍様/Nも食べてるし、平気平気。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But it was tasty, right? Then who cares? Even the shogun eats beef. It's fine, it's fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん。たしかに美味かったの/Nは事実だけど……また食べたく/Nなったらどうするんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm. It's true that it was tasty... but what do I do if I want to eat it again?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nふふっ、そしたら、あたいが/Nいつでも作ってあげるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, then I'll make it for ya anytime.",
+   "status": "done",
    "notes": ""
   }
  ]

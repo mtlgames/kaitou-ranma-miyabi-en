@@ -11,8 +11,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nいやあ、やっぱり月見は特等席/Nにかぎるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahhh, there's nothin' like the best seat in the house for moon-viewin'.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さん、どこにいるんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san, where are you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nここだよ、新の字。/Nや・ね・の・う・え！/Nあんたも上がっといでよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Up here, Shinny. On - the - roof! C'mon up and join me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nはいはい、いきますよ。/Nよいしょっと……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, all right, I'm coming. Heave-ho...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nようこそ、特等席へ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Welcome to the best seat in the house.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nやれやれ……本当に/N野良猫みたいなんだから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, brother... You really are just like a stray cat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nでもほら、眺めはいいだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But look, it's a fine view, ain't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、たしかに。/Nきれいな月ですね……なんだか/N吸い込まれそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, it sure is. What a beautiful moon... I feel like it could pull me right in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N月の魔力ってやつかね。西洋に/Nは、満月で狼に変化する狼男っ/Nて怪物がいるんだってさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Must be the magic of the moon. They say in the West there's a monster, a wolf man, who turns into a wolf at full moon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕には、満月は魔性より、/N清らかなものに見えるけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To me, the full moon looks more like something pure than something wicked.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nうーん、でも男は狼だからね。/N新の字だって、今夜くらいは/N狼になれば……どうだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, but men are wolves, y'know. How about it, Shinny? Why not be a wolf yourself, just for tonight?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕が？　狼になるんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Me? Turn into a wolf?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nんふふ……べっつにかまわない/Nよ。あたいは……ねっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh... It's nooo bother to me... y'know?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はぁ・・・、/N「今宵は狼になります！」/N「な、なりませんよ、僕は」&060",
-   "en": "",
-   "status": "todo",
+   "en": "I, um... / \"Tonight, I shall be a wolf!\" / \"I-I'm not turning into one!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nちょ、ちょっと本気？/P",
-   "en": "",
-   "status": "todo",
+   "en": "H-hey, you serious?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N無論です！/Nいきますよっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course! Here I go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nいきなりぃ？　で、でも、/N新の字、ほら、あ、あたいに/Nだって心の準備ってもんが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just like thaaat? B-but, Shinny, look, e-even I've gotta get myself ready first!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nわおおおおーん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Awoooooo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nやーん！　そんなまさか！？/N落ち着けってば、新の字ぃ！/N……って、あら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eeek! It can't be!? Calm down, Shinnyyy! ...Wait, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N月よ、雲よ、心あらば聞け！/N僕は誓う！　いつか活人剣を極/Nめ、立派な道場主になると！/P",
-   "en": "",
-   "status": "todo",
+   "en": "O moon! O clouds! If you have hearts, hear me! I swear I'll master the Life-Giving Sword and be a fine dojo master!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N……ふう、美憐さん、こんなも/Nんでいいですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Phew. Is that about right, Miren-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nな、ななななんだい、今のは？/N立ち上がるなり大声出して。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-wh-wh-what was that just now? Jumpin' up and shoutin' like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N狼って月に向かって吠えるじゃ/Nないですか。まねして少し自分/Nにカツを入れようと思って。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wolves howl at the moon, don't they? I thought I'd copy them and fire myself up a little.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいけませんでした？/Nあっ、そうか。心の準備がどう/Nとか言ってましたよね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Was that wrong? Oh, right. You said something about getting yourself ready...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nふにゃあ。ホッとしたような、/Nがっかりしたような……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haaah. I dunno if I'm relieved or let down...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0もういい、疲れた。/N帰って寝るよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Forget it, I'm beat. I'm goin' home to bed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nなんで？　変な美憐さん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why? You're acting strange, Miren-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nふふん、おかたい新の字の/Nこった。/Nそーくると思ったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, that's strait-laced Shinny for ya. I knew you'd say that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、当たり前でしょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "W-well, naturally.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nつまんないね、この美憐さんの/N誘惑に動じないなんて。/Nあたい、魅力ないのかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're no fun, not even flinchin' when Miren-san turns on the charm. Ain't I charmin' enough?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さんが魅力的だから/N困るんです……。誰でも/Nそうやって誘惑するんでしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's because you're charming that it's a problem, Miren-san... I bet you tease everybody like that, don't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nし、しないよ！　してない……/Nと思う。相手が勝手に勘違い/Nすんのは年中だけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-I do not! I don't... think I do. Fellas go gettin' the wrong idea all by themselves all year round, though.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N……僕は勘違いしませんよ。/N美憐さんの魅力は、飾らず本音/Nで生きてるってとこだもの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I won't get the wrong idea. Your charm is that you live honestly, Miren-san, with no pretending.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nくうーっ！　嬉しいこと言って/Nくれるよ、新の字は。やれやれ/N今夜はあたいの負けだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ohhh! You sure know how to make a girl happy, Shinny. All right, all right, I lose tonight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうん、お月様の勝ちって/Nとこですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, let's say the moon wins this one.",
+   "status": "done",
    "notes": ""
   }
  ]

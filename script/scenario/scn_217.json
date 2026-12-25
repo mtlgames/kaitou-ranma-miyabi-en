@@ -11,8 +11,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nなーに固くなってるんだい、/N新の字。さあ、もっと近くに/Nおいでよお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What're ya so stiff for, Shinny? C'mon, don't stand way over there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいえ、買い物につきあうとは/N言いましたけどおお。/Nこういうのはちょっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I did saaay I'd go shopping with you, but... this is a bit much for me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nなに恥ずかしがってるんだよ。/Nせっかくの休みなんだから/Nもっと楽しもうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's there to be shy about? It's our day off for once, so let's have some more fun!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nしかし、服ばっかりそんなに/N見ててよく飽きませんね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still, I'm amazed you don't get tired of looking at nothing but clothes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nさあ、今度はよろず屋へ/N行ってみよう。/N何か新しい物が入ってるかも。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right, let's try Yorozuya next. They might have somethin' new in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれっ、美憐さん？/Nどこいっちゃったんだろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Miren-san? Where did she go?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nおーい、新の字ぃぃぃ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heeey, Shinnyyy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどこかで、美憐さんの声がする/Nような……気のせいかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I thought I heard Miren-san's voice somewhere... Maybe I imagined it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nこっちだ、新の字！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Over here, Shinny!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nどう、似合ってるかい？/Nあたいは、結構いい線いってる/Nと思うんだけどなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So, does it suit me? I'd say I look pretty darn good, myself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこ、これは一体？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-what in the world is this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nよろず屋の親父が仕入れてきた/N異国の民族衣装だってさ。/Nサマになってるだろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The old man at Yorozuya got it in. Says it's some foreign country's folk costume. I wear it well, don't I?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、そうですねえ……/N「よく似合っていますよ」/N「何の衣装なんでしょうね」&060",
-   "en": "",
-   "status": "todo",
+   "en": "W-well, let's see... / \"It really suits you.\" / \"I wonder what it's for.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nよく似合っていますよ。/Nさすが美憐さんは、/Nなにを着ても絵になりますね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It really suits you. That's Miren-san for you. You look like a picture in anything.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nだろ？/N元がいいからね。どの国の/N装束を着たって似合うのさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right? It's 'cause I'm good-lookin' to start with. I'd look right in any country's clothes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこれで、口さえ開かなきゃ/Nお嫁さんに欲しいって人は/N山ほどいると思うんだけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, if only you'd keep your mouth shut, I bet there'd be a mountain of people who'd want you for a bride.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nんー、そうかなあ……。/N……そりゃ、/Nどういう意味だい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, ya think so...? ...Hey, what's that supposed to mean?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0危うく聞き飛ばすところ/Nだったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I nearly let that one slip right by me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nはわわわわっ。/Nそ、それは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eek! W-well, that is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nまっ、そんなふうに言い/N寄ってくる奴はこっちから/N願い下げだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eh, if a fella came courtin' me with talk like that, I'd be the one turnin' him down.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nこっちにだって選ぶ権利/Nってのがあるんだからさ。/Nあははははっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've got a right to do some choosin' too, ya know. Ahahaha!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さんは面食いですからね。/Nでも、意中の人とかいるんじゃ/Nないですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you do go for good looks, Miren-san. But isn't there someone you have your heart set on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N何の衣装なんでしょうね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wonder what it's for.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0どちらかといったら、/N格式張ったところで着る/N正装なんじゃないでしょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I had to guess, isn't it formal wear, for some very proper occasion?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nやっぱり、おまえも/Nそう思うかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So you think so too, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nよろず屋の親父もなんの服かは/N知らないらしいし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Seems even the old man at Yorozuya don't know what it is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nでも、そんな服を着てると/N『野良猫みれん』にますます/N拍車がかかっちゃいますね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But dressed like that, you're even more \"Miren the Stray Cat\" than ever.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nまったくう、きれいだとか/Nお世辞のひとこともないの/Nかい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly! Can't ya even flatter a girl a little? Tell me I'm pretty or somethin'?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、ご、ごめんなさい。/Nよく似合ってますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, s-sorry. It really suits you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N今頃言ったって、遅いよーだ。/N許してあげなーい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Too late to say it now! I ain't forgivin' ya!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nご、ごめんなさーい。/Nそんなおしゃれをしても見せる/N人がいなきゃ寂しいですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-I'm sorry! Still, it must be lonely, dressing up like that with nobody to show it to.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nそ、そりゃいるさ。/N……目の前に。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-I've got somebody, all right. ...Right in front of me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ、だっ誰ですか。/N僕の後ろには誰もいませんよ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Wh-who? There's nobody behind me, is there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N……冗談さぁ。/Nそんなに驚くことないだろ。/Nまったく新の字ときたら。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I'm jokin'. Ya don't have to look so shocked. Honestly, Shinny, you're too much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ、やっぱり。/Nぼくをかつごうたって/Nそうは行きませんからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, I knew it. You won't fool me that easily.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nあははっ、はいはいっと。/Nわかってるさ、/Nそれくらいはさ。ふう……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, yeah, yeah. I know. I know that much, at least. *Sigh*...",
+   "status": "done",
    "notes": ""
   }
  ]

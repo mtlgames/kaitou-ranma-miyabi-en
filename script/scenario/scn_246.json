@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0藤城小春は突然学問に/N目覚めたようだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu Fujishiro, it seems, has suddenly discovered learning.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0以前は嫌っていたはずの書物を/N毎日むさぼるように/N読みあさっている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She used to hate books. Now she devours them day after day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0このままいくと、/Nいずれは希代の学者と/Nなるだろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If this goes on, she will one day be a scholar such as the world has seldom seen.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N西洋の学問って凄いのね。/N日本も負けていられないわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Western learning is amazing! Japan can't let itself be beaten.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あたし、/N立派な学者になるんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm going to be a great scholar!",
+   "status": "done",
    "notes": ""
   }
  ]

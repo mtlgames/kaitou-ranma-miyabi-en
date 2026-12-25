@@ -11,8 +11,8 @@
    "speaker": "め組の仁平",
    "box": "dlg_frame",
    "jp": "#2＜め組の仁平＞#0/N御免ください。/N若様いらっしゃいますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me. Is the young master in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこんにちは、仁平さん。/Nどうなさいました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Nihei-san. What can I do for you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "め組の仁平",
    "box": "dlg_frame",
    "jp": "#2＜め組の仁平＞#0/N最近、この麻布界隈で連続して/N強盗事件が発生しましてね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, there's been a string of robberies here in Azabu lately, see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "組の人間を総動員して、深夜の/N巡回をして、住人を安心させよ/Nうとしているんですがね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We've got every man in the company out patrollin' late at night, tryin' to put folks' minds at ease.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それでも、まだ安心して眠れな/Nいって、言うんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But even so, they say they still can't sleep easy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そこで新十郎さんに、しばらく/N夜の巡回をお願いしたいんです/Nよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I was hopin' you'd go out on night patrol for a while, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕がですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "め組の仁平",
    "box": "dlg_frame",
    "jp": "#2＜め組の仁平＞#0/Nだって、若様は鉄舟斎様の/Nご子息ではありませんか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, sure! You're Tesshusai-sama's own son, ain't you, young master?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "強盗を捕まえなくたっていいん/Nです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You don't even have to catch the robbers.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "鉄舟斎様のご子息である若様が/N夜回りをしてくれているという/Nだけで、/Nみんな、安心しますから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just knowin' that the young master, Tesshusai-sama's own son, is out there on night watch will set everybody's mind at ease.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/Nでも、あんまり期待されても。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-huh. But I don't want people to expect too much of me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "め組の仁平",
    "box": "dlg_frame",
    "jp": "#2＜め組の仁平＞#0/Nめ組の人間も巡回していますん/Nで心配ありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Megumi's men are out patrollin' too, so there's nothin' to worry about.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "きっと、強盗だって出てきやせ/Nんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll bet the robbers won't even show their faces.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "みんなを安心させるためですか/Nら、よろしくお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's just to put everybody's mind at ease, so we'd be much obliged.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかりました。/N僕で良ければ、/Nお手伝いいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. If I'll do, I'm glad to help.",
+   "status": "done",
    "notes": ""
   }
  ]

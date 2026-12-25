@@ -11,8 +11,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあの、新十郎さん。/N少し、よろしいかしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, Shinjuro-san. Might I have a moment?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい？/N何ですか、淑乃さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes? What is it, Yoshino-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N明日、浅草でお芝居が/Nあるんですけど、/N一緒に行きませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is a play on in Asakusa tomorrow. Would you like to go with me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N芝居ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A play?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nう～ん、どうしようかな？/N「絶対に行きます」/N「ちょっと用事が……」",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, what should I do? / \"I'll definitely go\" / \"I have something on...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N絶対に行きますよ。/N淑乃さんの頼みを断れるわけ/Nないじゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll definitely go. How could I ever turn down a request from you, Yoshino-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N明日、浅草の芝居小屋の前で/N待っていますから…。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I shall be waiting for you tomorrow, in front of the playhouse in Asakusa...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nすみません、淑乃さん。/Nその日はどうしても用事が……/N本当にごめんなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, Yoshino-san. I've got something on that day that I just can't get out of... I'm really sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうですか。/Nでは仕方がありませんね。/N一人で行きますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Then it cannot be helped. I shall go by myself.",
+   "status": "done",
    "notes": ""
   }
  ]

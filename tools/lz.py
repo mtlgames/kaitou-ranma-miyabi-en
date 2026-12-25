@@ -111,6 +111,44 @@ def decompress_words(data):
     return bytes(out)
 
 
+def compress_words(raw):
+    """Greedy longest match for decompress_words: matches of 2-17 words, up to 4,096 words back."""
+    if len(raw) % 2:
+        raise ValueError("odd length: the stream holds 16-bit words")
+    words = [raw[i:i + 2] for i in range(0, len(raw), 2)]
+    out, heads, pos, n = bytearray(8), {}, 0, len(words)
+    while pos < n:
+        flag_at, flags = len(out), 0
+        out += b"\0\0"
+        for bit in range(16):
+            if pos >= n:
+                break
+            best, best_dist, limit = 0, 0, min(17, n - pos)
+            if limit >= 2:
+                for cand in reversed(heads.get((words[pos], words[pos + 1]), ())):
+                    if pos - cand > WINDOW:
+                        break
+                    length = 2
+                    while length < limit and words[cand + length] == words[pos + length]:
+                        length += 1
+                    if length > best:
+                        best, best_dist = length, pos - cand
+                        if length == limit:
+                            break
+            step = best or 1
+            if best:
+                flags |= 1 << bit
+                out += ((best - 2) << 12 | best_dist - 1).to_bytes(2, "little")
+            else:
+                out += words[pos]
+            for i in range(pos, min(pos + step, n - 1)):
+                heads.setdefault((words[i], words[i + 1]), []).append(i)
+            pos += step
+        out[flag_at:flag_at + 2] = flags.to_bytes(2, "little")
+    out[:8] = len(raw).to_bytes(4, "little") + len(out).to_bytes(4, "little")
+    return bytes(out)
+
+
 def main():
     func = decompress if sys.argv[1] == "d" else compress
     Path(sys.argv[3]).write_bytes(func(Path(sys.argv[2]).read_bytes()))

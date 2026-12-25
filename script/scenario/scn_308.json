@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "#0<2武芸大会　卯月/P",
-   "en": "",
-   "status": "todo",
+   "en": "Martial Arts Tournament / Fourth Month",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "#0<2第一回戦/N対　馳倉道場/P",
-   "en": "",
-   "status": "todo",
+   "en": "Round One / vs. Hasekura Dojo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "#0<2第二回戦/N対　巌武館/P",
-   "en": "",
-   "status": "todo",
+   "en": "Round Two / vs. Genbukan",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "#0<2決勝戦/N対　修兵塾/P",
-   "en": "",
-   "status": "todo",
+   "en": "Final / vs. Shuheijuku",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何だ、何事だ？　/N表が騒がしいぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What? What's going on? It's noisy outside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん！　大変です！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san! Something terrible has happened!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N表を見ろ、新の字！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Look outside, Shinny!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいったい何が？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What on earth is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこ、これは……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-this is...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nたいへん、大火事だわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is awful! It's a huge fire!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそれも、並の火事では/Nありませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And I'm afraid it is no ordinary fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nいっせいに……いくつもの場所/Nで火が出たのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All at once... Fires broke out in lots of places.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、辰五郎さん！/Nこれはいったい……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Tatsugoro-san! What's going on here...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nすまねえ、新十郎さん、/N今は話をしてる暇はねぇ。/Nおう、野郎ども、急げ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, Shinjuro-san, there ain't time to talk now. Hey, you lot, get a move on!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nいくら江戸の華とはいえ、/Nいったいどうなってるんだい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know they call fires the flowers of Edo, but what the heck's goin' on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/Nふふふふふ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh heh heh heh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0大田道灌（おおたどうかん）は/N風水的に守られた最高の地に/N江戸城を築いたという。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They say Dokan Ota built Edo Castle on the finest of sites, protected by feng shui.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0だが、僕のこの夢幻塔は、/N江戸城を守る霊峰富士からの/N竜脈を断つ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But my Phantasm Tower cuts the dragon vein from sacred Mt. Fuji that guards Edo Castle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その時、家康が江戸城の/N地下に封じた信長の魔剣/N「巳鎚」の封印は解かれる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When it does, the seal will break on Mizuchi, Nobunaga's demon sword, which Ieyasu shut away beneath Edo Castle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0この腐りきった日本を/N変えるには、信長の魔剣が/Nどうしても必要なのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To change this Japan, rotten to the core, I must have Nobunaga's demon sword, whatever it takes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0もうすぐだ。もうすぐそれが/N手に入る。ふふふふふ。/Nはははははははは。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Soon. Very soon, it will be in my hands. Heh heh heh heh heh. Ha ha ha ha ha ha ha ha.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N新十郎、あたし怖い。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro, I'm scared.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nど、どうしましょう……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-what shall we do...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえ、ええと……/N「みんな、落ち着け！」/N「どうしよう？」",
-   "en": "",
-   "status": "todo",
+   "en": "U-umm... / \"Everybody, calm down!\" / \"What do we do?\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nみんな、落ち着くんだ。/Nとりあえずこの風向きなら、/Nこの辺は安全だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everybody, calm down. With the wind the way it is, we're safe around here for now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "紗奈さん、あなたは急いで/N療養所へ戻ってください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana-san, please hurry back to the clinic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそうですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're quite right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "この火事で大勢の人が/N火傷を負っているはずです/Nから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There must be a great many people with burns from this fire...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それでは私は失礼します。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, please excuse me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N気をつけてください。/Nあちこち火の手が回って/Nいますから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please be careful. The fire has spread all over the place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0淑乃さんは、/N道場を守ってください。/N火が燃え移らないように。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, please protect the dojo. Don't let the fire spread to it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうね。桶に水をくんで/Nおきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I shall fill the buckets with water.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N小春ちゃんと美憐さんは、/Nご両親が心配しているはずだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu-chan, Miren-san, your parents must be worried about you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "早く帰って安心させて/Nあげるんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hurry home and put their minds at ease.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nやだ。/N私もここで何かするぅ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No way. I wanna do something here, tooo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nそうとも。/Nそれにあたいの親なら、/N気にすることはないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right. And ya don't have to worry about my old man.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nじゃあ炊き出しを頼む。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then cook some meals for the people in need.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそっか。大勢の人が家を/N焼け出されちゃうものね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right. Lots of people are going to be burned out of their homes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nまかしといて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leave it to us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N先生、先生、麗琳は？/Nねえ、麗琳は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sensei, Sensei, what about Reirin? Hey, what about Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N麗琳は小春と美憐さんを手伝っ/Nて。仲良くやるんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin, you help Koharu and Miren-san. And play nice, all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nうん。わかった。/Nそれで、先生はどうするの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right. Got it. So what will you do, Sensei?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕は、辰五郎さんたちの火消し/Nを手伝ってくる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm going to go help Tatsugoro-san and his men fight the fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0淑乃さん、道場を頼みます。/Nでも万一火が回ったら、無理を/Nせずに避難してください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, please look after the dojo. But if the fire does reach it, don't take any risks. Get out of there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nはい。新十郎さんこそ/Nお気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. You be careful too, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし、行くぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, let's go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N……なんか、新十郎のこと/N見直しちゃった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Y'know, I think I see Shinjuro in a whole new light.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nああ。意外に、いざって時は/N頼りになるんだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. Who'd have thought ya could count on him when it matters?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nあら、今頃気づいたの？/N麗琳は出会ったときから/N知ってるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you only noticed now? Reirin's known it ever since we met.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあわわわわ、どうしよう？/Nえーと、火事の時は……/N火の用心だ。誰か拍子木を……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aaaah, what do we do? Um, when there's a fire... Beware of fire! Somebody, get the wooden clappers...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nもう、新十郎ったら、/N頼りにならないんだから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Geez, Shinjuro, you're no help at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nもっとしっかりしとくれよ、/N新の字。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pull yourself together, Shinny.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nわたくし、療養所に戻ります。/Nこの火事で、大勢の人が火傷を/N負っているはずですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall return to the clinic. There must be a great many people with burns from this fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあ、途中まで一緒に行く。/Nお父様やお母様が心配だから、/Nあたし、いったん帰るね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I'll go with you partway. I'm worried about Father and Mother, so I'm going home for now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nあたいもそうする。/N道場のことはたのむ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Me too. Take care of the dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあちこち火が回ってるから、/N気をつけてね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The fire has spread all over the place, so do be careful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0私は桶に水をくんで、/N道場に火が回らないよう、/N見てます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall fill the buckets with water and keep watch, so that the fire does not reach the dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nあん、道場が燃えたら困るから/N麗琳も淑乃を手伝ってあげる！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, it'd be awful if the dojo burned down, so Reirin will help Yoshino, too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、えと、ぼ、僕は……そ、そ/Nうだ、辰五郎さんたちを手伝っ/Nてこよう……いってきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, um, I, I'll... R-right, I'll go and help Tatsugoro-san and his men... I'm off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さんが頼りにならない/Nから、私たちがしっかり/Nしないといけないわね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san is not to be relied on, so the rest of us must keep our wits about us...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれにしても妙だな。/N同時に江戸のあちこちで火が出/Nるなんて……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still, it's strange. Fires breaking out all over Edo at the same time...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "まるで誰かが火を付けて回った/Nみたいだ……。/Nもしかして、この火事は陽動？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's almost like somebody went around setting them... Could it be that this fire's a diversion?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nせんせーい！　大変よ！/Nあいつら、この隙に江戸城を/N狙ってる！　城に行かないと！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Senseiii! It's terrible! They're going for Edo Castle while everyone's busy! We have to go there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nれ、麗琳……？　どういうこと/Nなんだよ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "R-Reirin...? What's this all about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどういうことなんだよ？/N「江戸城へ行く」/N「放っておく」",
-   "en": "",
-   "status": "todo",
+   "en": "What's this all about? / \"I'll go to Edo Castle.\" / \"I'll leave it alone.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし、僕も江戸城へ行くぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'm going to Edo Castle, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N気にはなるけど、/N今は消火が先だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It does bother me, but right now, putting out the fire comes first.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N辰五郎さーん！/N手伝いに来ましたよ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tatsugoro-san! I've come to help!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N新十郎さん。気持ちは嬉しいが/Nシロウトに火事場は危ねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san. Much obliged for the thought, but a fire's no place for amateurs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ここはあっしたち火消しに/N任せてくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leave this to us firemen.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それより新十郎さんは、/Nこの火をつけた野郎を/N追ってくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind this, Shinjuro-san. You go after the scoundrel who set it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだって、これは本当に/N放火だったのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What? So this really was arson?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N目撃者の話じゃ、黒づくめの/N怪しい奴が火をつけて、/N向こうに逃げたらしい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Folks who saw it say some shady character all in black set the fire and ran off that way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……なんてひどいことを。/N許せない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...What a horrible thing to do. I can't forgive this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nあっしたちは消火で忙しい。/N新十郎さん、頼む。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We've got our hands full with the fire. Shinjuro-san, we're countin' on you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそいつが逃げたのは、/Nこっちなんだね。/N……江戸城の方角だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So this is the way he ran, right? ...That's toward Edo Castle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "とにかく行ってみよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Anyway, I'd better go and see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N江戸城も、/N大変な騒ぎみたいだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like Edo Castle's in an uproar, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0おーい、大丈夫か？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heeey, are you all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,8 +836,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/Nまたきさまか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You again?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -847,8 +847,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれはこちらの台詞だ。/N性懲りもなくまた江戸城を/N狙うとは。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's my line. You never learn, do you, coming after Edo Castle again?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,8 +858,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今夜の火事は、/Nきさまらのしわざかっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you the ones behind tonight's fire?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,8 +869,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/Nそうだと言ったら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And if I said we were?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N江戸城を襲う陽動、/P",
-   "en": "",
-   "status": "todo",
+   "en": "A diversion, so you could attack Edo Castle...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ただそれだけのために/N火を放ったというのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You mean you set all those fires just for that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -902,8 +902,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/N後は任せた。/N俺は巳鎚を探す。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I leave the rest to you. I will look for Mizuchi.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N待て！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Stop!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/Nきさまの相手は俺だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your opponent is me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -935,8 +935,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさあ、きさまたちの正体を/N明かしてもらおう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, tell me who you people really are.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,8 +946,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/Nふ、誰が言うものか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, as if we would tell you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ、まぶしいっ。/N目が……！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, that's bright! My eyes...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -968,8 +968,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/N腐っても江戸城よな。/Nさすがに警備は厳しいわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Decayed or not, it is still Edo Castle. The guard is tight indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ん？　何をしておる？/N活人剣なんぞを相手に、/Nだらしがない奴だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What are you doing? Struggling against the likes of the Life-Giving Sword. Pathetic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "撤退するぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We are withdrawing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,8 +1001,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nくっ……僕の負けだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh... I lose.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,8 +1012,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/Nくくく、覚悟。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh heh. Prepare to die.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/N腐っても江戸城よな。/Nさすがに警備は厳しいわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Decayed or not, it is still Edo Castle. The guard is tight indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1034,8 +1034,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "おい、遊んでいるんじゃない。/N撤退するぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, stop playing around. We are withdrawing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,8 +1045,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……ひょっとして、また……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Wait, don't tell me, again...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1056,8 +1056,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまた逃げられたか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They got away again...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1067,8 +1067,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あ、麗琳！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Reirin!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N新十郎先生、大丈夫、/Nねえ大丈夫？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sensei, are you all right? Hey, are you all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1089,8 +1089,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕は大丈夫だけど、奴らを/N逃がしてしまった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm fine, but I let them get away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nしかたないよ。/N先生が無事なら大丈夫。/Nきっとなんとかなるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It can't be helped. As long as you're safe, Sensei, that's fine. It'll work out somehow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,8 +1111,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nおお、新十郎殿に麗琳か。江戸/N城の危機に駆けつけてくれたの/Nか。かたじけない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinjuro-dono, and Reirin. You rushed here because Edo Castle was in danger? I'm grateful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕は何もできませんでした。/Nそれより、江戸城は大丈夫/Nなんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I couldn't do a thing. More importantly, is Edo Castle all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1133,8 +1133,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nうむ。江戸城も何カ所かに火を/N放たれたが、それはもうすぐ/N消しとめられる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. They set fires in several parts of Edo Castle, too, but those will soon be out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,8 +1144,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N奴ら、江戸城にまで！/P",
-   "en": "",
-   "status": "todo",
+   "en": "They even set fire to Edo Castle!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,8 +1155,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nしかしその放火は、市内への/N放火と同様に、陽動のようだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But it seems those fires were a diversion, just like the ones in the city.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,8 +1166,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0奴らの主力は、江戸城の地下を/N目指した。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Their main force was making for the vaults beneath Edo Castle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1177,8 +1177,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N地下？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Beneath it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1188,8 +1188,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N例の、魔剣とやらを狙っていた/Nようだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems they were after that demon sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1199,8 +1199,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0幸い、江戸城警護の御庭番衆が/N撃退したが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fortunately, the Oniwaban guarding Edo Castle drove them off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1210,8 +1210,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N魔剣だか何だか知らないが、/Nたかが剣のために何てことを/Nするんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Demon sword or whatever it is, how can they do all this over a mere sword?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1221,8 +1221,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N許せないのは確かだが、/Nたかが剣とも言っては/Nいられないかもしれないぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's unforgivable, that's certain. But we may not be able to call it a mere sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1232,8 +1232,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0魔剣とは、この日本の国に何度/Nとなく大きな破壊をもたらして/Nきた剣なのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The demon sword has brought great destruction upon this land of Japan, time and time again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,8 +1243,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0伝説では、鎌倉幕府の滅亡も、/N応仁の乱もその剣のせいだとい/Nう。そして、最後にこの剣を/N使ったのが……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Legend blames that sword for the fall of the Kamakura shogunate and for the Onin War. And the last man to use it was...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1254,8 +1254,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N魔王……織田信長……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Demon King... Nobunaga Oda...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1265,8 +1265,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nそういうことだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's the one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1276,8 +1276,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0魔剣を手にした信長はまさに/N無敵となり、室町幕府を滅ぼし/N多くの敵対者をことごとく/N殺した。/P",
-   "en": "",
-   "status": "todo",
+   "en": "With the demon sword in hand, Nobunaga was truly invincible. He destroyed the Muromachi shogunate and killed his many enemies to the last man.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0中国で信長が死ぬと、魔剣は/N日本に戻された。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When Nobunaga died in China, the demon sword was brought back to Japan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,8 +1298,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0家康公は相談役の天海僧正の/Nすすめで、これを江戸城の/N地下に封じたのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "On the advice of his counselor, the priest Tenkai, Lord Ieyasu sealed it beneath Edo Castle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N魔剣は江戸城に……。/Nそれでこんな火事を……？/Nそうまでして欲しいのね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "The demon sword's in Edo Castle... So that's the reason for these fires...? To want it that badly...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1320,8 +1320,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうさんくさい話だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It sounds pretty fishy to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1331,8 +1331,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "その剣で信長が無敵になったの/Nなら、どうして信長は中国で死/Nんだのさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If that sword made Nobunaga invincible, then why did he die in China?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1342,8 +1342,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N魔剣に対する剣として、聖剣と/Nいうものがあったからだと/N言われているが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They say it's because there was also a holy sword, a match for the demon sword, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1353,8 +1353,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0確かにそこまで来ると、/Nどこまで信じていいのか/Nわからないがね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll admit, by that point even I'm not sure how much of it to believe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1364,8 +1364,8 @@
    "speaker": "江戸城の武士",
    "box": "dlg_frame",
    "jp": "#2＜江戸城の武士＞#0/N上様、どちらです？/Nご無事ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your Highness, where are you? Are you safe?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1375,8 +1375,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nおっと、いかん。人が来る。/N君たちが見つかると、/N話がややこしくなる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoops, that's no good. Someone's coming. If they find you here, things will get complicated.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1386,8 +1386,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0後のことは俺に任せて、/N君たちは帰ったほうがいい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leave the rest to me. You'd better go home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1397,8 +1397,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですね。無断でお城に/N入ってるわけだから。/Nでは、失礼します。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're right. We did enter the castle without permission. Well, we'll be going, then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1408,8 +1408,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよかった、どうやら火事は/N消し止められたみたいだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank goodness. It looks like they've put the fires out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1419,8 +1419,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nきっと、道場も無事ね。/N江戸の火消しは優秀だわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The dojo must be safe, too. Edo's firemen are the best!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1430,8 +1430,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれにしても、あんなことを/Nする奴は許せないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still, I can't forgive anyone who'd do a thing like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,8 +1441,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nそろそろ言わなければと/N思うけど……先生、これは/N修兵塾のしわざよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin's been thinking it's about time to tell you... Sensei, this is the Shuheijuku's doing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなはずはない。/N御影君がそんなことをするはず/Nがないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It can't be. Mikage-kun would never do something like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1463,8 +1463,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N先生……/Nどうしてわかってくれないの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sensei... Why won't you understand?",
+   "status": "done",
    "notes": ""
   }
  ]

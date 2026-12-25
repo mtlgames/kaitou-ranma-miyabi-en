@@ -11,8 +11,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/N何か御用かな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Can I help you with something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/Nお帰りですか？",
-   "en": "",
-   "status": "todo",
+   "en": "Are you going home?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/N何をお求めですかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it you need?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/Nこれだね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "This one, is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/Nお大事に。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Take care of yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/Nすまない。/Nこの薬の調合には/Nお金がかかるんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry. This medicine costs money to prepare.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/N道具置き場がいっぱいだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your storage is full.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/N今の君に頼める/N仕事はないよ。/Nまた、今度、きてくれるかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "There's no work I can ask of you as you are now. Will you come again another time?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/N他にはないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There's nothing else.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/Nそれならば、/Nこれをやってくれると、/N非常に助かるのだが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In that case, it would be a very great help if you did this for me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "医者",
    "box": "dlg_start",
    "jp": "#2＜医者＞#0/Nよろしく頼むよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm relying on you.",
+   "status": "done",
    "notes": ""
   }
  ]

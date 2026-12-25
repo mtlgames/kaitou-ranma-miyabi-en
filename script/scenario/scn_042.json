@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあー疲れた。/Nなんだかんだで夜中に/Nなっちゃったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahh, I'm worn out. One thing after another, and now it's the middle of the night.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0はやく帰って寝よーっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm going to hurry home and go to beeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0な、なんだなんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What's going on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "捕り方たち",
    "box": "dlg_frame",
    "jp": "#2＜捕り方たち＞#0/N御用だ御用だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're under arrest! You're under arrest!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "大岡越前守",
    "box": "dlg_frame",
    "jp": "#2＜大岡越前守＞#0/N者ども、待て待て。/N新十郎ではないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hold, men, hold. Is that not Shinjuro?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、これは大岡様。/Nなにごとです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, it's you, Ooka-sama. What's happened?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "大岡越前守",
    "box": "dlg_frame",
    "jp": "#2＜大岡越前守＞#0/N例の盗賊団がこの辺りに/N逃げ込んだらしくてな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems that gang of thieves has fled into this neighborhood.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/N盗賊団が……？/N「よし、僕も手伝います」/N「必ず捕らえてくださいね」&060",
-   "en": "",
-   "status": "todo",
+   "en": "The thieves are here...? / \"All right, I'll help too\" / \"Please be sure to catch them\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし、僕も手伝います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'll help too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "大岡越前守",
    "box": "dlg_frame",
    "jp": "#2＜大岡越前守＞#0/Nうむ、頼んだぞ。/N我々は南を探ってみる……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm, I am counting on you. We shall search to the south...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。/Nでは、僕は北の方を/N捜してみます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir. Then I'll take a look around to the north.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N必ず捕らえて下さいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please be sure to catch them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "大岡越前守",
    "box": "dlg_frame",
    "jp": "#2＜大岡越前守＞#0/Nうむ。気をつけて帰れよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm. Take care on your way home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふう、今夜は捕り物を手伝う/N体力なんか/N残ってないもんなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Phew*... I just don't have the strength left to help with a manhunt tonight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ま、まさか？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-It can't be...?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "盗賊の幹部",
    "box": "dlg_frame",
    "jp": "#2＜盗賊の幹部＞#0/N急げ！/N捕り方がくる前に神社へ……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hurry! To the shrine, before the constables come...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N神社だって？/Nしょうがない、追いかけるか。/Nとほほ、疲れてるのにい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "The shrine? I guess I have to go after them. Just my luck, when I'm so tired!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nハアハアハア……/Nこんなとこまで来ちゃったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Pant, pant, pant*... Look how far I've come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいた、奴らだ！/N……何だ？/N天満宮へ入っていったぞ……/P",
-   "en": "",
-   "status": "todo",
+   "en": "There they are! ...What? They went into Tenmangu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0追うしかないか。/Nうーっ、怖いなぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've got no choice but to follow them. Ooh, this is scary.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "巫女",
    "box": "dlg_frame",
    "jp": "#2＜巫女＞#0/Nふんっ。/Nなにものじゃ？　名を名乗れ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. Who goes there? State your name!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nた、楯岡新十郎だっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sh-Shinjuro Tateoka!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "巫女",
    "box": "dlg_frame",
    "jp": "#2＜巫女＞#0/N楯岡道場の道場主か……。/N今宵は大事な祈祷の晩、/P",
-   "en": "",
-   "status": "todo",
+   "en": "The master of the Tateoka Dojo... Tonight is a night of solemn prayer,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0天満宮に縁なき者は/Nお引き取り願いましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and those with no tie to Tenmangu will kindly withdraw.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N町奉行の大岡様に頼まれて、/N賊を追っています。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The town magistrate, Ooka-sama, asked me to help. I'm chasing some thieves.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0怪しい奴らが/Nこっちに来ませんでした？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did any suspicious people come this way?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "巫女",
    "box": "dlg_frame",
    "jp": "#2＜巫女＞#0/N存じませぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know nothing of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0町奉行ごときに/N祈祷の邪魔をされては、/N迷惑千万じゃ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To have my prayers disturbed on account of a mere town magistrate... How very tiresome.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N神社は寺社奉行の管轄だけど/Nお江戸の平和のためなんだから/N協力してくれたって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know shrines are under another magistrate, but it's for the peace of Edo. You could at least help...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "巫女",
    "box": "dlg_frame",
    "jp": "#2＜巫女＞#0/N平和か……/N徳川に尾を振る者のみに/N与えられた平和じゃ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Peace... Peace granted only to those who wag their tails for the Tokugawa...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nな、なんですって？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What did you say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "巫女",
    "box": "dlg_frame",
    "jp": "#2＜巫女＞#0/N徳川幕府は強大な力で/N武家を統治している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Tokugawa shogunate rules the warrior houses by its overwhelming might.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だが、強きものの決めごとが/N常に正しいのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But is what the strong decide always right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、それは……。/Nですが、家康公が戦乱の世を/N終わらせたことは確かですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "W-Well... But it's a fact that Lord Ieyasu put an end to an age of war.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "巫女",
    "box": "dlg_frame",
    "jp": "#2＜巫女＞#0/Nほほほ、さようか。まあよい。/Nどれが真かは、いずれ明らかと/Nなりましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho ho, is that so? Very well. Which is the truth shall be made plain in time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N消えた？　そんな馬鹿な？！/N幻覚を見ていたのか……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "She vanished? But that's impossible! Was I seeing things...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "大岡越前守",
    "box": "dlg_frame",
    "jp": "#2＜大岡越前守＞#0/N新十郎、引き上げるぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro, we are withdrawing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N大岡様、でも奴らが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But Ooka-sama, they went in...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "大岡越前守",
    "box": "dlg_frame",
    "jp": "#2＜大岡越前守＞#0/N悔しいが、我ら町奉行は、/Nこの神社には手出しできん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It galls me, but we town magistrates may not lay a hand on this shrine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0御定法を曲げるわけには/Nいかんからな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The law of the land is not to be bent...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nくっ……。わかりました。/N（でも、あの娘は何者だ？/Nどこかで見たような気が……）/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kh... I understand. (But who was that girl? I feel like I've seen her somewhere...)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N（あの娘は何者だ？/Nどこかで見たような気が……）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Who was that girl? I feel like I've seen her somewhere...)",
+   "status": "done",
    "notes": ""
   }
  ]

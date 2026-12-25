@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさて、紗奈さんが療養所に/N来てくれなんて珍しいな。/N何だろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now then, it's not often that Sana-san asks me to come to the clinic. I wonder what it's about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nあ、新十郎様。/Nおまちしておりましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, Shinjuro-sama. I have been waiting for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nさあ、お父様がお待ちですわ。/N一緒に参りましょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come, my father is waiting. Shall we go in together?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N一緒に？！/Nだ、誰に会うって/Nいうんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Together?! Wh-who did you say we're going to see?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nもちろん、お父様ですわ。/N今日、一緒にお父様に会って/Nいただきたいのです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My father, of course. I would like you to meet him with me today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、それって……。/Nお父様ってたしか小石川一庵/N先生、のこと、ですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-you mean... By your father, you mean Doctor Ichian Koishikawa, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N当たり前じゃないですか。/N他にわたくしのお父様は/Nいませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But naturally. I have no other father.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0わたくしも準備がありますので/Nお待ち下さいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have some preparations to make as well, so please wait here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N小石川療養所へようこそ、/N新十郎様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Welcome to the Koishikawa Clinic, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあの、あのあの、その……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, um, um, well...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0な、なんで、一緒に一庵先生に/N会わなきゃ/Nいけないんですかああ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-why do we have to go and see Doctor Ichian togetherrr?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nだって、こういうときに/Nわたくしがいなくて/Nどうするっていうんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why, what would you do without me there at a time like this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそれはそうだけど……。/Nって、紗奈さん相手だと妙に/N納得させられてしまうなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I guess that's true... Wait, how come I always end up agreeing when it's Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でも、こういうことは/Nお互いもっと深く知り合って/Nから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But for something like this, we should get to know each other a lot better first...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0って、何いってるんだ僕は。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, what am I saying?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nもう、わたくしは新十郎様の/Nことなら何でもわかりますって/N言ったんですけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly. I did tell him that I know everything there is to know about you, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0どうしても、お父様が自分で/N診てみるまでは、納得できない/Nって言うものですから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But he simply insists that he won't be satisfied until he has had a look at you himself...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nまさかぁぁぁぁぁぁ。/N心の準備がぁぁぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It can't beeeee! I'm not readyyyyy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N覚悟をお決め下さい。/N新十郎様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please prepare yourself, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N『どうも、話を聞いたときから/Nいやな予感はしていたんだ/Nよなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "'I did have a bad feeling about this from the moment she asked me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0まさか/Nこんなことになるなんて……。/Nど、どうしよう？』/P",
-   "en": "",
-   "status": "todo",
+   "en": "But I never dreamed it'd come to this... Wh-what do I do?'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0よし、僕も男だ。/Nここまできたらやるしかない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'm a man, too. I've come this far, so I'll just have to do it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nあははっ、そんな固く/Nならなくても大丈夫ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, there is no need to be so stiff.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0さあ、お父様がお待ちですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come, my father is waiting.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それにしても、何をそんなに/N慌てていらっしゃるの/Nですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But tell me, what is it that has you in such a panic?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだって、そんな急な話で……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I mean, this is all so sudden...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nええ、わたくしも急なお話だと/N思ったのですが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I thought it was rather sudden myself...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0この次の御前試合に新十郎様が/N出られると言う話を/Nお父様にしたら……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I happened to tell my father that you will be in the next Shogun's Tournament, Shinjuro-sama...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0試合前の大事な時期に/N病気なんてしたら大変だから/N健康診断をしてやるって、/Nきかないんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and he said it would be dreadful if you fell ill at such an important time. He insists on giving you a check-up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そういうわけなので、是非/Nお父様にあってあげて下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that is how it is. Please do go and see my father.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎様の健康状態は/Nわたくしが一番わかって/Nおりますから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "After all, I am the one who knows the state of your health best, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nふーん、/N「健康診断ね」/N「なんだ、残念」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Ohhh... / \"A check-up, huh?\" / \"Oh, what a shame.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nはあ……。/Nけ、健康診断、ね。/Nふぁぁぁ、たすかったぁぁぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haah... A ch-check-up, huh? Phewww, I'm saaaved.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nあら、/Nどうしたんですか新十郎様。/N新十郎様ぁぁぁぁ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh dear, what is the matter, Shinjuro-sama? Shinjuro-samaaaa?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さんのきれいな姿に見とれ/Nちゃっただけですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was just captivated by how beautiful you look, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nまあ、新十郎様ったら……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, Shinjuro-sama, really...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0でも、その様子は普通じゃあり/Nません。入念に検査をさせて/Nいただきますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you are clearly not your usual self. I shall have to examine you very thoroughly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N『十年くらい寿命が縮まった/Nかも知れない……』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'I think that just took ten years off my life...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだ、そうだったのかあ。/N残念だなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, so that's all it was. What a shame.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それじゃあ、先生が会いたい、/Nってのは診察したいって事？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So when you said the doctor wanted to see me, you meant he wanted to examine me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそういうことになりますね。/Nなにかご不満でも？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I suppose that is what it comes to. Is there something you are unhappy with?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいやあ、/Nな、なんでもないです。/Nはい。こっちの勘違いです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, n-no, it's nothing. Really. I just got the wrong idea.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nどうしたんですか新十郎様。/Nそんなに顔を赤くしちゃって。/Nもしかして熱があるとか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is the matter, Shinjuro-sama? Your face is so red. Could it be that you have a fever?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さんのきれいな姿に見とれ/Nちゃっただけですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was just captivated by how beautiful you look, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nまあ、新十郎様ったら……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, Shinjuro-sama, really...",
+   "status": "done",
    "notes": ""
   }
  ]

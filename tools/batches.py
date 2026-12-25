@@ -515,7 +515,7 @@ def chapters(synopsis, out):
                 continue
             if jp_words(e):
                 seen.add(twin_key(e))
-                rows.append(f">> {entry_key(e)} | {speaker_of(e)} | {compose.jp_text(e)}\n   {e.get('en', '')}\n")
+                rows.append(f">> {entry_key(e)} | {speaker_of(e)} | {compose.jp_text(e)}\n   {compose.words(e)}\n")
         count = sum(r.startswith(">>") for r in rows)
         path.write_text("".join(rows) + f"## END - {count} entries\n", encoding="utf-8", newline="\n")
         placed |= {entry_key(e) for e in entries}

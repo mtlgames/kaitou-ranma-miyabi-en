@@ -11,8 +11,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/N失礼しますよ。/N新十郎殿はおられるかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me. Would Shinjuro-dono be at home?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、無尽堂さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Mujindo-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nいかがでしたかな。/N道場の運営は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And how are we faring? With the running of the dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまだ、何とも……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's too soon to say...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "でも、淑乃さんがいてくれる/Nので何とかなると思います。/N僕一人だけだったら、/Nどうなるかわかりませんけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But I've got Yoshino-san, so I think we'll manage somehow. If it were just me, who knows what would happen.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nはっはっはっはっは。/Nそれは結構。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha ha ha ha. Splendid.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "では、今月末から返済金額/N三十両を受け取りに参ります/Nので、よろしく。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then, starting at the end of this month, I shall come to collect your payment of thirty ryo. I look forward to it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-huh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nもし、仕事がなくて/Nお困りでしたら、店まで/Nいらっしゃってください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Should you ever find yourself short of work, please do come by my shop.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "仕事を紹介させていただきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall be glad to introduce you to a job.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-huh.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "無尽堂",
    "box": "dlg_frame",
    "jp": "#2＜無尽堂＞#0/Nそれでは、また。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Until next time, then.",
+   "status": "done",
    "notes": ""
   }
  ]

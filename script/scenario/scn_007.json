@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0昼下がりの表通り/P",
-   "en": "",
-   "status": "todo",
+   "en": "Early afternoon, on the main street",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおや、なんだろう？/N向こうの騒ぎは……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, what's going on? There's some kind of commotion over there...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nもー、なんなのよ。アンタ。/Nしつこい男は嫌いって/N言ってるじゃない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Geez, what is it with you? I told you, I hate men who can't take a hint!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_low",
    "jp": "#2＜アルフレッド＞#0/N気の強いところがますます/N好みです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Such spirit! That only makes you more charming.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0自分の意見を持った女性は/Nすばらしいと思います。/Nさあ、一緒にお団子屋に/N行きましょう……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A lady with opinions of her own is a wonderful thing. Come, let us go to the dumpling shop together...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nもー、全然人の言うことを/N聞いてなーい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Geeez, you're not listening to a word I say!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N『やれやれ、何か事件かと/N思えば……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Oh, for... And here I thought something serious was going on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "choice_low",
    "jp": "#0これは……/N助けるべきなんだろうか？』/N「止めにはいる」/N「ほおっておく」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... / Should I be helping her here?' / \"Step in and stop it\" / \"Leave them to it\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nちょっとちょっと、/N天下の往来で騒ぎを起こしちゃ、/Nみんなに迷惑ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on, hold on. If you make a scene in the middle of the street, you'll bother everybody.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0アルさんもナンパするなら/Nもっと風情のあるところで/Nお願いしますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Al-san, if you're going to sweet-talk people, please do it somewhere with a bit more atmosphere.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_low",
    "jp": "#2＜アルフレッド＞#0/Nそんなことを言われても……/P",
-   "en": "",
-   "status": "todo",
+   "en": "You may say that, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美しい女性を見かけて/N声をかけないのは礼儀に/N反します。/P",
-   "en": "",
-   "status": "todo",
+   "en": "to see a lovely lady and not greet her would be bad manners.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nとは言ってもねえ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, but still...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nあ、新十郎？/N新十郎じゃない！！/Nいいところに来てくれたわねっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinjuro? It's Shinjuro!! You came at just the right time!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0今日はね、/N新十郎と約束があるの！！/Nそれじゃ、またねー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "See, I've already got plans with Shinjuro today!! So, byeee!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_low",
    "jp": "#2＜アルフレッド＞#0/Nやれやれ、新十郎君も隅に/N置けないね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, well. Shinjuro-kun is quite the dark horse...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nふー、助かったわ、新十郎。/Nあんたもたまには/N役に立つじゃない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phew, you saved me, Shinjuro. Even you come in handy once in a while.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さすがに道場主さんの/N貫禄って違うわねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I guess a dojo master really does have that special air about him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとほほー、/Nそんなの全然ないん/Nだけどー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*... I don't have anything like that at all, though.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nま、いいわ。/Nお礼に今日はどこへでも/N遊びにつきあってあげるわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, never mind. To thank you, I'll go out and have fun with you today, anywhere you like.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nは、はあ。じゃないわよ。/Nこの小春様がつきあって/Nあげるって言うんだから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't you \"Uh, right\" me! The great Koharu is offering you her company, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さ、張り切っていきましょ。/Nどこ連れていってくれる？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, let's get going! Where are you gonna take me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nんむむむむ。/N結局そうなるのかぁぁぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hrmmmm. So this is how it ends up after aaall...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N『いやいや、まてまて。/N人の恋路を邪魔する者は云々、/Nってことわざもあるしなあ』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'No, no, wait a minute. There's that old saying about people who meddle in affairs of the heart...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N……だからぁ、いやだって/N言ってるじゃないのよお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I keep telling you, nooo! I don't want to!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nいえいえ、日本人の「いや」は/N否定の意味ではないと/N聞いていまーす。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, but I have heard that when the Japanese say \"no\", they are only being polite.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0さあ、いきましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come, let us be off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nだから、/N違うんだってばぁぁぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I said, that's not what it meeeans!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだか面白そうだなあ。/Nこのままほっておこう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This looks kind of fun. I'll just leave them to it.",
+   "status": "done",
    "notes": ""
   }
  ]

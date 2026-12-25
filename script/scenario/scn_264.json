@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0穂村武丸は、講釈師となった。/N新十郎や道場の面々の活躍を/N語らせれば、/N彼の右に出る者はいない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru Homura became a storyteller. When it comes to the exploits of Shinjuro and his dojo, no one tells them better.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0もっとも「講釈師、見てきた/Nような嘘をつき」という/Nぐらいで話の内容は/Nあまり信用しないほうがいい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then again, as the old verse goes, \"The storyteller lies as if he'd been there.\" It is best not to believe too much of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nその時、楯岡道場の新十郎、/N群がる敵をちぎっては投げ/Nちぎっては投げ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And then Shinjuro of the Tateoka Dojo grabbed the swarmin' foes and flung 'em left, and flung 'em right...",
+   "status": "done",
    "notes": ""
   }
  ]

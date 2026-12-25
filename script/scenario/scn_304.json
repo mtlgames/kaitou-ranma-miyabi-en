@@ -11,8 +11,8 @@
    "speaker": "御影真幌",
    "box": "dlg_start",
    "jp": "#2＜御影真幌＞#0/Nやぁ。新十郎君。/Nどうしたんだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello there, Shinjuro-kun. What brings you here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_start",
    "jp": "#3＜楯岡新十郎＞#0/N今日は、/Nお手合わせ願います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd like to ask you for a match today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "御影真幌",
    "box": "dlg_start",
    "jp": "#2＜御影真幌＞#0/Nかまわないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't mind at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "御影真幌",
    "box": "dlg_tall",
    "jp": "#2＜御影真幌＞#0/N強いね。新十郎君は。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You really are strong, Shinjuro-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "御影真幌",
    "box": "dlg_tall",
    "jp": "#2＜御影真幌＞#0/Nいい勝負だったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That was a good match.",
+   "status": "done",
    "notes": ""
   }
  ]

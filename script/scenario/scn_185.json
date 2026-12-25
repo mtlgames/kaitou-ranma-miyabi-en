@@ -11,8 +11,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N新十郎～！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjurooo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、小春……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Koharu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nねえねえ、最近何か面白い事/Nない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey, has anything fun happened lately?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ここんとこ、毎日がなんと/Nな～く過ぎてっちゃってさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "These days, every day just sooort of drifts on by, you know?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんとな～く？/N毎日あんなに騒々しく/N過ごしてるのに？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sooort of drifts by? When you make such a racket every single day?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N騒々しくとは失礼ね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A racket!? How rude!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N…………。/Nあのさあ小春……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "... Say, Koharu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N何よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nたまには物思いにふける事とか/N無いの？/N恋わずらいとかで……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't you ever get lost in thought once in a while? Like, from being lovesick or something...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N恋わずらい……？/Nそう言えば、むか～しに/Nそういうのもあったかな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Lovesick...? Now that you mention it, maybe there was something like that, looong ago...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ！ホント、それ！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What!? Seriously!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N何よ！/Nその、珍獣でも見るような/N目は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey! What's with that look, like you've just seen some rare beast?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだって想像も出来ない事だから/N……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I can't even imagine it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nも～、そんなの女の子だったら/Nあたりまえの事でしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Geez, it's perfectly normal for a girl, you know!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でもまあ……、/Nすっごく昔の事なんだけど/Nね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But, well... it was a reeeally long time ago...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえ、昔ってどれくらい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? How long ago is that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N五、六年前の事かな……。/Nほんとに小さい頃の話/Nなんだけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Five or six years, I guess... I was still really little.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0参勤交代のおかげで、/Nあたしって小さい頃から、/N本国よりも江戸屋敷に居る事の/N方が多かったんだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You know how the lords have to take turns living in Edo? So ever since I was little, I've been at our Edo mansion more than back home...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nっていうか、たまに藤城の本家/Nに戻っても直ぐ帰って来ちゃっ/Nたよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "More like, whenever you did go back to the Fujishiro family home, you'd come straight back here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nだって、お城って物凄く/N退屈な所なんだもん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, castles are just sooo boring...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0も～う、いつ帰れるか、/Nそれだけが待ちどおしくっ/Nて……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Geeez, all I could ever think about was when I'd get to come back...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でもね……。/N一度だけ、/Nそうじゃなかった事が/Nあったの……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But, you know... Just once, there was a time when it wasn't like that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nと言うと？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you mean?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N五、六年前に本国のお城に/N戻った時の事なんだけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It was when I went back to the castle at home, five or six years ago...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0元服したばかりの家臣の息子が/Nわたしの遊び相手を/N仰せつかったのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A retainer's son, who'd only just come of age, was ordered to be my playmate.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nふ～ん……。/N『大変だったろうな、/Nその人……』/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh... 'He must've had a rough time of it, the poor fellow...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nお手玉とか、かるた取りとか/Nつまんない事やらされるのかなあ/Nって、思ってたんだけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "I figured I'd be stuck with something dull, like beanbags or card games,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その若侍さんが/Nとっても話せる人で、/N城を抜け出して、二人して/N馬で遠出したの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but that young samurai turned out to be really easy to talk to. We sneaked out of the castle and went for a long ride, just us two.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそれって、お父さんの許可を/N得ての事だよね……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You did have your father's permission for that, right...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nううん。　当然、内緒。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nope. It was a secret, of course.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは……はぁ……。/N『恐ろしい事する人も/N居たもんだ……』/P",
-   "en": "",
-   "status": "todo",
+   "en": "O-Oh... 'There really are people who do terrifying things...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nあんなに遠くまで馬で走ったの/Nは、初めてだったなぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd never ridden so far on a horse before...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0私が無邪気に喜んでると、/Nその人ね……、優しく頭を/N撫でてくれたの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was so happy, just like a little kid, and he... he patted me on the head, really gently.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N『城は大騒ぎだったろうな。/N下手したら謀反騒ぎだよ』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'The castle must've been in an uproar. One wrong move and they'd have called it a rebellion.'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N城の人たちって、わたしに小言/Nを言う人は一杯いたけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "There were plenty of people at the castle who'd lecture me,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0わたしの言う事を/N聞いてくれる人って/Nほとんどいなかったの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but hardly anybody who'd listen to what I had to say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N『なんか、御家来衆の気持ちが/N解るような気がする……』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'I feel like I kind of understand those retainers...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nけど、あの若侍さんだけは、/N私が思ってる事を良く/N聞いてくれてね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But that young samurai was different. He really listened to what I was thinking...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それでね。/N「己の身分に縛られずに、自由/Nに生きるのも一つの生き方だ」/Nって事を教えてくれたの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And, you know, he taught me this. \"To live freely, not bound by your rank, is one way to live, too.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N『よ、余計な事を……』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'H-He just had to go and say that...'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nでも、その後が大変だったの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But it was awful after that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0若侍さんは蟄居の身に/Nなっちゃったし、/N私もしばらく城から出して/Nもらえなくなっちゃうし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The young samurai was confined to his house, and they wouldn't let me out of the castle for ages, either...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nその人って、/Nその後どうなったの……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So what happened to him after that...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N叛意は無いって事で、/N軽い処罰だけで/N済んだんだけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They decided he hadn't meant any treason, so he got off with a light punishment.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その後出奔して/N武芸者になっちゃったの……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But after that, he ran away and became a wandering martial artist...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N「身分に縛られずに自由に生き/Nる道」を自ら選んじゃったわけ/Nか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So he chose that way for himself, \"to live freely, not bound by your rank\"...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあれからしばらくは、/Nすっごく落ち込んじゃった/Nなぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was sooo down for a while after that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今度会ったら/Nどんな事を話そうかなって、/Nすっごく楽しみにしてたのに。/N別れの一言も無しに……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd been looking forward to it so much, thinking of all the things I'd tell him next time. And he left without even a goodbye...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん・・・、/N「ずいぶんと一方的だね」/N「とっても小春らしいね」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... / \"That's pretty one-sided\" / \"That's so like you, Koharu\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nでも、まあ……、ずいぶんと一/N方的な恋わずらいだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still, well... that's a pretty one-sided kind of lovesick.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nえ～っ！　なんでよぉ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat!? How come!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N歳が離れ過ぎてるし、/P",
-   "en": "",
-   "status": "todo",
+   "en": "He was way too old for you,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だいたい相手は小春の事を/N何とも思ってなかったんじゃ/Nないの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "and anyway, he probably didn't think of you that way, did he, Koharu?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nいいのよ！/N恋なんて最初は一方的な/Nもんなんだから！/P",
-   "en": "",
-   "status": "todo",
+   "en": "So what!? Love's always one-sided at first!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなもんかなぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wonder if that's how it works...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそう言う新十郎は、/N誰かに一途になった事とか/Nあんの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What about you, Shinjuro? Have you ever had eyes for just one person?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あはっ、/Nそう言う柄じゃ無いかぁ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aha, I guess you're not the type, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nな……なんだ、そんな事……/N僕だって、少しぐらいは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What, that's... Even I've had, you know, a little...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nなに赤くなって/N訳わかんない事言ってんのよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What are you going all red and talking nonsense for!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0新十郎こそ、恋わずらいでも/Nしないと、男を磨けないわよ！/Nあははっ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're the one who needs to get lovesick, Shinjuro! You'll never be much of a man otherwise! Ah ha ha...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこ……小春！/Nう～ん、でも図星だな……。/N「一途に誰かを想う」か。/P",
-   "en": "",
-   "status": "todo",
+   "en": "K-Koharu! Hmm, but she's got me there... \"Eyes for just one person,\" huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだか、とっても小春らしい/N恋わずらいだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You know, that's a very Koharu way to be lovesick.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあたしらしい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A very me way?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいや、その時のお城の大騒ぎを/N想像すると、凄く小春に相応し/Nい色恋沙汰に思えてきてさ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, when I picture that uproar at the castle, it just seems like the perfect love story for you, Koharu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nえ……なんで？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh...? How come?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだって普通は、単なる片思いで/Nそこまでの騒動にはならないじ/Nゃない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I mean, a simple crush doesn't normally cause that much trouble, does it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0いや、さすが小春だなって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's our Koharu for you, I thought.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそれって、誉めてるの？/Nなんか馬鹿にされてるみたい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that a compliment? I kinda feel like you're making fun of me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいやいや、/Nほんと凄いなって思って。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, no, I really do think it's amazing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nはぁ……なんか、あの人の事を/N思い出したら、胸が熱くなって/Nきちゃった……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*... Thinking about him again's got my heart all warm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ああいう運命の出会いと、/N国を一つ傾けるような恋愛を/N経験したいなぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A fated meeting like that, and a romance that could bring down a whole country... I want one of those...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんか物騒な事を言っちゃって/N……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now she's saying something dangerous...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0小春は誰かを好きになったら/N本当に凄く一途に尽くすん/Nだろうなぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If Koharu ever fell for somebody, I bet she'd be really, truly devoted to him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0まあ、尽くされた方は色々大変/Nかもしれないけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, it might be pretty rough on the one she's devoted to...",
+   "status": "done",
    "notes": ""
   }
  ]

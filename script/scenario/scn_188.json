@@ -11,8 +11,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあ、新十郎みっけ！/Nもう、遅いよ新十郎。/Nいつまで待たせる気？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, found you, Shinjuro! Geez, you're late! How long were you going to make me wait?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nごめんごめん。人混みがすごく/Nて、小春がなかなか見つからな/Nかったもんで……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, sorry. The crowd was so thick, I had a hard time finding you, Koharu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあ、ひっどーい！/Nどーせ、あたしは背が低い/Nですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, that's meeean! Fine, so I'm short!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこ、困ったな。ねえ小春、せっ/Nかくお祭りに来たんだし、機嫌/Nを直してよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "O-Oh, dear. Come on, Koharu, we came all the way to the festival, so cheer up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそうねー。夜店でいろいろと/N買ってくれたら、/N許してあげてもいいかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's seee. If you buy me lots of things at the stalls, maybe I'll forgive you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやれやれ、しかたない……。/N何が欲しいんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief, I guess I've got no choice... What do you want?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nやったー！　じゃあね、まずは/Nあんず飴にカルメ焼きでしょ。/Nお面に金魚すくいに……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yaaay! Let's see, first an apricot candy and a honeycomb toffee! Then a mask, and goldfish scooping...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとほほ……おこづかい少ないの/Nに、派手にやってくれるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*... I don't get much allowance, and she's really going to town with it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nイカ焼きも美味しかったし、/Nイチゴ水も冷たくって最高！/Nふう、もうおなか一杯よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The grilled squid was yummy, and the strawberry water was so nice and cold! Phew, I'm stuffed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、あんまりだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-This is too cruel...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nちょーっと飛ばし過ぎたかな。/Nごめん、新十郎。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guess I got a liiittle carried away. Sorry, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nアハハ、その格好で言われちゃ/Nな……。怒るに怒れないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha ha, when you say it dressed like that... I can't get mad even if I want to.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nあ、そうだ、最後に/N一つだけお願いが/Nあるのよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that's right! There's just one last thing I want to ask for...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ！？/N「最後に買いたい物って？」/N「もう無理、お金が無いよお」&060",
-   "en": "",
-   "status": "todo",
+   "en": "What!? / \"One last thing to buy? What is it?\" / \"I can't, I'm out of money!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ！？/Nそんなこといわれても……/Nもう無理、お金が無いよお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What!? Even if you ask me that... I can't, I'm out of money!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nえ？　もう、お金ないの？/Nあーん、あたしの馬鹿ァ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? You're out of money already? Waaah, I'm such an idiot!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nなにが欲しかったのさ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What was it you wanted?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nうっ、つまり、それは……/N今夜の記念になるようなもの。/Nかんざしとか櫛とかさ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Urk, well, you see... something to remember tonight by. Like a hairpin, or a comb...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ほら、お芝居なんかで、夜店で/N男の人が恋人に買ってあげたり/Nするじゃない。/Nあーゆーやつよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You know, like in plays, when the man buys something for his sweetheart at a night stall. That kind of thing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそりゃ、僕だって/N買ってあげたいけどさ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I'd like to buy you one, too, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nあたしがいけなかったの。/N貧乏な新十郎に/Nおごらせたから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's my fault. I made poor, penniless Shinjuro treat me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N「貧乏な」は、よけいだい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You could've left out the \"poor, penniless\" part.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nいいわ、じゃあ、あたしが/N新十郎に何か買ってあげるね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, then I'll buy something for you, Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nえーと、これなんかどーお？/N刀の鍔（つば）……新十郎の、/Nボロボロだったでしょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, how about this one? A sword guard... Yours was all battered, wasn't it, Shinjuro?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nう、うん。まあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yeah. I guess...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nくださいな。/Nはい、新十郎にあげる。/N安物だけど、大事にしてね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll take this, please! Here, it's for you, Shinjuro. It's cheap, but take good care of it, all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nもちろん。御前試合でも心強い/Nお守りになるよきっと。/Nありがと、小春……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course I will. I'm sure it'll be a powerful charm at the Shogun's Tournament, too. Thanks, Koharu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nなーんか逆だけど……。/Nうふっ、ま、いっか！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Feels kinda backwards, though... Hee hee, oh, well!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ！？/N最後に買いたい物って？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What!? One last thing to buy? What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nつまりね、えーと……今夜の/N記念になるようなもの……。/Nかんざしとか櫛とか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you see, um... something to remember tonight by... Like a hairpin, or a comb.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ほら、お芝居なんかで男の人が/N恋人に買ってあげるじゃない。/Nあーゆーやつよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You know, like in plays, when the man buys something for his sweetheart. That kind of thing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N早く言ってくれればいいのに。/Nもうお金があんまりなくて……/N高いのは無理だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You should've said so sooner. I don't have much money left... so nothing expensive.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N安くたっていいの。/N「新十郎が買ってくれた」って/Nことが重要なのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't care if it's cheap. What matters is that you bought it for me, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nかんざしね……じゃ、蝶々の絵/Nの、これなんかどうかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A hairpin, huh... Then how about this one, with the picture of a butterfly?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nルリシジミの模様ね……へえ、/N可愛い。どーお？　似合う？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's a little blue butterfly... Ooh, it's cute. Sooo? Does it suit me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうん。とっても似合ってるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. It really suits you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nうふっ、ありがと、新十郎！/N大事に大事にするからね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hee hee, thank you, Shinjuro! I'll treasure it forever and ever!",
+   "status": "done",
    "notes": ""
   }
  ]

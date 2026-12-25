@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、美人番付の最終結果/N……どうでした？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, the final results of the Beauty Contest... How did it go?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nご・う・か・く……！/Nうふふっ、/N優勝してしまいました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I... have... passed...! Heh heh heh, I won the contest.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0表彰式には、新十郎さんも/N一緒に来てくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please come with me to the award ceremony, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、/N優勝おめでとうございます。/Nご感想は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Congratulations on winning, Yoshino-san. How do you feel?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N私が江戸一番の美人だなんて、/N嬉しいような怖いような、/N不思議な気持ちよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To think that I am the greatest beauty in Edo... I am happy, and a little afraid. It is a strange feeling.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0僕は『江戸娘』って/N淑乃さんのためにあるような/N言葉だと思いますけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I think the words 'daughter of Edo' were made just for you, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nそ、そうかしら……？/Nいやだ、新十郎さんたら。/P",
-   "en": "",
-   "status": "todo",
+   "en": "D-Do you think so...? Oh, stop it, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その気にさせないで/Nくださいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please, you will have me believing it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだって、/N本当に優勝したんだから、/Nいいじゃありませんか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong with that? You really did win, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N私は、この噂で楯岡道場が/N評判になってくれれば……と/N思っただけですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I only thought that perhaps the talk would make a name for the Tateoka Dojo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N美人番付で優勝した美女が/N指南してくれる道場……か。/N門弟が集まりそうですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A dojo where the winner of the Beauty Contest teaches you herself... That ought to bring in students.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nでしょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Would it not?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nまあ、不純な動機の人は、/Nみんな淑乃さんが/N追い出しちゃいそうだけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I bet you'd throw out anyone with impure motives, though, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san!",
+   "status": "done",
    "notes": ""
   }
  ]

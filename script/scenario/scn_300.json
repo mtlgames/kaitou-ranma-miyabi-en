@@ -11,8 +11,8 @@
    "speaker": "鬼塚吾平",
    "box": "dlg_start",
    "jp": "#2＜鬼塚吾平＞#0/N何だ、/N楯岡の小僧ではないか。/N何しに来た？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's this? The Tateoka brat? What are you here for?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_start",
    "jp": "#3＜楯岡新十郎＞#0/N手合わせを願います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd like a match with you, please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "鬼塚吾平",
    "box": "dlg_start",
    "jp": "#2＜鬼塚吾平＞#0/Nいいだろう。かかってこい/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fine by me. Come at me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "鬼塚吾平",
    "box": "dlg_tall",
    "jp": "#2＜鬼塚吾平＞#0/Nなかなかやるではないか。/N今日はそういうことに/Nしてやろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're pretty good. For today, I'll let you have it that way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "鬼塚吾平",
    "box": "dlg_tall",
    "jp": "#2＜鬼塚吾平＞#0/Nまたくるとよい。/Nいつでも胸を貸してやろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come again. I'll let you test yourself against me any time.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さん、/N美人番付の最終審査/Nどうでした……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san, how did the last round of the Beauty Contest go...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N当たり前のこと聞かないの。/N優勝に決まってんじゃないか。/Nさてと、出かけないと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't ask what ya already know. I won, of course! Now then, I gotta get goin'.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえ、どこへ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Going where?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N知りたきゃ、ついといで。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If ya wanna know, come along.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nとまあ、こういうわけ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And, well, there ya have it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nど、どういうわけですかッ！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-there I have WHAT!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nせっかくだから、/N審査で着た水練姿で浮世絵に/Nしてもらおうと思ってさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I figured, why not have 'em do the print of me in the swimmin' outfit I wore for the judges?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N色気がどうとか言ってたのは、/Nその格好のことだったのか！/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that's what you meant by all that talk about charm! That outfit!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nなに言ってんのさ、あたいは、/N「さわやかなお色気で悪をく/Nじく」が身上の美憐さんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What're ya on about? \"Crushin' evil with good clean charm!\" That's what Miren-san here is all about.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0なーんて、実のところは、/N暑くってたまんなかっただけ/Nなんだけどさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just kiddin'. Truth is, I was so hot I couldn't stand it, that's all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだからって、だめです！/N美人画どころじゃないですよ！/N公衆の面前で……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Even so, you can't! Forget the portrait! Not with the whole town watching...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nわかった、わかった。/Nこれからはこういう格好は/N新の字の前だけにするよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, all right. From now on I'll save the silly getups for you, Shinny.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nな、なんてこと言うんです。/Nそうじゃなくて、/N僕が言いたいのはですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-what are you saying!? No, that's not it. What I'm trying to tell you is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nひゃはは！　赤くなっちゃって/N可愛いねえ。新の字は。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hahaha! Look at ya, red as a beet! You're a cute one, Shinny.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだめだこりゃ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's hopeless...",
+   "status": "done",
    "notes": ""
   }
  ]

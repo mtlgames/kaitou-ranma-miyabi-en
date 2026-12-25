@@ -11,8 +11,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nよかったですね、/N今夜は快晴で風力０、/P",
-   "en": "",
-   "status": "todo",
+   "en": "How fortunate. The sky is clear tonight, with a wind force of zero,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0気温も平年並と/N絶好の花火日和ですもの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and the temperature is normal for the season. It is perfect weather for fireworks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、そうですね。/N（風力０って何？）/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-yes, it is. (What's a wind force of zero?)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N風が凪いだから、/Nきっと花火師のみなさんも、/Nホッとしていますわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The wind has dropped, so I am sure the firework makers are all relieved.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあのう、紗奈さん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, Sana-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nいけない、/N警備のお仕事中でしたわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh dear. We are on guard duty, aren't we?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nちょっと花火見物するくらい、/N構わないですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't think anyone will mind if we watch the fireworks a little.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nふふっ、ではお言葉に甘えて/Nしまおうかしら。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, then perhaps I shall take you up on that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0打ち上げの現場を/N見に行きたいんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I would like to go and see where they are launched.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0警備のお役目なら、/Nそばに行けると思って、/N楽しみにしていたもの/Nですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I thought that, as guards, we would be able to get close, so I have been looking forward to it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうしてまたそんなとこへ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why would you want to go there, of all places?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N花火の作り方を調べたことが/Nあるんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I once did some research into how fireworks are made.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0炎の色って薬の調合で/N出してるんですよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The colors of the flames are produced by mixing chemicals, you see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nふーん・・・。/N「近寄ると危険ですよ」/N「薬で色をつけるのですか？」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Hmmm... / \"It's dangerous to get too close.\" / \"They color them with chemicals?\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nキャッ！/Nはあ……なんて大きな音……/N驚きました……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eek! Haah... What a loud noise... That gave me a fright...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nさ、紗奈さん……/Nだ、大丈夫ですか！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "S-Sana-san... A-are you all right!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nすっ、すみません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-I'm sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0思わず、しがみついてしまって/N申しわけありません、/N新十郎様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I clung to you without thinking. Please forgive me, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいいえ、とんでもない。/N僕もびっくりしました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, no, not at all. It startled me, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0（花火じゃなく/N紗奈さんにね！）。/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Not the fireworks. Sana-san did!)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nあの……わたくし、/N手が震えてしまって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um... I'm afraid my hands won't stop trembling...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0もうしばらくこうしていて/Nよろしいですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "May I stay like this for a little while longer?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N大歓迎……じゃなかった、/N構いませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd love that... I mean, I don't mind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0さ、次の発射の前に/N引き上げましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, let's get away from here before the next launch.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nはい……新十郎様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N炎色反応といって、/N金属や薬品には鮮やかな色で/N燃えるものがあるんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is called a flame reaction. Certain metals and chemicals burn in vivid colors.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それに……。/Nほら、あの火の粉の形も、/N計算して火薬が配置されている/Nからできるんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And also... Look, even the shape of those sparks is possible only because the powder is placed by calculation.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0なんて幻想的な/N炎色反応なの……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a fantastical flame reaction...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N炎色……なんですって？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Flame... what was that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nああ、すみません。/Nつい夢中になってしまって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I am sorry. I got quite carried away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあやまることありませんよ。/N紗奈さんの探究心に/N感心してたんですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There's nothing to apologize for. I was just admiring your spirit of inquiry, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N探求だなんて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Inquiry? Hardly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0わたくし、/N何かに興味を持つと、/Nそれに夢中になって/Nしまうだけで……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is only that when something interests me, I become completely absorbed in it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nううむ、ってことは紗奈さん、/N僕には興味ないのかなあ……/Nちょっと残念。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, so does that mean I don't interest you, Sana-san...? That's a bit of a shame.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様？/Nいかがなさいました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama? Is something the matter?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nな、なんでもありませんよ。/Nさあ、警備に戻りましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-no, it's nothing. Come on, let's get back to our guard duty.",
+   "status": "done",
    "notes": ""
   }
  ]

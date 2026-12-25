@@ -11,8 +11,8 @@
    "speaker": "瓦版屋",
    "box": "dlg_start",
    "jp": "#2＜瓦版屋＞#0/Nやぁ、新十郎さん。/N調子はどうだい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey there, Shinjuro-san. How's it going?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "瓦版屋",
    "box": "dlg_start",
    "jp": "#2＜瓦版屋＞#0/Nん？　帰るのかい？",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? You're off?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "瓦版屋",
    "box": "dlg_start",
    "jp": "#2＜瓦版屋＞#0/Nうちの仕事は新十郎さんには、/N無理だよ。/Nやめておきな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Our work's beyond you, Shinjuro-san. You'd better give it a miss.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "瓦版屋",
    "box": "dlg_start",
    "jp": "#2＜瓦版屋＞#0/Nもうないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nope, nothing left.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "瓦版屋",
    "box": "dlg_start",
    "jp": "#2＜瓦版屋＞#0/Nそっか、/Nじゃあ、ひとつ、/N頼まれてくれるかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh yeah? Then could you do one little job for me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "瓦版屋",
    "box": "dlg_start",
    "jp": "#2＜瓦版屋＞#0/Nよろしく頼むよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm counting on you!",
+   "status": "done",
    "notes": ""
   }
  ]

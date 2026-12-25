@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、真壁さん。/N最終審査どうでした？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Makabe-san. How was the final round?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N優勝したよ。/N浮世絵を描くそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I won. They will draw a print.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そこで、新十郎殿……/N頼みがある。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so, Shinjuro-dono... I have a request.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい、なんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, what is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N稽古をしてもらえないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Will you practice with me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nかまいませんけど……、/Nああ、稽古の様子を絵に/Nするんですね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't mind, but... Oh, you'll have them draw us practicing, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nそのようなものだ、参るぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Something like that. Here I come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/Nいい汗をかいた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A good sweat.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nふう、やっぱり真夏の稽古は/Nバテますねえ……あっ、まさか/N汗をかくために稽古を？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phew, practice in midsummer really wears you out... Ah! Did you want to practice just to work up a sweat?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/Nふっ、活人剣はいいな、/N新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh. The Life-Giving Sword is a fine thing, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0拙者が日の当たる場所に/N出ようとは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To think that I would step out into the light...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N真壁さんには意義のある/N優勝でしたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Winning really meant something for you, Makabe-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0どうです、江戸中の評判に/Nなった感想は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So, how does it feel to be the talk of all Edo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/N素性が知れると、/N命を狙われることがふえるかも/N知れんな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "With my identity known, more men may come for my life.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nええっ！/Nまずいじゃないですか！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What!? But that's terrible!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/Nかまわん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do not mind...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0生き方を変えるには、/Nそれなりの代償がともなう/Nものだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A man who changes his life must pay for it.",
+   "status": "done",
    "notes": ""
   }
  ]

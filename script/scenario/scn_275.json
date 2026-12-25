@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0麗琳は、/N本場中国仕込みの雑技の/N興業を始めた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin started up an acrobatic show, with skills learned in China itself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0観客たちは彼女の演舞や/N綱渡りに目を丸くし、/N喝采を送っている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The audience watches her dances and her tightrope walking wide-eyed, and gives her thunderous applause.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N麗琳の芸なんて、まだまだ初歩/Nなんだけどな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But Reirin's tricks are still only the basics!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0中国にはもっと凄い人、/Nいっぱいいるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There are lots of people in China who are much more amazing.",
+   "status": "done",
    "notes": ""
   }
  ]

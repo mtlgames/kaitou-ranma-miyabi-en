@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0養生所で働く/N美人女医・小石川紗奈は、/Nいつしか/N江戸中の評判となった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana Koishikawa, the beautiful lady doctor of the clinic, was before long the talk of all Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0彼女の錦絵は飛ぶように売れ、/N養生所には彼女目当てに/N仮病患者が押し掛ける/Nという騒ぎ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Her color prints sell like hot cakes, and the clinic is in an uproar, mobbed by fake patients who come only to see her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0紗奈は、町を歩けば一筆を/N求められるという毎日である。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana cannot walk through town these days without being begged for an autograph.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nみなさん、/Nひいきにしてくださるのは/N嬉しいんですけど……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone, I am very happy to have your support, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0本当の患者さんや/N他の先生の迷惑になりますので/N仮病で来るのは/Nやめてくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is a great trouble to the real patients and the other doctors, so please do not come here if you are only pretending to be ill.",
+   "status": "done",
    "notes": ""
   }
  ]

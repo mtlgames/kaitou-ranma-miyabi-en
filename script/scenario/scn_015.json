@@ -11,8 +11,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nどうですか、具合の方は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And how are you feeling?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nええ、おかげで/Nもうばっちり復調しました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Great! Thanks to you, I've made a full recovery.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nまあ、それはよかったですわ。/Nでは、もうお薬もお出し/Nしなくてもよいようですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, I am so glad. Then it seems there is no need to give you any more medicine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこれ以上、薬飲んで休んで/Nなんていたら体力が有り/N余っちゃって大変ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I take any more medicine and lie around any longer, I won't know what to do with all my energy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nうふふっ、そのようですわね。/Nそれで……今日はひとつ/Nお願いがあって参りましたの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heehee, so I see. As it happens... I came today because I have a favor to ask of you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい。なんでしょう。/N急に改まって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes? What is it? You sound so formal all of a sudden.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nわたくしをこの道場で/N修行させて下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please allow me to train at this dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "H-Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N最近、江戸も物騒ですから/N護身術を学ぼうと思っていた/Nところだったんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Edo has become so unsafe lately that I was just thinking of learning self-defense.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそれに道場の道場主さんの所に/N往診に来るなんて/N滅多にないことですし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, it is not every day that I am called to the bedside of a dojo master.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0これもなにかの縁だと思います。/Nわたくしにも剣術を/N教えて下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I believe it must be fate. Please teach me swordsmanship as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……と、いうわけで今度から/Nここで一緒に修行をすることに/Nなった小石川紗奈さんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...And so, this is Sana Koishikawa-san, who'll be training here with us from now on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0仲良くやってもらいたいと/Nおもうんだけどー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm hoping you'll all get along with her, sooo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N今度はお医者さんかぁ。/Nひょっとすると重宝するかもね。/Nみんな生傷絶えないし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A doctor this time, huh? That might come in pretty handy. We're always covered in cuts and scrapes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nはい、/Nよろしくお願いいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I am very pleased to meet you all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nま、アンタが入ってくれるなら/N誰かがまた料理を作り始めても/N平気だろうね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, with you around, I guess we'll live even if somebody starts cookin' again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあ、あのあの……ごめんなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "U-Um, well... I am so sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0私がうっかりしていた/Nばっかりに新十郎さんを/Nひどい目に遭わせてしまって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Because of my carelessness, Shinjuro-san had to go through something dreadful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nま、そうだけど……/N淑乃さんも今度からは/N気をつけてよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, that's true, but... just be careful from now on, Yoshino-san, all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でもなんだか、逆に体力が/Nついた気がするよ。/N紗奈さんにもらった/N薬のおかげかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you know, I actually feel stronger than before. Maybe it's the medicine Sana-san gave me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nあはっ、そうかもしれませんわ。/Nちょっと実験して南蛮渡来の/N秘薬を入れてみましたの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, perhaps it is! I tried a little experiment and added a secret remedy from overseas.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0効果があったようで、/Nわたくしもうれしいです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems to have worked, and I could not be more pleased.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N実験、ですか。/N……うまくいったから/Nよかったようなものの……/P",
-   "en": "",
-   "status": "todo",
+   "en": "An experiment, huh... It's a good thing it went well, but what if it hadn't...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N何かおっしゃいました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did you say something?",
+   "status": "done",
    "notes": ""
   }
  ]

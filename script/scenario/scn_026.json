@@ -11,8 +11,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nなんだい、話って言うのは？/N僕は君たちみたいな/N外国人には用はないんだがな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So, what did you want to talk about? I have no business with foreigners like you, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nふっ、そう邪険にしないでくれ。/N君たちは「巳鎚」を/N捜しているんだろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, don't be so cold. You people are looking for \"Mizuchi\", aren't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも、どこにあるのか/Nわからない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you don't know where it is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N貴様、なぜそれを！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You... How do you know that?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nふっ、だいたい君たちの/N行動を見ていれば察しは/Nつくよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh. Anyone who watches what you people do can work it out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0アレは人の目に付くような所/Nには置かれてはいないさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That thing isn't kept anywhere people would lay eyes on it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0魔道にたけた仲間もいる/N君たちのことだ。/Nすぐに見つけ/Nだしているはずだろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You have a friend well versed in sorcery. You should have found it in no time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だが、簡単に見つかると思った/Nアレの行方はようとして/N知れない……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And yet the thing you thought would be so easy to find is nowhere to be seen...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N貴様も巳鎚を狙っているのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you after Mizuchi as well?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nああ、東洋の刀剣類は/N本国では高値で売れるからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Eastern swords fetch a high price back home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それが、魔王信長の使った/Nものとなれば、ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All the more so if it's one used by Nobunaga, the Demon King.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0君たちは狙っているんだろ。/N奴の首を。そしてそのために/N巳鎚を捜している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're after that man's head, aren't you? And that's why you're looking for Mizuchi.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0おれたちも、そうなることを/N願っている者の一人なのさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We happen to be among those who hope you succeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nそこまで知っているのか……。/N食えんな、貴様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So you know even that... You're a sly one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nま、東インド会社の情報網を/Nなめない方がいいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you'd best not underestimate the East India Company's sources.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0御影君、それとも……昔の/N名前で呼んだ方がよかったかな。/Nこれがばれると、君は江戸に/N居られなくなるんだろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-kun... Or should I use your old name? If that got out, you couldn't stay in Edo, could you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N何が目的だ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it you want...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nおれたちはこの国が/Nどうなろうと知ったことでは/Nない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What becomes of this country is no concern of ours.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ただ、巳鎚が欲しいだけさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We just want Mizuchi.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だが、おれたちは魔法とかは/Nてんで弱くてね。/N丹念に文献を調べるくらいしか/Nできないんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But we're hopeless when it comes to magic. The most we can do is comb through old documents.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0いいヒントをやろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me give you a good hint.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0埋め立てられ/N計画設計された江戸は、/N実はある意図に基づいて建設/Nされている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Edo was built to a plan, on reclaimed land. And there was a certain purpose behind that plan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0「フースイ」といったかね。/N東洋の魔法の一種らしいが。/Nこれにより魔剣は巧妙に人目に/N触れぬよう隠されてるようだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "\"Feng shui\", I believe you call it. Some Eastern magic. It keeps the demon sword cleverly out of sight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N風水……か。/Nそこまで知っていて、なぜ、/N自分たちで手を下さない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Feng shui... If you know that much, why not do the deed yourselves?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nふっ、おれたちは外国人だ。/Nこの江戸で動き回れば絶対に/N目立ってしまう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, we're foreigners. If we went poking around Edo, we'd be bound to stand out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それに、サテラやグレッグが/Nどう思っているか知らないが、/Nおれは君たちの計画には興味が/Nない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, I can't speak for Satella or Greg, but I have no interest in your plans.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ただアレを持ち帰りたい/Nだけだ。君たちも目的が達せ/Nられれば巳鎚には用がないの/Nだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I only want to take that thing home. Once you've done what you set out to do, you won't need Mizuchi, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nふふっ、それはどうかな？/Nでも、面白い話を聞かせて/Nもらってよかった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heheh, I wonder about that. Still, I'm glad to have heard such an interesting story.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0収穫がなければ君を/N切り捨てていこうと思って/Nいたところだからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If it had been a waste of my time, I was thinking of cutting you down before I left, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/N健闘を祈るよ。御影君。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good luck to you, Mikage-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N言われるまでもない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I hardly need you to tell me that.",
+   "status": "done",
    "notes": ""
   }
  ]

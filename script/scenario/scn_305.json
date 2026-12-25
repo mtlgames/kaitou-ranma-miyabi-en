@@ -11,8 +11,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nいらっしゃいませ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Welcome to Seiyodo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nもう、ご用はありませんか？",
-   "en": "",
-   "status": "todo",
+   "en": "Will there be nothing else?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nはい、/Nどれにいたしましょう/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, which one would you like?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nこれにいたしますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Will you take this one?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nありがとうこざいます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nお金が足りませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's not enough money, I'm afraid.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/N道具置き場がいっぱいですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm afraid your storage is full.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nどれを引き取りましょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Which item shall I take off your hands?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nこちらでよろしいですね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is the one, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nありがとうございました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you for your business.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/N人手は足りておりますので、/N結構です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We have all the help we need, thank you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nもう他に仕事はありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is no other work left.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nお仕事ですか？/Nそれでは、/Nこれをお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're looking for work? Then I'd like you to do this one, please.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "西洋堂",
    "box": "dlg_start",
    "jp": "#2＜西洋堂＞#0/Nよろしくお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We'll be counting on you.",
+   "status": "done",
    "notes": ""
   }
  ]

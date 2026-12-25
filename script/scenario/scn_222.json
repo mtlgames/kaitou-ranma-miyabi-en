@@ -11,8 +11,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/N新十郎殿、ずいぶん面白そうな/Nものを買ったじゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is quite an amusing purchase you have there, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N鍛練にもってこいの道具を見つ/Nけたんで、兜山さんにさしあげ/Nようと思いましてね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I found the perfect tool for training, so I thought I'd give it to you, Kabutoyama-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nゲタなどで、なにを鍛練しよう/Nというのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And what do you mean to train with a pair of clogs?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nただのゲタじゃありません。/Nはくだけで足腰の鍛練になる、/N新時代の鍛練用具なんですよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "These aren't just any clogs. Simply wearing them trains your legs and hips. It's training gear for a new age!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0鉄製で、いざとなれば刀も受け/Nられるし、使わないときは漬物/Nの重しになって、収納も簡単。/Nね、いい道具でしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "They're made of iron, so in a pinch they'll even stop a sword. Off your feet, they'll weigh down your pickles, and they're easy to store. Great, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/N……要するに、鉄ゲタだろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Iron clogs, in other words.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれ、鉄ゲタを知ってるなんて/N兜山さんて見かけによらず流行/Nに敏感ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you know about iron clogs? You're more up on the latest trends than you look, Kabutoyama-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nやれやれ、どこまでお人よし/Nなのかな、新十郎殿は。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief. Just how trusting are you, Shinjuro-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だまされたのに/N気づいておらんのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Have you not noticed that you were swindled?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだまされた？　僕が？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Swindled? Me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/N鉄ゲタは大昔からある鍛練の/N道具だ。たしかに拙者好みの/N鍛練法ではあるが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Iron clogs are a training tool as old as the hills. It is true that they are a method to my liking, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだったらいいじゃないですか、/N試してみてくださいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then what's the problem? Go on, try them out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nしかし、拙者より新十郎殿が/N使うべきだ。なにより、胆力が/N身につくからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, you should be the one to use them, Shinjuro-dono. Above all, they will teach you courage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N大丈夫、/N僕の分もありますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't worry. I've got a pair for me, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nなんだ、二つも買ったのか！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What, you bought two pairs!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまさか。大盤振る舞い期間とや/Nらで、同じ鉄ゲタがもう一足/Nついてくるんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course not. It's their Great Giveaway Season or something, so you get a second pair of the same iron clogs with it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nな、なるほど。しかたない、/N拙者も新十郎殿に付き合って/N足腰を鍛えるとするか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-I see. It cannot be helped. I shall join you in training my legs, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   }
  ]

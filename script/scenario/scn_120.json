@@ -11,8 +11,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nさあて、終わった終わったあ。/N今回の試合、なかなかいい所/Nまでいったんじゃないかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, that's that, all over and done with! We got pretty darn far this time, didn't we?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nええ、ですけど……まだまだ/N修練を積まなければ/Nいけませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, but... We still need a great deal more training.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nふふっ、マジメだねえ。/N淑乃さんは。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh, you're a serious one, ain't ya, Yoshino-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そんないつもマジメだと肝心な/Nときにぷちってキレちゃうよ。/N一生懸命もほどほどにしない/Nとね。ね、紗奈さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Stay that serious all the time, and you'll snap just when it counts. Even tryin' hard is best in moderation. Right, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nうふふっ。美憐さんもたまには/Nいいことをいうんですのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hee hee. You do say something sensible now and then, Miren-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "力を張りつめすぎると/N『すとれす』というものが/N体の中に溜まって病の元になる/Nと、書物にありましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "According to a book I read, if you're always tense, something called 'stress' builds up in the body and causes illness.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nふううん、やっぱり紗奈さんは/N物知りだよねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ohhh! You really do know everything, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それで、そういうときは/Nどうやって『すとれす』を/N治すの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So when that happens, how do you cure this 'stress'?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそういうときは、栄養のある/N物をたっぷり食べること。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In that case, one should eat plenty of nourishing food.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そして、よく睡眠をとることが/N大切ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And it's important to get a good night's sleep, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nよーし、/Nお医者さんの紗奈さんも/Nそう言ってることだしさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All riiight! That's Doctor Sana-san's own orders, so there ya go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "今日はごちそう作って/N反省会をやろうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's cook up a feast today and go over how it went!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0Ａコース/NＢコース/NＣコース/NＤコース",
-   "en": "",
-   "status": "todo",
+   "en": "Course A / Course B / Course C / Course D",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうですわね。/Nそれもいいですね。/N大悟さんはどう思われますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is true. It does sound like a good idea. What do you think, Daigo-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/N俺か？/N俺はもちろん大賛成だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Me? I am all for it, of course!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "今回は接戦だったからな。/N試合は見ているだけで/N体力を使った気がするよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It was a close contest this time, after all. I feel worn out just from watching the matches!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそれでは今回はわたくしが/N疲労回復に効く薬膳料理を/N作ってさしあげますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then this time, I shall make medicinal dishes that work wonders against fatigue.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "みなさんも、お手伝いして/Nくださいますよね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You will all help me, won't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nええ、そういうことなら/N喜んでお手伝いいたしますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, if that is the case, I shall be glad to help.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんかいいなあ、/Nこういうのって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is kind of nice, you know? Times like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N当然、真壁さんもくるだろ？/N忍者も相当『すとれす』って/Nやつがたまるみたいだし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're comin' too, right, Makabe-san? I hear ninja build up a whole lotta that 'stress' stuff.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nいや、拙者は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, I...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそれとも、何か食事を/Nご一緒できない訳でも？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Or is there some reason why you can't share a meal with us?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nい、いや、そういうわけでは/N決してない。/Nだが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-No, there is certainly no such reason. However...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそれでは、わたくしたちの/N料理が食べられないわけでも/Nおありなのですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then is there some reason why you can't eat our cooking?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nうむむむ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hrrrm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそんな訳ないよね。/N毒なんて盛ったりしない/Nからさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course there isn't! It's not like we're going to poison you or anything.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nでは、決まりですね。/Nさあ、道場に戻ってごちそうの/N支度をいたしましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then it is settled. Now, let us return to the dojo and prepare the feast.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ、真壁さん。/N女の子に囲まれて戸惑ってる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, look at Makabe-san. He's surrounded by girls and doesn't know what to do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "真壁さんにもあんな面が/Nあるんだな。/Nなんだかいいな、/Nこういうのって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So Makabe-san has a side like that, too. This is kind of nice, you know? Times like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nよっしゃあああ。/N燃えてきたぜい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All riiight! Now I'm fired up!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "たまにゃ、野良猫美憐も/Nいいこというじゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Even Miren the Stray Cat says somethin' good once in a while, don't she?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nふふふっ、試合をしていたとき/Nより、もりあがってるみたい/Nですわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hee hee hee. Everyone seems livelier now than they were during the matches.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nあたいのことその名前で/N呼ぶんじゃないよ。まったくう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't you call me by that name! Honestly!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nいいじゃねーかいいじゃねーか。/Nささ、そういうことなら早く/N道場に戻ろうぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, what's the harm, what's the harm? C'mon, if that's the plan, let's hurry back to the dojo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nなんか、武丸にだけはごちそう/N作っても食べさせたくないね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y'know, even if we do cook a feast, I don't feel like lettin' Takemaru have any.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nえええーっ。/N人を期待させといて……/Nそりゃないぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat? You get a fella's hopes up, and then... Aw, c'mon, that ain't fair!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそんな事はいたしませんわ。/Nただ、体力が余っているみたい/Nですから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We would never do such a thing. It's only that you seem to have strength to spare, so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "武丸さんには、わたくしが考案/Nした新しい薬膳料理の実験台に/Nなっていただきます。/Nよろしくお願いしますね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru-san, you shall be the test subject for the new medicinal dishes I have devised. I do so appreciate it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N紗奈さんの手料理……でも/N実験台かよお？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana-san's home cookin'... But as a test subject?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "せめてよお、/N『ご主人さまあ、お食事はいかが/Nですかあ』/Nなんて方が良かったなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Couldn't ya at least say somethin' like, 'Maaaster, would you care for your dinnerrr?' That'd be nicer...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N『ごしゅじんさまあ。/Nお食事はいかがですかあ。/Nア・ナ・タ？』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Maaaster. Would you care for your dinnerrr? De-ar-est?'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "これでよろしいのですね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Will this do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "こんなことで実験台になって/N下さるのでしたら、/Nいくらでもいたしますわ。/Nうふふっ/P",
-   "en": "",
-   "status": "todo",
+   "en": "If this is all it takes to make you my test subject, I'll gladly do it as often as you like. Hee hee!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nうー、よくないけど、いい。/Nチクショー、喰ってやるよ。/N矢でも鉄砲でももってこーい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Urgh, it ain't right, but it'll do. Damn it, I'll eat it! Bring on yer arrows, yer guns, whatever ya got!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ、武丸のやつ/N女の子に囲まれて戸惑ってる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, look at Takemaru. He's surrounded by girls and doesn't know what to do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "武丸にもあんな面があるんだな。/Nなんだかいいな、/Nこういうのって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So Takemaru has a side like that, too. This is kind of nice, you know? Times like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nはーいはーい。それなら今度/Nこそ、麗琳が腕によりをかけて/N中華料理をごちそうするよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, ooooh! Then this time, Reirin will put all her skill into it and treat you to Chinese food!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nへええ、中華料理かあ。/Nあたいも久しく食べてないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ohhh, Chinese food, eh? I ain't had that in ages.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "親父につれてってもらった横浜/Nの出島で食べた中華は/N絶品だったからなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My old man took me to Dejima in Yokohama once, and the Chinese food we had there was somethin' else...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nへえええ、中華ってそんなに/N美味しいの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ohhh, is Chinese food really that good?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nああ、一度食べたら/N忘れらんないよ。/N知らずにいるのは不幸だよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yep, one taste and you'll never forget it. Anybody who don't know it is missin' out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それに、中国の女の子は/Nああいう料理食べてるから、/N均整の取れた体つきになるん/Nだって親父が言ってたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, my old man says the girls in China grow up so fit and well-balanced 'cause they eat food like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそれほんとなの、紗奈さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that true, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N中国には『医食同源』と/Nいう諺があって、食事から/N健康になると言いますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In China, they have a saying, 'Food and medicine share one source.' It means that good health begins with one's meals.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N麗琳、わたしに料理作って。/N美味しくって、体にいいのを。/Nおねがい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin, cook for me! Something that's yummy and good for me, too. Pleeease!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nはいはーい、小春。/N分かったよ、麗琳。/Nがんばって作るから期待して。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All riiight, Koharu! Reirin's got it! She'll cook her very best, so look forward to it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ。/Nなんだかいいな、/Nこういうのって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha. This is kind of nice, you know? Times like this.",
+   "status": "done",
    "notes": ""
   }
  ]

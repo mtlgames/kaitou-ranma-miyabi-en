@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0御前試合の勝敗に/Nよって分岐/P",
-   "en": "",
-   "status": "todo",
+   "en": "Branches on the result of the Shogun's Tournament",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「勝利」/N「敗北」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Victory\" / \"Defeat\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N勝てた……。/N嘘みたいだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We won... I can't believe it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N……完敗です……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I am utterly defeated...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこれでわかったでしょう。/Nこれ以上江戸を騒がすのは/Nやめて下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now you understand, don't you? Please stop making trouble for Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N修兵塾道場主、御影真幌。/Nそなたの剣技、真に天晴れ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mahoro Mikage, master of the Shuheijuku. Your swordsmanship is truly splendid.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そして楯岡道場、楯岡新十郎。/Nそなたの活人剣、とくと見た。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Shinjuro Tateoka of the Tateoka Dojo. I have seen your Life-Giving Sword, and seen it well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この勝負、江戸の人々の/N語り種になるであろう……。/Nそれほどの、名勝負であった！/P",
-   "en": "",
-   "status": "todo",
+   "en": "The people of Edo will long tell of this contest... So great a match it was!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N負けを喧伝されるのは/N不本意なのですがね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd rather not have my defeat trumpeted about, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N時に、御影真幌……。/Nここのところ江戸を騒がす/N盗賊団のこと……/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, Mahoro Mikage... About the bandits who have been troubling Edo of late...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そなたにひとつ聞きたいのだが、/Nよいかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is one thing I would ask you. You do not mind?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nもはや、これまでか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So this is as far as it goes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_low",
    "jp": "#2＜徳川義宗＞#0/Nふっ、いい踏み込みだ。/Nさすがにいい剣のキレだ。/N殺人剣の使い手よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, a fine lunge. And a fine, keen edge, as I would expect of one who wields the Death-Dealing Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/Nなにっ、/N僕のこの太刀を止めただとっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What?! He stopped my blade?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N御影さん、剣を引いて下さい。/N一の太刀が止められた時点で/Nあなたの奇襲は失敗です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-san, put down your sword. Once your first stroke was stopped, your surprise attack failed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/Nおのれえええ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Curse youuu!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nふっ、その程度の剣技で、/Nこの義宗に奇襲とは片腹痛いわ。/N愚か者め。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hah! You thought to surprise me, Yoshimune, with skill of that order? Laughable. You fool.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nでは上様は、/Nすべて分かっていて……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then Your Highness knew everything all along...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N#0奇襲を見破れん様では、/N将軍などやってはいられん/Nからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A man who cannot see through a surprise attack has no business being shogun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0将軍とは、武と智、/Nそして人心の掌握で世を治めて/Nいかねばならん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A shogun must govern the land by arms, by wisdom, and by winning the hearts of the people.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nくっ、貴様の統治が本当に/N正しいと思っているのか？/N答えろ、義宗！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kh! Do you really believe your rule is just? Answer me, Yoshimune!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N#0貴様の殺人剣ではこの義宗を/N斬ることなど未来永劫/Nかなうまい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your Death-Dealing Sword will never cut down Yoshimune. Not in all eternity.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この義宗とて、永劫に将軍で/Nいられるわけでもない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not that I, Yoshimune, can be shogun for all eternity.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この先、俺を剣で/N葬り去ろうという豪の者が、/Nまた現れることであろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In time, another bold fellow will surely appear who means to bury me with his sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そうだろう、御影よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that not so, Mikage?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N上様！　そんなことは、/Nこの僕が絶対にさせません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your Highness! I will never let that happen.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N新十郎よ。頼もしいことを/N言ってくれる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro. Those are reassuring words.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今後も精進し、己が未来を/Nその剣で切り拓くがいい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Continue to be diligent, and carve out your own future with that sword!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, sir!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N修兵塾道場主、御影真幌。/N連続放火と窃盗の容疑で/Nしっかと吟味いたす。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mahoro Mikage, master of the Shuheijuku. You will be closely examined on charges of serial arson and theft.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0身柄を南町奉行所に/N移させてもらう。/N異存はないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You will be handed over to the South Town Magistrate's office. You have no objection.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nふっ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nこれより、御前試合優勝者の/N表彰を執り行う。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will now honor the winner of the Shogun's Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0楯岡新十郎、ここへ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro Tateoka, come forward.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはいっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N#0こうして、僕たちの優勝で/N御前試合は終わった…。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so the Shogun's Tournament ended with our victory...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N#0こうして、優勝者が不在のまま/N今年の御前試合は終わった……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so this year's Shogun's Tournament ended without a winner...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_low",
    "jp": "#2＜徳川義宗＞#0/N修兵塾道場主、御影真幌。/Nそなたの剣技、真に天晴れ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mahoro Mikage, master of the Shuheijuku. Your swordsmanship is truly splendid.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0この勝負、江戸の人々の/N語り種になるであろう……。/Nそれほどの、名勝負であった！/P",
-   "en": "",
-   "status": "todo",
+   "en": "The people of Edo will long tell of this contest... So great a match it was!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/Nもったいないお言葉です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your words are more than I deserve.",
+   "status": "done",
    "notes": ""
   }
  ]

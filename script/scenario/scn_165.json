@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nう～ん、/N月に三十両の払いか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... Thirty ryo to pay every month...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "やっぱりお金を稼ぐには、/N淑乃さんの言う通り、/N武芸大会で活躍するしかない/Nのかなぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I want to earn money, I guess it's like Yoshino-san says. Doing well in the Martial Arts Tournaments is the only way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "確かに大会で好成績を残せば、/N武芸大会後の評定で評価され、/N助成金を多くもらえる/Nだろうけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's true that if we place high, the council's review afterward will rate us well, and we'll probably get a bigger subsidy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それよりは、町から依頼を/N受けて報酬をもらった方が/N確実じゃないのかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But wouldn't it be safer to take requests from people in town and get paid for them?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あっ、でも、大きな依頼を/Nもらうには、武芸大会とかで/N活躍して道場としての支持を/N得られないとだめか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, but we won't get any big requests unless we do well in a Martial Arts Tournament or something and win support as a dojo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "う～ん、結局、/N武芸大会で活躍するしか/Nないのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... So in the end, doing well in the Martial Arts Tournaments is the only way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "えっ～と、次の武芸大会は、/N四月一週末で、それから/N七月と十月に開催されて、/Nそして……、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, the next Martial Arts Tournament is at the end of the first week of the Fourth Month, then the Seventh and the Tenth, and then...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "お正月に御前試合があるん/Nだったよな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Shogun's Tournament is at New Year's, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "父上が帰ってくるまで、/N道場は僕が守っていかないと/Nいけないのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So until Father comes back, it's up to me to protect the dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "僕にできるだろうか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Can I really do it...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "とほほほほっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, brother...",
+   "status": "done",
    "notes": ""
   }
  ]

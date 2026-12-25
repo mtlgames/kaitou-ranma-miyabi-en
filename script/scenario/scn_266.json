@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0御前試合以後、兜山大悟にも、/N士官の話があった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "After the Shogun's Tournament, Daigo Kabutoyama too was offered a place in a lord's service.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0が……、/Nあれほどお家再興を望んでいた/Nはずの彼が、/Nそのすべてを断った。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But... the man who had longed so much to restore his house turned down every last offer.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0現在彼は、平和な時代の武士の/Nあるべき姿を悟り、傘貼りの/N内職で生活している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Having grasped what a warrior should be in an age of peace, he now makes his living by pasting umbrellas at home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_low",
    "jp": "#1＜兜山大悟＞#0/N侍だの家だのにこだわるなんて/N愚かなことだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is foolish to fret over being a samurai, or over one's house.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0こうして傘を作っている方が、/Nよっぽど世の中のためになると/Nいうものだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Making umbrellas like this does the world far more good.",
+   "status": "done",
    "notes": ""
   }
  ]

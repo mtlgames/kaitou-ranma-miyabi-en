@@ -31,6 +31,8 @@ HEAD = re.compile(r"((?:#\d|<\d|/N)*)(?:＜([^＞]*)＞((?:#\d|<\d|/N)*))?")
 TAIL = re.compile(r"(?:/N|/P|&\d{3}|#\d)*$")
 YES_NO = "はい　いいえ"
 STUB_COST = 10 ** 7
+SILENCE = re.compile(r"[　 ]*([…‥・]+)。?([！？]*)[　 ]*")
+MARKS = str.maketrans("！？", "!?")
 
 
 @lru_cache(None)
@@ -120,6 +122,14 @@ def limits(entry):
     return (full, 80) if group == "request" else (full, last)  # a request's second line shares its row with a count
 
 
+def words(entry):
+    """The entry's English; a line of nothing but dots has none in script/ and is written here, three for each ……."""
+    if entry.get("en"):
+        return entry["en"]
+    silent = SILENCE.fullmatch("".join(parts(entry)[1]))
+    return "..." * max(1, len(silent[1]) // 2) + silent[2].translate(MARKS) if silent else ""
+
+
 def body_lines(entry, en):
     """The lines of text, without tag and end codes."""
     en, group = en.replace("--", "—"), boxgroups.group(entry)
@@ -142,7 +152,7 @@ def body_lines(entry, en):
 
 def compose(entry):
     """The engine's string for an entry, "" without English."""
-    en = entry.get("en") or ""
+    en = words(entry)
     if entry["status"] == "data":
         return boxgroups.preload_charset(entry)
     if boxgroups.group(entry) == "save_title":

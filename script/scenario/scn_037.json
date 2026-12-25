@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうです、彼の具合は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So, how is he doing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N順調に回復してますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He is recovering nicely.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ただ、頭を強く打って/N記憶がはっきりしない/Nようですわ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only, he struck his head hard, and I'm afraid his memory does not seem to be clear...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N真壁重蔵という自分の名前/Nだけは思い出せたみたい/Nなのですが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems the only thing he's been able to remember is his own name, Juzo Makabe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N気長に経過を見守るしか/Nないですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We can only be patient and see how he progresses.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはあ……そうなのですか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... I see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それから……/N今日は新十郎様に/Nお願いがあって参りました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Also... I came today because I have a favor to ask of you, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nな、なんですか？/N急に改まって？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What is it? Why so formal all of a sudden?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nわたくしをこちらの道場で/N鍛えていただけませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Would you be so kind as to train me here at your dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "H-Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N近頃は物騒な事件が起こって/Nいますし、わたくしも護身術を/N学びたいと思ったのです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There have been such dangerous incidents lately, so I too thought I should learn self-defense.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nう～ん、なるほど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmmm, I see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N真壁さんの往診に参りますし、/N医師が活人剣を学ぶのは/N意義のあることと思うのです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall be calling on Makabe-san in any case, and a doctor may gain much from the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0どうか、わたくしにも剣術を/N教えてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please, teach me the sword as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふむふむ、なるほど。/Nそれは助かるかな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-huh, I see. That might be a help...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nと、いうわけで今度から/Nここで一緒に修行することに/Nなった小石川紗奈さんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so, this is Sana Koishikawa-san. She'll be training here with us from now on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0みんな、女性同士なんだし/N仲良くやってもらいたいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're all girls, so I hope you'll get along well together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nお医者さんが剣術ねぇ。/Nま、稽古に怪我はつきものだし/N……悪くないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A doctor learnin' the sword, huh? Well, ya can't practice without gettin' hurt... Not a bad idea.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nはい、/Nよろしくお願いいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I am very pleased to meet you all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nこちらこそ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Same here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0紗奈さん、薙刀（なぎなた）を/N使うんでしょ、/N稽古が楽しみだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You use a naginata, right, Sana-san? I can't wait to practice with you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N真壁さんの往診の方も/Nお願いしますね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please look in on Makabe-san as well, won't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nはい。/N色々と新しいお薬を/N試していますので。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Certainly. I am trying out all sorts of new medicines on him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nま、まさかそのせいで/N記憶喪失になったんじゃ……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "D-Don't tell me that's why he lost his memory...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N何かおっしゃいました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did you say something?",
+   "status": "done",
    "notes": ""
   }
  ]

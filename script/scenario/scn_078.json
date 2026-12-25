@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N……翌日、/N幕府軍による夢幻塔への/N総攻撃が始まった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...The next day, the shogunate's army began its all-out attack on the Phantasm Tower.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N……だが、塔に迫った幕府軍を/N雷が襲った。これも魔剣の力な/Nのだろうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...But lightning struck the army as it neared the tower. Was this the demon sword's power, too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "それとも、この塔の風水だか/N竜脈だかの力なのか……。/Nどちらでもいいことだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Or was it the tower's feng shui, or the dragon vein...? It makes no difference.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "彼らでは御影を止めることが/Nできない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They can't stop Mikage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "それができるのは、聖剣を持つ/N僕だけなのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only I can, because I have the holy sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕は行く。/N一度は友と思った男と/N戦うために……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm going. To fight a man I once thought of as a friend...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nおおっと、まさか一人で行く/N気じゃないだろうな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa there! You ain't thinking of going alone, are you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N武丸……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N私たちもいますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We are here too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N水くさいよ、新十郎。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't shut us out, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nあたいたち/Nみんな道場の仲間だろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We're all in this dojo together, ain't we?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nこれは道場全体の戦いでも/Nありますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is the whole dojo's battle as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nありがとう、みんな。/Nでも、これからの戦いは/N危険すぎる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you, everyone. But this fight's going to be too dangerous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0琴原とらぶらぶ/N小春とらぶらぶ/N小石川とらぶらぶ/N花房とらぶらぶ",
-   "en": "",
-   "status": "todo",
+   "en": "Sweet on Yoshino / Sweet on Koharu / Sweet on Sana / Sweet on Miren",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nだったら、なおのこと/N離れるわけにはまいりません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I have all the more reason not to leave you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "私は新十郎さんのおそばで/N一緒に戦います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will fight at your side, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/Nでも、無理をするなよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. But don't push yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "行くぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "修兵塾門弟",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾門弟＞#0/N待て！　ここは通さぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Halt! You shall not pass.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおまえらの相手をしている/N暇はない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've got no time for the likes of you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nいちいち相手をしていたら、/Nきりがねぇぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If we stop for every last one of 'em, we'll be here all day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nここはわたしたちに任せて、/N新十郎たちは/N早く先に行って！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leave this to us, Shinjuro! Hurry on ahead!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……しかし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N聖剣を持っている新十郎さまを/N無事御影さんのところにたどり/Nつかせることが……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Getting Shinjuro-sama and the holy sword safely to Mikage-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nそれがあたいたちの勝利、/N戦略目標さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's our victory. Our strategic goal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/Nじゃあこの場は……/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Then here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/N「小春、頼む」/N「紗奈さん、お願いします」/N「美憐さん、任せた」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Koharu, I'm counting on you\" / \"Sana-san, please\" / \"Miren-san, it's all yours\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nだったら、なおのこと/N離れるわけには/Nいかないわよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I've got even more reason not to leave you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あたし、新十郎についてく。/N一緒に戦う！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sticking with you, Shinjuro. I'll fight too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/Nでも無理をするなよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. But don't push yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "行くぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "修兵塾門弟",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾門弟＞#0/N待て！　ここは通さぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Halt! You shall not pass.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおまえらの相手をしている/N暇はない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've got no time for the likes of you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nいちいち相手をしていたら、/Nきりがねぇぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If we stop for every last one of 'em, we'll be here all day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nここは私たちに任せて、/N新十郎さんたちは早く先に/Nお行きなさい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leave this to us, Shinjuro-san. You must all hurry on ahead!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……しかし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N聖剣を持っている新十郎さまを/N無事御影さんのところにたどり/Nつかせることが……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Getting Shinjuro-sama and the holy sword safely to Mikage-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nそれがあたいたちの勝利、/N戦略目標さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's our victory. Our strategic goal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/Nじゃあこの場は……/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Then here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/N「淑乃さん、頼みます」/N「紗奈さん、お願いします」/N「美憐さん、任せた」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Yoshino-san, I'm counting on you\" / \"Sana-san, please\" / \"Miren-san, it's all yours\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nでしたら、なおのこと離れる/Nわけにはまいりませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In that case, I have all the more reason not to leave you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "わたくしは新十郎さまの/Nおそばで一緒に戦います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall fight at your side, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/Nでも無理をするなよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. But don't push yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "行くぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "修兵塾門弟",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾門弟＞#0/N待て！　ここは通さぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Halt! You shall not pass.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおまえらの相手をしている/N暇はない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've got no time for the likes of you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nいちいち相手をしていたら、/Nきりがねぇぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If we stop for every last one of 'em, we'll be here all day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nここはわたしたちに任せて、/N新十郎たちは早く先に/N行って！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leave this to us, Shinjuro! Hurry on ahead!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……しかし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N聖剣を持っている新十郎さんを/N無事御影のところにたどりつか/Nせることが……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Getting Shinjuro-san and the holy sword safely to Mikage...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nそれがあたいたちの勝利、/N戦略目標さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's our victory. Our strategic goal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/Nじゃあこの場は……/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Then here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/N「淑乃さん、頼みます」/N「小春、頼む」/N「美憐さん、任せた」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Yoshino-san, I'm counting on you\" / \"Koharu, I'm counting on you\" / \"Miren-san, it's all yours\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nだったらよけい離れるわけには/Nいかないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then there's even less chance I'm leavin' you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "新の字、嫌だと言っても/Nあたいはついてくよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm comin' along, Shinny, like it or not.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/Nでも無理をするなよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. But don't push yourself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "行くぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "修兵塾門弟",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾門弟＞#0/N待て！　ここは通さぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Halt! You shall not pass.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおまえらの相手をしている/N暇はない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've got no time for the likes of you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nいちいち相手をしていたら、/Nきりがねぇぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If we stop for every last one of 'em, we'll be here all day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nここはわたしたちに任せて、/N新十郎たちは早く先に/N行って！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leave this to us, Shinjuro! Hurry on ahead!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……しかし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N聖剣を持っている新十郎さまを/N無事御影さんのところにたどり/Nつかせることが……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Getting Shinjuro-sama and the holy sword safely to Mikage-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそれが私たちの勝利、戦略目標/Nというものです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is our victory. Our strategic goal, so to speak.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/Nじゃあこの場は……/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Then here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/N「淑乃さん、頼みます」/N「小春、頼む」/N「紗奈さん、お願いします」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Yoshino-san, I'm counting on you\" / \"Koharu, I'm counting on you\" / \"Sana-san, please\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、/Nこの場はお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, please handle things here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nわかりました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "修兵塾門弟",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾門弟＞#0/Nあ、こら、待て！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you! Stop!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さんの邪魔は/Nさせませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will not let you get in Shinjuro-san's way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあなたがたの相手は私です！/N新十郎さん、/Nさあ、早くお行きなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am your opponent! Now, Shinjuro-san, hurry on ahead.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N小春、この場は頼むぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu, take care of things here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nまーかせて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leeeave it to me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "修兵塾門弟",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾門弟＞#0/Nあ、こら、待て！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you! Stop!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nおっと、/N新十郎の邪魔はさせないわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not so fast! You're not getting in Shinjuro's way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,8 +836,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあんたたちの相手は/Nこのあたしよ！/Nかかってきなさい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm your opponent! Come and get me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -847,8 +847,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nでは、紗奈さん。/Nこの場はあなたのなぎなたで/N防いでください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then, Sana-san, please hold them here with your naginata.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,8 +858,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nはい。/Nでは新十郎さまも/Nお気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Do take care, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,8 +869,8 @@
    "speaker": "修兵塾門弟",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾門弟＞#0/Nあ、こら、待て！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you! Stop!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nいけません、/N新十郎さまの邪魔は/Nさせませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm afraid not. I cannot let you get in Shinjuro-sama's way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nみなさまのお相手は、/Nこの小石川紗奈がつとめさせて/Nいただきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I, Sana Koishikawa, shall have the pleasure of being your opponent.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -902,8 +902,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さん、/Nこいつらを頼みます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san, please take care of this lot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nああ、やってやるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, I'm on it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "修兵塾門弟",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾門弟＞#0/Nあ、こら、待て！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, you! Stop!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -935,8 +935,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nおっと、邪魔はさせないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not so fast. You ain't gettin' in his way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,8 +946,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nさあ、どっからでも/Nかかってきやがれ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "C'mon, come at me any way you like!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N御影は、御影はどこだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage! Where's Mikage?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -968,8 +968,8 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/N待て！　ここは通さない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Halt! You won't get past us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nその恰好は、江戸城を襲撃した/N連中か！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Those outfits... You're the ones who raided Edo Castle!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nこいつらもしょせんはザコだ。/N新十郎が相手をするこたぁない/Nぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This lot's just small fry, too. No need for you to bother, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,8 +1001,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#1ここに来ることはエラーです。/Nキャラバージョン２以前で/Nバグ発生/P",
-   "en": "",
-   "status": "todo",
+   "en": "Coming here is an error. Bug in character version 2 or earlier",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,8 +1012,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「紗奈さん、頼みます」/N「美憐さん、出番だ」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Sana-san, I'm counting on you\" / \"Miren-san, you're up\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「小春、任せた」/N「美憐さん、出番だ」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Koharu, it's all yours\" / \"Miren-san, you're up\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1034,8 +1034,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「小春、任せた」/N「紗奈さん、頼みます」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Koharu, it's all yours\" / \"Sana-san, I'm counting on you\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,8 +1045,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「紗奈さん、頼みます」/N「美憐さん、出番だ」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Sana-san, I'm counting on you\" / \"Miren-san, you're up\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1056,8 +1056,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「淑乃さん、お願いします」/N「美憐さん、出番だ」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Yoshino-san, please\" / \"Miren-san, you're up\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1067,8 +1067,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「淑乃さん、お願いします」/N「紗奈さん、頼みます」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Yoshino-san, please\" / \"Sana-san, I'm counting on you\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「小春、任せた」/N「美憐さん、出番だ」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Koharu, it's all yours\" / \"Miren-san, you're up\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1089,8 +1089,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「淑乃さん、お願いします」/N「美憐さん、出番だ」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Yoshino-san, please\" / \"Miren-san, you're up\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「淑乃さん、お願いします」/N「小春、任せた」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Yoshino-san, please\" / \"Koharu, it's all yours\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,8 +1111,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「小春、任せた」/N「紗奈さん、頼みます」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Koharu, it's all yours\" / \"Sana-san, I'm counting on you\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「淑乃さん、お願いします」/N「紗奈さん、頼みます」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Yoshino-san, please\" / \"Sana-san, I'm counting on you\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1133,8 +1133,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし……/N「淑乃さん、お願いします」/N「小春、任せた」",
-   "en": "",
-   "status": "todo",
+   "en": "Right... / \"Yoshino-san, please\" / \"Koharu, it's all yours\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,8 +1144,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、こいつらの相手を/N頼みます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, please deal with them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,8 +1155,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nわかりました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,8 +1166,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "江戸城を狙ったり、/N江戸に火を放ったこの方々は/N許せません。/N成敗させていただきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "These people attacked Edo Castle and set fire to Edo. I cannot forgive them. They will be punished.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1177,8 +1177,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、私のことは/N気にせず存分に戦って/Nください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san, do not worry about me. Fight with all you have.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1188,8 +1188,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nすまない、淑乃さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1199,8 +1199,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N小春、/Nこいつらの相手をしてくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu, deal with them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1210,8 +1210,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N任せて！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Leave it to me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1221,8 +1221,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "江戸城を狙ったり、/N江戸に火を放ったこいつらを/N許しはしないんだから！/P",
-   "en": "",
-   "status": "todo",
+   "en": "They attacked Edo Castle and set fire to Edo. No way am I forgiving them!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1232,8 +1232,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N新十郎は、先に行って。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You go on ahead, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,8 +1243,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N頼んだ、小春。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm counting on you, Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1254,8 +1254,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さん、こいつらの相手を/Nお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana-san, would you deal with them, please?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1265,8 +1265,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N任せてください！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please leave it to me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1276,8 +1276,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "江戸城を狙ったり、/N江戸に火を放ったこの方々を/N許しはいたしません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "These people attacked Edo Castle and set fire to Edo. I'm afraid I cannot forgive them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N新十郎さま、お気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do take care, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,8 +1298,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nすまない、紗奈さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さん、こいつらを頼む。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san, take care of this lot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1320,8 +1320,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nあいよっ。任せときな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure thing. Leave 'em to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1331,8 +1331,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "江戸城を狙ったり、/N江戸に火を放ったこいつらは/N絶対許せないと/N思ってたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They attacked Edo Castle and set fire to Edo. I've been sayin' all along there's no forgivin' that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1342,8 +1342,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nさあ、早く行きな、新の字！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now get goin', Shinny!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1353,8 +1353,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nすまない、美憐さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, Miren-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1364,8 +1364,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……はあ、はあ。/Nここは塔の二階か。/Nどこだ、御影！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...*Pant, pant*. So this is the tower's second floor. Where are you, Mikage!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1375,8 +1375,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nほほほほほ、よくぞここまで/Nたどり着きましたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho ho ho ho! How well you have done to come this far.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1386,8 +1386,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "さすがは活人剣の精鋭たち/Nよのう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "One expects no less of the finest of the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1397,8 +1397,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N魔由羅！　御影はどこだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mayura! Where's Mikage?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1408,8 +1408,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nほほほほほ、知りたくば、/Nわらわを倒すことじゃ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho ho ho ho! If you wish to know, you must defeat me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1419,8 +1419,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#1エラーです。原因究明せよ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Error. Find the cause",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1430,8 +1430,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#1エラーです。原因究明せよ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Error. Find the cause",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,8 +1441,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#1エラーです。原因究明せよ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Error. Find the cause",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#1エラーです。原因究明せよ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Error. Find the cause",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1463,8 +1463,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#1エラーです。原因究明せよ/P",
-   "en": "",
-   "status": "todo",
+   "en": "Error. Find the cause",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1474,8 +1474,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあなたのお相手は私よ。/N新十郎さん、/N御影はきっと上です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am your opponent. Shinjuro-san, Mikage must be above.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1485,8 +1485,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/N淑乃さん、気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Be careful, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1496,8 +1496,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nおのれ、わらわを無視して/N行く気かえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wretch! You mean to walk past as if I were not here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1507,8 +1507,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N邪魔はさせません。/Nあなたの相手は、私です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will not let you interfere. Your opponent is me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1518,8 +1518,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nふん、我が鬼力の恐ろしさを/N思い知るがよい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. Learn, then, how terrible my oni power is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1529,8 +1529,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあんたなんかあたしで充分よ。/N新十郎、御影はきっと上よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm plenty for the likes of you. Shinjuro, Mikage's gotta be upstairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1540,8 +1540,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/N小春、気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Be careful, Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1551,8 +1551,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nおのれ、わらわを無視して行く/N気かえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wretch! You mean to walk past as if I were not here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1562,8 +1562,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあんたの相手は、あたしだって/N言ってるでしょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told you, I'm your opponent!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1573,8 +1573,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nふん、我が鬼力の恐ろしさを/N思い知るがよい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. Learn, then, how terrible my oni power is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,8 +1584,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nあなたのお相手はわたくしが/Nいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall be your opponent.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1595,8 +1595,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "新十郎さま、御影さんはきっと/N上ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama, Mikage-san must be upstairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1606,8 +1606,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/N紗奈さん、気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. Be careful, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nおのれ、わらわを無視して行く/N気かえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wretch! You mean to walk past as if I were not here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1628,8 +1628,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nあなたのお相手は、わたくしだ/Nと言ったはずです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do believe I said that I am your opponent.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1639,8 +1639,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nふん、我が鬼力の恐ろしさを/N思い知るがよい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. Learn, then, how terrible my oni power is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1650,8 +1650,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nあんたは、あたいで充分だ。/N新の字、早く上へ行きな！/N御影はきっと上だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm plenty for you. Shinny, get upstairs, quick! Mikage's gotta be up there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1661,8 +1661,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかった。/N美憐さんも気をつけて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. You be careful too, Miren-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1672,8 +1672,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nおのれ、わらわを無視して行く/N気かえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wretch! You mean to walk past as if I were not here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1683,8 +1683,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nあんたの相手は、あたいだって/N言ってるだろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I said I'm your opponent, didn't I?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1694,8 +1694,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nふん、我が鬼力の恐ろしさを/N思い知るがよい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. Learn, then, how terrible my oni power is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1705,8 +1705,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……塔の三階だ。/N御影はどこだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...The third floor. Where's Mikage?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1716,8 +1716,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N……なんだか、/N妙な気配がするわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I sense something strange.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1738,8 +1738,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N炎羅！/N驚いた、まだ動けるのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enra! I can't believe it. You can still move?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1749,8 +1749,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N待て、/Nなんだか様子がおかしいぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait. Something ain't right about him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1760,8 +1760,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N……ぐおおおお！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Grooooar!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1771,8 +1771,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nあぶねえ！/Nこいつ意識を失ってる/Nみてえだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Look out! I don't think he's even conscious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1782,8 +1782,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N……父上……、/Nそこまで堕ちたのですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Father... Have you fallen so far?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1793,8 +1793,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nこいつはもう、/N琴原遼雲じゃない。/N炎羅ですらねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This ain't Ryoun Kotohara any more. He ain't even Enra.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1804,8 +1804,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "妄執だけで動く屍だぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's a corpse, moving on nothing but obsession.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1815,8 +1815,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "こいつの相手は俺がする。/N新十郎、おめえは淑乃さんと/N上に行くんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll take him on. Shinjuro, you and Yoshino-san get upstairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1826,8 +1826,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……しかし……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1837,8 +1837,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N淑乃さんにこいつの相手を/Nさせるのは忍びないだろ。/N俺しかいねえんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It'd be cruel to make Yoshino-san fight him, wouldn't it? There's nobody but me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1848,8 +1848,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……塔の三階だ。/N御影はどこだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...The third floor. Where's Mikage?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1859,8 +1859,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N……なんだか、/N妙な気配がするわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Something feels weird here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1881,8 +1881,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N炎羅！/N驚いた、まだ動けるのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enra! I can't believe it. You can still move?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1892,8 +1892,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N待て、/Nなんだか様子がおかしいぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait. Something ain't right about him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1903,8 +1903,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N……ぐおおおお！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Grooooar!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1914,8 +1914,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nあぶねえ！/Nこいつ意識を失ってる/Nみてえだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Look out! I don't think he's even conscious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1925,8 +1925,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nこいつはもう、/N琴原遼雲じゃない。/N炎羅ですらねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This ain't Ryoun Kotohara any more. He ain't even Enra.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1936,8 +1936,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "妄執だけで動く屍だぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's a corpse, moving on nothing but obsession.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1947,8 +1947,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nでー、気持ち悪ぅ～。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ewww, that's so grooooss.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1958,8 +1958,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nこいつの相手は俺がする。/N新十郎、おめえは小春ちゃんと/N上に行くんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll take him on. Shinjuro, you and Koharu-chan get upstairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1969,8 +1969,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……しかし……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1980,8 +1980,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N小春ちゃんに、/N化けモンの相手を/Nさせる気か？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You'd make Koharu-chan fight a monster?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1991,8 +1991,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……塔の三階だ。/N御影はどこだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...The third floor. Where's Mikage?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2002,8 +2002,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N……なんだか、/N妙な気配がしますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I sense something rather strange.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2024,8 +2024,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N炎羅！/N驚いた、まだ動けるのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enra! I can't believe it. You can still move?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2035,8 +2035,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N待て、/Nなんだか様子がおかしいぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait. Something ain't right about him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2046,8 +2046,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N……ぐおおおお！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Grooooar!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2057,8 +2057,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nあぶねえ！/Nこいつ意識を失ってる/Nみてえだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Look out! I don't think he's even conscious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2068,8 +2068,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nこいつはもう、/N琴原遼雲じゃない。/N炎羅ですらねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This ain't Ryoun Kotohara any more. He ain't even Enra.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2079,8 +2079,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "妄執だけで動く屍だぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's a corpse, moving on nothing but obsession.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2090,8 +2090,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nまあ。/N外国で言うアンデッドとか/Nゾンビーとかですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my. This must be what they call an undead, or a zombie, abroad.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2101,8 +2101,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "初めて見ましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's the first one I've ever seen.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2112,8 +2112,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nこいつの相手は俺がする。/N新十郎、おめえは紗奈さんと/N上に行くんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll take him on. Shinjuro, you and Sana-san get upstairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2123,8 +2123,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……しかし……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2134,8 +2134,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N紗奈さんに、化けモンの相手を/Nさせる気かよ？　/P",
-   "en": "",
-   "status": "todo",
+   "en": "You'd make Sana-san fight a monster, would you? ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2145,8 +2145,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……塔の三階だ。/N御影はどこだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...The third floor. Where's Mikage?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,8 +2156,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N……なんだか、/N妙な気配がするな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Somethin' feels off here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2178,8 +2178,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N炎羅！/N驚いた、まだ動けるのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enra! I can't believe it. You can still move?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2189,8 +2189,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N待て、/Nなんだか様子がおかしいぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait. Something ain't right about him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2200,8 +2200,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N……ぐおおおお！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Grooooar!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2211,8 +2211,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nあぶねえ！/Nこいつ意識を失ってる/Nみてえだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Look out! I don't think he's even conscious.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2222,8 +2222,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nこいつはもう、/N琴原遼雲じゃない。/N炎羅ですらねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This ain't Ryoun Kotohara any more. He ain't even Enra.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2233,8 +2233,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "妄執だけで動く屍だぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's a corpse, moving on nothing but obsession.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2244,8 +2244,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nつまりお化けかい。/N気色悪ぃねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So he's a ghost, huh? Gives me the creeps.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2255,8 +2255,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あたいもお化けはちと苦手/Nだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Even I ain't too good with ghosts.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2266,8 +2266,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nこいつの相手は俺がする。/N新十郎、おめえは美憐と上に/N行くんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll take him on. Shinjuro, you and Miren get upstairs.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2277,8 +2277,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……しかし……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2288,8 +2288,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N美憐に、化けモンの相手を/Nさせる気か？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You'd make Miren fight a monster?",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0武器屋にて……/P",
-   "en": "",
-   "status": "todo",
+   "en": "At the weapon shop...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nやっぱり騎士さんは武器に/N興味が？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So knights really are interested in weapons?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/Nええ、ワタシたち。/Nニホンのカタナにとても/N興味があります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, we are. We are very interested in the swords of Japan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N外人さん達って、/Nそういうものが珍しいんだぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So foreigners think that kind of thing's exotic, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/Nええ、とってもとっても/N興味深いデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, it is very, very interesting.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、/Nなんでまたここに/Nいるんだよー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, what are you doing here agaaain?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだって、/Nたのしそうなんだもーん。/Nね、淑乃さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, it looks like so much fun! Right, Yoshino-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nえ、ええ。/Nまだまだ、知らなければ/Nならないことは多いですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes. There is still so very much that I need to learn.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nああっ、淑乃さんまで。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no, not you too, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nいいじゃんいいじゃん。/N人数が多い方がきっと/N面白いよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, come on, what's the harm? The more people, the more fun it'll be!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそれで、サテラさん達は/N刀剣類に興味がおありなん/Nですね？　それもいわくつきの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So you're interested in swords, Satella-san? The kind with a story behind them?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/N岩を砕き山をも割く剣や、/N国を破壊してしまうものも/Nあるとか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I hear there are swords that shatter boulders and split mountains, and even some that destroy whole countries...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですねえ。言い伝えでは/Nいろんな神話がありますけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, let's see. There are all sorts of myths about them in the old tales.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0僕はまだそういう剣には/Nお目にかかってないですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But I haven't come across a sword like that yet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それにそういう剣の出てくる/N話はずいぶんと昔ですから。/N今となっては胡散臭い話/Nですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And the stories with swords like that are from ages ago. These days they sound pretty fishy, don't they?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_low",
    "jp": "#2＜アルフレッド＞#0/Nしかし、逸話や伝説は/N往々にして真実を伝えている/Nことが多いんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And yet, as often as not, tales and legends are telling the truth.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0火のないところに煙は立たず、/Nってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Where there's smoke, there's fire, as they say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "グレッグ",
    "box": "dlg_low",
    "jp": "#2＜グレッグ＞#0/Nそのような珍しい剣であれば/N是非とも本国に持ち帰り/N商売したいと思います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If such rare swords exist, I should very much like to take them home and do business with them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0心当たりはございませんかな。/N新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Would you happen to know of any, Shinjuro-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそういわれてもねえ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not sure what to tell you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/Nワタシとってもとっても/N日本の強い武器に興味が/Nありマス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am very, very interested in the powerful weapons of Japan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0何か気がついたことが/Nあったらいつでも知らせて。/Nね、シンジューロー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you notice anything, let me know at any time. Yes, Shinjuro?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "S-Sure, I guess...",
+   "status": "done",
    "notes": ""
   }
  ]

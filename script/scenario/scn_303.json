@@ -11,8 +11,8 @@
    "speaker": "ならず者",
    "box": "dlg_start",
    "jp": "#2＜ならず者＞#0/N何か用か。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You want somethin'?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "ならず者",
    "box": "dlg_start",
    "jp": "#2＜ならず者＞#0/N帰るのか？",
-   "en": "",
-   "status": "todo",
+   "en": "Leavin', are you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "ならず者",
    "box": "dlg_start",
    "jp": "#2＜ならず者＞#0/Nあいにく仕事はねぇなぁ。/Nまたにしてくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Too bad, I got no work for you. Come back some other time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "ならず者",
    "box": "dlg_start",
    "jp": "#2＜ならず者＞#0/Nもうねぇよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There ain't no more.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "ならず者",
    "box": "dlg_start",
    "jp": "#2＜ならず者＞#0/N腕に自信があるなら、/Nこれをやってくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you trust your sword arm, then do this one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "ならず者",
    "box": "dlg_start",
    "jp": "#2＜ならず者＞#0/N頼んだぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm leavin' it to you.",
+   "status": "done",
    "notes": ""
   }
  ]

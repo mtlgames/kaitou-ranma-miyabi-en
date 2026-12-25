@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0テストサンプルのため/Nフラグを設定して下さい/Nフラグの設定を行います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For the test sample, please set the flags. Now setting flags.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「デフォルト」/N「ＡコースクリアフラグＯＮ」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Default\" / \"Course A clear flag ON\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N荷物を届けてくれって/N言われても……/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I'm supposed to deliver this parcel...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0このくらいなら僕らに/N頼むこともないだろうに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Something this small, you'd think they wouldn't need to ask us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それともよっぽど貴重品なの/Nかな？　腕に覚えのある/N剣士じゃないと危険とか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Or is it something really valuable? Maybe it's too dangerous for anyone but a skilled swordsman...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0まさかね……。/Nあぁ、早く終わらせて/N帰りたいな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nah, it couldn't be... Oh, I just want to get this over with and go home...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさあて、港まで来たぞ……/N待ち合わせのはずなんだけど。/N誰もいないなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I made it to the port... This should be the meeting place, but there's nobody here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうしようかな……/N「このまま待つ」/N#1「あてさきを探す」&060",
-   "en": "",
-   "status": "todo",
+   "en": "What should I do...? / \"Wait right here\" / #1\"Look for the address\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N指示通り、このまま待つしか/Nないか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I guess I'll just have to wait here, like I was told...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nあ、シンジューロー。/Nオヒサシブリです。/Nハウ・アー・ユー？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinjuro! It has been a long, long time. How are you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、あいむ、ふぁいん。だっけ。/Nご機嫌いかがですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, um, \"I... am... fine.\" Was that it? And how are you today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nおまたせしちゃってスミマセン。/N荷物は持ってきてくれたのデス/Nか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am so sorry to have kept you waiting. Did you bring the parcel for me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、うん。/Nこれでいいんですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, yeah. This is the one, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそうですそうです。/Nこれです。サンキュー、/Nシンジューロー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, yes, this is it! Thank you, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nちなみにこの中身って/N何なんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, what's inside it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nじゃじゃーん。/N中身はコレです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ta-daaa! This is what is inside.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N刀？/Nなんでまたそんなものを。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A sword? What do you want with one of those?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0サテラさんたちが使うのは/N洋風の剣ですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all use Western-style swords, don't you, Satella-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nワタシの国ではニホンの/Nカタナや工芸品はとっても/N人気があるんデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In my country, the swords and crafts of Japan are very, very popular.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ですから、美しいカタナを/N買い求めているのデス。/Nこの美しさはワタシ達の国の/N剣にはありませんから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is why I am buying beautiful swords. The swords of our country do not have this beauty.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nへええ。そうなんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ohh, so that's why.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそうなんデス、/Nシンジューロー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is why, Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それにニホンのカタナには/Nマジックパワーを持った/N魔剣や聖剣があると聞きます。/Nそういうのを探しているのデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And I hear that Japan has demon swords and holy swords with magic power. Those are what I am looking for.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0シンジューローも古くて/N珍しいカタナを見つけたら/Nワタシに教えて下さいネ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you find a rare old sword, Shinjuro, please tell me about it, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはいはい、わかったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, sure, I will.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだ、この住所。/N船の上じゃないか？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What kind of address is this? It's on board a ship?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0何々、港第参番ふ頭/N「アルビオン号」か。/Nこれってたしか。/Nこっちの方だったよなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, \"Port, Pier Three, the Albion\". If I remember right, that's over this way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nこんにちわー、シンジューロー。/Nオヒガラもよろしく、/Nいい陽気ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Shinjuro! What an auspicious day, and such fine weather, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、サテラさん。/Nこんにちわ。/Nほんといい天気ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Satella-san. Hello. It really is nice out, isn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nソレヨリ、何か用事が/Nあるんじゃないの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But never mind that. Do you not have some business here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうだ、/Nたしか「アルビオン号」って、/Nサテラさんたちの船でしたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, right! The \"Albion\" is your ship, isn't it, Satella-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそうデスよ。こっちこっち。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, it is! This way, this way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふああ、でっかいなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoaaa, it's huge!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそうデショ。/Nこの港に停泊している船でも/Nイチバン大きいのデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, is it not? It is the very biggest of all the ships in this port.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0イングランドから/Nニホンまでくるには/Nこのくらいの大きさがないと/N難破してしまうのデスよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To come all the way from England to Japan, a ship must be this big, or it will be wrecked.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふうん、/Nよっぽど遠くなんですね。/N天竺の向こうくらいかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, it must be really far away. Somewhere on the other side of India, maybe?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nもっともーっと遠くね。/Nインドでまだ半分くらいデスね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Much, much farther! At India, you are still only about halfway.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふえええええ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoooooa.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそれより、シンジューロー。/N今日は何のご用なのかな？/N用事があって来たんでしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But never mind that, Shinjuro. What brings you here today? You came on some business, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、そうそう。/N忘れるところだった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, that's right. I almost forgot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0小間物屋のおっちゃんに/Nこれを運ぶように/N頼まれたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The old fellow at the sundries shop asked me to bring you this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0中身は聞かなかったんだけど、/N何かそんな貴重品なのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I didn't ask what's in it, but is it something that valuable?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそうだ、シンジューロー/Nその剣、使ってみない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know, Shinjuro! Would you not like to try out that sword?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0どのくらいの剣か、/Nテストしてみましょ？/N協力してくれマスよね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let us test how good a sword it is! You will help me, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええっとととと……。/N「いいですよ」/N「遠慮します」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Uhhh, well, um... / \"Sure, I'll do it.\" / \"I'd better not.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいいですよ。/Nはじめましょうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, I'll do it. Shall we get started?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふう、どう見ても普通の/N剣ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phew. It looks like a perfectly ordinary sword to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nうーん、残念デス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, that is a shame.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだいぶ長居してしまいましたね。/Nそれじゃあ、また。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've stayed quite a while, haven't I? Well then, see you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nゴキゲンヨー、シンジューロー/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good day to you, Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N遠慮しておきますよ。/Nせっかくの剣に刃こぼれでも/Nつけたら申し訳ないですし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd better not. It's such a nice sword, I'd feel terrible if I chipped the blade.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それじゃあ、また。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, see you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそうですかあ。/Nゴキゲンヨー、/Nシンジューロー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that so? Good day to you, Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N刀が珍しいか……/Nやっぱり外国の人は/N変わっているなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Swords are exotic, huh... Foreigners really are a bit strange.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nん、何の騒ぎだろう……。/Nそれほど遠くないな。/N行ってみよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? What's all that noise...? It's not too far off. I'll go and see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nこれでもまだ足りないって/N言うなら、こっちの手も/N折ってやろうかねえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you're sayin' that still ain't enough, how about I break this other arm for ya, too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "ごろつき",
    "box": "dlg_low",
    "jp": "#2＜ごろつき＞#0/Nうわわわわっ、やめてくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "W-W-Waaah, stop, please!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそこまでにしてあげたら/Nどうですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't you think you should leave it at that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0もうすでに相手は戦意を/N失っていますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's already lost the will to fight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nなんだい、アンタ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who're you supposed to be?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕の名は楯岡新十郎。/N江戸、楯岡道場の道場主です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My name is Shinjuro Tateoka. I'm the master of the Tateoka Dojo, here in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0これ以上の無法は/N剣を教えるものとして/N見過ごすことはできません。/N手を離してあげて下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As a teacher of the sword, I can't overlook any more of this lawlessness. Please let go of his arm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nあたいに説教しようって/Nいうのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What, you think you're gonna lecture me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいえ、/N物の道理を説明している/Nだけです！/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, I'm just explaining what's right and what's wrong!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0こんなことを/N黙って見過ごす事なんて/Nできるわけ無いじゃない/Nですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "How could I possibly see something like this and just keep quiet about it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nじゃあ、力づくで止めて/Nみるんだね！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then go on, try and make me stop!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nこれでもくらいなっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Here, have a taste of this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ、すごい蹴りだっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, what a kick!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nこいつはどうだいっ。/Nたああっ、ていっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And how d'ya like this one? Taaah! Hyah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわわっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wa-waaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N遊びは終わりだよっ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Playtime's over!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわあああああ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Waaaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあたたた、参りました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, ow, ow... I give up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nふふふっ、/Nアンタ変な奴だね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heheh, you're an odd one, ain't ya?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こんなに弱いのに、/Nこのあたいに喧嘩を/N売るなんてさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Weak as you are, and you go pickin' a fight with me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,8 +836,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あたいは花房美憐/N（はなふさみれん）。/Nアンタ、名前は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm Miren Hanafusa. What's your name?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -847,8 +847,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕の名前は楯岡道場の/N楯岡新十郎。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My name is Shinjuro Tateoka, of the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,8 +858,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nふうん、新十郎ね。/N道場の跡取り息子って/Nとこかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, Shinjuro, is it? So you're what, the son and heir of the dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,8 +869,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それにしちゃ弱すぎだよ。/Nもっと修行を積まなきゃ/Nダメだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're way too weak for that. You gotta put in a lot more trainin'.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとほほ。その通りです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Sigh*... You're absolutely right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でもでも、今みたいな無法は/Nこれからは悔い改めて/N下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But, but, please mend your ways and don't do anything lawless like that again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -902,8 +902,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0人を殺めることが剣の道では/Nないのです。/N剣によって人を活かすことも/Nできるのですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The way of the sword isn't killing. A sword can also give people life.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nあははっ、面白いこと言うね。/N「人を生かす剣」だって？/Nそんなのあるのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, that's a good one. \"A sword that gives people life\"? Is there such a thing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N父の教えです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's what my father teaches.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -935,8 +935,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0楯岡道場では/N「活人剣（かつじんけん）」を/N教えているんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "At the Tateoka Dojo, we teach the \"Life-Giving Sword\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,8 +946,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nはぁん、世の中おかしな事/N考える連中もいるもんだねえ。/N気に入った、連れていけ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh. It takes all sorts to make a world, don't it? I like it. Take me there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nへ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -968,8 +968,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nへ、じゃない。連れていけって/N言っているんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't you \"huh\" me. I said, take me there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0その活人剣とやらを、/Nこの美憐様も習ってやろうって/N言ってるんじゃないか。/Nそれとも断る気かい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm tellin' ya the great Miren's gonna learn this Life-Giving Sword of yours. Or are you turnin' me down?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nう、それは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, well, that's...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,8 +1001,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nさささっ、/N道場はどこにあるんだい？/N品川かい、両国かい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "C'mon, c'mon, where's this dojo of yours? Shinagawa? Ryogoku?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,8 +1012,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれよりあの人、/Nほっといていいんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that, is it all right to just leave that man there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nいいんじゃない？/Nこの美憐様に痴漢を働くなんざ/N十年早いっつーの……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why not? He's ten years too early to try gettin' fresh with the great Miren...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1034,8 +1034,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0これで少しは懲りたろうさ。/Nあははっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe now he's learned his lesson. Ahaha!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,8 +1045,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……というわけで、/N新しく門弟となった花房美憐/N（はなふさみれん）さんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...And so, this is our new student, Miren Hanafusa-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1056,8 +1056,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nと、いうわけでよろしく。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so, pleased to meet ya.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1067,8 +1067,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N何がよろしくなのよお。/Nどーしてこーなるのー？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you mean, \"pleased to meet ya\"? How did it come to thiiis?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nまあまあ、いいじゃないの。/N細かいことは/N気にしなくってもさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, now, what's the harm? Don't sweat the little things.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1089,8 +1089,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだって、楯岡道場で剣術を/N習いたいって言うんだ。/N止める理由はないだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, she says she wants to learn swordsmanship at the Tateoka Dojo. There's no reason to stop her, is there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそれに、あの方をあのまま/N放置しておいては/N危険ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, it would be dangerous to leave that young lady to her own devices.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,8 +1111,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0楯岡道場で活人剣の道を/N学んでいただいた方がよいと/N思いますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I think it would be better to have her study the way of the Life-Giving Sword here at the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそういうことだから、/Nみんな仲良くやってほしいなぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that's how it is. I'd really like it if you could all get along.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1133,8 +1133,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N了解、新の字。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Gotcha, Shinny.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,8 +1144,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nし、新の字？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sh-Shinny?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,8 +1155,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nいいだろ、新の字で。/Nあたいは新十郎さんだなんて/N呼ぶようなガラじゃないしさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong with Shinny? I ain't the type to go around callin' ya \"Shinjuro-san\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,8 +1166,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうむむむむむむむむ。/N道場主としての威厳がぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hrmmmmmmmm. There goes my dignity as master of the dojooo...",
+   "status": "done",
    "notes": ""
   }
  ]

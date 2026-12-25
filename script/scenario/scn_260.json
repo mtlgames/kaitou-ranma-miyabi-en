@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0花房美憐は、まったく/N新しい音楽を創始した。/Nなかなか激しいが/Nノリノリの曲だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren Hanafusa invented an entirely new kind of music. It is rather violent, but it does get people moving.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0伝統的な音楽の関係者からは/N評判が悪く、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Those in the world of traditional music do not think much of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0「あんな騒々しい音を聞くのは/N六つの苦しみだ、六苦だ」と/Nけなされている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "\"Such a racket! It's like being pelted with rocks! Rocks, I tell you!\" they sneer.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0しかし美憐の「ろっく」は、/N江戸の若者たちから圧倒的に/N支持され、/N大流行となっている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But the young people of Edo are wildly in favor of Miren's \"rock\", and it has become all the rage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nへーい、みんな、/Nのってるかーい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heeey, everybody! Are ya havin' fun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それじゃ次の曲/Nいってみようか、/Nいぇーい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then here comes the next song! Yeaaah!",
+   "status": "done",
    "notes": ""
   }
  ]

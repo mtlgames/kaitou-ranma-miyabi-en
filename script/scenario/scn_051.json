@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N真壁さん……/Nいよいよ、魔由羅さんとの/N決着ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe-san... It's finally time to settle things with Mayura-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nああ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまだわからないんですけど、/N僕が教えた活人剣って、/Nいったい何なんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I still don't get it. This Life-Giving Sword I taught you, what is it, anyway?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nこの試合が終われば、/Nきっとわかる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When this match is over, you will surely know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nほ、ほんとかなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-you really think so...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「琴原の告白を承諾」/N「小春の告白を承諾」/N「小石川の告白を承諾」/N「花房の告白を承諾」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Accepted Yoshino's confession\" / \"Accepted Koharu's confession\" / \"Accepted Sana's confession\" / \"Accepted Miren's confession\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんですか、淑乃さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it, Yoshino-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nいえ、新十郎さんも/N道場主らしくなったなあって/N思っただけですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, nothing. I was only thinking that you have become a real dojo master, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0鉄舟斎様も/Nきっと驚かれるでしょうね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am sure Tesshusai-sama will be surprised, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N一年前はどうなることかと/N思ったけど……/P",
-   "en": "",
-   "status": "todo",
+   "en": "A year ago, I had no idea how this would turn out...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0何とかやってこれたのは/N淑乃さんのお陰ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I've managed somehow, it's all thanks to you, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nふふ、あとはその癖だけ……。/N試合が終わったら、「淑乃」/Nって呼んでくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heehee, now there's only that habit of yours... When the match is over, please just call me \"Yoshino\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ……。は、はい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Y-yes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nねーねー、新十郎？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heeey, Shinjuro?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ？　なんだい、小春。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What is it, Koharu?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N新十郎も、しっかりね。/N修兵塾をやっつけたら……/Nゴニョゴニョ……だからね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You do your best too, Shinjuro. If you beat the Shuheijuku... *whisper, whisper*... Got it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええっ！　ホント？/Nま、参ったなあ。てへへ……/N照れちゃうよ……小春ったら。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat! Really? W-well, gosh. Ahaha... You're making me blush, Koharu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N今から照れないでよ！/Nもう、こっちまで恥ずかしく/Nなっちゃうじゃない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't go blushing already! Geez, now you're getting me all embarrassed too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nあの、新十郎様……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, Shinjuro-sama...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうしました、紗奈さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's the matter, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様も頑張ってください。/Nえーと、ええと……。/Nこれは……勝利のおまじない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please do your best too, Shinjuro-sama. Um, let me see... This is... a charm for victory.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさ、紗奈さん！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "S-Sana-san!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nもう、そんなに驚かないで……/Nせ、西洋式のあいさつですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, please don't look so shocked... I-it is merely a Western-style greeting.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nねえ、ちょっと新の字……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Shinny, c'mere a second...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうしたの美憐さん？/N試合が始まるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it, Miren-san? The match is about to start.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nだからさ、ほら、その前に……/Nお・ま・じ・な・い……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's why, y'know, before it does... A good... luck... charm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ？　おまじないって……/Nもしや、西洋式のあいさつ/Nとか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? A charm...? You don't mean, like, a Western-style greeting?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nな、なに勘違いしてんのよ！/Nこれだよ、これ！　無事で済み/Nますように……ってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-what are you thinkin'?! This, I mean this! So you'll come back in one piece... There.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああ、火打ち石か……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sparks from a flint...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nしっかりね、おまえさん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You give it your best, dear...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ？！/Nお、おまえさん……って？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?! D-dear...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nなーんてね。/Nあはは、練習さ、練習……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just kiddin'! Ahaha, I'm practicin'. Only practicin'...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええっ！？/Nれ、練習……って？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whaaat!? P-practicing... for what?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nな、なんでもないよっ！/Nいーから、頑張れってこと！/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-never you mind! Just go and give it all ya got!",
+   "status": "done",
    "notes": ""
   }
  ]

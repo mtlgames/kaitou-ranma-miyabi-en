@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふふっ、おたふく風邪とはね。/Nお子様だな、小春は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, the mumps, of all things. You really are a little kid, Koharu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあっ！　し、新十郎っ、/N来ちゃだめっ！/Nこっち見るな！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Sh-Shinjuro! You can't come in! Don't look at me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんで？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why not?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N大人にうつると死ぬこともある/Nのよ……って、/N紗奈さんが言ってたもん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If a grown-up catches it, he could even die... At least, that's what Sana-san said.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N平気だよ。/Nおたふく風邪は/N小さいころやったから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll be fine. I had the mumps when I was little.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあ、そ、そうなんだ。でもさ、/Nお薬はそこに置いといてくれれ/Nばいいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, y-you did? But still, you can just leave the medicine over there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nだから、平気なんだってば。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm telling you, I don't mind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあ～ん、/Nあたしが平気じゃないの！/N見ちゃだめっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Waaah, well, I do mind! Don't look!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうはっ……、こりゃまた/N派手にふくれたなあ……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa... You really did swell up in style...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nこらっ、笑うな！/Nもう、乙女心がわかんないん/Nだから、新十郎は！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, don't laugh! Honestly, Shinjuro, you just don't understand a maiden's heart!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふふふっ、/N「怒ると、よけい酷くなるぞ」/N「ふくれた顔も可愛いよ。」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh heh... / \"Getting mad will only make it worse.\" / \"You're cute all puffed up, too.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N言ったわね～！/N覚えてなさいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now you've done iiit! You'd better remember this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0治ったら、/Nただじゃおかないんだから！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Once I'm better, I won't let you get away with it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N（やぶへびだ……）/Nげ、元気出たみたいだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Me and my big mouth...) W-well, you seem to have perked up.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nまあね。怒ったおかげでね。/N稽古が楽しみねぇ、新十郎？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I sure have. Getting mad did the trick. Practice is going to be fun, right, Shinjurooo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそっ、そうだね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-yeah, I guess so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nふ、ふんだ。調子のいいこと、/N言わないでよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "H-hmph. Don't try to sweet-talk me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N本当に可愛いよ。/N（こうでも言わないと、/Nおさまらないもんな）/P",
-   "en": "",
-   "status": "todo",
+   "en": "You really are cute. (If I don't say that much, she'll never settle down.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nほんとに、ほんと？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Really and truly?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nなら、治らないほうがいいな。/N新十郎があたしを可愛いなんて/N言ったの初めてだもん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I'd rather not get better. That's the first time you've ever called me cute, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなことないって。/N元気な小春のほうが、/N今よりもっと可愛いよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's not true. A lively Koharu is even cuter than you are now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nなんか、元気でてきた。/Nよ～し、パッパッと、/N治しちゃうからね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You know, I feel better already. All riiight, I'm going to get well in no time!",
+   "status": "done",
    "notes": ""
   }
  ]

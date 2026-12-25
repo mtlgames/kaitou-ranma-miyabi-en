@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0気がつけば楯岡新十郎は/Nかなりの財をなしていた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Before he knew it, Shinjuro Tateoka had made quite a fortune.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その財産を/N事業に投資したところ、/Nたまたまそれが大成功。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He invested it in business, and that happened to be a huge success.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0今や新十郎は江戸で一、二を/N争う長者となっている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro is now one of the two or three richest men in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだか、道場が借金抱えて/N経営危機だったなんて、/N嘘みたいだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's hard to believe the dojo was ever up to its neck in debt and about to go under.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0世の中には、/N剣だけでは救えない人もいる。/Nこれからはそんな人たちも/Nお金で救えるな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There are people in this world that a sword alone can't save. From now on, I can save them, too, with money.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0このお金は、/Nきっとそのために神様が/N授けてくれたんだ。/N有効に使うことにしよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sure that's why the gods gave me this money. I'm going to put it to good use.",
+   "status": "done",
    "notes": ""
   }
  ]

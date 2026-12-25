@@ -11,8 +11,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nグッドモーニング！/Nシンジュウロー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good morning, Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、サテラさん。/Nどうしましたか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Satella-san. Is something the matter?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N実はですネェ。/N私のグランパー、古い本を/Nコレクションしているね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you see, my grandpa has a collection of old books.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そこで私、お土産として/Nグランパーの欲しい本を/Nプレゼントしたいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I would like to bring him a book he wants, as a present from my travels!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどんな本なんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What kind of book is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N剣に関する本ね。/Nでも、私たち本屋さんが/Nどこにあるか知らない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A book about swords! But we do not know where the bookshops are.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そこで、シンジュウローに/N案内して欲しいネ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I would like you to show us the way, Shinjuro, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N本屋巡りか…。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A tour of the bookshops, huh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N一日中というわけでは/Nありません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It would not take the whole day.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "仕事の合間につきあって/Nくれればいいんですよ。/Nお願いね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You only need to come along in between your jobs. Please, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N空いている時間を/Nうまく利用すれば、/Nなんとかなるかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I make good use of my free time, maybe I can manage it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "わかりました。/Nお引き受けしましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right. I'll do it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nサンキュー、/Nシンジュウロー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you, Shinjuro!",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さん、/Nちょっと薙刀の間合いを/Nとってくれますか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana-san, could you take up your naginata distance for a moment?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nはあ、こんな感じですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very well. Like this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さんは、そこから僕が/N指を何本立ててるか見えます？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Can you see how many fingers I'm holding up from there, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nいいえ、全然……。私、/N遠くのものは、ぼんやりとしか/N見えないんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, not at all... I see things that are far away only as a blur.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやっぱりそうか！　だから、/Nときどき、薙刀の打ち込みが/Nずれるんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I knew it! So that's why your naginata strikes are a little off sometimes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nええ。もっとよく見えたら……/Nとは思っても、こればかりは/Nしかたありませんもの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I do wish I could see better... but I'm afraid there is nothing to be done about it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうかな。この南蛮渡来の/N道具をかけてみて……。/Nどうです？　見えませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see... Try putting on this foreign device. How's that? Can you see now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nまあ、これはすごいです。/Nはっきり見えますわ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, this is astonishing. I can see clearly!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ふむふむふむ。/Nこのギヤマンが光を屈折して、/N目の焦点距離を調整する/N構造のようですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see, I see. This glass seems to be made to refract the light and adjust the focal length of the eye.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ああ、なにか世界が広がった/Nような気持ちですわ。これなら/N正確に打ち込めますもの……/Nエイッ！　ほら、どうです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I feel as if the world has grown wider. Now I can strike with precision... Hah! There, how was that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ！　す、すごい、薙刀を/N指の間に打ち込んで寸前で止め/Nるなんて！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! A-amazing! You struck right between my fingers with a naginata and stopped just short!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N驚きました。メガネの効果が/Nこれほどとは……。/N一気に上達しましたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a surprise. I never thought spectacles could do so much... You've improved in one leap.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nありがとうございます、/N新十郎様。このギヤマンが/Nあれば私、百人力ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you, Shinjuro-sama. With this glass, I have the strength of a hundred.",
+   "status": "done",
    "notes": ""
   }
  ]

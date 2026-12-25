@@ -11,8 +11,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nハーイ、シンジューロー！/Nパーティー、楽しんでますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hi, Shinjuro! Are you enjoying the party?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい、おかげさまで。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, thank you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nあなたの仮装、キュートね。/N白い衣装がとっても素敵デス。/Nでは、またあとでネ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your costume is so cute! The white outfit is very, very lovely. See you later, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nサテラさん、忙しそうだな。/Nハロウィンって変なお祭りだ。/Nま、異人さんの宴会だからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella-san looks busy. Halloween sure is a strange festival. Well, it's a foreigners' party, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん遅いな。/Nまだ着替えてるのかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san's late. Is she still changing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、お待ちどうさま。/Nごめんなさいね、着替えに/N手間どってしまって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am sorry to keep you waiting, Shinjuro-san. It took me some time to change...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nへええ、これは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, what's this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nスペインという国の、/N剣士の衣装なんですって。/Nどう？　派手すぎますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am told it is a swordsman's outfit, from a country called Spain. What do you think? Is it too showy?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいやあ・・・、/N「派手なんてとんでもない！」/N「和服のほうが似合いますね」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Well... / \"Showy? Not in the least!\" / \"Kimono suits you better\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N派手なんてとんでもない！/N淑乃さんは、ふだんが/N地味すぎるんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Showy? Not in the least! It's your everyday clothes that are too plain, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nそうですか……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you think so...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0武人の衣装だから、/N戦国武将みたいに/N飾りたてるんでしょうけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As it is a warrior's outfit, I suppose they adorn themselves just as our generals did in the age of war.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0このピッタリとした袴、/N脚の線が見えてしまって、/Nあまり実戦的では/Nないですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But these close-fitting trousers show the shape of one's legs. They are not very practical for a fight, are they?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（そこがいいのに）たぶん、/Nその赤い布で体の動きを/N隠すんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "(But that's the best part.) Maybe the red cloth is there to hide how you move.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N着こなしちゃうのは、/N淑乃さんが才色兼備の剣士/Nだからですねきっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You can carry it off because you're a swordswoman with both brains and beauty, Yoshino-san. I'm sure of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、今のもお世辞じゃ/Nないって言うつもり？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san, do you mean to tell me that was not flattery, either?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあたり前です。僕、これでも、/N淑乃さんのことを一番よく知っ/Nてるつもりですから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course it wasn't. I like to think I know you better than anyone, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nふふっ、うれしい。うふふっ、/Nいやだ、とまらなく/Nなっちゃったわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh, I am so happy. Heh heh heh... Oh dear, now I cannot stop.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、あの、僕は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, um, I...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/NＯｈ！　ファンタスティック！/Nこんな美しいマタドール、/N初めて見ました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! Fantastic! I have never seen such a beautiful matador!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_low",
    "jp": "#2＜アルフレッド＞#0/Nまったくだね。新十郎君の/Nお相手でなかったら交際を/N申し込んでいるところだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Quite so. Were she not here with you, Shinjuro-kun, I would be asking to court her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N冗談じゃないですよ！/Nそんなことさせません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's not funny! I won't let you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さんには、/N和服のほうが似合いますね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kimono suits you better, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N私も、ちょっと派手かとは/N思ったんですけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I did think it might be a little showy myself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N似合わないとは言ってません。/N淑乃さんほどの剣士でないと/N着こなせないもの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not saying it doesn't suit you. Only a swordswoman as good as you could carry it off, Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N気にしていませんよ。/N異国の剣士の衣装と聞いて、/N少し興味をもっただけですし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do not mind. I was only a little curious, when I heard it was a foreign swordsman's outfit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/NＯｈ！　マタドールね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! A matador!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nまたどーる？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mata-door?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/Nそうデス。/N#0猛牛と闘う、スペインの勇敢な/N闘士のことデス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes! #0A brave, brave fighter from Spain who battles raging bulls!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N牛と？！　闘うんですか？/N布切れ一枚で？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bulls!? They fight them? With nothing but a piece of cloth?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nそれは勇敢ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "How very brave.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0戦法が御前試合の参考に/Nなるかも……/N詳しく教えていただけます？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Their tactics may be of use in the Shogun's Tournament... Would you tell me more about them?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/NＯＫ。/Nライバルに塩を送るのは/Nニホンでは美徳デスからネ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very well! In Japan it is a virtue to send salt to your rival, yes?",
+   "status": "done",
    "notes": ""
   }
  ]

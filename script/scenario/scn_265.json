@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0穂村武丸は/N歓楽街の顔役となった。/Nいわゆる地廻りである。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru Homura became a big man in the entertainment district: what people call a neighborhood boss.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0気さくな武丸は/N住民からも信頼され、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Easygoing Takemaru has the trust of the people who live there, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0たちの悪い客をあしらったり、/N喧嘩の仲裁をしたりと、/N町の秩序を守っている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He deals with nasty customers, steps in when there are fights, and keeps order in the quarter.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/N何か困ったことがあったら、/N俺んとこに来な。/Nいつでも相談に乗るぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Got trouble? Come see me. I'm always ready to listen.",
+   "status": "done",
    "notes": ""
   }
  ]

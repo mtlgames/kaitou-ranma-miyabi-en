@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、美憐さん。/Nちょっとちょっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Miren-san. Have you got a moment?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nん……、なんだよ新の字。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm...? What's up, Shinny?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N横須賀の盛充様から、美憐さん/N宛てに手紙が来てたんですよ。/Nお渡ししようと思って。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A letter came for you from Morimitsu-sama in Yokosuka, Miren-san. I wanted to give it to you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nん？　親父からぁ……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? From my old maaan...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまた、出島での駐在期間が/N伸びたって知らせですかね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe it's to say his posting in Dejima has been extended again?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nどれどれ…………。/N御名答……。まだ、しばらくは/N横須賀勤めだってさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Lemme see...... Right on the nose... Says he'll be workin' in Yokosuka a while yet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N盛充様、相変わらず忙しい/Nみたいですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Morimitsu-sama sounds as busy as ever.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N忙しいっていうか…、半分は/N商人や外人との『付き合い』と/N称したドンチャン騒ぎだろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Busy, my foot... Half of it's just wild parties with merchants and foreigners that he calls \"socializin'\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nもう、数ヶ月、出島勤めでした/Nっけ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's been posted to Dejima for several months now, hasn't he?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N三月と七日！/Nそろそろどんな顔だったかも/N忘れそうだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Three months and seven days! I'm about ready to forget what his face looks like.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N今度、こちらから会いに/N行ったらどうです？/N横須賀見物でも兼ねて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why don't you go and see him sometime? You could do some sightseeing in Yokosuka, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nダメダメ、他人のふり/Nされんのがオチだって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No way, no way. He'd just end up pretendin' he don't know me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうなんですか……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Would he really...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0美憐さんなら盛充様のツテで、/N横須賀の迎賓館とかに自由に/N出入り出来るんじゃないかと/N思ってたんですけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I thought that, with Morimitsu-sama's connections, you could come and go at places like the Yokosuka guest hall, Miren-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N迎賓館ねぇ……。/Nあたいにゃ無縁の所だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The guest hall, huh... That's no place for the likes of me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nへ～え、意外だな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huhhh, that's a surprise...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nもっとも、むかしに一度だけ/N連れてってもらった事が/Nあったけどね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Though he did take me there once, way back when.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ドレス着せられてさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Got me put in a dress and all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ？そんな事が……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? That really happened...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nガキの頃の話さ……。/Nなんか、どっかの国の/Nお偉いさんが来るとかで……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was just a brat then... Some bigwig from some country or other was comin'...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0場を賑やかにしたかったんだか/Nどうだか知らないけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I dunno, maybe they wanted to liven the place up...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ひらひらのたくさん付いた/Nドレス着せられて、親父の/N挨拶回りの付き添いさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So they stuck me in a dress with loads of frills, and I had to tag along while my old man made his rounds.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nへえ、なんか見てみたい/N光景ですね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, I'd kind of like to have seen that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nまあ、おとなしく飯でも/Nつまんでれば、よかったん/Nだろうけどさ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, if I'd just nibbled on the food like a good girl, it would've been fine, I guess...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あたいの手の届く所に置いて/Nあったグラスに注がれてた/Nモンをクイッと飲みほしたら/N頭がボーっとしちゃってさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But there was a glass of somethin' where I could reach it. I knocked it back in one go, and my head went all fuzzy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそれって、ワインか何かですか/N……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You mean it was wine or something...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nさあねえ……。/Nその後、なんか大暴れした/Nらしい事は覚えてるんだけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who knows... I do remember I went on some kinda rampage after that,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0記憶が無いんだよ……。/N気がついたら別室で寝ててさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but the rest's a blank... Next thing I knew, I was wakin' up in another room.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nホールに戻ったら、歓迎会は/N終わってて、/N後かたづけの真っ最中……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When I went back to the hall, the reception was over, and they were right in the middle of cleanin' up...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0料理が床に散らばってたり、/Nカーテンが外れてたり、/N目茶苦茶な状況でさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Food all over the floor, curtains torn down... The place was a wreck.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あの時は、誰がこんなひどい事/Nしたんだろとか思ってたけど。/N今思えば、ど～考えても犯人は/Nあたいなんだよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Back then, I wondered who could've done such an awful thing. Lookin' back, there's nooo doubt the culprit was me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふーん、/N「豪快ですね」/N「楽しい幼少時代ですね」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Hmmm... / \"That was bold of you.\" / \"What a fun childhood.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さんって、小さな頃から/N豪快な女の子だったんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So you've been a bold girl ever since you were little, Miren-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N豪快ねぇ……。/N随分な言い方じゃないかい？/N新の字よぉ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bold, huh... That's a fine way to put it, ain't it, Shinny?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、別にがさつとか乱暴とか/N言う意味で言った訳じゃ/N無くて……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I didn't mean it like you were rough or violent or anything...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nふふ……、まあいいよ。/N実際そんな感じだったし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh... Ah, it's all right. That's pretty much how I was, anyway...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でも…あの頃は……、/N別に好きでそうしてる訳じゃ/Nなかったんだけどな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But... back then... it's not like I was doin' it 'cause I wanted to...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえ……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N今となっては完全にすれ違いに/Nなっちまった親子だけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "These days, me and my old man are completely out of sync...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ガキの頃はそんなでもなかった/Nんだぜ…。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but when I was a brat, it wasn't so bad, y'know...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうでしょうね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, I'm sure it wasn't...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nなんかやる事が噛み合わない/N親子でさぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We just never could get in step with each other, him and me...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0二人でどっか行ったりしても、/Nいつもギクシャクしてたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Even when the two of us went out someplace, it was always awkward.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0まるで、本当の親子じゃない/Nみたいな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Almost like we weren't really father and daughter...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえ……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N…………ゴホン。/Nあ～なんだ、昔話してると辛気/N臭くなっていけないね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "......Ahem. Ahhh, what the heck, talkin' about the old days just makes everything gloomy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0新の字！　余計な事を喋らせる/Nなよな！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinny! Don't go makin' me say stuff I don't need to!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N余計な事って美憐さんが勝手に/N……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you're the one who started saying it, Miren-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あ……、行っちゃった。/Nそう言えば、美憐さんの昔話を/N聞いたのって初めてだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... She's gone. Come to think of it, that's the first time I've heard Miren-san talk about her past...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0何か気にさわる事でも/N思い出させちゃったの/Nかな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wonder if I reminded her of something that upset her...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nでも……ずいぶんと楽しい/N幼少時代ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still... what a fun childhood you had.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N楽しかないよ……。横須賀には/N出入り禁止になるし、/N親父との仲は冷え込むし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It was no fun at all... I got banned from Yokosuka, things went cold with my old man...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nでも、変わってて楽しそうです/Nよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But it sounds different, and fun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0僕なんかは父に連れられて/N修行修行の地味～な毎日でした/Nから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "With me, it was just my father taking me along to train and train, one draaab day after another...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nでも、いつも親父と一緒に/N居られたんだろ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you always got to be with your old man, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nまあ……、そうですけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well... yes, I did.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nいいよな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Lucky you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0うちなんか三日続けて/N家に居る事が珍しい親父だった/Nからさ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "With my old man, it was a rare thing if he was home three days in a row...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nでも、会えない分、いろいろと/N気を使って貰えたんじゃない/Nんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But since he couldn't see you much, didn't he try to make it up to you in all sorts of ways?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nまあ、そんな感じだったけど、/Nどうもうまくいかなくてさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, sort of, but it never did work out somehow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0親父が気を使っても、/Nあたいがむげにしちゃうし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When he tried to be nice, I'd go and brush him off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あたいが親父の為に何かして/Nあげようと思っても、/Nそういう時には親父が家に/N帰って来れなくなったり。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And when I wanted to do somethin' for him, that'd be when he couldn't make it home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nでもいいじゃ無いですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But isn't that a good thing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0会えなくても、いつもお互いの/N事を気にしてる親子だった訳で/Nしょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Even when you couldn't meet, you were a father and daughter who always had each other in mind, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N馬鹿。変なたとえをするんじゃ/Nないよ。なんか不義密通の/N男女の話みたいじゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Dummy. Don't go puttin' it all weird. You make us sound like a pair of secret lovers in some story.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんにしても、仲が良かった/N訳ですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Either way, it means you got along well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nさあな……。/Nあ～、やめやめ。こんな話して/Nると調子悪くなって来る。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wonder... Ahhh, enough, enough. Talkin' about this stuff puts me off my stride.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ……。行っちゃった……。/Nなんか、恥ずかしそうに/N出てっちゃったな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... She's gone... She looked kind of embarrassed when she left...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あんなふうな/N美憐さんを見るのって/N初めてだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've never seen Miren-san like that before...",
+   "status": "done",
    "notes": ""
   }
  ]

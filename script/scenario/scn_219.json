@@ -11,8 +11,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nうん？　新十郎。/Nなんかくれるのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? Shinjuro. You givin' me somethin'?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なんだか知らんがくれるなら/Nもらってやるぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Dunno what it is, but if you're givin', I'm takin'.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……やっぱ、やめとこうかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Actually, maybe I won't.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nおいおい、人を期待させといて/Nそりゃねーだろ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey! You can't get a man's hopes up and then do that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかったよ。ほら、これだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, all right. Here you go.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nなんだこりゃ？　カビくせえ本/Nだな。あ、まさか、俺に読めっ/Nてんじゃねーだろうな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's this? Some musty old book. Hey, you ain't tellin' me to read it, are you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあのさ、本ってのは、ふつう、/N読むものだと思うけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You know, reading is what people usually do with books.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nめんどくせーな。小石川の嬢ち/Nゃんにでもあげてくれや。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a pain. Go give it to the young miss from the Koishikawa place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N武丸、この『五輪の書』は、/N剣豪・宮本武蔵が/N書いた本だよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru, this 'Book of Five Rings' was written by Musashi Miyamoto, the great swordsman.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nあの二刀流の……。/Nそっか、/Nそれで俺に読めってか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The one who fought with two swords...? I get it. So that's why you want me to read it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん。良くも悪くも、剣の道の/N参考になればと思ってさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. For better or worse, I thought it might teach you something about the way of the sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nふむ。読書って柄じゃねーが、/Nんじゃ、目を通してみるか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm. I ain't exactly the reading type, but all right, I'll give it a look.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N枕にしないように。/Nあとで感想を聞かせてもらう/Nからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No using it as a pillow. I'll want to hear what you thought of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nわかったわかった。/N楽しみにしてな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah. Look forward to it.",
+   "status": "done",
    "notes": ""
   }
  ]

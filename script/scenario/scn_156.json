@@ -11,8 +11,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nハーイ、シンジュウロー！/Nいますカ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hi, Shinjuro! Are you home?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、サテラさん。/Nいらっしゃい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Satella-san. Come in.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N今週末、ワタシの船で/Nハロウィンパーティーを開き/Nマ～ス。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This weekend, I am having a Halloween party on my ship!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "シンジュウローも招待します。/N必ず女性を同伴して来て/Nくださいネ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You are invited too, Shinjuro! And you must, must bring a lady with you, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはろうぃん？　ぱ～てぃ？/Nなんですか、それ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hallo-ween? Par-tee? What's that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nそれは来てからのお楽しみね。/Nシィー、ユー、アゲイン！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is a surprise for when you come. See you again!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何なんだろう？/Nとりあえず、週末に女の子と/N南蛮船に行けばいいのかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What was that about? I guess I just need to go to the foreign ship this weekend with a girl.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「琴原淑乃」/N「藤城小春」/N「小石川紗奈」/N「花房美憐」",
-   "en": "",
-   "status": "todo",
+   "en": "\"Yoshino Kotohara\" / \"Koharu Fujishiro\" / \"Sana Koishikawa\" / \"Miren Hanafusa\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「琴原淑乃」/N「藤城小春」/N「小石川紗奈」/N他の人にする",
-   "en": "",
-   "status": "todo",
+   "en": "\"Yoshino Kotohara\" / \"Koharu Fujishiro\" / \"Sana Koishikawa\" / Someone else",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0「花房美憐」/N「麗琳」/Nやっぱり前の三人から選ぶ",
-   "en": "",
-   "status": "todo",
+   "en": "\"Miren Hanafusa\" / \"Reirin\" / Choose from the first three after all",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうだ。/N淑乃さんと行こう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know. I'll go with Yoshino-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし、小春を誘ってみよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'll try inviting Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さんって、/Nこういうことは好きかな？/N誘ってみよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wonder if Sana-san likes this sort of thing. I'll try inviting her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さんなら、/N二つ返事だろうな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san would say yes on the spot, I bet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよし、麗琳を誘おう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'll invite Reirin.",
+   "status": "done",
    "notes": ""
   }
  ]

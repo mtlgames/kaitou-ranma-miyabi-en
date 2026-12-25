@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0琴原淑乃は、その後姿を消して/N行方が知れなかったが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino Kotohara vanished after that, and no one knew where she had gone, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0どうやら、/N泥棒になったらしい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems she has become a thief.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0江戸の町中で話題の/N女狐小僧こそ、/N淑乃であるという。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Vixen Kid, the talk of all Edo, is said to be none other than Yoshino.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0泥棒といっても、/N悪党からしか盗まない、/Nいわゆる義賊である。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A thief, yes, but one who steals only from villains: what people call a noble thief.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nこのお金は、世の中の貧しい/N人々のため、有意義に使わせて/Nいただきます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This money will be put to good use, for the poor people of this world.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あしからず。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please don't take it personally.",
+   "status": "done",
    "notes": ""
   }
  ]

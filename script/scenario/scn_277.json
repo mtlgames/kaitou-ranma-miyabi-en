@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎の旅には、/N麗琳が同行している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin is traveling with Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0が……、/Nそれが修行の旅ということを/N理解しているのかどうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But... whether she understands that it is a training journey is another matter.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0麗琳は、特に日本の温泉が/N気にいったようで、/N旅は温泉地巡りの様相を/N呈している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin has taken a special liking to Japan's hot springs, and the journey is starting to look like a tour of them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N日本って温泉多いのね。/N修行で疲れた身体をいやすのに/N最高よ。気持ちいいわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Japan has so many hot springs! They're the best thing for a body that's tired from training. It feels so good!",
+   "status": "done",
    "notes": ""
   }
  ]

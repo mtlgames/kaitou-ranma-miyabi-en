@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0琴原淑乃は、/N新十郎と共に旅に出た。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino Kotohara set out on a journey with Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎の修行の相手をし、/N共に鍛えあい、/N時には互いの隙をついて/N攻撃するという、/P",
-   "en": "",
-   "status": "todo",
+   "en": "She is Shinjuro's partner in training. They make each other stronger, and now and then attack when the other's guard is down.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0奇妙な旅である。/Nそれが淑乃なりの愛情なので/Nあろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is a strange sort of journey. No doubt this is Yoshino's own way of showing love.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎様、隙あり！/Nまだまだ修行が/N足りませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You left an opening, Shinjuro-sama! You still need far more training.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美憐は新十郎と結婚、/N楯岡美憐となった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren married Shinjuro and became Miren Tateoka.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それはよいのだが、/N家事の苦手な美憐は、/N愛する新十郎のため/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is all very well, but Miren is hopeless at housework. For the sake of her beloved Shinjuro,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0今更ながら必死に/N花嫁修業中の日々/Nである。/P",
-   "en": "",
-   "status": "todo",
+   "en": "she now spends her days desperately learning, a little late, how to be a wife.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nごめんよ。/Nまた料理焦がしちゃって。/N今度はうまく作るから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry about that. I went and burned dinner again. I'll get it right next time...",
+   "status": "done",
    "notes": ""
   }
  ]

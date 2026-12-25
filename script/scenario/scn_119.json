@@ -11,8 +11,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあーあ、/Nもう大会おわりなのお。/Nもっとやりたかったのにい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Awww, is the tournament over alreadyyy? I wanted to do mooore!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nいたしかたありませんね。/N次はもっと腕を磨いてがんばり/Nましょう。ね、小春ちゃん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is no helping it. Next time, let us polish our skills and do better. Yes, Koharu-chan?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nうん、だけどお……。/Nあ、そうだわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, but stiiill... Oh, I know!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "これから道場に戻って/Nごちそう作りましょ。/Nそして今日の反省会をするの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's go back to the dojo and cook a feast! And then we'll go over how it went today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0Ａコース/NＢコース/NＣコース/NＤコース",
-   "en": "",
-   "status": "todo",
+   "en": "Course A / Course B / Course C / Course D",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nあはっ、それはいいですわね。/N『腹が減っては戦はできぬ』と/Nいいますものね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahah, what a lovely idea. 'You cannot fight on an empty stomach,' as they say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "じゃあ、今日は私が腕によりを/Nかけて作りますわ。/Nいいですよね、新十郎さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then today, I shall put all my skill into the cooking. You don't mind, do you, Shinjuro-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、ああ。/Nき、きたいしてるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh, n-no. I'm l-looking forward to it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあのあの、じゃあ、あたしも/N手伝うから、淑乃さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, um, then I'll help you too, Yoshino-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nええ、いいですわ、/Nじゃあ、材料を買って帰り/Nましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why, certainly. Then let us buy the ingredients on the way home.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんかいいなあ、/Nこういうのって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is kind of nice, you know? Times like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nあっ、そいつは良い考え/Nだねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, now that's what I call a good idea!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "こういうときに、淑乃さん達の/N手料理がいただけるなんて/Nたまんないねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Gettin' to eat Yoshino-san and the girls' home cookin' at a time like this... It just don't get any better!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N当然、武丸にも薪割り位は/N手伝ってもらうからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Naturally, you're going to help too, Takemaru. You can chop the firewood, at least.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそうなのかよお。/Nそりゃないぜえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Seriouslyyy? Aw, c'mon, that ain't fair!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nふふっ、そうは行きませんわ。/N『働かざる者食うべからず』と/Nいいますでしょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Giggle*. You will not get off so easily. 'He who does not work shall not eat.' Isn't that what they say?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "美味しい話にはちゃんとウラが/Nあるものですよ。/Nうふふふっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When an offer sounds delicious, there is always a catch to it, you know. Hee hee hee!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nへいへい、因果応報って/Nことかね。/Nじゃあ、もう一働きするかあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, yeah, ya reap what ya sow, is that it? Guess I'll put in one more spot of work, then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそーゆーこと。/Nそのかわり、武丸の好きな物/N作ってあげるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's the idea! But in return, I'll make you something you like, Takemaru.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんかいいなあ、/Nこういうのって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is kind of nice, you know? Times like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nはいはいはーい。/N麗琳、がんばるよお。/N新十郎先生、期待してて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, ooh, ooooh! Reirin will do her best! Look forward to it, Shinjuro-sensei!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "麗琳の中華料理とっても/N美味しいんだから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin's Chinese cooking is really, really yummy!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあーっ、今日は新十郎のために/Nあたしが作ってあげようと/N思ってたのに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heeey! I was going to cook something for Shinjuro today!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nそんなこといったって。/N美味しい方がいいもんね。/Nね、新十郎先生？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You can say that, but it's better if it tastes good! Right, Shinjuro-sensei?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nはいはい。/N二人の言いたいことは/Nよくわかりましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, now. I understand very well what you both want to say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それじゃあ、今日は/N小春ちゃんと麗琳に私の料理の/Nお手伝いをしてもらいましょ。/Nそれでいいでしょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then today, I shall have Koharu-chan and Reirin help me with my cooking. Will that do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "次は、小春ちゃんか麗琳の/Nどちらかにやってもらうことに/Nすればいいじゃない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And next time, either Koharu-chan or Reirin can do the cooking. How would that be?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nはあい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeees.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nはあい/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeees!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんかいいなあ、/Nこういうのって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is kind of nice, you know? Times like this...",
+   "status": "done",
    "notes": ""
   }
  ]

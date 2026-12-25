@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#0デモ版選択/Nデモ１/Nデモ２/Nデモ３",
-   "en": "",
-   "status": "todo",
+   "en": "Choose a demo / Demo 1 / Demo 2 / Demo 3",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞/N#0新十郎、/Nあたしのこと探してたんだって？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro, did I hear you were looking for me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん、/Nちょっと知らせたいことが/Nあるんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, there's something I want to let you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞/N#0まぁ、道場主様のお呼びじゃ/Nしかたないか。/Nなんなりと聞いてよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, well, if it's a summons from the great dojo master, I guess I can't refuse. Go on, ask me anything.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0小春に道場主様なんていわれても、/Nいやみにしか聞こえないんだけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Coming from you, Koharu, 'the great dojo master' just sounds like sarcasm.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞/N#0そんなこと、ない、ない。/N新十郎も/N結構頑張ってるみたいだし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, it doesn't, it doesn't! I mean, you do seem to be trying pretty hard, Shinjuro.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0小春がそんなこと/N言ってくれるなんてうれしいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm so happy to hear you say something like that, Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞/N#0なに馬鹿言ってるのよ。/Nそれで本題は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't be stupid. So, what's this really about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0快刀乱麻のプレイ/Nステーション版が/Nついに発売されるんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The PlayStation version of Kaitou Ranma is finally coming out!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞/N#0えー、まじまじ？/Nそれ、ほんとうなの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What, really, really? Is that true?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0本当ですよ。/Nほれ、ここにイマディオからの/N高札が出ているじゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's true. Look, there's a notice from Imadio posted right here, see?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞/N#0なになに……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see, let's see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオからこの冬発売！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. Coming this winter from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオから９９年新春発売！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. Coming New Year 1999 from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオから９９年春発売！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. Coming spring 1999 from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオから絶賛発売中！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. On sale now from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0架空の江戸時代を舞台に繰り広げ/Nられる、剣士たちの成長を描く/Nチャンバラ活劇シミュレーション/Nゲーム……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A swashbuckling simulation game that follows the growth of young swordsmen in a fictional Edo period...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0やったじゃない、新十郎。/Nゲーム化されるなんて、/Nこれであんたも立派な道場主の/N仲間入りよ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You did it, Shinjuro! They're making it into a game! Now you're a real dojo master, just like the rest of them!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/Nそ、そうかな。/Nほんとに、僕なんかで/Nいいのかな。不安だなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You think so? Is it really all right for it to be me? I'm kind of worried...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞/N#0こら、そんなことでどうするの。/N道場主らしく、もっとしゃきっと/Nしないさい。しゃきっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, what kind of attitude is that? You're a dojo master, so stand up straight like one! Straight!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0とほほほお……。/Nはー、がんばりますー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, brotherrr... *Sigh*, I'll do my beeest.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞/N#0なあに、面白そうな話/Nしてるんだい。二人とも。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's this fun little chat you two are havin'?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞/N#0あっ、美憐さん。/N瓦版屋も真っ青のとれとれの/N情報よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Miren-san! We've got news so fresh, it'd make the broadsheet sellers turn pale!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞/N#0ふむふむ、こいつはすごい。/Nプレイステーションについに/N楯岡道場もなぐり込みだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, hmm. Well, ain't this somethin'! The Tateoka Dojo's finally stormin' the PlayStation!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0下の方にもまだなにか/N書いてあるじゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, there's somethin' else written down at the bottom here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ＷＩＮＤＯＷＳ９５版から/Nすべてがボリュームアップ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everything is bigger than in the Windows 95 version.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0すべて書き下ろしの新シナリオ、/Nグラフィック。一度だけでは/N終わらない分岐構造で二度や/N三度じゃ謎は解けない？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "An all-new story and all-new graphics. Branching paths that don't end after one game, and mysteries that two or three won't solve?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0新キャラも目白押し。/N魅力的で手強いライバルたちが/N楯岡道場を待ち受ける。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Plus a whole parade of new characters. Charming, formidable rivals lie in wait for the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ゲームシステムも大幅増強。/N剣士の育成ばかりでなく道場/N経営も大きな要素。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The game system has been greatly expanded, too. Not only training swordsmen, but running the dojo is a major element.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0江戸一番の道場にすることが/Nできるかな？　剣士といったら/Nチャンバラだ。　斬り合いも/Nばっちりシミュレート。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Can you make it the best dojo in Edo? Swordsmen mean swordfights, and the clash of blades is fully simulated, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0江戸一番の剣士を目指せ！！/Nすごいじゃないか、新の字。/Nこれならいける。天下取るのも/N夢じゃないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aim to be the best swordsman in Edo!! This is great, Shinny! We can do this. Even conquerin' the world ain't just a dream!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0そうなんですけどねえ。/Nなんだかいまいち実感が……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's true, I guess. But somehow it doesn't feel quite real yet...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞/N#0もー、じれったいなあ。/Nじゃあじゃあ。/N実際に見てみよーよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Geez, you're so frustrating! Then, then, let's take a look at the real thing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞/N#0いいこというじゃん。小春ちゃん。/Nとっくと見てもらおうじゃ/Nない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now you're talkin', Koharu-chan! Let's give 'em all a good, long look.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あ……、皆様お初にお初にお目に/Nかかります。/N私、小石川紗奈と申します……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah... How do you do, everyone? It's a pleasure to meet you. My name is Sana Koishikawa...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "えっと……、こちらの無口な方は、/N真壁重蔵さんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um... And this quiet gentleman is Juzo Makabe-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "私たちも、「快刀乱麻」の舞台の/N楯岡道場の門弟なんです。/Nねっ……、真壁さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "We are both students of the Tateoka Dojo, where 'Kaitou Ranma' takes place. Aren't we, Makabe-san...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そうだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それでですね……、肝心の/N「快刀乱麻・雅」/Nの内容なんですが……、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now then... As for what 'Kaitou Ranma Miyabi' is actually about...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ぶ……ぷれ、プレイステーションの/N育成しみ、しみゅ……/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is a P-Pl-Play, PlayStation training sim... simyoo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "『シミュレーションゲーム』/Nだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Simulation game'...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あっ……、そうそう、そうですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Yes, yes, that's it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "育成シミュレーションゲームです。/N私、南蛮の単語はどうも苦手で……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is a training simulation game. I'm afraid I'm not very good with foreign words...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それで、詳しい内容なんですけど/Nも……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, as for the details...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ええと……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あら……？/N忘れてしまいましたわ。/Nどうしましょう、真壁さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my...? I seem to have forgotten. Whatever shall we do, Makabe-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "まあ……、大丈夫ですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well... I'm sure it will be quite all right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "皆様にお買い上げ頂ければ、/N私の申し上げたかった事は、/N全て御理解いただけるはず/Nですし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If everyone would only buy it, I'm sure they would understand everything I wanted to say...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そうかもしれん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Perhaps so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオからこの冬発売！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. Coming this winter from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオから９９年新春発売！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. Coming New Year 1999 from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオから９９年春発売！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. Coming spring 1999 from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオから絶賛発売中！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. On sale now from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それでは、皆様、私たち共々、/N「快刀乱麻・雅」を/Nよろしくお願いいたしますね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, everyone, we hope you will be kind to 'Kaitou Ranma Miyabi', and to all of us as well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ふっ……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だ～っ、見てらんねえ！/N誰だぁ、喋んねぇ奴と、トロい/Nお嬢に宣伝任せたのは！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aaargh, I can't watch this! Who left the advertisin' to a fellow who don't talk and a slowpoke of a young lady!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "おっと！紹介が遅れた、俺は穂村/N武丸！/Nもう時間がねぇから宣伝をバーっ/Nとやるぜぇ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoops! Shoulda introduced myself. I'm Takemaru Homura! We're outta time, so I'm gonna rush right through this ad!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "この「快刀乱麻・雅」/N要は門弟七人を育てる/N「道場育成ゲーム」だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This 'Kaitou Ranma Miyabi' is, in short, a 'dojo training game' where ya raise seven students.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "俺らを鍛えて、江戸の事件や/Nいろんな仕事、そして、/N道場破りなんかをやっつけながら/N評判を高めて、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ya train us up, handle Edo's troubles and all kinds of jobs, beat dojo challengers and whatnot, build up a reputation,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "「楯岡道場」を江戸一番の道場に/Nしてゆくゲームだと思いねえ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "and turn the 'Tateoka Dojo' into the number one dojo in Edo. That's the kinda game it is, see!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それでもって、ゲーム中には、綺/N麗なＣＧのビジュアルシーンや、/N声優さん熱演のイベントシーンが/N……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And on top of that, durin' the game ya get scenes with beautiful computer graphics, event scenes with passionate voice actin'...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ＷＩＮＤＯＷＳ９５版から/N大幅にボリュームアップして、/Nどかんと大放出だぜい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's a whole lot bigger than the Windows 95 version, so we're blowin' the doors wide open!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "てなわけだ。/Nな、紗奈さん。/Nこんなもんでどうだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that's the deal. Hey, Sana-san, how was that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "すごいですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That was amazing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ですけれど、百聞は一見にしかず/Nと申しますし、/Nここで開発中の画面を/N見ていただきましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "However, they do say that seeing is believing, so let us have everyone look at some screens from the game in development.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あれれっ、そんないいもんが/Nできてたの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? We had somethin' that good all along?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そう言うことははじめに/N言ってくれよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ya coulda told me that in the first place!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "「快刀乱麻・雅」の/N紹介をさせて頂きます。/N楯岡道場、師範代、琴原淑乃です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Allow me to introduce 'Kaitou Ranma Miyabi'. I am Yoshino Kotohara, assistant instructor of the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "同じく、兜山大悟だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And I am Daigo Kabutoyama, of the same!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "このゲームは、私たちを含めた/N剣術家を道場主の立場となって/N育てるゲーム……/P",
-   "en": "",
-   "status": "todo",
+   "en": "In this game, you take the place of the dojo master and train swordsmen, ourselves included...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "言ってみれば時代劇風育成/Nシミュレーションです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You might call it a training simulation in the style of a period drama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "道場主となるお主が、拙者たちを/N育てた結果が、本編の舞台である/N「楯岡道場」の行く末、/P",
-   "en": "",
-   "status": "todo",
+   "en": "How you, the dojo master, train us will decide what becomes of the 'Tateoka Dojo', where the story is set,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -847,8 +847,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そして、我々門弟の未来を決める/Nのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and the future of us, your students, as well!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,8 +858,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "名だたる剣客との戦いや、江戸に/N渦巻く事件など……、様々なイベ/Nントによって、あなたの道場主と/Nしての真価が問われます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Battles with renowned swordsmen, the intrigues that swirl through Edo... All kinds of events will test your true worth as a dojo master.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,8 +869,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "うむ。/Nそれにしても、育成ゲームとは、/N誠、我々に相応しいゲームのジャ/Nンルであるな。淑乃どの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye. And I must say, a training game is truly the genre that suits us best, Yoshino-dono!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そうですか……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you think so...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "己の目的の為に日々の修練に励む/Nゲーム……、/P",
-   "en": "",
-   "status": "todo",
+   "en": "A game of devoting oneself to daily training for the sake of one's goal...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -902,8 +902,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "まさに、拙者や琴原どの理想と/Nする剣士の姿を現したゲームでは/Nないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Does it not show the very image of the swordsman that you and I hold as our ideal, Kotohara-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そう言われてみれば、そうかも/Nしれませんね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now that you mention it, perhaps it does.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あ～もう、ダメダメ。/N堅物剣士が二人そろって、/N何、汗臭い話をしてんだか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, no, no, no! Put two stiff-necked swordsmen together, and all ya get is sweaty talk like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -935,8 +935,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あっ…汗臭い話とは失敬な！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wha... Sweaty talk? How rude!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,8 +946,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "実際、そうじゃないか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, that's what it is, ain't it...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "いいかい、「快刀乱麻・雅」の/Nホントのセールスポイントって/Nのは、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now listen up. The real sellin' point of 'Kaitou Ranma Miyabi'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -968,8 +968,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "この花房美憐さんの色香と/N活劇に満ち溢れたイベントシーン/Nなんだからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "is the event scenes, burstin' with action and the charms of the one and only Miren Hanafusa-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そこんとこ、勘違いしないように/Nな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So don't ya go gettin' the wrong idea.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "美憐さん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,8 +1001,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "へっ……？/Nなっ…なんだよ、い…いきなり/Nそんな恐い顔で？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh...? Wh-What? Wh-What's with the scary face all of a sudden?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,8 +1012,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "何か言い忘れた事が…、/Nあるのではなくて……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is there not something... that you have forgotten to mention...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あ…、ああ……そうだったね。/N淑乃さんの大人の魅力全開の、/Nイベントもいっぱいあった！/Nうん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Y-Yeah... That's right. There's loads of events with Yoshino-san's grown-up charm on full display, too! Yep!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1034,8 +1034,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "いや～、これも凄いセールス/Nポイントだったよねぇ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Maaan, that's one heck of a sellin' point too, ain't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,8 +1045,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ふふっ……、そうですわね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh... Yes, it is, isn't it...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1067,8 +1067,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "まあ、とにかく……だ。/N拙者が言いたいのはこれだけだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, in any case... There is only one thing I wish to say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオからこの冬発売！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. Coming this winter from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1089,8 +1089,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオから９９年新春発売！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. Coming New Year 1999 from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオから９９年春発売！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. Coming spring 1999 from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,8 +1111,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "プレイステーション用剣客育成＆/N道場経営シミュレーションゲーム/N快刀乱麻・雅。/Nイマディオから絶賛発売中！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kaitou Ranma Miyabi, the swordsman training and dojo management simulation game for PlayStation. On sale now from Imadio!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "なにとぞ、よろしくお頼み申す。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We humbly ask for your support!",
+   "status": "done",
    "notes": ""
   }
  ]

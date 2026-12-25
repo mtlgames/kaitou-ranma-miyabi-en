@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N遅いなあ、小春のやつ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu sure is late.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "役人",
    "box": "dlg_frame",
    "jp": "#2＜役人＞#0/N暴れ馬だ！　とめてくれ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Runaway horse! Somebody stop it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "花見客",
    "box": "dlg_frame",
    "jp": "#2＜花見客＞#0/Nうわっ、危ない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, look out!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうひゃあ、助けてーっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Eeek! Help meee!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nどうどう！　そう、いい子ね、/Nおとなしくなさい。ほら、桜が/Nきれいでしょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, whoa! That's it, good girl. Settle down, now. Look, aren't the cherry blossoms pretty?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nすごい、あっさりと暴れ馬を！/Nどこかのお屋敷のお姫様が？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, she calmed that runaway just like that! And she's a princess from some mansion?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N新十郎、遅刻してごめんね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro, sorry I'm late!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/N！？/N「こ、小春だったのか」/N「どちらの姫君様ですか？」&060",
-   "en": "",
-   "status": "todo",
+   "en": "!? / \"K-Koharu, it was you?\" / \"Which princess might you be?\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nよかった、あたしだって/N気づいてくれて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, good. You could tell it was me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0お茶の席を/N抜け出すのに/N手間どっちゃったの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It took me forever to slip out of the tea ceremony.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N藤城家で茶会が？/Nじゃ、花見に誘ったりしたのは/Nまずかったなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Fujishiros were having a tea ceremony? Then maybe I shouldn't have invited you to see the blossoms.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nいいのいいの。/N暴れ馬も出たりして、こっちの/Nほうがずっと楽しいもん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's fine, it's fine! There's even a runaway horse. It's way more fun over here!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0お菓子くすねてきたから、/N花見しながら食べようね、/N新十郎。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I swiped some sweets, so let's eat them while we look at the blossoms, Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N見た目はお姫様そのものだし、/N本当にお姫様なのに……。/Nやっぱり小春だなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She looks every inch a princess, and she really is a princess, but... she's still the same old Koharu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N藤城昌信の娘、小春と申します/Nが、新十郎殿は、わらわとの/N約束、お忘れにございますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am Koharu, daughter of Masanobu Fujishiro. Shinjuro-dono, hast thou forgotten thy promise to me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そのくらい気づいてよね！/N父上の目を盗んで、/Nお茶の席から抜け出すの、/N苦労したんだから！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You could at least notice that much! Do you know how hard it was to sneak out of the tea ceremony behind Father's back!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこ、小春だったの？！/Nそうか、小春って大旗本の/Nお嬢様だったんだよな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "K-Koharu, that was you!? Oh, right, you're the daughter of a great hatamoto, aren't you, Koharu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nでも、新十郎が知ってる/Nいつものあたしが、/N本当のあたしだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But the me you always see, Shinjuro, that's the real me.",
+   "status": "done",
    "notes": ""
   }
  ]

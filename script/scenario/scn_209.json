@@ -11,8 +11,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nひゃ～、すっごい人出だねぇ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoooa, would ya look at this crowd!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N「猫」も杓子も……って/Nやつですね。/N美憐さんもいるし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone and his dog is here... and the \"cat\", too, as they say. After all, you're here, Miren-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N言ってくれるじゃん、新の字。/Nんまあ、たしかに花火は大好き/Nだけど～。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You've got some mouth on ya, Shinny. Weeell, it's true I'm crazy about fireworks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0派手で潔くて、そのくせどこか/N儚（はかな）くってさ……全部/Nさ、あたい好みなんだよ。/Nド～ン！　パッ！　ってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They're flashy and they don't hang about, and still they're kinda delicate... Just my style, all of it. Booom! Pow! Y'know?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さんと花火か……似てます/Nね。美憐さんが儚（はかな）い/Nかどうかはともかく。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Miren-san and fireworks... You are alike. Whether you're delicate is another matter, though.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nこいつぅ、ひと言多いっての！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why, you! Always one word too many!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいててて！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ow, ow, ow!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nちょっと、新の字？/Nどうしたのさ？　急にしゃがみ/Nこんで……そんな痛かった？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, Shinny? What's wrong? Crouchin' down all of a sudden like that... Did it hurt that much?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/N……、/N「花火と美憐さんか……」/N「仕事仕事、スリですよ！」&060",
-   "en": "",
-   "status": "todo",
+   "en": "... / \"Fireworks and Miren-san, huh...\" / \"Back to work! It's a pickpocket!\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nふふ～ん。で、ご感想は？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmhmmm. So, what d'ya think?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nやっぱり、美憐さんには花火が/N似合うと思います。夏の夜空に/N映えるもの……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do think fireworks suit you, Miren-san. You look so good against the summer night sky...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nば、馬鹿……新の字に真面目な/N顔で言われると、あたいのほう/Nが照れちまうじゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "D-dummy... When you say it with such a serious face, Shinny, I'm the one who gets all shy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、でもね、美憐さん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, but you know, Miren-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nうふふ。なーにさ、新の字。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh. Whaaat is it, Shinny?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nその格好だと、「儚（はかな）/Nい」より、「はしたない」って/N感じですよ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In that outfit, you're less \"delicate\" than \"indelicate\"...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nだから、ひと言多いっての！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Like I said, one word too many!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nスリだって？！/Nど、どこにいるのさ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "A pickpocket?! Wh-where is he?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nしーっ。たたかれて下を向いた/Nら他人の懐に手を出した奴が/N見えたんです……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shhh. When you whacked me and I was looking down, I saw somebody slip his hand into another man's pocket...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nはは～ん。花火に夢中で/N上ばかり見てて財布を/Nスられるか……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaaa. Folks are so wild about the fireworks, they only look up, and there goes the ol' purse...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あたいも気をつけよっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd better be careful, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそうそう、気をつけ……/Nじゃなくて、僕らは警備に/N来てるんでしょ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right, you be care... No, wait, we're here to stand guard, remember!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nだから、あたいが囮（おとり）/Nになるから、新の字が現行犯で/Nとっつかまえな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's why I'll play the decoy, and you catch him red-handed, Shinny.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nやってみましょう。でも、美憐/Nさんの懐を狙うスリなんている/Nのかなあ…………あっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's try it. But I wonder if any pickpocket would dare go after you, Miren-san...... Ah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nふう。こそ泥を捕えるくらい、/Nちょろいもんさね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phew. Catchin' a sneak thief's a piece of cake.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nやりましたよ、美憐さん。/Nお手柄です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We did it, Miren-san. Great work.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0（ボコボコにされたスリが、な/Nんか気の毒……）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(He's beaten to a pulp... I kind of feel sorry for that pickpocket...)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nふん。新の字ならともかく、/Nスリごときがあたいの懐に手を/N入れようなんざ百年早いよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. You'd be one thing, Shinny, but a lousy pickpocket's a hundred years too early to get his hand in my pocket.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ、僕ならともかくって、/Nどういう意味です？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What do you mean, I'd be one thing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nそれはその、なんだ……ほら、/Nもののはずみだよ！　んもう、/N新の字のばかぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I mean, that's, uh, y'know... It just slipped out! Geez, Shinny, you dummy...",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "よろず屋",
    "box": "dlg_frame",
    "jp": "#2＜よろず屋＞#0/N御免ください。/N新十郎さまは/Nいらっしゃいますか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon me. Is Shinjuro-sama in?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは～い。/Nあっ、よろず屋さん。/Nどうなさいました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cominggg! Oh, Yorozuya-san. What can I do for you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "よろず屋",
    "box": "dlg_frame",
    "jp": "#2＜よろず屋＞#0/N実は…。/Nこの荷物を港まで運んで/Nいただきたいのです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To tell the truth... I would like you to carry this package to the port for me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N港にですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "To the port?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "よろず屋",
    "box": "dlg_frame",
    "jp": "#2＜よろず屋＞#0/Nはい。/N本来なら私が行くべきなのです/Nが、どうも、あそこは苦手で。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. By rights I ought to go myself, but I just can't abide that place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "新十郎さま、/Nお願いでございます。/Nこの荷物を港まで/N届けてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama, I beg of you. Please deliver this package to the port.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、よろず屋さん。/N待ってください！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Yorozuya-san! Wait, please!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あ～あ、/N荷物をおいて行っちゃったよ。/Nしょうがない。/N後で届けてあげよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Awww, he went off and left the package here. Oh, well. I'll deliver it for him later.",
+   "status": "done",
    "notes": ""
   }
  ]

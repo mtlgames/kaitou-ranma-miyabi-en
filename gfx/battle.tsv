@@ -1,0 +1,33 @@
+# Duel panel: command cards (16x64, turned), turn counter numerals, VS and the two banners. The logo card stays (D5).
+image	clear	box	style	text
+GRAPH/0542	72,112,176,64	72,112,16,64	card	Skills
+GRAPH/0542	-	88,112,16,64	card	Attack
+GRAPH/0542	-	104,112,16,64	card	Intercept
+GRAPH/0542	-	120,112,16,64	card	Guard
+GRAPH/0542	-	136,112,16,64	card	Talk
+GRAPH/0542	-	152,112,16,64	card	Adamant
+GRAPH/0542	-	168,112,16,64	card	Stealth
+GRAPH/0542	-	184,112,16,64	card	Mind's Eye
+GRAPH/0542	-	200,112,16,64	card	Secret Art
+GRAPH/0542	-	216,112,16,64	card	Persuade
+GRAPH/0542	-	232,112,16,64	card	Give Up
+GRAPH/0542	152,176,96,64	152,176,16,64	card	Push
+GRAPH/0542	-	168,176,16,64	card	Godspeed Step
+GRAPH/0542	-	184,176,16,64	card	Iron Body
+GRAPH/0542	-	200,176,16,64	card	Dodge
+GRAPH/0542	-	216,176,16,64	card	Focus
+GRAPH/0542	-	232,176,16,64	card	Breakaway
+GRAPH/0542	8,112,64,32	8,112,64,32	card_vs	VS
+GRAPH/0542	24,176,128,32	24,176,128,32	banner	Match Over
+GRAPH/0542	24,208,128,32	24,208,128,32	banner	Time Up
+GRAPH/0542	152,56,96,32	152,57,16,11	turn	1
+GRAPH/0542	-	168,57,16,11	turn	2
+GRAPH/0542	-	184,57,16,11	turn	3
+GRAPH/0542	-	200,57,16,11	turn	4
+GRAPH/0542	-	216,57,16,11	turn	5
+GRAPH/0542	-	232,57,16,11	turn	6
+GRAPH/0542	-	152,73,16,11	turn	7
+GRAPH/0542	-	168,73,16,11	turn	8
+GRAPH/0542	-	184,73,16,11	turn	9
+GRAPH/0542	-	200,73,16,11	turn	0
+GRAPH/0542	-	216,72,32,16	turn	px:................................|................................|................................|..........fff......fff..........|........fffffff..fffffff........|.......ff....ffff....ff.......|......ff......ff......ff.......|......ff......ff......ff.......|.......ff....ffff....ff.......|........fffffff..fffffff........|..........fff......fff..........

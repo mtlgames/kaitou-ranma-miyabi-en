@@ -11,8 +11,8 @@
    "speaker": "武士",
    "box": "dlg_frame",
    "jp": "#2＜武士＞#0/N御免。/N楯岡道場道場主、/N楯岡新十郎はいるか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pardon the intrusion. Is Shinjuro Tateoka, master of the Tateoka Dojo, here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい、何でしょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, what is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "武士",
    "box": "dlg_frame",
    "jp": "#2＜武士＞#0/N本日の評定の結果を/N申し伝える。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I bring you the result of today's council review.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "武士",
    "box": "dlg_frame",
    "jp": "#2＜武士＞#0/N評定により、楯岡道場は/N街道場「甲」と評価され、/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the council's review, the Tateoka Dojo has been rated a town dojo of grade A,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "助成金七十両が/N支給されることとなった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and is to be granted a subsidy of seventy ryo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "武士",
    "box": "dlg_frame",
    "jp": "#2＜武士＞#0/N評価「甲」は満場一致で/N決まったそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am told the vote for grade A was unanimous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "これで御前試合に優勝すれば、/N名実共に江戸随一の道場と/Nいうことになるな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Win the Shogun's Tournament now, and you will be the foremost dojo in Edo in both name and fact.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "これからも気を抜かず、/N精進されよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do not let your guard down. Continue to be diligent.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "武士",
    "box": "dlg_frame",
    "jp": "#2＜武士＞#0/Nそれから上様から/Nこの品を預かってきた。/Nありがたく頂戴いたせ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In addition, His Highness has entrusted me with this gift for you. Accept it with gratitude.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nははっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir!",
+   "status": "done",
    "notes": ""
   }
  ]

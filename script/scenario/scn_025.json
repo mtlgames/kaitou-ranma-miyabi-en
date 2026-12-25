@@ -11,8 +11,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nそうか。そうだろうな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Yes, I thought as much...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nはっ、不明朗な金の流れが/N修兵塾には認められます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Money is moving through the Shuheijuku in ways that cannot be accounted for.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あと、例の放火犯と盗賊団/Nですが出現位置と風姿が/N酷似しています。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Further, as to the arsonists and the bandits: they appear in the same places, and look much alike.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こいつらは、/Nまず同一犯でしょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In all likelihood, they are the same culprits.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N放火と連続強盗か……。/N火盗あらため方の長谷川が/N黙ってはおるまいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Arson and a string of robberies... Hasegawa of the Arson and Theft Patrol won't take that quietly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nあとひとつ、/N要望がございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is one further matter. I have a request to make.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N何だ、忠祐。お前が俺に/N要望などめずらしいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it, Tadasuke? It's not often you ask me for anything.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N上様のお庭番の行動が/N目立ちすぎます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your Highness, your Oniwaban are far too conspicuous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0奉行所の与力達も、お庭番を/N盗賊団と間違える始末です。/Nもうすこしおとなしく/Nさせてはもらえませんか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Even the magistrate's officers mistake them for the bandits. Might they be told to behave a little more quietly?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nはっはっはっ。すまんすまん、/Nおとなしくするように/N俺から言っておく。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hahaha! Sorry, sorry. I'll tell them to behave themselves.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0な、雪芽殿？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right, Fuyume-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nはい、/N何かおっしゃいました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes? Did you say something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nはっはっはっはっはっ。/Nいや、なんでもない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha ha ha ha! No, not a thing.",
+   "status": "done",
    "notes": ""
   }
  ]

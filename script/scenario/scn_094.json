@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#1ダミー選択肢/P",
-   "en": "",
-   "status": "todo",
+   "en": "Dummy choices",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#3前回の武芸大会で……#0/N修兵塾と対戦前に敗北/N修兵塾と対戦し敗北/N修兵塾と対戦し勝利&030",
-   "en": "",
-   "status": "todo",
+   "en": "At the last martial arts tournament...#0 / Lost before facing the Shuheijuku / Faced the Shuheijuku and lost / Faced the Shuheijuku and won",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "choice_frame",
    "jp": "#3今回の武芸大会で……#0/N修兵塾と対戦前に敗北/N修兵塾と対戦&030",
-   "en": "",
-   "status": "todo",
+   "en": "At this martial arts tournament...#0 / Lost before facing the Shuheijuku / Faced the Shuheijuku",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N今回は君と試合ができなくて/N残念だよ、新十郎君。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a shame we couldn't have a match this time, Shinjuro-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nごめんごめん、/N次こそ、君と試合できる/Nようにするよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, sorry. Next time I'll make sure we get to have a match.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nところで、この前の試合の時は/N僕に余裕がなくて/N気づかなかったけど……/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, I was too tense to notice it during our last match, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N御影君って剣を持つと/N雰囲気が変わるね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When you hold a sword, Mikage-kun, something about you changes.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0何ていうかな、強そうって/Nいうか……/P",
-   "en": "",
-   "status": "todo",
+   "en": "How should I put it? You look strong, or...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N殺気立ってる？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bloodthirsty?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいや、まあその……/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, well, um...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N別にいいんだよ。/Nそれが僕たち/N修兵塾の剣術なんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's all right, you know. That is the swordsmanship of our Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そんな剣術を使う僕のことが/N嫌いかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you dislike me for using a sword like that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとんでもない！/N誰だって試合では本気で/N勝負するよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Of course not! Everybody fights for real in a match.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0殺気ぐらい出て当然さ。/N変なことを言ってごめんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's only natural to look a little bloodthirsty. Sorry for saying something weird.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nそれじゃあ、次の大会で/Nまた会おう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, let's meet again at the next tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N今回も君と試合ができなくて/N残念だよ、新十郎君。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a shame we couldn't have a match this time either, Shinjuro-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nごめんごめん、/N次こそ君と試合できるように/Nするよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, sorry. Next time I'll make sure we get to have a match.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ところで、君の試合を見ていて/N気づいたんだけど……/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, I noticed something while I was watching your match...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N新十郎君、/N実にいい試合だったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-kun, that was a very good match indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなふうに言われると、/Nなんだかくすぐったいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When you put it like that, I feel kind of bashful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ところで、試合をして/N気づいたんだけど……/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, I noticed something during our match...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N御影君と話すと、なんだか心が/N晴れ晴れするなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Talking with Mikage-kun always clears my head somehow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "日頃の心のモヤモヤが吹っ飛ぶ/Nような感じだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's like all my everyday worries just blow away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N新十郎先生、/Nあの男に近づいては/Nいけないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sensei, you mustn't go near that man.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N麗琳？　なんでそんなことを/N言うんだ？/Nあんないい人はいないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin? Why would you say that? There's nobody as nice as he is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nどうしたの？　新十郎、麗琳と/N喧嘩？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's going on? Shinjuro, are you fighting with Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nあのー、いったいどういうこと/Nなのでしょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um... Whatever is the matter here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N何だか知らないが、/N喧嘩するならとことんやんな！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Dunno what this is about, but if you're gonna fight, fight it out proper!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N美憐さん、止めるんじゃ/Nないんですか～/P",
-   "en": "",
-   "status": "todo",
+   "en": "Um, Miren-san, aren't you going to stop them?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nわかってないねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ya just don't get it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こういうことは、/Nとことんやったほうが後に/N禍根を残さないものさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "With this sorta thing, ya let 'em go at it till they're done. That way there's no bad blood left over.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N別に喧嘩ってわけじゃないよ。/N麗琳、先に帰るね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We're not fighting or anything. Reirin's going home without you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおい、話はすんでないぞ……あ/Nあ、行っちゃった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, we're not done talking... Ahh, she's gone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あららら、/Nどーしちゃったんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, boy. What's gotten into her?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N礼儀はともかくとして、/N言っていることは私も麗琳に/N賛成です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Manners aside, I agree with what Reirin was saying.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さんまで？/Nどうしてみんな御影君を/N嫌うんだよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You too, Yoshino-san? Why does everybody hate Mikage-kun!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N別に御影さん個人がどうとか/N言うんではなくて……/N彼は修兵塾の道場主なのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is nothing against Mikage-san as a person... But he is the master of the Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいいじゃないか。/Nそんなことは関係ないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So what? That's got nothing to do with it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0もういい。僕は先に帰る。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's enough. I'm going home without you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nあーあ、新の字もすねて/N帰っちまった。/N麗琳と同程度だね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aaand there goes Shinny, off home in a sulk. He's no better than Reirin.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nでも、麗琳さんは何か/N感じていたようですわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But Reirin-san did seem to have sensed something.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nひょっとして、まさか……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, you don't think... It couldn't be...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nまさか、何なんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Couldn't be what?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nまさか、麗琳。嫉妬？/N新十郎と御影の関係を誤解して/Nあんな風に……/P",
-   "en": "",
-   "status": "todo",
+   "en": "No way. Is Reirin jealous? She got the wrong idea about Shinjuro and Mikage, and that's why she...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N話が飛躍しすぎだっちゅーの。/Nそれに麗琳はまだガキじゃ/Nないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's one heck of a leap, I'm tellin' ya! And anyhow, Reirin's still just a kid.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "小春ちゃ～ん。/Nあんた、よくない本読みすぎ/Nなんじゃないのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu-chaaan. Ya sure you ain't been readin' too many of the wrong kinda books?",
+   "status": "done",
    "notes": ""
   }
  ]

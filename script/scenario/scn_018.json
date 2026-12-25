@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさあて、そろそろ試合開始/Nだけど、今回はいい成績が/N残せるかなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, the matches start soon. I wonder if we'll do any better this time...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あれ、向こうにいるのは/N兜山さんじゃないのかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Isn't that Kabutoyama-san over there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N君はかわらないね。/N相変わらず、ありもしない夢を/N追いかけているんだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You never change, do you? Still chasing after a dream that doesn't exist.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nふっ、貴殿に分かって/Nもらおうとは/N思ってはいない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hah! I never expected you to understand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ただ、光明が見えてきた/Nとだけ伝えてやろうと/N思ってな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I only came to tell you that I've begun to see the light.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N活人剣……かい。/Nふっ、どこまでできるものか/N僕の前で見せてくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Life-Giving Sword... is it? Heh, then do show me how far it can take you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0きっと、活人剣に費やした/N時間が無駄だったと/N気づくことになるだろうね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You'll come to see that the time you spent on the Life-Giving Sword was wasted, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nああ、待っていろ。/N剣が人を斬るものだけでは/Nないことを証明してみせる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye, just you wait. I'll prove that a sword is for more than cutting men down!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0お前たちの言う殺人剣が/N間違いであることを……/N剣が正しい力を表現するもの/Nだということを！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That the Death-Dealing Sword you preach is wrong... That the sword exists to express righteous strength!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N期待しているよ。/Nそれでは、また会おう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I look forward to it. Well then, until we meet again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nか、兜山さん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "K-Kabutoyama-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nよお、新十郎殿か。/Nちょっと恥ずかしいところを/N見られてしまったかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinjuro-dono! I suppose you caught me at an awkward moment.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N修兵塾の人たちとお知り合い/Nだったんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you know those people from the Shuheijuku?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nああ、しばらく前まで/Nあの道場にいた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye. I was at that dojo until a while ago.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だが、あの道場の教えが/N間違っていると気がついてな。/N辞めたのさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But I came to see that what they teach there is wrong. So I quit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうだったんですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that's what happened.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nなあ、新十郎殿はどっちが/N正しいと思う？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tell me, Shinjuro-dono. Which do you think is true?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0正しい剣が強いのか。/Nそれとも、強い剣が/N正しいのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is the right sword strong? Or is the strong sword right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれは……。/N「正しい剣が強い」/N「どちらとも言えない」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Well, that's... / \"The right sword is strong\" / \"I can't say it's either\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nもちろん、正しい剣の道が/N強いに決まっています。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The right way of the sword is the strong one. Of course it is!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0活人の剣が人を活かし、/Nそして剣を活かす道だと/N僕は思います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A sword that gives people life gives life to the sword as well. That's the path, I think.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nそうだな、そうだよな。/N新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... Yes, you're right, Shinjuro-dono!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ならば今回の武芸大会は、/Nなんとしてもがんばらねばな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then we must do our utmost in this martial arts tournament, whatever it takes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい。そうですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes. I guess we must.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N難しい問題ですね。/Nどちらとも言えないんじゃ/Nないかと思います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's a hard question. I don't think you can say it's either one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/N新十郎殿は/N修兵塾の連中が言うことにも/N理があるというのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you saying there's some sense in what the Shuheijuku preach, Shinjuro-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうではありません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, that's not it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0けれど……どんなに正しい事を/N行おうとしても力が/N足りなければ/N実現はできません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But... however right a thing may be, you can't make it happen if you don't have the strength.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だから、正しいことが常に/N勝利できるように、力を/N持たなければならないんだと/N思います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I think we need to have strength, so that what's right can always win.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0もし、力の程度が同じなら/Nきっと正しい方が勝つことが/Nできるでしょう。/N僕はそう思います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And if both sides are equally strong, I'm sure the one in the right will win. That's what I believe.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nふっ、なんだかよくわからんが/Nとにかく、がんばるしかない/Nわけだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hah! I don't quite follow, but in any case, all we can do is give it our best!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうです。今回の武芸大会、/N全力を尽くして/Nがんばりますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right. I'm going to give this martial arts tournament everything I've got.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nふふっ、頼もしいな。/N期待しているぞ、新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haha, that's the spirit! I'm counting on you, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   }
  ]

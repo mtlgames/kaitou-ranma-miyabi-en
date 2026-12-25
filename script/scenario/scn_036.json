@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N丑三つ時（午前三時）か。/N今夜は無事に終わりそうだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The dead of night, three in the morning. Looks like tonight will end without any trouble.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nムニャムニャ……/Nよ、夜泣きソバおかわり！/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Mumble, mumble*... A-Another bowl of night-stall noodles!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N小春ったら、ついてくるのは/Nいいけど、歩きながら/N眠っちゃってるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Honestly, Koharu... It's fine that she came along, but she's asleep on her feet.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0しょうがない、/Nおんぶしてあげるか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, well. I guess I'll carry her on my back...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0おや？　何の音だ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What's that noise?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nな、なーに？　くせ者？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-Whaaat? An intruder?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "盗賊の幹部",
    "box": "dlg_low",
    "jp": "#2＜盗賊の幹部＞#0/Nふっふっふ、/N一人で我らに勝てると思うたか。/Nよし、殺れっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh heh. Did you think you could defeat us alone? Very well, kill him!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "負傷した忍者",
    "box": "dlg_low",
    "jp": "#2＜負傷した忍者＞#0/Nくっ……これまでか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kh... Is this the end?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N多勢に無勢とは卑怯だぞ！/N楯岡一門が助太刀します！/P",
-   "en": "",
-   "status": "todo",
+   "en": "So many against one is cowardly! The Tateoka Dojo will help you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "盗賊の幹部",
    "box": "dlg_low",
    "jp": "#2＜盗賊の幹部＞#0/N楯岡道場……貴様か。/Nええい、邪魔が入った。/Nひけっ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Tateoka Dojo... You! Curses, we are interrupted. Fall back!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあ、こら、待ちなさいよ～！/N御用だ御用だっ！/Nあ～あ、逃げちゃった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, come baaack! You're under arrest! Under arrest! Awww, they got away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれが噂の盗賊団か。/Nこっちの人は忍者みたい/Nだけど……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So that's the gang of thieves everyone's talking about. And this one looks like a ninja...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0うわっ、すごい怪我だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, he's badly hurt!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "負傷した忍者",
    "box": "dlg_frame",
    "jp": "#2＜負傷した忍者＞#0/N死して屍（しかばね）拾うもの/Nなしだ……拙者にかまうな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No one gathers the bones of the fallen... Do not mind me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nか、かまいますってば！/N血がこんなに！/P",
-   "en": "",
-   "status": "todo",
+   "en": "B-But I do mind! Look at all this blood!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こ、小春、/Nどどどどどどどうしよう？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "K-Koharu, wh-wh-wh-what do we do?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nしっかりして、新十郎。/N道場へ運びましょう。/Nお医者様を呼ばないと！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pull yourself together, Shinjuro. Let's carry him to the dojo. We have to call a doctor!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、そうだね。/Nと、とにかく道場に運ぼう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You're right. A-Anyway, let's get him to the dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、/Nお医者様が患者さんのことで/Nお話しがあるそうですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san, the doctor would like to speak with you about the patient.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N道場主の楯岡新十郎ですが……/N何か悪い知らせですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm Shinjuro Tateoka, master of this dojo... Is it bad news?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "療養所の医師",
    "box": "dlg_frame",
    "jp": "#2＜療養所の医師＞#0/Nいいえ、もう大丈夫。/N峠は越しました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, he is all right now. The worst is over.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ゆっくり療養すれば、/Nほどなく完治しますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If he rests quietly, he will make a full recovery before long.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですか。よかった……。/Nところで、あなたが療養所の？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. Thank goodness... By the way, are you from the clinic?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nはい。療養所の医師、/N小石川一庵が娘、紗奈と/N申します。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I am Sana, daughter of Ichian Koishikawa, physician at the clinic.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nてっきり一庵様がいらした/Nものと……真夜中にお呼び立て/Nして申しわけありません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was sure it was Ichian-sama who'd come... I'm sorry for calling you out in the middle of the night.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nいえ、人の命には代えられま/Nせんから。/N大したことではありませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not at all. Nothing is worth more than a human life. It was no trouble.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ただ……一つだけわからない/Nことがあります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only... there is one thing I do not understand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nな、なんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nこの傷は致命傷になりかねない/Nものです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "These wounds might very well have been fatal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0活人剣で有名な楯岡道場です/Nのに、どうしてです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Tateoka Dojo is famous for its Life-Giving Sword. Why, then, would you do this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nご、誤解ですよ！/N実はですね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You've got it wrong! You see, what happened was...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nという訳なんです……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...and that's the whole story.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそれで、この方の面倒を……/Nさすがは活人剣の道場ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so you are looking after him... That is just what one would expect of the Life-Giving Sword's dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、そうかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You think so?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nええ、感心しました。/Nもっとお話ししたいのですが、/Nそろそろおいとましないと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I am impressed. I should love to talk longer, but I'm afraid I must be going.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕が送っていきますよ。/Nまだ、あの盗賊団がうろついて/Nいるかも知れないし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll see you home. That gang of thieves might still be prowling around.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N助かります。/N患者さんにはお薬を出して/Nおきましたから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That would be a great help. I have left some medicine for the patient...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0食後に忘れず飲ませてあげて/Nください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please do not forget to give it to him after meals.",
+   "status": "done",
    "notes": ""
   }
  ]

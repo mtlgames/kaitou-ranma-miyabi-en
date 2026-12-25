@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nおっ、つまみ食いかい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oho, sneaking a bite, are we?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nんがんぐ？！/Nち、違うわよ失礼ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mmgh-gulp!? N-No, I'm not! How rude!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0これは、あたしが買ってきた/Nお団子だもん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "These are dumplings I bought myself!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N買ってきたって……/Nお月見のために？/N小春が？　わざわざ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You bought them...? For moon-viewing? You, Koharu? You went out of your way?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nなによ、買ってきちゃ/N悪いっての？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What, is there something wrong with me buying them?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N悪くないけど……/N一人でお月見なんて、/Nさみしくない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nothing wrong with it... But isn't it lonely, viewing the moon all alone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nだ、だからー、「新十郎も/N一緒にお月見させてあげる」/Nって言ってるんじゃないの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-That's whyyy I'm saying, \"I'll let you view the moon with me, too, Shinjuro\"!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N言ってないって。/Nははあ、わかったぞ。/N小春、もしかして……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You said no such thing. Aha, I get it. Koharu, could it be...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nえっ、な、なーに？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Wh-Whaaat?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん・・・、/N「僕と月見がしたかったの？」/N「団子が食べたかっただけ」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... / \"You wanted to moon-gaze with me?\" / \"You just wanted dumplings\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N馬鹿ね、そんなわけ……まあ、/Nちょっとは……あるけどさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't be stupid, of course I didn't... Well, maybe... a little.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nよかった。では……小春姫、お/N月見にご招待くださいまして/Nありがたき幸せに存じます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm glad. Then... Princess Koharu, I am most humbly grateful for your kind invitation to view the moon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nアハハハ、もう、やめてよ！/N新十郎様、お団子、/Nお召し上がりになります？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah ha ha ha, geez, stop it! Shinjuro-sama, would you care to partake of a dumpling?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいただきますとも。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I would be delighted to.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nじゃ、あたしが取ってあげ……/Nあっ！　し、新十郎……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Here, I'll get one for y-- Ah! Sh-Shinjuro...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（わわわ、小春の手を握っちゃ/Nったよ……ドキドキ……！）/Nご、ごめん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Waaah, I just grabbed Koharu's hand... My heart's pounding...!) S-sorry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nう、ううん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-no, it's all right...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだ、団子はともかく、/N月を見ようよ。いやあ、/Nいい月夜だね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "W-well, never mind the dumplings, let's look at the moon. My, what a lovely moonlit night.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0さすがは十五夜だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's the harvest moon for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nそ、そうね！/Nきれいなお月様ね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-yeah! What a pretty moon!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nふう……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Phew...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nうふっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hee hee.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nエヘヘ、ばれたか。/N一度、こうして積んであるのを/N全部食べてみたかったんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh, you caught me. Just once, I wanted to eat a whole stack of them, piled up like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N全部！？　おなかこわすよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The whole stack!? You'll get a stomachache.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nやっぱり、そう思う？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You think so too, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそりゃ、こんなにたくさんある/Nんだもの。なんなら、僕が半分/N手伝おうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, sure, with this many of them. If you like, I could help you with half.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nそうね。お願いしちゃお。/N……えへ、新十郎なら、きっと/Nそう言うと思ったんだ……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good idea. Yes, please! ...Heh heh, I just knew you'd say that, Shinjuro...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0お団子がなくなるまで、ゆーっ/Nくり、お月見しようね、/N新十郎……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's take our time and watch the moon till the dumplings are aaall gone, Shinjuro...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえ？　なにか言った？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Did you say something?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nううん、こっちの話。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nope, just talking to myself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nパクパク……まったく、どこが/N月見なんだ。これじゃ、月より/N団子だよ……パクパク……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Munch, munch... Honestly, this isn't moon-viewing, it's dumpling-viewing... Munch, munch...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nアハッ、そうでもないわよ。/Nあたしは、月より団子より……/Nだもんね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, that's not true. There's something I like better than the moon or the dumplings... So there!",
+   "status": "done",
    "notes": ""
   }
  ]

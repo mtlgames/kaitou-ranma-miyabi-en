@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさて楯岡道場は……/N「御前試合で勝利」/N「御前試合で敗北」",
-   "en": "",
-   "status": "todo",
+   "en": "And so the Tateoka Dojo... / \"Won the Shogun's Tournament\" / \"Lost the Shogun's Tournament\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N信じられない。/Nあたしたちが優勝よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I can't believe it. We're the champions!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nやったな、新の字！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You did it, Shinny!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様、どうかしたんですか？/Nあんまり嬉しそうでは/Nありませんけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is something the matter, Shinjuro-sama? You don't look very pleased...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん……御影君たちのことが/N気になって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah... I'm worried about Mikage-kun and the others...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうですね……。/Nやけにあっさり勝負がついた/Nようで、/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see what you mean... It was all decided so easily",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "かえって気になります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "that it worries me all the more.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N大岡様。御影君は……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ooka-sama. What about Mikage-kun...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nうむ。今から話をつけに行く/Nところだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. I am on my way to settle the matter with him now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "詳しく吟味する必要はあるが/Nいずれにせよ、修兵塾は/N当分活動停止となるだろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A full inquiry is needed, but in any case, the Shuheijuku will be closed for the time being.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それより、優勝した楯岡道場の/N諸君は、こちらへ。/N将軍様がお会いになる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "More importantly, will the champions of the Tateoka Dojo please come this way. The shogun will receive you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nやったあ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hooray!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N将軍様ってどんな方かしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wonder what sort of person the shogun is?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N今の将軍義宗様は紀州出身の/N田舎モン、どうせたいした/Nことのない野郎さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Our shogun Yoshimune-sama's just a bumpkin from Kishu. Bet he's nothin' special.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N紀州の田舎者で悪かったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, excuse me for being a bumpkin from Kishu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nげげっ、聞かれてた。/Nごめんなさい。うちの門弟が/Nとんでもないことを……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yikes, he heard us! I'm so sorry. My student said something outrageous...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nははは、よいよい。/N新十郎、俺だ、わからぬか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha ha, never mind. Shinjuro, it's me. Don't you recognize me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nへっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nなっ、あっ？！、新さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wha... Huh?! Shin-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそんな、新之助さんは……/P",
-   "en": "",
-   "status": "todo",
+   "en": "But that cannot be. Shinnosuke-san is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N……新之助様は、上様の/N影武者だったのですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...So Shinnosuke-sama was His Highness's body double.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nそうではない。徳山新之助とは/N江戸市中に出るときの仮の名。/N余が将軍徳川義宗だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. Shinnosuke Tokuyama is the name I use when I go about Edo. I am the shogun, Yoshimune Tokugawa.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "このことは、爺と御庭番衆と/N忠祐、それに、め組の辰五郎/Nしか知らぬ秘密ゆえ、/N内密にな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only my old retainer, the Oniwaban, Tadasuke and Tatsugoro of the Megumi know this secret. Keep it to yourselves.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N知らぬこととはいえ、これまで/Nの無礼、お許しください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We did not know. Please forgive all our discourtesy until now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nよいと言っているだろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told you, never mind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nところで上様、/N修兵塾のことですが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, Your Highness, about the Shuheijuku...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N忠祐から話は聞いている。/N修兵塾はとりつぶしだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tadasuke has told me. The Shuheijuku is to be shut down.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N何だ？　何事だ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it? What is going on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N……認めぬ！/Nこのような形での終わりは/N認めぬっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I will not accept this! I will not accept such an end!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあーん、あたしたちが/N優勝できなくて残念。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Awww, too bad we didn't win.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様？/N元気がありませんね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama? You don't seem very cheerful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N優勝できなかったぐらいで/N何だよ。元気を出せ、新の字。/N来年があるさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So we didn't win. So what? Cheer up, Shinny. There's always next year.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうじゃないんだ。御影君たち/Nのことが気になって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's not that. I'm worried about Mikage-kun and the others...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうですね……。優勝したのは/N修兵塾……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes... The champions are the Shuheijuku, after all...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、大岡様。/N御影君たちは……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, Ooka-sama. What about Mikage-kun and the others...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nうむ。/N南町奉行として約束したことを/N違えることはできぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. As South Town Magistrate, I cannot break the promise I made.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だが、かといって警戒をゆるめ/Nるわけにもいかぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That said, I cannot lower our guard, either.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "この後、優勝した彼らが将軍様/Nに目通りを許されるが、その時/Nが危ないのではないかと危惧し/Nているところだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As champions, they will now be received by the shogun, and I fear that will be the moment of danger.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N確かに危ないね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's dangerous, all right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "御影はその時に上様を/N狙うぐらいのことは/Nやりかねないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage just might go for His Highness then and there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nそこでだ。/N楯岡道場の者は以前にも江戸城/Nを守ったそうだが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is why I have come. I hear the Tateoka Dojo has protected Edo Castle once before...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N新之助さんに聞いたんですね。/Nでも、守ったというほどでは/Nありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinnosuke-san told you, didn't he? But \"protected\" is putting it a bit strongly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/N守ったのだ。そのことで特別に/N諸君にも、上様にお目通りが/N許され、修兵塾と同席する。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You did protect it. For that, His Highness will receive you as well, together with the Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nなるほど。つまりあたいたちに/Nその席で将軍様を守れってわけ/Nか。考えたねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I get it. So we're to sit in and guard the shogun. Pretty clever.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nいかがかな、新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you say, Shinjuro-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N優勝できなかった僕たちを/Nそこまで信頼していただいて、/N汗顔の至りです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We didn't even win, and you trust us this much... I'm truly humbled.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこの上は、全力をあげて/N上様をお守りします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We'll protect His Highness with everything we've got.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "大岡忠祐",
    "box": "dlg_frame",
    "jp": "#2＜大岡忠祐＞#0/Nよく言ってくれた。/Nではこちらに来てくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well said. Then please come this way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nずいぶん待たされますね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They are certainly keeping us waiting.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N控え室が別だからいいようなも/Nのの、修兵塾と一緒だったりし/Nたら耐えられないわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good thing we've got our own waiting room. I couldn't stand sharing one with the Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N将軍様ってどんな方かしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I wonder what sort of person the shogun is?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N今の将軍義宗様は紀州出身の/N田舎モン、どうせたいした/Nことのない野郎さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Our shogun Yoshimune-sama's just a bumpkin from Kishu. Bet he's nothin' special.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N紀州の田舎者で悪かったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, excuse me for being a bumpkin from Kishu.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nげげっ、聞かれてた。/Nごめんなさい。うちの門弟が/Nとんでもないことを……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yikes, he heard us! I'm so sorry. My student said something outrageous...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nははは、よいよい。/N新十郎、俺だ、わからぬか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ha ha ha, never mind. Shinjuro, it's me. Don't you recognize me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nへっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nなっ、あっ？！、新さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wha... Huh?! Shin-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそんな、新之助さんは……/P",
-   "en": "",
-   "status": "todo",
+   "en": "But that cannot be. Shinnosuke-san is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N……新之助様は、上様の/N影武者だったのですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...So Shinnosuke-sama was His Highness's body double.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nそうではない。徳山新之助とは/N江戸市中に出るときの仮の名。/N余が将軍徳川義宗だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. Shinnosuke Tokuyama is the name I use when I go about Edo. I am the shogun, Yoshimune Tokugawa.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "このことは、爺と御庭番衆と/N忠祐、それに、め組の辰五郎/Nしか知らぬ秘密ゆえ、/N内密にな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only my old retainer, the Oniwaban, Tadasuke and Tatsugoro of the Megumi know this secret. Keep it to yourselves.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N知らぬこととはいえ、これまで/Nの無礼、お許しください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We did not know. Please forgive all our discourtesy until now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nよいと言っているだろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told you, never mind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N何だ？　何事だ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it? What is going on?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N遅い、遅いぞ。/N義宗はここかっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Too slow, too slow! Is Yoshimune here!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N何のつもりですっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is the meaning of this!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N炎羅！　乱心したか？/Nここをどこだと思っている！/N殿中だぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enra! Have you gone mad? Where do you think you are!? This is the palace!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N殿中だからどうした！/N将軍義宗、覚悟！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What of it? Shogun Yoshimune, prepare to die!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N狙いは余の命か。/Nついに馬脚を現したな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So it is my life you want. You show your true colors at last.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N上様、逃げて！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Run, Your Highness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N敵に背を向ける余ではないが、/Nここで余が戦っては後で/N新十郎の立場があるまい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do not turn my back on an enemy. But if I fight here, Shinjuro will lose face.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "新十郎、ここは任せた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro, I leave this to you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nははっ。/N来い、炎羅！/N僕が相手だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir! Come on, Enra! I'm your opponent!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N試合のような遊びと違って、/N太刀合いの俺は一味違うぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is no game like your matches. In a real duel, I am another man.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N上様！　ご無事ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your Highness! Are you safe?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,8 +836,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N余なら心配無用だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do not worry about me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -847,8 +847,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N炎羅、観念しろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Give up, Enra.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,8 +858,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N観念？　ふふん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Give up? Hmph.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,8 +869,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "俺がただ将軍を狙って/N暴れていたと思うのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did you think I was merely running wild after the shogun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nん……はかられたか？/Nこれは陽動だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm... Have I been tricked? This is a diversion!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nわははは、相変わらず未熟、/N未熟ぅ！　活人剣など所詮/N殺人剣の前には無力よの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wahahaha! Still green, so very green! The Life-Giving Sword is powerless before the Death-Dealing Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -902,8 +902,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nくうっ、む、無念……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh... I-I've failed...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nおっと、/Nとどめを刺してやらねば/N殺人剣とは言えぬな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah, but it would not be the Death-Dealing Sword if I did not finish you off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "剣術ごっこはあの世で/Nやるんだな！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Play at swords in the next world!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -935,8 +935,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうはさせません。次は私が/N相手です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I will not allow that. I am your next opponent.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,8 +946,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nこしゃくな……。/Nだが何人来ようと同じこと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Impudent girl... But it makes no difference how many of you come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nしまった！/Nこれは陽動だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Blast! This is a diversion!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -968,8 +968,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nふふん、今頃気付いたか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. You notice only now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nな、何なの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-what's that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nじ、地震です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A-an earthquake.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,8 +1001,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nいや、これはまさか……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, this cannot be...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,8 +1012,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_low",
    "jp": "#2＜大河内雪芽＞#0/N……上様……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Your Highness...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_low",
    "jp": "#2＜徳川義宗＞#0/N雪芽　千尋！　若菜！/Nその傷は……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fuyume! Chihiro! Wakana! Those wounds...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1034,8 +1034,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_low",
    "jp": "#2＜大河内千尋＞#0/Nお許し下さい、上様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Forgive us, Your Highness.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,8 +1045,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_low",
    "jp": "#2＜大河内若菜＞#0/N……巳鎚を……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Mizuchi is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1056,8 +1056,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_low",
    "jp": "#2＜徳川義宗＞#0/N３人とも、しっかりしろ。/N……紗奈殿！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on, all three of you. ...Sana-dono!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1067,8 +1067,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nはい。/N……みなさん深い傷です、/Nなるべく喋らないで……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. ...These wounds are deep. Please speak as little as you can, everyone...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nでも、いったいなんで雪芽さん/Nたちが……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But why would Fuyume-san and the others...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1089,8 +1089,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_low",
    "jp": "#2＜徳川義宗＞#0/N３人は実は御庭番衆、つまり/N余の配下の忍びなのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "These three are in fact of the Oniwaban, ninja in my service.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_low",
    "jp": "#2＜大河内雪芽＞#0/N……上様、魔剣『巳鎚』を/N奪われてしまいました。/N申し訳ありません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Your Highness, the demon sword Mizuchi has been taken. We are so sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,8 +1111,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_low",
    "jp": "#2＜徳川義宗＞#0/Nわかった。もうしゃべるな。/Nやはり、さっきの地震は封印が/N破られたためだったか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I understand. Say no more. So that earthquake was the seal being broken.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "speaker": "謎の声",
    "box": "dlg_low",
    "jp": "#2＜謎の声＞#0/Nその通り！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Precisely!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1133,8 +1133,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nほほほほほ。巳鎚の封印は、/Nこの魔由羅が破らせていただき/Nましたぞえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho ho ho ho! The seal on Mizuchi has been broken by me, Mayura.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,8 +1144,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "すでに夢幻塔が江戸城を守る/N竜脈を断っておる以上、/N封印などないも同然で/Nあったがな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Though with the Phantasm Tower cutting the dragon vein that guards Edo Castle, there was hardly a seal left to speak of.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,8 +1155,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N雪芽さんたちをこんなにしたの/Nはあんたかっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're the one who did this to Fuyume-san and her sisters!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,8 +1166,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nすまぬの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1177,8 +1177,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "これが炎羅であれば三人とも/N苦しめることなく一瞬で/N殺したであろうに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Had it been Enra, all three would have died in an instant, without suffering.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1188,8 +1188,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこれは……これは、御影君の/N指示なのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Was this... Was this on Mikage-kun's orders?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1199,8 +1199,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "違うんだろ？/Nおまえたちが勝手に/Nやったんだな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It wasn't, right? You did this on your own, didn't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1210,8 +1210,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nいいや。すべては僕も承知して/Nいることだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. I knew about everything.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1221,8 +1221,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nその声は……御影君！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That voice... Mikage-kun!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1232,8 +1232,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N新十郎君。前に話したよね。/N僕がこの国をいかに/N憂いているかを。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-kun. I told you once, didn't I? How deeply I grieve for this country.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,8 +1243,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "日本をこんな風にしてしまった/Nのは家康であり、その後継者の/N徳川家の将軍たちだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It was Ieyasu who made Japan what it is, he and the Tokugawa shoguns who followed him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1254,8 +1254,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nバカなことを言うな！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't be ridiculous!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1265,8 +1265,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N新十郎君。徳川幕府は、/N史上最低の政権だと/Nまだわからないのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-kun. Can't you see yet that the Tokugawa shogunate is the worst government in history?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1276,8 +1276,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "たとえば……。/N羽柴秀吉のように農民から一国/N一城の主に出世するのは、/Nもはや夢のまた夢だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To rise from farmer to lord of a castle, say, like Hideyoshi Hashiba, is now a dream within a dream.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それなのに、武士はその制度に/Nあぐらをかいて、戦いを忘れ、/N剣を質に入れて竹光を刺してい/Nる始末だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And yet the samurai sit at ease on that system, forget how to fight, pawn their swords and wear bamboo blades.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,8 +1298,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nし、しかし……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "B-but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N出世を夢見ることさえ許されぬ/N民にふぬけた侍。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A people not even allowed to dream of rising, and spineless samurai.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1320,8 +1320,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "……信長が望んだのは、/N断じてこのような国では/Nないのだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...This is most certainly not the country Nobunaga wished for!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1331,8 +1331,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "おまえの後ろの男、現将軍/N義宗は、その最低の政権の/N象徴なのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The man behind you, Shogun Yoshimune, is the very symbol of that worst of governments.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1342,8 +1342,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "命をかけて守る価値など/Nどこにもありはしない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nothing there is worth staking your life to protect.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1353,8 +1353,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "新十郎君。/N僕と来い。/N僕の同志になれ。/N共に日本を立て直そう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-kun. Come with me. Be my comrade. Let's rebuild Japan together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1364,8 +1364,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/N…………。/N「言いたいことはそれだけか」/N「君の言うことも一理ある」",
-   "en": "",
-   "status": "todo",
+   "en": "... / \"Is that all you have to say?\" / \"You do have a point\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1375,8 +1375,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……言いたいことは……/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Is that...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1386,8 +1386,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N……何だい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Is that what?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1397,8 +1397,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……言いたいことは、/Nそれだけか！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Is that all you have to say!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1408,8 +1408,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nどうしたんだ、新十郎君？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's wrong, Shinjuro-kun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1419,8 +1419,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N御影君……いや、御影！/Nおまえは僕の信頼を、友情を/N裏切ったんだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-kun... no, Mikage! You betrayed my trust and our friendship!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1430,8 +1430,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N確かに、君の言うことも/N一理はある……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's true, you do have a point...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,8 +1441,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nそうだろう。さあ。僕と共に/N来い。共に理想国家を創ろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do, don't I? Now, come with me. Let's create an ideal nation together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N理想国家？　理想だって？/N笑わせないでくれよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "An ideal nation? Ideal, you say? Don't make me laugh!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1463,8 +1463,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "町に火を放ち、罪のない大勢の/N人々を犠牲にしておいて、何が/N理想だよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You set fire to the town and sacrificed all those innocent people! What's ideal about that!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1474,8 +1474,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "君の目的にも一理はある。/Nだが、やはり君は間違っている。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There's a point to what you're after. But you're still wrong.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1485,8 +1485,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "御影君……いや、御影。/N残念だけど、君と僕の友情は/Nこれまでだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-kun... no, Mikage. I'm sorry, but our friendship ends here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1496,8 +1496,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N……残念だよ。理解してもらえ/Nないとは……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...What a pity. I'd hoped you would understand...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1507,8 +1507,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N……そうか。君は徳川に殉じる/Nか……。それもよかろう。/N炎羅！　これを使え！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...I see. So you'll die for the Tokugawa... So be it. Enra! Use this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1518,8 +1518,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N待っていたぞ。これが巳鎚か。/N冷たくて凄絶な輝き……/Nまさに魔剣だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have waited for this. So this is Mizuchi. A cold, ghastly gleam... A demon sword indeed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1529,8 +1529,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nいかん！/Nその剣を使ってはならぬ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "No! You must not use that sword!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1540,8 +1540,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nふはははははははは、義宗も、/N活人剣の者どもも、この剣で皆/N息絶えるのだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fuhahahaha! Yoshimune and all you of the Life-Giving Sword shall perish by this blade!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1551,8 +1551,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nううっ、どうしたんだ？/N身体が、身体が動かない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Urgh, what's happening? My body... I can't move!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1562,8 +1562,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nまるで金縛りね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's like we're under a spell.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1573,8 +1573,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nほほほほ。巳鎚の発する/N魔気の力のせいじゃな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh ho ho ho. That is the demonic aura Mizuchi gives off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,8 +1584,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "炎羅殿は、魔剣の力を十二分に/Nに使いこなしよる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enra-dono has the power of the demon sword well in hand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1595,8 +1595,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "魔剣の力を破ることができるの/Nはこの世でただ一つ、/N聖剣「光輪」のみじゃ。/Nほほほほほほ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only one thing in this world can break the demon sword's power: the holy sword Korin. Oh ho ho ho!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1606,8 +1606,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N聖剣があるのは、中国よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The holy sword is in China.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N中国だって？/Nじゃあ、絶望じゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "China? Then it's hopeless!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1628,8 +1628,8 @@
    "speaker": "謎の声",
    "box": "dlg_frame",
    "jp": "#2＜謎の声＞#0/N馬鹿者！　活人剣の剣士が簡単/Nに絶望するでない。それに聖剣/Nはここにある。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fool! A swordsman of the Life-Giving Sword does not despair so easily. Besides, the holy sword is right here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1639,8 +1639,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nむむっ、何やつ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mm! Who goes there!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1650,8 +1650,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nきさまは……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1661,8 +1661,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N誰だ、このおっさん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who's this old geezer?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1672,8 +1672,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N鉄舟斎様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tesshusai-sama!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1683,8 +1683,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nえ？　ということは、/N新十郎さまの……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh? Then this must be Shinjuro-sama's...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1694,8 +1694,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N父上！/N今までどこで何を……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Father! Where have you been all this time? What were you...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1705,8 +1705,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_frame",
    "jp": "#2＜楯岡鉄舟斎＞#0/N話は後だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Talk can wait.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1716,8 +1716,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "……貴様、琴原遼雲だな！/N堕ちたものよの、遼雲。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...You're Ryoun Kotohara! How low you've fallen, Ryoun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,8 +1727,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1738,8 +1738,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "琴原遼雲って、淑乃さんの父上/Nで……死んだはずでは……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ryoun Kotohara is Yoshino-san's father... But he's supposed to be dead...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1749,8 +1749,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nふ。/Nそう、弱い遼雲は死んだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh. Yes, the weak Ryoun is dead.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1760,8 +1760,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ここにいるのは地獄から甦り、/N最強の剣士となった殺人剣の/N炎羅よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Before you stands Enra of the Death-Dealing Sword, back from hell as the mightiest swordsman of all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1771,8 +1771,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N父上！　ばかなことは/Nおやめください！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Father! Please stop this madness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1782,8 +1782,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N活人剣を選んだ弱き娘よ。/Nこいつを片づけたらきさまも/Nあの世に送ってやるわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My weak daughter, who chose the Life-Giving Sword. Once he is dealt with, I will send you to the next world too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1793,8 +1793,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_frame",
    "jp": "#2＜楯岡鉄舟斎＞#0/N愚かな。殺人の剣に魅入られて/N実の娘さえ見境なしか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fool. Has the killing sword bewitched you so much that you'd cut down your own daughter?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1804,8 +1804,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "来い！　八年前の果たし合いの/N決着、今つけてやる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come! Today we finish the duel we began eight years ago.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1815,8 +1815,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nよかろう。今度こそ地獄に/N送ってやるぞ、鉄舟斎！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very well. This time I will send you to hell, Tesshusai!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1826,8 +1826,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N……すごい緊迫感だ。さすがは/N達人同士の戦い……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...You could cut the tension with a knife. So this is a fight between masters...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1837,8 +1837,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_low",
    "jp": "#2＜徳川義宗＞#0/N腕はほぼ互角……。/N勝負は一瞬で決まるな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Their skill is nearly even... It will be decided in an instant.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1848,8 +1848,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nでも、だとしたら鉄舟斎さまが/N不利です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But if that is so, Tesshusai-sama is at a disadvantage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1859,8 +1859,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0鉄舟斎さまのあの足の運び方は/N……たぶん怪我をしています。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The way Tesshusai-sama moves his feet... I believe he is injured.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,8 +1870,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N何だって？　父上！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What? Father!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1881,8 +1881,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N無理もないわ。あそこに聖剣を/N取りにいったのだから、/N生きてるのは幸運な方ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No wonder. He went to that place to get the holy sword. He's lucky to be alive at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1892,8 +1892,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nあそこって？/Nそれに何で、麗琳が鉄舟斎様を/N知ってるの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What place? And how come you know Tesshusai-sama, Reirin?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1903,8 +1903,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_low",
    "jp": "#2＜楯岡鉄舟斎＞#0/N騒ぐでない！/N……くっ、こんな時に……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Quiet! ...Ngh, now of all times...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1914,8 +1914,8 @@
    "speaker": "炎羅",
    "box": "dlg_low",
    "jp": "#2＜炎羅＞#0/N隙あり！、もらったぁ！/Nとどめだ、楯岡鉄舟斎！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "An opening! You are mine! This is the end, Tesshusai Tateoka!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1925,8 +1925,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_frame",
    "jp": "#2＜楯岡鉄舟斎＞#0/N……ぐはっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Gah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1936,8 +1936,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N父上！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Father!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1958,8 +1958,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "うぐっ。ぐわっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Urgh! Gwah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1969,8 +1969,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N殺人剣と活人剣、双方の達人/N同士の戦いは共倒れか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Death-Dealing Sword and the Life-Giving Sword. Their two masters fight, and both of them fall...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1980,8 +1980,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N……まあいい。/N後のことは僕がやる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...No matter. I'll do the rest myself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1991,8 +1991,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "徳川義宗。日本国再建のため、/N魔剣『巳鎚』に、あなたの血を/N吸わせていただく。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshimune Tokugawa. For the sake of a new Japan, the demon sword Mizuchi shall drink your blood.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2002,8 +2002,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N……むう、なんという威圧感。/N身体が動かぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Hm, what overwhelming force. I cannot move.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2013,8 +2013,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやめろぉ！　御影！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Stooop! Mikage!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2024,8 +2024,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/N巳鎚の魔力を前にして/N動くことができるとは、/Nたいした奴だな、新十郎君。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You can move even in the face of Mizuchi's power? You're quite something, Shinjuro-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2035,8 +2035,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0おかげで手元が狂って/Nしまったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks to you, my hand slipped.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2046,8 +2046,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N上様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Your Highness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2057,8 +2057,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/N安心しろ。/N急所ははずしてある。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't worry. It missed his vitals.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2068,8 +2068,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0僕の最大の敵は、/Nやはり新十郎君だったな。/Nそうなるような気は/Nしていたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So my greatest enemy was you after all, Shinjuro-kun. I had a feeling it might be.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2079,8 +2079,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "ならば、全力で君を倒さねば/Nならないね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I must defeat you with everything I have.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2090,8 +2090,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "新十郎君……。/N決闘で……決闘で/N勝負をつけようじゃないか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-kun... A duel... Let's settle this with a duel.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2101,8 +2101,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N決闘だって？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A duel?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2112,8 +2112,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/N勝負は一刻後。/N場所はこの江戸城本丸/N最上階。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Two hours from now. On the top floor of the main keep, here at Edo Castle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2123,8 +2123,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "戦うのは君と僕だけだ。/Nうちの道場の他の者たちには/N手出しをさせない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only you and I will fight. I won't let the others from my dojo raise a hand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2134,8 +2134,8 @@
    "speaker": "魔由羅",
    "box": "dlg_low",
    "jp": "#2＜魔由羅＞#0/N御影殿、/Nそれでは計画と違うでは/Nないかえ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage-dono, that is not what we planned, is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2145,8 +2145,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/N安心しろ、魔由羅。/N悪いようにはしないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't worry, Mayura. I'll see that it turns out well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,8 +2156,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/Nさぁ、どうする？　新十郎君。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, what will you do, Shinjuro-kun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2167,8 +2167,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N……やめたほうがいいよ、/N新十郎先生。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...You'd better not, Shinjuro-sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2178,8 +2178,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nそうとも、罠に決まってる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right. It's gotta be a trap.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2189,8 +2189,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/Nなるほど……確かにそう/N疑われてもしかたがないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see... I suppose I can't blame you for suspecting that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2200,8 +2200,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "では、挑戦を受けざるをえない/Nようにしよう。来い、義宗！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I'll make sure you have to accept my challenge. Come, Yoshimune!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2211,8 +2211,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、将軍様に何をする！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! What are you doing to the shogun!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2222,8 +2222,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/Nおっと、動くな。/N将軍義宗は人質だよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Careful, don't move. Shogun Yoshimune is my hostage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2233,8 +2233,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "立会人を一人だけ連れて/N来ることは認めよう。/N麗琳、君が来たまえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll allow you to bring one witness, and only one. Reirin, you will come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2244,8 +2244,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "指定した時間に新十郎君が/N来なかったり、麗琳以外の/N余計な人間を連れて来たり/Nしたら、/P",
-   "en": "",
-   "status": "todo",
+   "en": "If Shinjuro-kun fails to come at the appointed time, or brings anyone other than Reirin,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2255,8 +2255,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "義宗の命はないものと思え。/P",
-   "en": "",
-   "status": "todo",
+   "en": "you may consider Yoshimune a dead man.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2266,8 +2266,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nくっ、将軍様を人質にとるとは/N卑怯な……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh, taking the shogun hostage... You coward...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2277,8 +2277,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/N何とでも言いたまえ。/N僕はこの国のためなら、悪魔に/Nでも魂を売る。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Say what you like. For the sake of this country, I would sell my soul to the devil himself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2288,8 +2288,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "忘れるな。一刻後、/Nこの城の最上階だ。/N……行くぞ、魔由羅。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't forget. Two hours from now, on the top floor of this castle. ...Let's go, Mayura.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2299,8 +2299,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N待て、御影！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, Mikage!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2310,8 +2310,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/N新十郎君。君がどうしても僕を/N止めるというのなら、決闘で僕/Nに勝つことだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-kun. If you're set on stopping me, then defeat me in our duel.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2321,8 +2321,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N御影の大馬鹿野郎ぉぉ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage, you stupid fooool!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2332,8 +2332,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_frame",
    "jp": "#2＜楯岡鉄舟斎＞#0/N新十郎！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2343,8 +2343,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nあ、動いてはいけません。/N傷は深いんですから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you mustn't move. The wound is deep...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2354,8 +2354,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_frame",
    "jp": "#2＜楯岡鉄舟斎＞#0/Nいや、どうしてもこれだけは/N話しておかねばならない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. This much I have to tell you, whatever happens.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2365,8 +2365,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_frame",
    "jp": "#2＜楯岡鉄舟斎＞#0/N新十郎よ。魔剣と聖剣の話は/N聞いておるな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro. You've heard of the demon sword and the holy sword, haven't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2376,8 +2376,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N聖剣については今日初めて/N聞きました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Today's the first I've heard about a holy sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2387,8 +2387,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "魔剣にしても、/N今まで半信半疑でしたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And I only half believed in the demon sword until now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2398,8 +2398,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_frame",
    "jp": "#2＜楯岡鉄舟斎＞#0/Nうむ。いささか長い話に/Nなるから、心して聞くがよい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right. It's a long story, so listen well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2409,8 +2409,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0巳鎚の起源は誰も知らぬ。/N平家の落ち武者が怨念を込めて/N鍛えた剣ともいうし、/P",
-   "en": "",
-   "status": "todo",
+   "en": "No one knows where Mizuchi came from. Some say a fugitive of the fallen Taira clan forged it with all his hatred.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2420,8 +2420,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0もっと以前に平将門が/N使ったともいう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Others say Masakado Taira used it, even longer ago.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2431,8 +2431,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0いずれにせよ、巳鎚は殺人剣の/N使い手が手にした時に/N最もその力を発揮し、/N日本の国を混乱に陥れるのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Either way, Mizuchi shows its full power in the hands of one who wields the Death-Dealing Sword, and throws Japan into chaos.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,8 +2442,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0唯一それを抑えることができる/Nのが、魔剣と一対の聖剣だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Only one thing can hold it back: the holy sword, the demon sword's twin.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2453,8 +2453,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0こちらの剣を造ったのは/N空海とか日蓮とか、役小角とか/N安倍晴明とか言われているが、/Nそれはこの際どうでもいい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They say Kukai made it, or Nichiren, or En no Ozunu, or Abe no Seimei, but that hardly matters now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2464,8 +2464,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0重要なのは、この剣は活人剣の/N使い手でなければ使いこなせぬ/Nということだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What matters is that only one who wields the Life-Giving Sword can master it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2475,8 +2475,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0かつて明智光秀は、聖剣を手に/Nして、巳鎚を持つ信長に/N立ち向かった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Long ago, Mitsuhide Akechi took up the holy sword and stood against Nobunaga, who held Mizuchi.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2486,8 +2486,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そう、それが本能寺の変だ。/Nだが、活人剣を知らぬ光秀に/N聖剣は使いこなせなかった。/N光秀の負けたゆえんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, that was the Honnoji Incident. But Mitsuhide didn't know the Life-Giving Sword, so he couldn't master the holy sword. That's why he lost.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2497,8 +2497,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その後信長は日本を手にした/Nだけではあきたらず、中国に/N渡った。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Taking Japan wasn't enough for Nobunaga. He went on to China.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2508,8 +2508,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0当時、祖国を守ろうとしたある/N無名の中国の若者が、魔剣と/N聖剣の秘密を知り、聖剣を手に/N入れて活人剣を学んだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There, a nameless youth defending his homeland learned of the demon sword and the holy sword, won the holy one and studied the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2519,8 +2519,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N話の腰を折って悪いけど、/Nそれ無名の人じゃないよ。/N名は李厳（りがん）。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry to interrupt, but he wasn't nameless. His name was Rigan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2530,8 +2530,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_low",
    "jp": "#2＜楯岡鉄舟斎＞#0/Nそう、その李厳は日本で/N活人剣を学んだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. That Rigan learned the Life-Giving Sword in Japan.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2541,8 +2541,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そして初めて、魔剣の魔王/N信長を倒すことができたのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so, at last, Nobunaga, Demon King of the demon sword, was struck down.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2552,8 +2552,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0巳鎚は日本に持ち帰られて、/N徳川家康と天海が江戸城に/N封じた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mizuchi was brought back to Japan, and Ieyasu Tokugawa and Tenkai sealed it in Edo Castle.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2563,8 +2563,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0聖剣『光輪』は中国にあった。/Nだが、それを手に入れる時に/N不覚にも負傷してしまってな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The holy sword Korin was in China. But I got careless and was wounded while taking it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2574,8 +2574,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0おかげで遼雲を相手に/Nこのざまだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so, against Ryoun, I ended up like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2585,8 +2585,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N無理もないね。聖剣は清王朝に/N奪われて、北京の紫禁城に/Nあったんだから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No wonder. The Qing dynasty had seized the holy sword and kept it in the Forbidden City in Beijing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2596,8 +2596,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなに大変な所なのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is it really that dangerous a place?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2607,8 +2607,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N紫禁城は清帝国の皇宮よ。/N厳重に警戒されてるわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Forbidden City is the imperial palace of the Qing Empire. It's very heavily guarded.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2618,8 +2618,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_low",
    "jp": "#2＜楯岡鉄舟斎＞#0/Nそんなことはいい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2629,8 +2629,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0新十郎！/Nわしの代わりに/N聖剣『光輪』をとれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro! Take up the holy sword Korin in my place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2640,8 +2640,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0活人剣を極めたおまえならば/N聖剣『光輪』を使いこなせる/Nはず……ごほっ、ごほっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You've mastered the Life-Giving Sword. The holy sword Korin should obey you... *Cough, cough*!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2651,8 +2651,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわかりました、父上。/N御影の凶行は僕が必ず/N止めてみせます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I understand, Father. I'll stop Mikage's madness. I promise.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2662,8 +2662,8 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_frame",
    "jp": "#2＜楯岡鉄舟斎＞#0/Nよいか、敵を倒すことのみに/N心を奪われてはならんぞ。/N我が剣は……未来をつなぐ剣。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Listen. Never let beating the enemy be all that's in your heart. Our sword... is a sword that opens the way to the future.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2673,8 +2673,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nもうしゃべらないで。/Nおとなしく寝ていてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please don't talk any more. Lie still and rest.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2684,8 +2684,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N今、聞いてきたけど、江戸城の/Nお偉方は、将軍様を人質にされ/Nて右往左往してるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I just heard, the big shots at Edo Castle are runnin' in circles, what with the shogun held hostage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2695,8 +2695,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ありゃ、英吉利（イギリス）の/N言葉でいう「パニック」だね。/Nまともなのは大岡様ぐらいしか/Nいない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's what the folks in England call a \"panic.\" Ooka-sama's about the only one who's still got his head on straight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2706,8 +2706,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N中には義宗様を見捨てて尾張公/Nを新将軍になんて言ってる幕閣/Nもいるそうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I hear some of the council even want to abandon Yoshimune-sama and make the Lord of Owari the new shogun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2717,8 +2717,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "とりあえずそういう連中は大岡/N様が抑えてくれてるけど……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ooka-sama's keeping those people under control for now, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2728,8 +2728,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "御影みたいなのが、どうにか/Nしなきゃって思うわけだわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No wonder someone like Mikage thinks he's gotta do something.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2739,8 +2739,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nせめて上様がいてくれたら……/Nでもその上様が人質では。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If only His Highness were here... But His Highness is the very one being held hostage.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2750,8 +2750,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nしかたがない。僕は僕でできる/Nだけのことをするまでだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It can't be helped. I'll just do everything I can.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2761,8 +2761,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N……そうですね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Yes...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2772,8 +2772,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん。父上のこと、/Nお察しします……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san. I'm so sorry about your father.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2783,8 +2783,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N……いいんです。父は……/N父は鉄舟斎様に負けたのでは/Nありません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...It's all right. My father... My father did not lose to Tesshusai-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2794,8 +2794,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "父は強くなりたいという/Nおのれの欲望に負けて、/N炎羅となったのです……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He lost to his own desire to be strong, and became Enra...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2805,8 +2805,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N殺人剣か……活人剣が負けるわ/Nけにはいかないな。断じて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Death-Dealing Sword, huh... The Life-Giving Sword can't lose to it. It just can't.",
+   "status": "done",
    "notes": ""
   }
  ]

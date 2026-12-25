@@ -16,7 +16,7 @@ entry (the first entry's sector marks the table's end). Entries are sector-align
 `MG2.FAR` has 11 empty `(130, 0)` slots (indices 3-13) between entry 2 (sector 123) and 16 further entries
 (indices 14-29, sectors 130-160, all byte-LZ compressed graphics), ending with `(163, 0)` — stopping at the
 first `size == 0` misses those 16 entries. `tools/far.py` (`slot_entries()` / `entries()`) skips empty
-mid-table slots.
+mid-table slots. Entries 3-18, counted without the empty slots, are the Sword Lesson's rank cards.
 
 | Archive | Entries | Content |
 |---|---|---|

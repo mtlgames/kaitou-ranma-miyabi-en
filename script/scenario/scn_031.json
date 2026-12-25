@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nしっかし、すごいでっかい/Nもの作るねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wow, they sure are building something huge.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0道場や練習に使うものじゃ/Nなさそうだし……。/Nこれも剣の道なんだろうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It doesn't look like a dojo or a place to practice... Is this the way of the sword, too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0ま、いいや。/Nとっとと仕事を/N片づけようっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, well. I'd better hurry up and get this job done.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それにしても、この塔。/Nどこからお金が出てるの/Nかなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still, this tower... I wonder where the money for it is coming from.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0小石川紗奈は養生所の/N薬草園において、/N青木という人物と共同で/P",
-   "en": "",
-   "status": "todo",
+   "en": "In the herb garden of the clinic, Sana Koishikawa is working together with a man named Aoki.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0外国から渡来した新しい作物の/N栽培を研究している。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They are studying how to grow a new crop brought from overseas.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0その作物とは甘藷（かんしょ）/Nという一種のイモだそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The crop, it is said, is a kind of potato called the sweet potato.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nこの研究が成功すれば、/N飢きんでの餓死者は大幅に/N減ることになるでしょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If this research succeeds, far fewer people will starve to death in times of famine.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N毎年のことだけど、/Nお祭りの混雑はすごいなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's like this every year, but the festival crowds are really something.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0麗琳が迷子になってなきゃ/Nいいけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I hope Reirin hasn't gotten lost...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N新十郎先生、こっちこっち！/Nこっちに面白そうな出し物が/N出てるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sensei, over here, over here! There's a fun-looking show over this way!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、麗琳。一人で勝手に/N動いちゃ迷子になるよ。/Nどこ行ったんだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Reirin. You'll get lost if you run off on your own. Where did you go?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nどこ探してるの、新十郎先生。/N大丈夫、麗琳、/N人混みには慣れてるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Where are you looking, Shinjuro-sensei? Don't worry, Reirin's used to crowds.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0江戸のお祭りも/Nなかなかいいけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Edo's festivals are pretty good, too,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0人混みでは、/N北京や南京の元宵節には/Nかなわないね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but for crowds, they can't beat the Lantern Festival in Beijing or Nanjing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nげんしょうせつ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Lantern Festival?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N元宵節は中国のお祭りよ。/N夏じゃなくて、/N一月の十五日にあるの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's a festival in China. It's not in summer. It's on the fifteenth day of the First Month.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0その夜は飾り灯籠で/N町中がきれいに飾られて、/Nみんな夜通し楽しむのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That night the whole town is decorated with beautiful lanterns, and everyone has fun until morning.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nへえ、そうなんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, I didn't know that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nあ、新十郎先生、ね、ね、/Nあれ、なあに？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinjuro-sensei, look, look! What's that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あっ、こっちのお店も/Nおもしろそう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, this stall looks fun, too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだかんだ言っても、/N日本のお祭りが珍しいんだな。/Nよーし、僕が案内してやるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whatever she says, she finds Japanese festivals pretty exciting. All right, I'll show you around!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N嬉しい！/Nじゃあ、まずこっちよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yay! Then let's go this way first!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやれやれ、どっちが/N案内されているんだか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief. Who's showing who around here...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N先生、あれは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sensei, what's that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N射的だよ。小さな弓矢で/N景品を射落とせば、/Nその景品がもらえるんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's a shooting gallery. If you hit a prize with a little bow and arrow and knock it down, you get to keep it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N麗琳、/N景品のあのお人形欲しいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin wants that doll!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそういうことなら……/P",
-   "en": "",
-   "status": "todo",
+   "en": "In that case...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、/N「よし、僕が取ってやろう」/N「麗琳、やってみたら？」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Hmmm. / \"All right, I'll win it for you.\" / \"Why don't you try it, Reirin?\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nじゃあ、麗琳のために、/N僕が取ってあげるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I'll win it for you, Reirin.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0……おじさん、１回いくら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...How much for one try, mister?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N嬉しい。先生、頑張って！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yay! Good luck, Sensei!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nよーし！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Here goes!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、外した。/Nじゃあ、もう一回。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I missed. All right, one more time.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nあ、おしい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, so close!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだめだ……。/Nこんなおもちゃの弓じゃ、/N大きい景品は落ちないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's no good... You can't knock down a big prize with a toy bow like this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nそっか、そういうものなんだ。/Nちょっと残念。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, so that's how it is. That's a little sad.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nごめん、麗琳。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, Reirin.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nでも、/N先生の気持ちだけでも/N嬉しいよ。ありがと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But Reirin's happy that you tried, Sensei. Thank you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ねっ、ねぇ。/N今度は向こうのお店に行こう！/P",
-   "en": "",
-   "status": "todo",
+   "en": "H-hey, let's go to that stall over there next!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nけっこう楽しいから、/Nやってごらんよ。/N……おじさん、１回いくら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's pretty fun, so give it a try. ...How much for one try, mister?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nよーし、麗琳、頑張るから、/N先生見ててね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, Reirin will do her best, so watch closely, Sensei!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/Nわーい！　当たったね！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yaaay! Reirin hit it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nすごい、すごいよ、/N一回で射落とすなんて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Amazing! That's amazing! You knocked it down on your first try!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N新十郎先生も、/N何か欲しい景品あったら、/N麗琳が取ってあげるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If there's a prize you want, Shinjuro-sensei, Reirin will win it for you, too!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N僕はいいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm fine, thanks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あんまり高い品を取っちゃうと、/Nお店の人に悪いし、/N次のお店に行こう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It wouldn't be fair to the stall owner if we won anything too expensive. Let's go on to the next one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N人がいいんだから……。/Nでも、そこが新十郎先生の/Nいいところよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're too nice... But that's what's good about you, Shinjuro-sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0じゃ、行きましょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, let's go!",
+   "status": "done",
    "notes": ""
   }
  ]

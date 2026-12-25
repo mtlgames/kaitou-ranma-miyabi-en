@@ -11,8 +11,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nよう、新十郎さんじゃねーか。/N元気にやってるかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, if it ain't Shinjuro-san! Keeping well?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、/Nこれは火消しの辰五郎さん。/Nええ、調子はいいですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Tatsugoro-san, from the fire company. Yes, I'm doing fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0辰五郎さんの方は調子は/Nいかがですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And how are things with you, Tatsugoro-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nああ、こちとら火事もなく/N日々平和さあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no fires on our side. Nice and peaceful, day in, day out.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれはよかったですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm glad to hear it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/N時に新十郎さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "By the way, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こんな話を知ってるかい？/N最近巷を騒がせている/N盗賊団の話のこと……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Have you heard the talk? About that gang of thieves that's got the whole town in a stir lately...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんですか？　初耳だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's that? It's news to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nああ、何でも骨董品や/N刀剣ばかりを狙う美術品専門の/N盗賊団がいるって話よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, they say there's a gang of art thieves that only goes after antiques and swords.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なんでも、この間は回船問屋の/N三笠屋さんの蔵がやられたって、/N江戸中その噂で持ちきりよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The other day they hit the storehouse of Mikasaya, the shipping agent. All of Edo's talking about it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nへええええ。/N「そうなんだあ」/N「気をつけなきゃ」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Wooow. / \"Is that right?\" / \"We'd better be careful.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふうん、そうなんだ……。/Nでも、僕らは気にする/N必要ありませんね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, is that right...? But it's nothing we need to worry about.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nちげえねえ。/Nそういう心配はお金持ちだけが/Nやってればいいんだからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's for sure. Leave that kind of worry to the rich.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあははっ、そうですね。/Nまた面白い話があったら/N教えて下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahaha, you're right. If you hear any more good stories, let me know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nおう、まかせとけ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, leave it to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕たちも気をつけなきゃ/Nいけませんね。戸締まりは/Nしっかりしとかないと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We'd better be careful too. I'll have to make sure everything's locked up tight.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nふふっ、/Nなーに馬鹿なこと/Nいってるんだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, what kind of nonsense is that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0おれたちみたいな/N金目の物なんて何にもない/N家に誰が盗みにはいるって/Nいうんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who'd ever break into places like ours? We ain't got a thing worth stealing!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそっか、それもそうですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, yeah. I guess you're right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "辰五郎",
    "box": "dlg_frame",
    "jp": "#2＜辰五郎＞#0/Nしっかりしてくれよ、/N新十郎さん。/Nはははははっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Pull yourself together, Shinjuro-san! Hahahaha!",
+   "status": "done",
    "notes": ""
   }
  ]

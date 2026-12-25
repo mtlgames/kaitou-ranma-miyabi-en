@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれれ、ここにいると/N思ったんだけどな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, that's funny. I thought he'd be here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "兜山さん、/Nどこにいるんだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Where could Kabutoyama-san be?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/N拙者のことをお捜しかな、/N新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you looking for me, Shinjuro-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、ええ。聞きたいことが/Nあるんです……。イヤなら/N別にいいんですけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, um, yes. There's something I want to ask you... I mean, if you'd rather not, that's fine.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nなんだ、持って回った言い方/Nだな。拙者に後ろ暗いことなど/Nないぞ、言ってくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come now, what a roundabout way to talk! I have nothing to be ashamed of. Out with it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N兜山さんは……/N楯岡道場に来る前は、/N修兵塾にいたんですよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kabutoyama-san... before you came to the Tateoka Dojo, you were with the Shuheijuku, weren't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nそうだが……なぜ、修兵塾を/N辞めたのか、/Nそれが知りたいのかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was... Do you wish to know why I left the Shuheijuku? Is that it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええ、そうです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, that's right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0兜山さんほどの力があれば、/N修兵塾でだって師範代になれる/Nくらいだと思うのですけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'd think somebody as strong as you, Kabutoyama-san, could've been an assistant instructor even at the Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nふむ、そうだな。/N新十郎殿、剣士の目標とは/N何だと思う？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm, let me see. Shinjuro-dono, what do you think a swordsman's goal is?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれは、やはり剣の技を磨き/N強くなること、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I guess it's to polish his skill with the sword and grow strong,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そしてその技を教え伝えていく/Nことだと思います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and then to teach that skill and pass it on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nうむ、拙者もそう思う。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Indeed! I think so, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "剣技を学んでいくことの意義は/N強さへの探求にこそあると/N思うのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I believe the whole meaning of learning the sword lies in the quest for strength.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "たしかに、修兵塾の目指す/N剣技は常に実戦を想定した/N勝利を目的としたものだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "True, the swordsmanship of the Shuheijuku always has real combat in mind, and its aim is victory.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だが、修兵塾にとっての剣は、/N手段に過ぎないことを知って/Nしまった。/Nだから拙者は修兵塾を去った。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But I came to learn that to the Shuheijuku, the sword is merely a means to an end. That is why I left.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N手段……ですか。/Nいったい何の？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A means to an end...? To what end?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/N修兵塾はあまりに大きな力を/N蓄えている。大きな力を持つ/Nことに修兵塾の目的がある。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Shuheijuku is storing up enormous power. Holding great power is the very purpose of the place.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "幕府転覆……/Nあるいはそれ以上のことを/N考えているのかもしれん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The overthrow of the shogunate... Or it may be that they have something even bigger in mind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だから、呪術的なことに/N傾倒したり、様々な武器などを/N収集しているのだと思う。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I believe that is why they devote themselves to sorcery and collect weapons of every kind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N幕府転覆、ですか。/N物騒な話ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Overthrow the shogunate? That's a scary thought.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "でも、そんな大それた事/N本当にできると思っているので/Nしょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But do they really believe they can pull off something that outrageous?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nさあな。それは俺にもわからん。/Nだがそういう事が出てくるのも/Nわからんではないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who knows? Even I cannot say. But I can see how such a thing might come about.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N今の将軍、義宗公の武芸振興の/N政策転換のおかげでしょうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is it because Lord Yoshimune, our shogun, changed policy to promote the martial arts?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "武士が道場で商売や、/N用心棒なんかをすることに/N対して昔ほどうるさく言わなく/Nなりましたからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I mean, nobody fusses the way they used to about samurai doing business through a dojo, or working as bodyguards.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そういう考え方や行いをする/Nところですら許容されて/Nいるんですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So even a place that thinks and acts like that gets tolerated.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nああ、そういうことだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aye, that is the size of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "目的のためにともすれば/N正義からはずれたことを/N行うのを彼ら修兵塾は/Nいとわない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "For the sake of their goal, the Shuheijuku will not shrink from straying off the path of justice.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "法に触れるようなことはして/Nいないから、取り締まること/Nだってできない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They do nothing that breaks the law, so no one can even crack down on them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そんな修兵塾の目指す剣術は、/N剣士として俺は許すことが/Nできなかった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As a swordsman, I could not abide the kind of swordsmanship the Shuheijuku strives for.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "剣を持つ者、力を持つ者は/N常に正しくあらねばならない、/Nそう拙者は考えるから、/Nだから辞めたのさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Those who hold a sword, those who hold power, must always be righteous. So I believe, and so I quit.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなるほど。/Nそういうことが/Nあったんですか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. So that's what happened...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nあまり気持ちのいい話でも/Nないからな。/N話すつもりはなかった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is not a very pleasant story, after all. I had not meant to tell it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "次の御前試合、拙者の剣が/N正しいことを証明するためにも/Nがんばってもらわなくてはな、/N新十郎殿/P",
-   "en": "",
-   "status": "todo",
+   "en": "You must do your best at the next Shogun's Tournament, Shinjuro-dono, if only to prove that my sword is in the right!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はいいい。/Nが、がんばりましょう、/N兜山さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yesss, sir! L-Let's do our best, Kabutoyama-san.",
+   "status": "done",
    "notes": ""
   }
  ]

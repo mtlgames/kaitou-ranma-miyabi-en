@@ -1,0 +1,153 @@
+# Duel quotes, black on transparent. Cells the game cuts out: left 0,y,152x42 = opening / showing mercy / losing, right 152,y,104x42 = winning /
+# giving up / name of the secret art (y = 0, 42, 84).
+image	clear	box	style	text
+GRAPH/0717	0,0,256,128	4,0,146,42	quote	As the master here, / I can't afford to lose.
+GRAPH/0717	-	154,0,100,42	quote	Phew... Winning / isn't easy.
+GRAPH/0717	-	4,42,146,42	quote	As long as / you understand.
+GRAPH/0717	-	154,42,100,42	quote	You win.
+GRAPH/0717	-	4,84,146,42	quote	There go my students / again...
+GRAPH/0717	-	154,84,100,13	art	Life-Giving Sword
+GRAPH/0717	-	154,97,100,29	artname	Advent of the / Divine Sword
+GRAPH/0718	0,0,256,128	4,0,146,42	quote	Come at me. I'll show / you the Tateoka sword.
+GRAPH/0718	-	154,0,100,42	quote	Hone your / skills further.
+GRAPH/0718	-	4,42,146,42	quote	There is no shame / in losing.
+GRAPH/0718	-	154,42,100,42	quote	I concede.
+GRAPH/0718	-	4,84,146,42	quote	So I still need / more training.
+GRAPH/0718	-	154,84,100,13	art	Life-Giving Sword
+GRAPH/0718	-	154,97,100,29	artbig	Spiral Clash
+GRAPH/0719	0,0,256,128	4,0,146,42	quote	My sword isn't like / anybody else's!
+GRAPH/0719	-	154,0,100,42	quote	Heh heh! You / picked the wrong / opponent.
+GRAPH/0719	-	4,42,146,42	quote	Okay, I forgive you.
+GRAPH/0719	-	154,42,100,42	quote	I give, I give!
+GRAPH/0719	-	4,84,146,42	quote	Aww, no! / I lost.
+GRAPH/0719	-	154,84,100,13	art	Life-Giving Sword
+GRAPH/0719	-	154,97,100,29	artbig	Heavenly Flash
+GRAPH/0720	0,0,256,128	4,0,146,42	quote	Let us have / a good match.
+GRAPH/0720	-	154,0,100,42	quote	Oh my, did I win?
+GRAPH/0720	-	4,42,146,42	quote	Please don't do anything / so reckless again.
+GRAPH/0720	-	154,42,100,42	quote	I concede.
+GRAPH/0720	-	4,84,146,42	quote	Oh my, did I lose?
+GRAPH/0720	-	154,84,100,13	art	Life-Giving Sword
+GRAPH/0720	-	154,97,100,29	artbig	Moonlight Rondo
+GRAPH/0721	0,0,256,128	4,0,146,42	quote	You've got some nerve, / picking a fight with me.
+GRAPH/0721	-	154,0,100,42	quote	Heh, you're ten / years too early. / Try again.
+GRAPH/0721	-	4,42,146,42	quote	All right, I'll let you / off with that.
+GRAPH/0721	-	154,42,100,42	quote	I give!
+GRAPH/0721	-	4,84,146,42	quote	No way! / I lost a fight...
+GRAPH/0721	-	154,84,100,13	art	Life-Giving Sword
+GRAPH/0721	-	154,97,100,29	artbig	Soul Crusher
+GRAPH/0722	0,0,256,128	4,0,146,42	quote	Don't blame Reirin if you / never swing a sword again.
+GRAPH/0722	-	154,0,100,42	quote	You're weak. / You should quit.
+GRAPH/0722	-	4,42,146,42	quote	Hmph. Coward.
+GRAPH/0722	-	154,42,100,42	quote	I give uuup! / I'm sorryyy!
+GRAPH/0722	-	4,84,146,42	quote	Hmph! / My foot slipped, that's all.
+GRAPH/0722	-	154,84,100,13	art	Life-Giving Sword
+GRAPH/0722	-	154,97,100,29	artname	Thunder Dragon / Summoning
+GRAPH/0723	0,0,256,128	4,0,146,42	quote	Have you ever weighed / the worth of a life?
+GRAPH/0723	-	154,0,100,42	quote	Even in victory, / nothing remains...
+GRAPH/0723	-	4,42,146,42	quote	Is this what they call / the Life-Giving Sword?
+GRAPH/0723	-	154,42,100,42	quote	I yield.
+GRAPH/0723	-	4,84,146,42	quote	Ngh. Careless of me.
+GRAPH/0723	-	154,84,100,13	art	Makabe Secret Art
+GRAPH/0723	-	154,97,100,29	artname	Phantasm / Formation
+GRAPH/0724	0,0,256,128	4,0,146,42	quote	You wanna fight me? / You've got some nerve.
+GRAPH/0724	-	154,0,100,42	quote	I'll take you on / again if I feel / like it.
+GRAPH/0724	-	4,42,146,42	quote	If you insist, / I'll let you off.
+GRAPH/0724	-	154,42,100,42	quote	I give. / You win.
+GRAPH/0724	-	4,84,146,42	quote	Damn, you're strong...
+GRAPH/0724	-	154,84,100,13	art	Life-Giving Sword
+GRAPH/0724	-	154,97,100,29	artname	Cross Strike: / Whirling Blade
+GRAPH/0725	0,0,256,128	4,0,146,42	quote	Well now, let me give you / a few pointers.
+GRAPH/0725	-	154,0,100,42	quote	You picked the / wrong opponent.
+GRAPH/0725	-	4,42,146,42	quote	If you have the courage / to admit defeat, / you'll surely grow strong.
+GRAPH/0725	-	154,42,100,42	quote	I yield.
+GRAPH/0725	-	4,84,146,42	quote	So there's always / someone better...
+GRAPH/0725	-	154,84,100,13	art	Life-Giving Sword
+GRAPH/0725	-	154,97,100,29	artname	Sacred Mountain / Quake
+GRAPH/0726	0,0,256,128	4,0,146,42	quote	I wield the Life-Giving / Sword. I will not lose.
+GRAPH/0726	-	154,0,100,42	quote	Phew. That was / nothing special...
+GRAPH/0726	-	4,42,146,42	quote	Let's put an end / to all this.
+GRAPH/0726	-	154,42,100,42	quote	I can't go on.
+GRAPH/0726	-	4,84,146,42	quote	Am I... still too weak / to master the holy sword?
+GRAPH/0726	-	154,84,100,13	art	Life-Giving Sword
+GRAPH/0726	-	154,97,100,29	artname	Advent of the / Divine Sword
+GRAPH/0727	0,0,256,128	4,0,146,42	quote	Will you show me the true / Life-Giving Sword?
+GRAPH/0727	-	154,0,100,42	quote	Heh. So my sword / was right after all.
+GRAPH/0727	-	4,42,146,42	quote	So you accept my sword.
+GRAPH/0727	-	154,42,100,42	quote	Now you've / done it.
+GRAPH/0727	-	4,84,146,42	quote	Ngh... I won't let it / end like this.
+GRAPH/0728	0,0,256,128	4,0,146,42	quote	Whose sword is stronger? / Let's settle it / once and for all.
+GRAPH/0728	-	154,0,100,42	quote	Hahahahaha! The / Life-Giving Sword / is nothing to fear.
+GRAPH/0728	-	4,42,146,42	quote	As long as I have Mizuchi, / no one can match me.
+GRAPH/0728	-	154,42,100,42	quote	Ngh... / This can't be.
+GRAPH/0728	-	4,84,146,42	quote	N-No... Beaten by the / Life-Giving Sword again?
+GRAPH/0729	0,0,256,128	4,0,146,42	quote	One stroke, cut in two.
+GRAPH/0729	-	154,0,100,42	quote	Too fragile.
+GRAPH/0729	-	4,42,146,42	quote	You choose defeat? / And you call yourself / a swordsman?
+GRAPH/0729	-	154,42,100,42	quote	My sword, / beaten...
+GRAPH/0729	-	4,84,146,42	quote	My sword, beaten...
+GRAPH/0730	0,0,256,128	4,0,146,42	quote	...What foolish creatures / humans are.
+GRAPH/0730	-	154,0,100,42	quote	Cast off your / humanity, / and be at ease.
+GRAPH/0730	-	4,42,146,42	quote	Will you come with me, / my dear?
+GRAPH/0730	-	154,42,100,42	quote	A loss is a loss, / and yet...
+GRAPH/0730	-	4,84,146,42	quote	A loss is a loss, / and yet...
+GRAPH/0731	0,0,256,128	4,0,146,42	quote	Such confidence. / But is it deserved?
+GRAPH/0731	-	154,0,100,42	quote	You're quite good.
+GRAPH/0731	-	4,42,146,42	quote	You're quite good. / But not good enough.
+GRAPH/0731	-	154,42,100,42	quote	I concede.
+GRAPH/0731	-	4,84,146,42	quote	I never dreamed / you were this strong.
+GRAPH/0732	0,0,256,128	4,0,146,42	quote	Come at me from anywhere / you like.
+GRAPH/0732	-	154,0,100,42	quote	Well, that's about / what I expected.
+GRAPH/0732	-	4,42,146,42	quote	You've got a long way to go. / Come back later.
+GRAPH/0732	-	154,42,100,42	quote	I give!
+GRAPH/0732	-	4,84,146,42	quote	No way. / You're this good?
+GRAPH/0733	0,0,256,128	4,0,146,42	quote	Don't blame me / if you get hurt.
+GRAPH/0733	-	154,0,100,42	quote	Aww. / Over already?
+GRAPH/0733	-	4,42,146,42	quote	I'm just too strong. / Sorry!
+GRAPH/0733	-	154,42,100,42	quote	I give uuup!
+GRAPH/0733	-	4,84,146,42	quote	You're so meeean! / Go easy on me!
+GRAPH/0734	0,0,256,128	4,0,146,42	quote	Now, let us fight / fair and square!
+GRAPH/0734	-	154,0,100,42	quote	It seems that I / am the winner.
+GRAPH/0734	-	4,42,146,42	quote	That is all for today, yes?
+GRAPH/0734	-	154,42,100,42	quote	I surrenderrr!
+GRAPH/0734	-	4,84,146,42	quote	The swords of Edo / are different somehow.
+GRAPH/0735	0,0,256,128	4,0,146,42	quote	Please go easy on me.
+GRAPH/0735	-	154,0,100,42	quote	Oh, I just / got lucky.
+GRAPH/0735	-	4,42,146,42	quote	That's quite all right. / Don't push yourself.
+GRAPH/0735	-	154,42,100,42	quote	I concede.
+GRAPH/0735	-	4,84,146,42	quote	Edo truly is the city of / swords. So many strong / people here.
+GRAPH/0736	0,0,256,128	4,0,146,42	quote	Can you stop my sword?
+GRAPH/0736	-	154,0,100,42	quote	That's the gap / between our years / of training.
+GRAPH/0736	-	4,42,146,42	quote	Heh. So much for / the swords of Edo.
+GRAPH/0736	-	154,42,100,42	quote	You win.
+GRAPH/0736	-	4,84,146,42	quote	The Life-Giving Sword / is fearsome indeed.
+GRAPH/0737	0,0,256,128	4,0,146,42	quote	Hmph. I won't lose to / the feeble Tateoka Dojo.
+GRAPH/0737	-	154,0,100,42	quote	See how far apart / Hasekura and / Tateoka are now?
+GRAPH/0737	-	4,42,146,42	quote	Well, as long as / you get it.
+GRAPH/0737	-	154,42,100,42	quote	I give...
+GRAPH/0737	-	4,84,146,42	quote	Ngh! The Hasekura sword, / beaten...
+GRAPH/0738	0,0,256,128	4,0,146,42	quote	Here I come.
+GRAPH/0738	-	154,0,100,42	quote	Tateoka is / nothing special.
+GRAPH/0738	-	4,42,146,42	quote	I'll take you on / again sometime.
+GRAPH/0738	-	154,42,100,42	quote	I concede.
+GRAPH/0738	-	4,84,146,42	quote	S-So strong...
+GRAPH/0739	0,0,256,128	4,0,146,42	quote	I will go a little / easy on you.
+GRAPH/0739	-	154,0,100,42	quote	Rest easy. I used / the back of / the blade.
+GRAPH/0739	-	4,42,146,42	quote	Had you done that from / the start, you would not / have been hurt.
+GRAPH/0739	-	154,42,100,42	quote	I yield.
+GRAPH/0739	-	4,84,146,42	quote	I-Impossible!
+GRAPH/0741	0,0,256,128	4,0,146,42	quote	Die.
+GRAPH/0741	-	154,0,100,42	quote	............
+GRAPH/0741	-	4,42,146,42	quote	............
+GRAPH/0741	-	154,42,100,42	quote	............
+GRAPH/0741	-	4,84,146,42	quote	............
+GRAPH/0744	0,0,256,128	4,0,146,42	quote	I'll be taking / your signboard.
+GRAPH/0744	-	154,0,100,42	quote	No fight in you. / Is there no one / stronger here?
+GRAPH/0744	-	4,42,146,42	quote	Heh. You're not / worth talking about.
+GRAPH/0744	-	154,42,100,42	quote	I will let you / off with this / for today.
+GRAPH/0744	-	4,84,146,42	quote	You're strong. But remember / this. Someday, / I'll get you...
+GRAPH/0745	0,0,256,128	4,0,146,42	quote	You cheeky brat!
+GRAPH/0745	-	154,0,100,42	quote	You wouldn't be / hurt if you'd just / behaved.
+GRAPH/0745	-	4,42,146,42	quote	That's it. Now behave.
+GRAPH/0745	-	154,42,100,42	quote	I give! It was just / an impulse. / Forgive me!
+GRAPH/0745	-	4,84,146,42	quote	Damn it!

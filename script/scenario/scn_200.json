@@ -11,8 +11,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nあら、新十郎様。/Nよろしかったら、ご一緒にお月/N見しません？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinjuro-sama. Would you care to join me for some moon-viewing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N紗奈さん、それ、お月見……な/Nんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sana-san, is that... moon-viewing?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nもちろんですわ。/N月を見ているんですもの、/Nお月見でしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But of course. I am viewing the moon, so it is moon-viewing, is it not?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nなるほどね。/N遠眼鏡（とおめがね）で見た/N月って、どんな感じなんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see your point. What does the moon look like through a telescope?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nとっても面白いですよ。/Nごらんになります？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is most interesting. Would you like to see?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ。/Nそれでは……うーん、なんか、/Nよく見えないや。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, sure. Well then... Hmm, I can't really see much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそんなときは、このツマミで/N焦点を合わせるんです。ほら、/Nここをこうして……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In that case, one adjusts the focus with this knob. Look, you turn it like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（わわわ、頬と頬がくっついて/Nるよ……！）/Nあ、あの、紗奈さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Wah, our cheeks are touching...!) U-um, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nえっ？　焦点が合いました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes? Is it in focus now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nいえあの……あっ！/Nすごいや！　月って、こんなと/Nこなんですか！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, um... Oh! Wow! Is that what the moon's like!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nずいぶん凸凹しているでしょ？/N山も谷もあって……ウサギさん/Nはいないみたいだけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is quite bumpy, isn't it? There are mountains and valleys... though there do not appear to be any rabbits.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ときどき、月へ行きたいなあ。/Nなんて、夢見てしまうんです/Nよ。ふふっ、変でしょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sometimes I catch myself dreaming of going to the moon. Heh, isn't that strange?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなことありませんよ。/N紗奈さんらしい、可愛らしい夢/Nですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not at all. It's a sweet dream, and just like you, Sana-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nそうかしら。きっと、丈夫な樽/Nに入って強力な花火で打ち上げ/Nれば、届くと思うのですけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you think so? In a sturdy barrel, launched by a powerful firework, I do believe one would get there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえ……？（そーいう夢なの？）/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh...? (It's that kind of dream?)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nもし月に行けたとしたら、/N新十郎様ならどうします？/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you could go to the moon, Shinjuro-sama, what would you do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですね。/N「紗奈さんと一緒に行きます」/N「必ず見送りに行きますよ」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see... / \"I'd go with you, Sana-san.\" / \"I'd be sure to see you off.\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nまあ、嬉しい！/N広い広い月世界に、新十郎様と/N二人きりなんて……すてき。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, how delightful! Alone with you, Shinjuro-sama, in the wide, wide world of the moon... How lovely.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N本当ですか？　よーし、行きま/Nしょうね、きっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you mean it? All right, let's go there someday, for sure.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nええ、/Nいつかは行ってみたいですね……/N本当に。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I would like to go someday... I truly would.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nまあ、お見送りですの？/N残念ですわ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you would only see me off? What a shame...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nい、いや、ほら、僕は道場主で/Nしょう。プイと居なくなるわけ/Nにいかないんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-no, I mean, I'm the master of a dojo, you see. I can't just up and vanish.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0残された人たちが大変なんです/Nよ。父上に居なくなられた僕は/N苦労が身にしみてますからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's really hard on the people left behind. My father vanished on me, so I know that only too well.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nああ……そうですわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh... Yes, of course.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（ふう。危ない危ない）/Nそれに、月は遠くから見ていた/Nほうが美しいですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Phew. That was close.) Besides, the moon's more beautiful when you look at it from far away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nええ、/Nその意見には、わたくしも/N賛成ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, on that point I quite agree with you.",
+   "status": "done",
    "notes": ""
   }
  ]

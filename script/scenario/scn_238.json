@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N今日は美人番付の最終発表。/N優勝したい気もするけど、/Nさすがに無理だろうな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Today they announce the winner of the Beauty Contest. I'd kind of like to win, but I guess that's asking too much...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0どれどれ、かわら版を……。/Nえーっ！？　ぼ、僕が優勝！？/N信じられない……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let's see what the broadsheet says... Whaaat!? I-I won!? I don't believe it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこんな感じでいいですか……？/N浮世絵になるとはね。/Nううっ、照れるなあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is this all right...? I never thought I'd end up in a print. Ugh, this is embarrassing...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nん～、刀の角度が今いちだね。/N新の字、もっとこう、斜めに構/Nえたらどうだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, the angle of the sword ain't quite right. How 'bout holdin' it more on a slant, Shinny?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこうですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Like this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nだめですよ、新十郎さん。/N楯岡の流派にそんな構えはない/Nでしょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You mustn't, Shinjuro-san. There is no such stance in the Tateoka school, is there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、そうですね。すみません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-you're right. I'm sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N新十郎、情けない顔しないの！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro, stop making that pathetic face!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0打ち込み稽古のときみたいに、/N凛々しく、ビッときめてよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Look sharp and gallant, like you do in striking practice!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nやれやれ。優勝してもちっとも/N嬉しくないぞ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Good grief. I won, and I'm not the least bit happy about it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nでも、小春さんのおっしゃる/Nとおりですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But it is just as Koharu-san says.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0真剣な顔の新十郎様って、/N素敵ですもの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You look wonderful when you are being serious, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nまあね。/N江戸で一番かどうかはともかく/Nなかなかのもんさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, well. Dunno about the best in Edo, but he ain't half bad.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nうちの道場主は、/N江戸一番の美少年か……/N悪くないわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So the master of our dojo is the handsomest boy in Edo... That isn't bad at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nふ～ん。やっぱり、/Nみんな新十郎を意識してたんだ。/Nあたしも含めてね……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmmm. So you've all had your eye on Shinjuro after all. And that includes me...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nなーんか、/Nオモチャにされてるなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why do I feel like I'm their toy?",
+   "status": "done",
    "notes": ""
   }
  ]

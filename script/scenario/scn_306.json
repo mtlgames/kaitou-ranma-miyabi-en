@@ -11,8 +11,8 @@
    "speaker": "無尽堂主人",
    "box": "dlg_start",
    "jp": "#2＜無尽堂主人＞#0/Nこれはこれは、新十郎殿。/N道場の運営の方は/Nいかがですかな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My, my, if it isn't Shinjuro-dono. And how is the running of your dojo coming along?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "無尽堂主人",
    "box": "dlg_start",
    "jp": "#2＜無尽堂主人＞#0/Nお帰りですか。",
-   "en": "",
-   "status": "todo",
+   "en": "Leaving us, are you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "無尽堂主人",
    "box": "dlg_start",
    "jp": "#2＜無尽堂主人＞#0/N残念ながら、本日、/N紹介できる仕事は/Nございません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "How unfortunate. I have no work to introduce to you today.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "無尽堂主人",
    "box": "dlg_start",
    "jp": "#2＜無尽堂主人＞#0/N他に仕事はありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "There is no other work, I'm afraid.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "無尽堂主人",
    "box": "dlg_start",
    "jp": "#2＜無尽堂主人＞#0/Nよろしい。/Nご紹介いたしましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very good. Allow me to introduce you to a job.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "無尽堂主人",
    "box": "dlg_start",
    "jp": "#2＜無尽堂主人＞#0/Nお願いしますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall be counting on you.",
+   "status": "done",
    "notes": ""
   }
  ]

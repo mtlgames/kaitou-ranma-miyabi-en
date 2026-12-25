@@ -11,8 +11,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nおかえりなさい、新十郎さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Welcome home, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやあ、ただいま、淑乃さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hi, Yoshino-san. I'm back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N今日は何か/N収穫はありましたか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san. Did you come across anything of interest today?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいやあ、平和平和。/N今日もお江戸は日本晴れ。/N平和そのものですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nope, all's quiet. Not a cloud in the sky over Edo today. It's as peaceful as can be.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nじゃあ、/Nこれはごらんになりました？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then have you seen this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N瓦版じゃないですか。/Nなになになに……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, a broadsheet. Let's see, what does it say...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0『英吉利国より/N武者修行の騎士団来訪！！/N近々将軍義宗公に謁見』？/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Knights Arrive from England on Training Journey!! Audience with Shogun Yoshimune Soon'?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nええ。それに一番大事なのは/Nその下。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. And the most important part is just below that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N『英吉利騎士団は我が国の/N剣術との交流を望み、/N武芸大会への出場も決定！』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'English Knights Seek Contest with Our Swordsmen, Will Enter Martial Arts Tournament!'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0これは一体どういうこと？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's this supposed to mean?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nどうもこうもありませんわ。/N武芸大会に強敵が増えたと/Nいうことです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It means just what it says. We shall have more strong opponents in the Martial Arts Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N借金も払わなきゃならないのに/Nこのままじゃ幕府の補助金も/Nどうなるか……/P",
-   "en": "",
-   "status": "todo",
+   "en": "We've got the debt to pay as well, and at this rate, who knows what'll happen to our subsidy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうですわね。/Nでも、心配はしていません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is true. But I am not worried.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0新十郎さんの活躍を/Nわたしは信じていますから。/Nね、がんばりましょう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I believe in you, Shinjuro-san. So let's do our best, shall we?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nとはいえ、今の僕の実力ではー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Even so, at my current level of skill...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nきっと何とかなりますわ。/N道場主なんですもの、/N自信を持って！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am sure it will work out somehow. You are the master of the dojo, after all. Have confidence!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N自信を持って、/Nといわれてもぉぉぉ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Have confidence, she sayyys...",
+   "status": "done",
    "notes": ""
   }
  ]

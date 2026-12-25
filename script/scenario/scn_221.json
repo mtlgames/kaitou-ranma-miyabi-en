@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N武丸、どうだい、/N優勝できた？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, Takemaru? Did you win?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nおう！/Nばっちりいただきよ！/Nで、ものは相談なんだが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You bet! It was in the bag! So listen, I've got a little favor to ask...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N痛たたた！　なにするんだよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ow ow ow! What are you doing!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nもうちょい我慢な、新十郎。/N二刀流で歌舞伎っぽく決めた/Nところを絵にしたくてよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just bear with me a bit longer, Shinjuro. I want 'em to draw me with two swords, strikin' a pose like in kabuki.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nだからって。/N道場主を踏みつけるかあ、/N普通……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That doesn't mean... Who in his right mind stomps on the master of his own dojo...!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nあとで晩飯おごってやるから/N怒んなって。/N平常心、平常心！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll buy you dinner later, so don't get mad. Calm mind, calm mind!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこ、言葉の使い方が間違ってる/Nと思うんだけど？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-I don't think that's how you use that phrase.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nへへへ……浮世絵が出回ったら/N持参した女の子には一筆入れる/Nってことにするかな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heheheh... Once the prints are goin' round, maybe I'll sign one for every girl who brings hers along...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それに……修兵塾のあいつも目/Nにするはずだからな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides... that fellow at the Shuheijuku's bound to see it, too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（今のは聞かなかったことに/Nしよう）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(I'll pretend I didn't hear that.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0痛っ！　かけソバぐらいじゃ/N勘弁しないぞ、武丸！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ow! A bowl of plain soba won't get you off the hook, Takemaru!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nあいよ。/N賞金で豪勢にやろうや、/N道場主さん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure thing. Let's blow the prize money on a feast, Mister Dojo Master!",
+   "status": "done",
    "notes": ""
   }
  ]

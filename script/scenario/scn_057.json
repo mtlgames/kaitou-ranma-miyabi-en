@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nたまには団子でも食べていくか/Nな。ん？　なんだか店が騒がし/Nいぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Maybe I'll stop for some dumplings for once. Hm? It sounds kind of noisy in there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "ちんぴら",
    "box": "dlg_frame",
    "jp": "#2＜ちんぴら＞#0/Nおうおう、この店じゃ、/N客に油虫入りの団子/Nくわせるのかい、え？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, hey! So this place feeds its customers dumplings with cockroaches in 'em, does it? Huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/N変な言いがかりはやめてくださ/Nい！　その油虫はあなたが/N入れたんじゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please stop making false accusations! Didn't you put that cockroach in there yourself?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "ちんぴら",
    "box": "dlg_frame",
    "jp": "#2＜ちんぴら＞#0/Nふざけるなよ、この……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Quit foolin' around, you little...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやめないか！　ふざけているの/Nはあなたでしょう！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Stop that! You're the one who's fooling around!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "ちんぴら",
    "box": "dlg_frame",
    "jp": "#2＜ちんぴら＞#0/Nなんだと、この野郎！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What'd you say, you bastard?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N安心してください、/N峰打ちです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't worry. I hit you with the back of the blade.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "ちんぴら",
    "box": "dlg_frame",
    "jp": "#2＜ちんぴら＞#0/Nちくしょう、覚えてろよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Damn it! You'll remember this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nおととい来やがれ！……大丈夫/Nでしたか、雪芽さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And don't come back! ...Are you all right, Fuyume-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nありがとうございます。/Nおかげで助かりました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you so much. You really saved me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nおみごと、おみごと。君は強い/Nね。僕も止めようと思ったけど/N出る幕はなかったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bravo, bravo. You're strong, aren't you? I meant to stop him too, but there was no part left for me to play.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今の太刀筋は、どこの流派？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What school does that swordsmanship come from?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N楯岡道場です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nどうりで強いはずだ。あの鉄舟/N斎先生の門下生なんだね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No wonder you're strong. So you're a pupil of the great Tesshusai-sensei.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕は楯岡新十郎、鉄舟斎は僕の/N父です。でも、強いだなんてそ/Nんな。僕はまだ未熟者です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm Shinjuro Tateoka. Tesshusai is my father. But me, strong? No, no. I've still got a lot to learn.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それに、父は旅に出てしまって/N僕が道場を継がされたけど、門/N弟は少ないし、借金はあるし、/Nもう大変ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Besides, my father went off on a journey and left me the dojo, but we have hardly any students, and we're in debt. It's really tough.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nじゃあ、新十郎君は、今度のお/N城の武芸大会には出るの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then will you be entering the coming martial arts tournament at the castle, Shinjuro-kun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0実は僕の道場も今年から出場す/Nるんだ。お互い勝ち残って、試/N合ができるよう頑張ろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As it happens, my dojo is entering too, starting this year. Let's both do our best to keep winning, so we can have a match.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん、頑張ろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, let's do our best.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nじゃあ僕はこれから所用がある/Nから、失礼するよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I have some business to attend to, so if you'll excuse me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N感じのいい奴だったな。父上の/Nことも知ってたし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a nice fellow. He even knew about Father.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0本当に試合でまた会えるといい/Nけど……あ、いけない。名前聞/Nくのを忘れてた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I hope we really do meet again in a match... Oh, no. I forgot to ask his name.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nくっ……、僕がもっと強けれ/Nば……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh... If only I were stronger...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "ちんぴら",
    "box": "dlg_frame",
    "jp": "#2＜ちんぴら＞#0/Nへっ、弱いくせにしゃしゃり出/Nて来るんじゃねえぜ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hah! Don't go stickin' your nose in when you're that weak!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nやめたまえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That will do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "ちんぴら",
    "box": "dlg_frame",
    "jp": "#2＜ちんぴら＞#0/Nだ、誰でいっ？　また邪魔しよ/Nうってのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-who's that?! You gonna get in my way too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nこれ以上は見ていられない。今/N度は僕が相手だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I can't stand by and watch any longer. I'll be your opponent now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "ちんぴら",
    "box": "dlg_frame",
    "jp": "#2＜ちんぴら＞#0/N何人来ようが、まとめて/Nぶちのめしてやるぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't care how many of you there are, I'll beat the lot of you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "ちんぴら",
    "box": "dlg_frame",
    "jp": "#2＜ちんぴら＞#0/Nちくしょう、覚えてろ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Damn it! You'll remember this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nもっと独創的な捨て台詞でない/Nと覚える気もおきないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You'll need a more original parting line if you want me to remember it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/N危ないところを、ありがとう/Nございました。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you so much for coming to my rescue.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだかおいしいところを持っ/Nてかれたって感じだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I kind of feel like he stole the best part.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nいや、僕が勝てたのも、君のお/Nかげさ。あの男は君との戦いで/N疲れていたんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, I only won because of you. That man was worn out from fighting you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あのまま戦っていても、最後に/Nは君が勝ったはずだよ。よけい/Nなことをしちゃったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you had gone on fighting, you would have won in the end, you know. I'm afraid I meddled.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいいんだ、気を使わなくても。/N僕の今の実力は、この程度なん/Nだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's all right, you don't have to spare my feelings. This is as good as I am right now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0これでも道場主なんだから、我/Nながら情ないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And I'm supposed to be a dojo master. It's pathetic, even to me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/N道場って、どこの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "A dojo? Which one?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N楯岡道場。僕は前の道場主鉄舟/N斎の子で、新十郎。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Tateoka Dojo. I'm Shinjuro, the son of Tesshusai, the last master.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/N新十郎君は、今度のお城の武芸/N大会には出るの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Will you be entering the coming martial arts tournament at the castle, Shinjuro-kun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0実は僕の道場も今年から出場す/Nるんだ。お互い勝ち残って、試/N合ができるよう頑張ろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As it happens, my dojo is entering too, starting this year. Let's both do our best to keep winning, so we can have a match.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん、頑張ろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, let's do our best.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nじゃあ僕はこれから所用がある/Nから、失礼するよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I have some business to attend to, so if you'll excuse me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N感じのいい人だったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a nice person.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0本当に試合でまた会えるといい/Nけど……あ、いけない。名前聞/Nくのを忘れてた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I hope we really do meet again in a match... Oh, no. I forgot to ask his name.",
+   "status": "done",
    "notes": ""
   }
  ]

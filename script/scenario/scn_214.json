@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nささやかなものですが、これ…/N…僕の気持ちです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's only a small thing, but... it's a token of my feelings.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nえ？　ホントに？　新の字があ/Nたいにかい？　からかうのはお/Nよしよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Really? From you, Shinny, to me? Don't you tease me, now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さん、派手な飾り細工って/N好きでしょ。日頃お世話になっ/Nているお礼の気持ちですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You like flashy ornaments, don't you, Miren-san? It's to thank you for all you do for me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nふふっ、いやだねえ、/Nこんなことしなくても、/Nわかってるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, oh, you. You didn't have to do all this. I already know...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あんたの気持ちなんて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "just how you feel.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nな、なんですか。その意味あり/Nげな目線は。他意はありません/Nよ他意は。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-what's with that meaningful look? I have no other motives. None.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nえ、ないのかい？/Nつまんないね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, you don't? You're no fun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0男が女に贈り物するんだ/N下心の一つや二つ、あったって/Nいいんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "When a man gives a woman a present, he's allowed to have a hidden motive or two.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなもんですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that how it works?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nあったり前さ。けど嬉しいね。/N新の字にしちゃ上出来だもの。/N……大事にするよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure is. But I'm happy. For you, Shinny, this is top marks. ...I'll take good care of it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nははは、いや、参ったなあ。/N（猫に鈴ってバレたら、/N怒るだろうなあ）/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hahaha, oh, stop, you're embarrassing me. (If she finds out I was thinking of belling a cat, she'll be mad...)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N鈴飾りね……/Nま、これが小判ならぶん殴って/Nやるとこだけどさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A bell, huh... Well, just don't you ever try a collar, or I'll knock your block off.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N（ぎくっ！　バレてた？）/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Gulp! Did she catch on?)",
+   "status": "done",
    "notes": ""
   }
  ]

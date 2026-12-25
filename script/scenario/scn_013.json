@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさあて、/Nだいぶ遅くなっちゃったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, it's gotten pretty late.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0うわわっ、なんだっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! What was that?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "少女",
    "box": "dlg_frame",
    "jp": "#2＜少女＞#0/Nあっ、大丈夫ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! Are you all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええ、だいじょうぶです。/Nすいませんぼーっとしてて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I'm fine. Sorry, my head was in the clouds.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "少女",
    "box": "dlg_frame",
    "jp": "#2＜少女＞#0/Nそれはよかったですわ。/Nわたくしもちょっと考え事を/Nしていて、不注意でした。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am so glad. I was a little lost in thought myself, and did not look where I was going.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんな全然平気ですから。/Nそれより、こんな夜更けに女の/N人の一人歩きは危険ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I'm perfectly fine, really. But it's dangerous for a lady to walk alone this late at night.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0こんな遅くまで/Nどうかしたのですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What are you doing out at this hour?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "少女",
    "box": "dlg_frame",
    "jp": "#2＜少女＞#0/N往診の帰りなんです。/N病気は時間を選びません/Nからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am on my way home from a house call. Illness does not keep regular hours, I'm afraid.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N往診……。/Nなるほど、/Nお医者さんでしたか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A house call... Oh, I see. So you're a doctor.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "お医者さんの少女",
    "box": "dlg_frame",
    "jp": "#2＜お医者さんの少女＞#0/Nええ、でもわたくしなんて/Nまだ手伝いだけで、たいした/Nことはできませんけれど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, although I am still only an assistant, and there is not very much that I can do.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0これからの時期は食べ物に/N気をつけて下さいね。/N食中たりが流行っています/Nからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do be careful what you eat at this time of year. There is a good deal of food poisoning about.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですね。/N気をつけます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're right. I'll be careful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "お医者さんの少女",
    "box": "dlg_frame",
    "jp": "#2＜お医者さんの少女＞#0/Nわたくしも早く帰ることに/Nいたします。/Nそれでは、ごきげんよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I shall be getting home myself. Good night to you, then.",
+   "status": "done",
    "notes": ""
   }
  ]

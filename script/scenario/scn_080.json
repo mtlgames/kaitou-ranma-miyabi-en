@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "『塔一階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, First Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "盗賊団",
    "box": "dlg_start",
    "jp": "#2＜盗賊団＞#0/Nぐおっ？　何やつだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guh!? Who goes there!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_start",
    "jp": "#1＜琴原淑乃＞#0/Nだ、誰？/N今私を助けてくれたのは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-who is it? Who saved me just now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_start",
    "jp": "#1＜琴原淑乃＞#0/Nああっ、上様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! Your Highness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_start",
    "jp": "#2＜徳川義宗＞#0/N淑乃殿、よく頑張ったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You fought well, Yoshino-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "盗賊ども。/N魔剣奪取のために江戸城に/N侵入を企て、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bandits. You plotted to break into Edo Castle and seize the demon sword,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "あまつさえ/N江戸市中に火を放った所行、/N断じて許しがたし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and you even set fire to the city of Edo. Such deeds can never be forgiven.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "おとなしく縛につけ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Submit quietly to your bonds!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "盗賊団",
    "box": "dlg_start",
    "jp": "#2＜盗賊団＞#0/Nええい、/Nこのようなところに上様が/N来るはずがない、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bah, His Highness would never come to a place like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "斬れ、斬れ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cut him down! Cut him down!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_start",
    "jp": "#2＜徳川義宗＞#0/N成敗！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Justice be done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/N大丈夫ですかい、淑乃さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all right, Yoshino-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_start",
    "jp": "#1＜琴原淑乃＞#0/N辰五郎さんまで……。/N私は大丈夫ですけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You too, Tatsugoro-san... I am fine, but",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "将軍様のお怪我はいいの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "what about the shogun's wounds?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/Nなあに、/Nあのお方は不死身でさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, there's no killin' that one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "表の旗本衆の指揮なら、/N特別に大岡様が/N任されてますしね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Ooka-sama's been put in special charge of the hatamoto outside, see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "さ、淑乃さんは早く、/N新十郎さんのところへ行って/Nおあげなせえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, Yoshino-san, you hurry on to Shinjuro-san's side.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_start",
    "jp": "#1＜琴原淑乃＞#0/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "『塔一階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, First Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "盗賊団",
    "box": "dlg_start",
    "jp": "#2＜盗賊団＞#0/Nぐおっ？　何やつだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guh!? Who goes there!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "藤城小春",
    "box": "dlg_start",
    "jp": "#1＜藤城小春＞#0/Nだ、誰？/N今、あたしを/N助けてくれたのは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-who's there? Who saved me just now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "藤城小春",
    "box": "dlg_start",
    "jp": "#1＜藤城小春＞#0/Nああっ、上様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Your Highness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_start",
    "jp": "#2＜徳川義宗＞#0/N小春殿、よく頑張ったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You fought well, Koharu-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "盗賊ども。/N魔剣奪取のために江戸城に/N侵入を企て、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bandits. You plotted to break into Edo Castle and seize the demon sword,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "あまつさえ/N江戸市中に火を放った所行、/N断じて許しがたし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and you even set fire to the city of Edo. Such deeds can never be forgiven.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "おとなしく縛につけ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Submit quietly to your bonds!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "盗賊団",
    "box": "dlg_start",
    "jp": "#2＜盗賊団＞#0/Nええい、/Nこのようなところに上様が/N来るはずがない、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bah, His Highness would never come to a place like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "斬れ、斬れ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cut him down! Cut him down!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_start",
    "jp": "#2＜徳川義宗＞#0/N成敗！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Justice be done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/N大丈夫かい、小春ちゃん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all right, Koharu-chan?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "藤城小春",
    "box": "dlg_start",
    "jp": "#1＜藤城小春＞#0/N辰五郎さんまで……。/Nわたしは大丈夫だけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You too, Tatsugoro-san... I'm fine, but",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "将軍様のお怪我は/Nいいの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "what about the shogun's wounds?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/Nなあに、/Nあのお方は不死身でさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, there's no killin' that one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "表の旗本衆の指揮なら、/N特別に大岡様が/N任されてますしね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Ooka-sama's been put in special charge of the hatamoto outside, see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "さ、小春ちゃんは早く、/N新十郎さんのところへ行って/Nおあげなせえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, Koharu-chan, you hurry on to Shinjuro-san's side.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "藤城小春",
    "box": "dlg_start",
    "jp": "#1＜藤城小春＞#0/Nありがとう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "『塔一階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, First Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "盗賊団",
    "box": "dlg_start",
    "jp": "#2＜盗賊団＞#0/Nぐおっ？　何やつだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guh!? Who goes there!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_start",
    "jp": "#1＜小石川紗奈＞#0/N今、わたくしを助けて/Nくださったのは……/Nどなた？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who was it... that saved me just now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_start",
    "jp": "#1＜小石川紗奈＞#0/Nああっ、上様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! Your Highness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_start",
    "jp": "#2＜徳川義宗＞#0/N紗奈殿、よく頑張ったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You fought well, Sana-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "盗賊ども。/N魔剣奪取のために江戸城に/N侵入を企て、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bandits. You plotted to break into Edo Castle and seize the demon sword,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "あまつさえ/N江戸市中に火を放った所行、/N断じて許しがたし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and you even set fire to the city of Edo. Such deeds can never be forgiven.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "おとなしく縛につけ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Submit quietly to your bonds!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "盗賊団",
    "box": "dlg_start",
    "jp": "#2＜盗賊団＞#0/Nええい、/Nこのようなところに上様が/N来るはずがない、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bah, His Highness would never come to a place like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "斬れ、斬れ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cut him down! Cut him down!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_start",
    "jp": "#2＜徳川義宗＞#0/N成敗！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Justice be done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/N大丈夫ですかい、紗奈さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all right, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_start",
    "jp": "#1＜小石川紗奈＞#0/N辰五郎さんまで……。/N私は大丈夫ですけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You too, Tatsugoro-san... I am quite all right, but",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "将軍様のお怪我は/N大丈夫ですの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "are the shogun's wounds not troubling him?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/Nなあに、/Nあのお方は不死身でさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, there's no killin' that one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "表の旗本衆の指揮なら、/N特別に大岡様が/N任されてますしね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Ooka-sama's been put in special charge of the hatamoto outside, see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "さ、紗奈さんは早く、/N新十郎さんのところへ行って/Nおあげなせえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, Sana-san, you hurry on to Shinjuro-san's side.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_start",
    "jp": "#1＜小石川紗奈＞#0/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "『塔一階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, First Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "盗賊団",
    "box": "dlg_start",
    "jp": "#2＜盗賊団＞#0/Nぐおっ？　何やつだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guh!? Who goes there!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "花房美憐",
    "box": "dlg_start",
    "jp": "#1＜花房美憐＞#0/N誰？　今、/Nあたいを助けてくれたのは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who's there? Who was it saved me just now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "花房美憐",
    "box": "dlg_start",
    "jp": "#1＜花房美憐＞#0/Nああっ、上様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Your Highness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_start",
    "jp": "#2＜徳川義宗＞#0/N美憐殿、よく頑張ったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You fought well, Miren-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "盗賊ども。/N魔剣奪取のために江戸城に/N侵入を企て、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bandits. You plotted to break into Edo Castle and seize the demon sword,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "あまつさえ/N江戸市中に火を放った所行、/N断じて許しがたし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and you even set fire to the city of Edo. Such deeds can never be forgiven.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "おとなしく縛につけ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Submit quietly to your bonds!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "盗賊団",
    "box": "dlg_start",
    "jp": "#2＜盗賊団＞#0/Nええい、/Nこのようなところに上様が/N来るはずがない、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bah, His Highness would never come to a place like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "斬れ、斬れ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cut him down! Cut him down!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "徳川義宗",
    "box": "dlg_start",
    "jp": "#2＜徳川義宗＞#0/N成敗！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Justice be done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/N大丈夫ですかい、美憐さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all right, Miren-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "花房美憐",
    "box": "dlg_start",
    "jp": "#1＜花房美憐＞#0/N辰五郎さんまで……。/Nあたいなら大丈夫だけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You too, Tatsugoro-san... I'm fine, but",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "将軍様はいいのかい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "what about the shogun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "怪我してるはずなのに/Nあんなに暴れちゃって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's supposed to be hurt, and there he is, runnin' wild.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "辰五郎",
    "box": "dlg_start",
    "jp": "#2＜辰五郎＞#0/Nなあに、/Nあのお方は不死身でさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, there's no killin' that one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "表の旗本衆の指揮なら、/N特別に大岡様が/N任されてますしね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Ooka-sama's been put in special charge of the hatamoto outside, see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "さ、美憐さんは早く、/N新十郎さんのところへ行って/Nおあげなせえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, Miren-san, you hurry on to Shinjuro-san's side.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "花房美憐",
    "box": "dlg_start",
    "jp": "#1＜花房美憐＞#0/Nありがたい。恩にきるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Much obliged. I owe you one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "『塔二階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, Second Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/N……おのれ、/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Curse you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,8 +836,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "くたばりぞこないの分際で、/Nよくもわらわの邪魔を/Nしおったな！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You half-dead wretches, how dare you get in my way!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -847,8 +847,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_start",
    "jp": "#1＜琴原淑乃＞#0/Nあなたがたは！/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -858,8 +858,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_start",
    "jp": "#2＜大河内若菜＞#0/N助けに来ました～。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We came to heeelp!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -869,8 +869,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_start",
    "jp": "#2＜大河内千尋＞#0/N昨日はやってくれたわね。/Nお礼はたっぷりするわよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You got us good yesterday. Now we're going to pay you back in full.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -880,8 +880,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_start",
    "jp": "#1＜琴原淑乃＞#0/Nでも、あの怪我で……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But with those wounds...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -891,8 +891,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_start",
    "jp": "#2＜大河内雪芽＞#0/N御庭番に怪我はつきもの。/Nあれくらいでまいっては/Nいられませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wounds are part of life for the Oniwaban. We can't let something like that stop us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -902,8 +902,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_start",
    "jp": "#1＜琴原淑乃＞#0/N本末転倒ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is quite backwards.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -913,8 +913,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "怪我をされている方に/N活人剣の使い手が助けられる/Nなんて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "One who wields the Life-Giving Sword, being saved by the wounded.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -924,8 +924,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "#0ここは下がっていてください。/N魔由羅とは私が戦います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please stay back. I will fight Mayura.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -935,8 +935,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nいいや。面倒じゃ。/N四人ともまとめて葬って/Nくれるわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, how tiresome. I shall bury all four of you at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -946,8 +946,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nこの塔の力のすべてを/Nわらわに集中すれば、/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I gather all of this tower's power into myself,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -957,8 +957,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "きさまらなど一瞬で骨も残さず/N吹き飛ぶわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I can blow you away in an instant and leave not a single bone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -968,8 +968,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "はあああああああああ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haaaaaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nああああ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -990,8 +990,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_start",
    "jp": "#2＜大河内雪芽＞#0/Nこれはいったい……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What in the world...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1001,8 +1001,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_start",
    "jp": "#1＜琴原淑乃＞#0/N過大な力を制御しきれずに/N自滅したのね。/N……哀れな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She could not control all that power, and it destroyed her. ...How pitiful.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1012,8 +1012,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_start",
    "jp": "#2＜大河内若菜＞#0/Nそれより、/N塔に火がまわっちゃうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that, the tower's going to burn dooown!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1023,8 +1023,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_start",
    "jp": "#2＜大河内千尋＞#0/Nこんな塔、燃えたってかまわな/Nいさ。早く逃げよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who cares if this tower burns? Let's get out of here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1034,8 +1034,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_start",
    "jp": "#1＜琴原淑乃＞#0/Nだめ。上にはまだ/N新十郎さんたちが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. Shinjuro-san and the others are still up there...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1045,8 +1045,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "『塔二階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, Second Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1056,8 +1056,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/N……おのれ、/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Curse you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1067,8 +1067,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "くたばりぞこないの分際で、/Nよくもわらわの邪魔を/Nしおったな！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You half-dead wretches, how dare you get in my way!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1078,8 +1078,8 @@
    "speaker": "藤城小春",
    "box": "dlg_start",
    "jp": "#1＜藤城小春＞#0/Nあなたたちは！/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1089,8 +1089,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_start",
    "jp": "#2＜大河内若菜＞#0/N助けに来ました～。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We came to heeelp!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1100,8 +1100,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_start",
    "jp": "#2＜大河内千尋＞#0/N昨日はやってくれたわね。/Nお礼はたっぷりするわよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You got us good yesterday. Now we're going to pay you back in full.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1111,8 +1111,8 @@
    "speaker": "藤城小春",
    "box": "dlg_start",
    "jp": "#1＜藤城小春＞#0/Nでも、あの怪我で……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But with those wounds...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1122,8 +1122,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_start",
    "jp": "#2＜大河内雪芽＞#0/N御庭番に怪我はつきもの。/Nあれくらいでまいっては/Nいられませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wounds are part of life for the Oniwaban. We can't let something like that stop us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1133,8 +1133,8 @@
    "speaker": "藤城小春",
    "box": "dlg_start",
    "jp": "#1＜藤城小春＞#0/N本末転倒ね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is all backwards.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,8 +1144,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "怪我してる人に/N活人剣の使い手が/N助けられちゃうなんて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Getting saved by hurt people, when I'm a wielder of the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1155,8 +1155,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "#0ここは下がってて。/N魔由羅とは、あたしが/N戦うから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You stay back. I'm the one who's gonna fight Mayura.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1166,8 +1166,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nいいや。面倒じゃ。/N四人ともまとめて葬って/Nくれるわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, how tiresome. I shall bury all four of you at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1177,8 +1177,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nこの塔の力のすべてを/Nわらわに集中すれば、/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I gather all of this tower's power into myself,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1188,8 +1188,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "きさまらなど一瞬で骨も残さず/N吹き飛ぶわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I can blow you away in an instant and leave not a single bone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1199,8 +1199,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "はあああああああああ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haaaaaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1210,8 +1210,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nああああ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1221,8 +1221,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_start",
    "jp": "#2＜大河内雪芽＞#0/Nこれはいったい……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What in the world...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1232,8 +1232,8 @@
    "speaker": "藤城小春",
    "box": "dlg_start",
    "jp": "#1＜藤城小春＞#0/N過大な力を制御しきれずに/N自滅したんだわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She couldn't control all that power, and it destroyed her.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1243,8 +1243,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_start",
    "jp": "#2＜大河内若菜＞#0/Nそれより、/N塔に火がまわっちゃうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that, the tower's going to burn dooown!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1254,8 +1254,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_start",
    "jp": "#2＜大河内千尋＞#0/Nこんな塔、燃えたってかまわな/Nいさ。早く逃げよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who cares if this tower burns? Let's get out of here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1265,8 +1265,8 @@
    "speaker": "藤城小春",
    "box": "dlg_start",
    "jp": "#1＜藤城小春＞#0/Nだめ。上にはまだ/N新十郎たちがいるのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No! Shinjuro and the others are still up there!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1276,8 +1276,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "『塔二階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, Second Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1287,8 +1287,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/N……おのれ、/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Curse you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1298,8 +1298,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "くたばりぞこないの分際で、/Nよくもわらわの邪魔を/Nしおったな！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You half-dead wretches, how dare you get in my way!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_start",
    "jp": "#1＜小石川紗奈＞#0/Nあなたがたは！/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's you!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1320,8 +1320,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_start",
    "jp": "#2＜大河内若菜＞#0/N助けに来ました～。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We came to heeelp!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1331,8 +1331,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_start",
    "jp": "#2＜大河内千尋＞#0/N昨日はやってくれたわね。/Nお礼はたっぷりするわよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You got us good yesterday. Now we're going to pay you back in full.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1342,8 +1342,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_start",
    "jp": "#1＜小石川紗奈＞#0/Nみなさんあの怪我で……。/Nいけませんわ、/N安静にしていなくては……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All of you, with those wounds... Oh, you mustn't. You should be resting quietly...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1353,8 +1353,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_start",
    "jp": "#2＜大河内雪芽＞#0/N御庭番に怪我はつきもの。/Nあれくらいでまいっては/Nいられませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wounds are part of life for the Oniwaban. We can't let something like that stop us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1364,8 +1364,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_start",
    "jp": "#1＜小石川紗奈＞#0/N本末転倒ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is quite backwards.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1375,8 +1375,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "#0怪我をされている方に/N活人剣の使い手が/N助けられるなんて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The wounded, saving one who wields the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1386,8 +1386,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "#0ここは下がっていてください。/N魔由羅さんとは私が戦います。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please stay back. I shall fight Mayura-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1397,8 +1397,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nいいや。面倒じゃ。/N四人ともまとめて葬って/Nくれるわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, how tiresome. I shall bury all four of you at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1408,8 +1408,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nこの塔の力のすべてを/Nわらわに集中すれば、/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I gather all of this tower's power into myself,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1419,8 +1419,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "きさまらなど一瞬で骨も残さず/N吹き飛ぶわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I can blow you away in an instant and leave not a single bone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1430,8 +1430,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "はあああああああああ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haaaaaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1441,8 +1441,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nああああ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1452,8 +1452,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_start",
    "jp": "#2＜大河内雪芽＞#0/Nこれはいったい……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What in the world...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1463,8 +1463,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_start",
    "jp": "#1＜小石川紗奈＞#0/N過大な力を制御しきれずに/N自滅したんですわ。/N……興味深い現象です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She couldn't control all that power, and it destroyed her. ...A most intriguing phenomenon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1474,8 +1474,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_start",
    "jp": "#2＜大河内若菜＞#0/Nそれより、/N塔に火がまわっちゃうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that, the tower's going to burn dooown!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1485,8 +1485,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_start",
    "jp": "#2＜大河内千尋＞#0/Nこんな塔、燃えたってかまわな/Nいさ。早く逃げよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who cares if this tower burns? Let's get out of here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1496,8 +1496,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_start",
    "jp": "#1＜小石川紗奈＞#0/Nでも上にはまだ/N新十郎様たちが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But Shinjuro-sama and the others are still up there...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1507,8 +1507,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "『塔二階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, Second Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1518,8 +1518,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/N……おのれ、/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Curse you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1529,8 +1529,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "くたばりぞこないの分際で、/Nよくもわらわの邪魔を/Nしおったな！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You half-dead wretches, how dare you get in my way!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1540,8 +1540,8 @@
    "speaker": "花房美憐",
    "box": "dlg_start",
    "jp": "#1＜花房美憐＞#0/Nあんたたち？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You lot!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1551,8 +1551,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_start",
    "jp": "#2＜大河内若菜＞#0/N助けに来ました～。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We came to heeelp!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1562,8 +1562,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_start",
    "jp": "#2＜大河内千尋＞#0/N昨日はやってくれたわね。/Nお礼はたっぷりするわよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You got us good yesterday. Now we're going to pay you back in full.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1573,8 +1573,8 @@
    "speaker": "花房美憐",
    "box": "dlg_start",
    "jp": "#1＜花房美憐＞#0/Nでも、あの怪我で……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But with those wounds...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1584,8 +1584,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_start",
    "jp": "#2＜大河内雪芽＞#0/N御庭番に怪我はつきもの。/Nあれくらいでまいっては/Nいられませんわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wounds are part of life for the Oniwaban. We can't let something like that stop us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1595,8 +1595,8 @@
    "speaker": "花房美憐",
    "box": "dlg_start",
    "jp": "#1＜花房美憐＞#0/N本末転倒だね。/N怪我人に活人剣の使い手が/N助けられるなんて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is all backwards. The wounded savin' a wielder of the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1606,8 +1606,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "#0ここは下がってて。/N魔由羅とはあたいが/N戦うから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You stay back. I'm the one who's fightin' Mayura.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1617,8 +1617,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nいいや。面倒じゃ。/N四人ともまとめて葬って/Nくれるわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, how tiresome. I shall bury all four of you at once.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1628,8 +1628,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nこの塔の力のすべてを/Nわらわに集中すれば、/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I gather all of this tower's power into myself,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1639,8 +1639,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "きさまらなど一瞬で骨も残さず/N吹き飛ぶわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I can blow you away in an instant and leave not a single bone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1650,8 +1650,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "はあああああああああ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Haaaaaaaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1661,8 +1661,8 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nああああ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aaaah!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1672,8 +1672,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_start",
    "jp": "#2＜大河内雪芽＞#0/Nこれはいったい……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "What in the world...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1683,8 +1683,8 @@
    "speaker": "花房美憐",
    "box": "dlg_start",
    "jp": "#1＜花房美憐＞#0/N過大な力を制御しきれずに/N自滅したんだ。/N……愚かな奴……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She couldn't control all that power, and it destroyed her. ...What a fool...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1694,8 +1694,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_start",
    "jp": "#2＜大河内若菜＞#0/Nそれより、/N塔に火がまわっちゃうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Never mind that, the tower's going to burn dooown!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1705,8 +1705,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_start",
    "jp": "#2＜大河内千尋＞#0/Nこんな塔、燃えたってかまわな/Nいさ。早く逃げよう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who cares if this tower burns? Let's get out of here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1716,8 +1716,8 @@
    "speaker": "花房美憐",
    "box": "dlg_start",
    "jp": "#1＜花房美憐＞#0/Nだめだ。上にはまだ/N新の字たちが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. Shinny and the others are still up there...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1727,8 +1727,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "『塔三階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, Third Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1738,8 +1738,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_start",
    "jp": "#1＜穂村武丸＞#0/Nはあはあ、この化け物め、/N斬っても突いても/N死にやしねえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Pant, pant*... Damn monster. I slash him, I stab him, and he just won't die.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1749,8 +1749,8 @@
    "speaker": "炎羅",
    "box": "dlg_start",
    "jp": "#2＜炎羅＞#0/Nぐおおおおお！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Grooooar!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1760,8 +1760,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_start",
    "jp": "#1＜穂村武丸＞#0/Nちくしょうめ。/Nどうすりゃいいんだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Damn it. What am I supposed to do!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1771,8 +1771,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "ん？　この臭い……火だ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm? That smell... Fire!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1782,8 +1782,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_start",
    "jp": "#1＜穂村武丸＞#0/Nそうか、火か！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's it! Fire!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1793,8 +1793,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "亡者め、地獄に戻りやがれ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Back to hell with you, dead man!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1804,8 +1804,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_start",
    "jp": "#1＜穂村武丸＞#0/N今度こそ成仏するんだな、/N琴原遼雲さんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Rest in peace this time, Ryoun Kotohara-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1815,8 +1815,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_start",
    "jp": "#1＜穂村武丸＞#0/N新十郎！　今行くぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro! I'm coming!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1826,8 +1826,8 @@
    "speaker": "御影真幌",
    "box": "dlg_start",
    "jp": "#2＜御影真幌＞#0/N……この炎は……/Nさては魔由羅め。/Nしくじったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...These flames... It must be Mayura. So she's failed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1837,8 +1837,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "まあいい。/N炎の中の対決もまたよかろう。/N本能寺を思い出す。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No matter. A duel in the flames has its charm, too. It brings back Honnoji.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1848,8 +1848,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_start",
    "jp": "#3＜楯岡新十郎＞#0/N本能寺？　御影、/Nおまえはいったい……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Honnoji? Mikage, who are you...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1859,8 +1859,8 @@
    "speaker": "御影真幌",
    "box": "dlg_start",
    "jp": "#2＜御影真幌＞#0/N御影とは、すなわち我が影。/N現世（うつしよ）に甦りし/N我の容器にすぎぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The name Mikage means my shadow. He is no more than a vessel for me, risen again in this world.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1870,8 +1870,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "ようやく我が魂が、/N覚醒してきおったわ。/N我が名は信長。織田信長だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "At last my soul has awakened. My name is Nobunaga. Nobunaga Oda.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1881,8 +1881,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_start",
    "jp": "#3＜楯岡新十郎＞#0/N何だと？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1892,8 +1892,8 @@
    "speaker": "織田信長",
    "box": "dlg_start",
    "jp": "#2＜織田信長＞#0/N中国にさまよっていた我が魂は/Nこの者の肉体に出会った。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My soul, wandering in China, came upon this man's body.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1903,8 +1903,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "もともと徳川の世に/N不満を持っていたこやつの心と/N同調しやすかったぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "His heart already resented the Tokugawa world. It was easy to fall into step with it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1914,8 +1914,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "我らが魂は一体となり、/N殺人剣の使い手、/N御影が生まれた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Our souls became one, and Mikage, wielder of the Death-Dealing Sword, was born.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1925,8 +1925,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "だが、魔剣を手にしたことで/Nその影も消え、この信長の魂が/N甦ったというわけよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But when he took hold of the demon sword, even that shadow vanished, and the soul of Nobunaga rose again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1936,8 +1936,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "まあ、そんなことを教えても/N意味はないな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, there's no point in telling you all this.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1947,8 +1947,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "きさまはすぐに死ぬのだから。/N死ね。/N活人剣の使い手よ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're about to die, after all. Die, wielder of the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1958,8 +1958,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_start",
    "jp": "#3＜楯岡新十郎＞#0/Nたとえ信長でも許さない！/N活人剣は負けない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I won't forgive you, not even if you're Nobunaga! The Life-Giving Sword won't lose.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1969,8 +1969,8 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "信長！　/N御影君を返してもらう！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nobunaga! Give Mikage-kun back!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1980,8 +1980,8 @@
    "speaker": "織田信長",
    "box": "dlg_frame",
    "jp": "#2＜織田信長＞#0/N……ばかな。なぜだ。なぜまた/N俺は活人剣に負けるのだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Impossible. Why? Why do I lose to the Life-Giving Sword again!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1991,8 +1991,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれはな、信長。/N僕には多くの仲間が/Nついているからだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll tell you why, Nobunaga. It's because I have so many friends with me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2002,8 +2002,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "小春、紗奈さん、美憐さん、/N武丸……、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu, Sana-san, Miren-san, Takemaru...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2013,8 +2013,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "サテラさんたち、/N雪芽さんたち、/Nみんな仲間だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella-san's party, Fuyume-san and her sisters... They're all my friends.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2024,8 +2024,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そして……淑乃さん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And... Yoshino-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2035,8 +2035,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "わかるか、信長！/N活人剣は仲間を作る。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you see, Nobunaga!? The Life-Giving Sword makes friends.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2046,8 +2046,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だが、殺すことしか知らない/Nおまえには、部下はいても/N仲間はいない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you only know how to kill. You may have subordinates, but you have no friends!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2057,8 +2057,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "おまえは孤独だ。信長。/Nみなおまえを怖れはしても/N愛しはしない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're alone, Nobunaga. Everyone may fear you, but no one loves you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2068,8 +2068,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "愛を知らぬ者は、/N最終的な勝者となることは/Nできない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Someone who doesn't know love can never win in the end.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2079,8 +2079,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "何度甦ろうと、/Nおまえは活人剣に/N勝てはしない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "However many times you come back, you'll never beat the Life-Giving Sword!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2090,8 +2090,8 @@
    "speaker": "織田信長",
    "box": "dlg_frame",
    "jp": "#2＜織田信長＞#0/Nおのれ……覚えておれ……/N俺は必ずやもう一度復活し、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Curse you... Remember this... I will rise again, without fail,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2101,8 +2101,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "日本を……/N世界を手に入れる……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and Japan... the world will be mine...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2112,8 +2112,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……終わった……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...It's over...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2123,8 +2123,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N新十郎！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2134,8 +2134,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N新十郎さま、ご無事ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama, are you safe?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2145,8 +2145,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N新の字！　どこだっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinny! Where are you!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2156,8 +2156,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N新十郎！　大丈夫か？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro! You all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2167,8 +2167,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nみんな！　僕なら大丈夫だ。/Nそれより、淑乃さんが……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone! I'm fine. But Yoshino-san is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2178,8 +2178,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nひどい傷……/Nでも急所ははずれています。/Nこれなら助かります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a terrible wound... But it missed the vitals. She will live.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2189,8 +2189,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよかった。彼女は僕が運ぶ。/N武丸、御影君を運んでくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank goodness. I'll carry her. Takemaru, you carry Mikage-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2200,8 +2200,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nそんな奴、助けるのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're savin' him?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2211,8 +2211,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N御影君は、信長に身体を/N乗っ取られていただけ/Nなんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nobunaga had just taken over Mikage-kun's body, that's all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2222,8 +2222,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "おっと、詳しい話は後だ。/N火が回ってしまう。/N早く脱出だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on, the details can wait. The fire's spreading. We have to get out, fast.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2233,8 +2233,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "魔剣も忘れるなよ。/N将軍様に封印してもらうから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And don't forget the demon sword. We'll have the shogun seal it away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2244,8 +2244,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nよくわかんねえが、承知。/N人を助けてこそ/N活人剣だからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't really get it, but sure. It's saving people that makes it the Life-Giving Sword, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2255,8 +2255,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nさあ。戻ろう。/N江戸のみんなのところへ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come on. Let's go home. Back to everyone in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2266,8 +2266,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N御影君は本来なら/N極刑のところなので、/P",
-   "en": "",
-   "status": "todo",
+   "en": "By rights, Mikage-kun should have been put to death,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2277,8 +2277,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "彼を助けたことを/N僕は幕府に報告していない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "so I haven't told the shogunate that I saved him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2288,8 +2288,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "大岡様や「新之助さん」には/N真相を話したが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told Ooka-sama and \"Shinnosuke-san\" the truth,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2299,8 +2299,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "他の人たちを納得させるため、/N御影君は公式には焼死した/Nことになった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but to satisfy everyone else, Mikage-kun was officially declared to have died in the fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2310,8 +2310,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "その御影君は、出家して、/N自分の所行の犠牲者の菩提を/N弔って生きるのだそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As for Mikage-kun, he's become a monk. He says he'll spend his life praying for the victims of what he did.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2321,8 +2321,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "こうして、事件は終わった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so the affair came to an end.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2332,8 +2332,8 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/N……ばかな。なぜだ。なぜまた/N俺は活人剣に負けるのだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Impossible. Why? Why do I lose to the Life-Giving Sword again!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2343,8 +2343,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそれはな、信長。/N僕には多くの仲間が/Nついているからだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll tell you why, Nobunaga. It's because I have so many friends with me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2354,8 +2354,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "淑乃さん、紗奈さん、/N美憐さん、武丸……、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, Sana-san, Miren-san, Takemaru...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2365,8 +2365,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "サテラさんたち、/N雪芽さんたち、/Nみんな仲間だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella-san's party, Fuyume-san and her sisters... They're all my friends.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2376,8 +2376,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "そして……小春……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And... Koharu...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2387,8 +2387,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "わかるか、信長！/N活人剣は仲間を作る。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you see, Nobunaga!? The Life-Giving Sword makes friends.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2398,8 +2398,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "だが、殺すことしか知らない/Nおまえには、部下はいても/N仲間はいない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you only know how to kill. You may have subordinates, but you have no friends!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2409,8 +2409,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "おまえは孤独だ。信長。/Nみなおまえを怖れはしても/N愛しはしない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're alone, Nobunaga. Everyone may fear you, but no one loves you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2420,8 +2420,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "愛を知らぬ者は、/N最終的な勝者となることは/Nできない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Someone who doesn't know love can never win in the end.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2431,8 +2431,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "何度甦ろうと、/Nおまえは活人剣に/N勝てはしないのだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "However many times you come back, you'll never beat the Life-Giving Sword!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2442,8 +2442,8 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/Nおのれ……覚えておれ……/N俺は必ずやもう一度復活し、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Curse you... Remember this... I will rise again, without fail,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2453,8 +2453,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "日本を……/N世界を手に入れる……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and Japan... the world will be mine...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2464,8 +2464,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N……終わった……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...It's over...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2475,8 +2475,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2486,8 +2486,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N新十郎さま、ご無事ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama, are you safe?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2497,8 +2497,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N新の字！　どこだっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinny! Where are you!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2508,8 +2508,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/N新十郎！　大丈夫か？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro! You all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2519,8 +2519,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nみんな！　僕なら大丈夫だ。/Nそれより、小春が……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone! I'm fine. But Koharu is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2530,8 +2530,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nひどい傷……/Nでも急所ははずれています。/Nこれなら助かります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a terrible wound... But it missed the vitals. She will live.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2541,8 +2541,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nよかった。彼女は僕が運ぶ。/N武丸、御影君を運んでくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank goodness. I'll carry her. Takemaru, you carry Mikage-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2552,8 +2552,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nそんな奴、助けるのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're savin' him?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2563,8 +2563,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N御影君は、信長に身体を/N乗っ取られていただけ/Nなんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nobunaga had just taken over Mikage-kun's body, that's all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2574,8 +2574,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "おっと、詳しい話は後だ。/N火が回ってしまう。/N早く脱出だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on, the details can wait. The fire's spreading. We have to get out, fast.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2585,8 +2585,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "魔剣も忘れるなよ。/N将軍様に封印してもらうから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And don't forget the demon sword. We'll have the shogun seal it away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2596,8 +2596,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nよくわかんねえが、承知。/N人を助けてこそ/N活人剣だからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't really get it, but sure. It's saving people that makes it the Life-Giving Sword, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2607,8 +2607,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nさあ。戻ろう。/N江戸のみんなのところへ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come on. Let's go home. Back to everyone in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2618,8 +2618,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N御影君は本来なら/N極刑のところなので、/P",
-   "en": "",
-   "status": "todo",
+   "en": "By rights, Mikage-kun should have been put to death,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2629,8 +2629,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "彼を助けたことを/N僕は幕府に報告していない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "so I haven't told the shogunate that I saved him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2640,8 +2640,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "大岡様や「新之助さん」には/N真相を話したが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told Ooka-sama and \"Shinnosuke-san\" the truth,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2651,8 +2651,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "他の人たちを納得させるため、/N御影君は公式には焼死した/Nことになった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but to satisfy everyone else, Mikage-kun was officially declared to have died in the fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2662,8 +2662,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "その御影君は、出家して、/N自分の所行の犠牲者の菩提を/N弔って生きるのだそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As for Mikage-kun, he's become a monk. He says he'll spend his life praying for the victims of what he did.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2673,8 +2673,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "こうして、事件は終わった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so the affair came to an end.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2684,8 +2684,8 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/N……ばかな。なぜだ。なぜまた/N俺は活人剣に負けるのだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Impossible. Why? Why do I lose to the Life-Giving Sword again!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2695,8 +2695,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそれはな、信長。/N僕には多くの仲間が/Nついているからだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll tell you why, Nobunaga. It's because I have so many friends with me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2706,8 +2706,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "淑乃さん、小春、美憐さん、/N武丸……、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, Koharu, Miren-san, Takemaru...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2717,8 +2717,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "サテラさんたち、/N雪芽さんたち、/Nみんな仲間だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella-san's party, Fuyume-san and her sisters... They're all my friends.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2728,8 +2728,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "そして……紗奈さん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And... Sana-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2739,8 +2739,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "わかるか、信長！/N活人剣は仲間を作る。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you see, Nobunaga!? The Life-Giving Sword makes friends.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2750,8 +2750,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "だが、殺すことしか知らない/Nおまえには、部下はいても/N仲間はいない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you only know how to kill. You may have subordinates, but you have no friends!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2761,8 +2761,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "おまえは孤独だ。信長。/Nみなおまえを怖れはしても/N愛しはしない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're alone, Nobunaga. Everyone may fear you, but no one loves you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2772,8 +2772,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "愛を知らぬ者は、/N最終的な勝者となることは/Nできない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Someone who doesn't know love can never win in the end.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2783,8 +2783,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "何度甦ろうと、/Nおまえは活人剣に/N勝てはしないのだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "However many times you come back, you'll never beat the Life-Giving Sword!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2794,8 +2794,8 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/Nおのれ……覚えておれ……/N俺は必ずやもう一度復活し、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Curse you... Remember this... I will rise again, without fail,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2805,8 +2805,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "日本を……/N世界を手に入れる……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and Japan... the world will be mine...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2816,8 +2816,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N……終わった……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...It's over...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2827,8 +2827,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N新十郎！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2838,8 +2838,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2849,8 +2849,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N新の字！　どこだっ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinny! Where are you!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2860,8 +2860,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/N新十郎！　大丈夫か？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro! You all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2871,8 +2871,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nみんな！　僕なら大丈夫だ。/Nそれより、紗奈さんが……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone! I'm fine. But Sana-san is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2882,8 +2882,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nひどい傷……でも急所は/Nはずれているわ。/Nこれなら助かります。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a terrible wound... But it missed the vitals. She will live.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2893,8 +2893,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nよかった。彼女は僕が運ぶ。/N武丸、御影君を運んでくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank goodness. I'll carry her. Takemaru, you carry Mikage-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2904,8 +2904,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nそんな奴、助けるのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're savin' him?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2915,8 +2915,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N御影君は、信長に身体を/N乗っ取られていただけ/Nなんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nobunaga had just taken over Mikage-kun's body, that's all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2926,8 +2926,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "おっと、詳しい話は後だ。/N火が回ってしまう。/N早く脱出だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on, the details can wait. The fire's spreading. We have to get out, fast.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2937,8 +2937,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "魔剣も忘れるなよ。/N将軍様に封印してもらうから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And don't forget the demon sword. We'll have the shogun seal it away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2948,8 +2948,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nよくわかんねえが、承知。/N人を助けてこそ/N活人剣だからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't really get it, but sure. It's saving people that makes it the Life-Giving Sword, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2959,8 +2959,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nさあ。戻ろう。/N江戸のみんなのところへ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come on. Let's go home. Back to everyone in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2970,8 +2970,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N御影君は本来なら/N極刑のところなので、/P",
-   "en": "",
-   "status": "todo",
+   "en": "By rights, Mikage-kun should have been put to death,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2981,8 +2981,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "彼を助けたことを/N僕は幕府に報告していない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "so I haven't told the shogunate that I saved him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -2992,8 +2992,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "大岡様や「新之助さん」には/N真相を話したが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told Ooka-sama and \"Shinnosuke-san\" the truth,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3003,8 +3003,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "他の人たちを納得させるため、/N御影君は公式には焼死した/Nことになった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but to satisfy everyone else, Mikage-kun was officially declared to have died in the fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3014,8 +3014,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "その御影君は、出家して、/N自分の所行の犠牲者の菩提を/N弔って生きるのだそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As for Mikage-kun, he's become a monk. He says he'll spend his life praying for the victims of what he did.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3025,8 +3025,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "こうして、事件は終わった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so the affair came to an end.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3036,8 +3036,8 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/N……ばかな。なぜだ。なぜまた/N俺は活人剣に負けるのだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Impossible. Why? Why do I lose to the Life-Giving Sword again!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3047,8 +3047,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそれはな、信長。/N僕には多くの仲間が/Nついているからだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll tell you why, Nobunaga. It's because I have so many friends with me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3058,8 +3058,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、小春、紗奈さん、/N武丸……、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, Koharu, Sana-san, Takemaru...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3069,8 +3069,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "サテラさんたち、/N雪芽さんたち/Nみんな仲間だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella-san's party, Fuyume-san and her sisters... They're all my friends.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3080,8 +3080,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "そして……美憐さん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And... Miren-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3091,8 +3091,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "わかるか、信長！/N活人剣は仲間を作る。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you see, Nobunaga!? The Life-Giving Sword makes friends.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3102,8 +3102,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "だが、殺すことしか知らない/Nおまえには、部下はいても/N仲間はいない！/P",
-   "en": "",
-   "status": "todo",
+   "en": "But you only know how to kill. You may have subordinates, but you have no friends!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3113,8 +3113,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "おまえは孤独だ。信長。/Nみなおまえを怖れはしても/N愛しはしない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're alone, Nobunaga. Everyone may fear you, but no one loves you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3124,8 +3124,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "愛を知らぬ者は、/N最終的な勝者となることは/Nできない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Someone who doesn't know love can never win in the end.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3135,8 +3135,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "何度甦ろうと、/Nおまえは活人剣に/N勝てはしないのだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "However many times you come back, you'll never beat the Life-Giving Sword!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3146,8 +3146,8 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/Nおのれ……覚えておれ……/N俺は必ずやもう一度復活し、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Curse you... Remember this... I will rise again, without fail,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3157,8 +3157,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "日本を……/N世界を手に入れる……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and Japan... the world will be mine...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3168,8 +3168,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N……終わった……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...It's over...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3179,8 +3179,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/N新十郎！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3190,8 +3190,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N新十郎さま、ご無事ですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-sama, are you safe?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3201,8 +3201,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3212,8 +3212,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/N新十郎！　大丈夫か？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro! You all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3223,8 +3223,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nみんな！　僕なら大丈夫だ。/Nそれより、美憐さんが……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone! I'm fine. But Miren-san is...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3234,8 +3234,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nひどい傷……でも急所は/Nはずれています。/Nこれなら助かりますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a terrible wound... But it missed the vitals. She will live.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3245,8 +3245,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nよかった。彼女は僕が運ぶ。/N武丸、御影君を運んでくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank goodness. I'll carry her. Takemaru, you carry Mikage-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3256,8 +3256,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nそんな奴、助けるの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You're saving him?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3267,8 +3267,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N御影君は、信長に身体を/N乗っ取られていただけ/Nなんだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nobunaga had just taken over Mikage-kun's body, that's all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3278,8 +3278,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "おっと、詳しい話は後だ。/N火が回ってしまう。/N早く脱出だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hold on, the details can wait. The fire's spreading. We have to get out, fast.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3289,8 +3289,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "魔剣も忘れるなよ。/N将軍様に封印してもらうから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And don't forget the demon sword. We'll have the shogun seal it away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3300,8 +3300,8 @@
    "speaker": "穂村武丸",
    "box": "dlg_low",
    "jp": "#1＜穂村武丸＞#0/Nよくわかんねえが、承知。/N人を助けてこそ/N活人剣だからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't really get it, but sure. It's saving people that makes it the Life-Giving Sword, right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3311,8 +3311,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nさあ。戻ろう。/N江戸のみんなのところへ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come on. Let's go home. Back to everyone in Edo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3322,8 +3322,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N御影君は本来なら/N極刑のところだった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "By rights, Mikage-kun should have been put to death.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3333,8 +3333,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "だから、彼を助けたことを/N僕は幕府に報告していない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So I haven't told the shogunate that I saved him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3344,8 +3344,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "大岡様や「新之助さん」には/N真相を話したが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "I told Ooka-sama and \"Shinnosuke-san\" the truth,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3355,8 +3355,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "他の人たちを納得させるため、/N御影君は公式には焼死した/Nことになった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but to satisfy everyone else, Mikage-kun was officially declared to have died in the fire.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3366,8 +3366,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "その御影君は、出家して、/N自分の所行の犠牲者の菩提を/N弔って生きるのだそうだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "As for Mikage-kun, he's become a monk. He says he'll spend his life praying for the victims of what he did.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3377,8 +3377,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "こうして、事件は終わった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And so the affair came to an end.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3388,8 +3388,8 @@
    "speaker": "御影真幌",
    "box": "dlg_low",
    "jp": "#2＜御影真幌＞#0/N……そうとも、やはり殺人剣は/N最強！/N活人剣など敵ではないんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Yes, the Death-Dealing Sword is the strongest after all! The Life-Giving Sword is no match for it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3399,8 +3399,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "僕は正しかったんだ！/N僕は……いや、俺は……俺は、/N信長、織田信長。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I was right! I... no, I am... I am Nobunaga. Nobunaga Oda.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3410,8 +3410,8 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/Nふはは。今こそ俺は目覚めた。/N最強の魔剣と殺人剣の前には、/N何者も生き残れぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Fuhaha. Now I have awakened. Before the mightiest demon sword and the Death-Dealing Sword, no one survives.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3421,8 +3421,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "安心して成仏するがいい。/N日本は俺が立て直してやる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You may rest in peace. I'll rebuild Japan myself.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3432,8 +3432,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "ほんの数万人も殺せば、/Nみな俺に従い、まともな国に/Nなるだろうよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Kill a few tens of thousands, and they'll all obey me. It'll be a proper country then.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3443,8 +3443,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "長島の一向宗虐殺の時に/N比べたら、楽なものだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Compared with the slaughter of the Ikko sect at Nagashima, it'll be easy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3454,8 +3454,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N薄れゆく意識の中で僕が最後に/N見たのは、笑う御影……/Nいや、信長の姿だった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The last thing I saw as consciousness faded was Mikage, laughing... no, it was Nobunaga.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3465,8 +3465,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "無念だ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I've failed...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -3476,8 +3476,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "神でも仏でも誰でもいい。/N頼む。やり直させてくれ。/Nもう一度、僕に機会を……/P",
-   "en": "",
-   "status": "todo",
+   "en": "God, Buddha, anyone at all. Please. Let me do it over. Give me one more chance...",
+   "status": "done",
    "notes": ""
   }
  ]

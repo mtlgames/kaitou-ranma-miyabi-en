@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあれっ、淑乃さん。/Nそうか、今夜は十五夜だっけ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Yoshino-san. Oh, that's right, tonight's the harvest moon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さんもご一緒にいかが？/N風流ですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Would you care to join me, Shinjuro-san? It is quite a refined pleasure.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nはい、よろこんで。/Nうーん、いい眺めだな。/Nそれにすごくきれいだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sure, I'd love to. Mmm, what a nice view. And it's so beautiful...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nそうね。/N本当にすてきなお月様。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. It truly is a lovely moon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん・・・、/N「十五夜か、思い出すなあ」/N「淑乃さんの方が綺麗です」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm... / \"Harvest moon... That takes me back\" / \"You're prettier, Yoshino-san\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nそうですね。/Nあのときのことでしょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It does. You mean what happened that time, do you not?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nええ。小さいころ、僕と/N淑乃さんとで枯れ野にススキを/Nとりにいって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah. When we were little, you and I went out to the withered fields to pick pampas grass, Yoshino-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nそうそう、道に迷って、/Nすっかり暗くなって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, yes, and we lost our way, and it grew completely dark.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0子供二人きり……心細かった/Nわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just the two of us, mere children... It was frightening, was it not?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあのときは、十五夜のお月様が/N美しいというより、頼もしく/N見えましたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That night, the harvest moon didn't look beautiful so much as reassuring, did it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N私は、新十郎さんが/N頼もしかったわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What reassured me was you, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0『オバケがきたら、/N僕がやっつけてやる！』/Nってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "'If a ghost comes, I'll beat it up!' you said.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあーっ、もう、その話は/Nよしてください。/N恥ずかしいから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aah! Please, enough of that story. It's embarrassing...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nふふっ、なんだか新十郎さん、/N幼いころのほうが頼もしかった/Nんじゃありません？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh. You know, Shinjuro-san, were you not more reassuring when you were little?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N強くなりますよ……あのときの/N月に誓ってね。これでも、/N努力はしてるんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll get stronger... I swear it on the moon we saw that night. I am making an effort, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N知ってるわ。/N私は、ずっと新十郎さんを/N見てるんだもの……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know. I have been watching you all this time, Shinjuro-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さんが僕を……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You've been watching me, Yoshino-san...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さんたら……/N人をからかうもんじゃ/Nありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Shinjuro-san... It is not nice to tease people.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nお世辞言うほど器用じゃ/Nありません。本当に思わず/N見とれちゃって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm not clever enough for flattery. I really did catch myself staring.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nふふっ、ありがとう。/N光栄ですわ。/Nお月様が気を悪くしそう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh, thank you. I am honored. The moon may take offense, though.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N遠くで輝く月の美しさには/Nすぐ気づくのに、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You notice the beauty of the moon right away, shining so far off,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0近すぎて気づかないものも/Nあるんですね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but I guess some things are too close to notice...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0なーんて、ちょっと気取り/Nすぎか、ハハハ。/Nあれ、淑乃さん、/Nどうしたんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just kidding. That was a bit too smooth, wasn't it? Ha ha ha. Huh? What's the matter, Yoshino-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、あの、私ね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san, um, you see, I...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい。なんでしょう？/N（怒って……ないよな？/Nいつもと雰囲気違うけど）/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes? What is it? (She's not... angry, is she? She doesn't seem like her usual self.)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N私ね、/Nあなたは私を見上げてるんだ、/Nって思い込んでたの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You see, I had always assumed that you were looking up at me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あのお月様のようにね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just as you do at that moon...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0けれど、あなたは知らないうち/Nに私を真正面から見ていた/Nのね。近すぎて気づかなかった/Nのは私のほうだわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But before I knew it, you had been looking at me straight on. The one who was too close to notice was me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nか、考えすぎですよ。/N僕が、思ったことをつい口に/Nしちゃう性格だからで……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You're reading too much into it. I'm just the type who blurts out whatever he's thinking...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nそうかしら？/Nもしそれだけなら……/Nちょっと残念……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is that so? If that is all it was... then it is a bit of a shame...",
+   "status": "done",
    "notes": ""
   }
  ]

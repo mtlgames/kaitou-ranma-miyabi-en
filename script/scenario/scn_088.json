@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "シナリオテスト/NＭ３００＿０．ＴＸＴ/N「」/P",
-   "en": "",
-   "status": "todo",
+   "en": "Scenario test / M300_0.TXT / \"\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "『塔一階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, First Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "ぐおっ？　何やつだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guh!? Who goes there!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/Nだ、誰？/N今私を助けてくれたのは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-who is it? Who saved me just now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/Nああっ、上様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! Your Highness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜徳川義宗＞/N淑乃殿、よく頑張ったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You fought well, Yoshino-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "盗賊ども。/N魔剣奪取のために江戸城に/N侵入を企て、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bandits. You plotted to break into Edo Castle and seize the demon sword,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "あまつさえ/N江戸市中に火を放った所行、/N断じて許しがたし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and you even set fire to the city of Edo. Such deeds can never be forgiven.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "おとなしく縛につけ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Submit quietly to your bonds!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜盗賊団＞/Nええい、/Nこのようなところに上様が/N来るはずがない、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bah, His Highness would never come to a place like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "斬れ、斬れ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cut him down! Cut him down!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜徳川義宗＞/N成敗！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Justice be done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜辰五郎＞/N大丈夫ですかい、淑乃さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all right, Yoshino-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/N辰五郎さんまで……。/N私は大丈夫ですけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You too, Tatsugoro-san... I am fine, but",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "将軍様のお怪我は/N大丈夫なの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "what about the shogun's wounds?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜辰五郎＞/Nなあに、/Nあのお方は不死身でさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, there's no killin' that one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "表の旗本衆の指揮なら、/N特別に大岡様が/N任されてますしね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Ooka-sama's been put in special charge of the hatamoto outside, see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "さ、淑乃さんは早く、/N新十郎さんのところへ行って/Nおあげなせえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, Yoshino-san, you hurry on to Shinjuro-san's side.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "『塔一階』/P",
-   "en": "",
-   "status": "todo",
+   "en": "'Tower, First Floor'",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "ぐおっ？　何やつだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guh!? Who goes there!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/Nだ、誰？/N今、私を助けてくれたのは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-who's there? Who saved me just now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/Nああっ、上様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Your Highness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜徳川義宗＞/N小春殿、よく頑張ったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You fought well, Koharu-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "盗賊どもめ。/N魔剣奪取のために江戸城に/N侵入を企て、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You bandits. You plotted to break into Edo Castle and seize the demon sword,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "あまつさえ/N江戸市中に火を放った所行、/N断じて許しがたし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and you even set fire to the city of Edo. Such deeds can never be forgiven.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "おとなしく縛につけ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Submit quietly to your bonds!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜盗賊団＞/Nええい、/Nこのようなところに上様が/N来るはずがない、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bah, His Highness would never come to a place like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "斬れ、斬れ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cut him down! Cut him down!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜徳川義宗＞/N成敗！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Justice be done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜辰五郎＞/N大丈夫かい、小春ちゃん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all right, Koharu-chan?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/N辰五郎さんまで……。/Nわたしは大丈夫だけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You too, Tatsugoro-san... I'm fine, but",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "将軍様のお怪我は/Nいいの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "what about the shogun's wounds?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜辰五郎＞/Nなあに、/Nあのお方は不死身でさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, there's no killin' that one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "表の旗本衆の指揮なら、/N特別に大岡様が/N任されてますしね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Ooka-sama's been put in special charge of the hatamoto outside, see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "さ、小春ちゃんは早く、/N新十郎さんのところへ行って/Nおあげなせえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, Koharu-chan, you hurry on to Shinjuro-san's side.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜藤城小春＞/Nありがとう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thanks.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "ぐおっ？　何やつだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guh!? Who goes there!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/N今、わたくしを助けて/Nくださったのは……/Nどなた？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who was it... that saved me just now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/Nああっ、上様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh! Your Highness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜徳川義宗＞/N紗奈殿、よく頑張ったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You fought well, Sana-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "盗賊ども。/N魔剣奪取のために江戸城に/N侵入を企て、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bandits. You plotted to break into Edo Castle and seize the demon sword,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "あまつさえ/N江戸市中に火を放った所行、/N断じて許しがたし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and you even set fire to the city of Edo. Such deeds can never be forgiven.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "おとなしく縛につけ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Submit quietly to your bonds!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜盗賊団＞/Nええい、/Nこのようなところに上様が/N来るはずがない、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bah, His Highness would never come to a place like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "斬れ、斬れ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cut him down! Cut him down!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜徳川義宗＞/N成敗！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Justice be done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜辰五郎＞/N大丈夫ですかい、紗奈さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all right, Sana-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/N辰五郎さんまで……。/N私は大丈夫ですけど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You too, Tatsugoro-san... I am quite all right, but",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "将軍様のお怪我は/N大丈夫ですの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "are the shogun's wounds not troubling him?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜辰五郎＞/Nなあに、/Nあのお方は不死身でさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, there's no killin' that one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "表の旗本衆の指揮なら、/N特別に大岡様が/N任されてますしね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Ooka-sama's been put in special charge of the hatamoto outside, see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "さ、紗奈さんは早く、/N新十郎さんのところへ行って/Nおあげなせえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, Sana-san, you hurry on to Shinjuro-san's side.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/Nありがとうございます。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you very much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "ぐおっ？　何やつだ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Guh!? Who goes there!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/N誰？　今、/Nあたいを助けてくれたのは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who's there? Who was it saved me just now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nああっ、上様！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ah! Your Highness!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜徳川義宗＞/N美憐殿、よく頑張ったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You fought well, Miren-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "盗賊ども。/N魔剣奪取のために江戸城に/N侵入を企て、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bandits. You plotted to break into Edo Castle and seize the demon sword,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "あまつさえ/N江戸市中に火を放った所行、/N断じて許しがたし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "and you even set fire to the city of Edo. Such deeds can never be forgiven.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "おとなしく縛につけ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Submit quietly to your bonds!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜盗賊団＞/Nええい、/Nこのようなところに上様が/N来るはずがない、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Bah, His Highness would never come to a place like this!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "斬れ、斬れ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Cut him down! Cut him down!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜徳川義宗＞/N成敗！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Justice be done!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜辰五郎＞/N大丈夫ですかい、美憐さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You all right, Miren-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/N辰五郎さんまで……。/Nあたいなら大丈夫けど、/P",
-   "en": "",
-   "status": "todo",
+   "en": "You too, Tatsugoro-san... I'm fine, but",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "将軍様はいいのかよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "what about the shogun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "怪我してるはずなのに/Nあんなに暴れちゃって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "He's supposed to be hurt, and there he is, runnin' wild.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜辰五郎＞/Nなあに、/Nあのお方は不死身でさあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, there's no killin' that one.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "表の旗本衆の指揮なら、/N特別に大岡様が/N任されてますしね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And Ooka-sama's been put in special charge of the hatamoto outside, see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "さ、美憐さんは早く、/N新十郎さんのところへ行って/Nおあげなせえ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, Miren-san, you hurry on to Shinjuro-san's side.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -836,8 +836,8 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nありがてえ。恩にきるぜ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Much obliged. I owe you one.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -25,7 +25,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 新十郎 | Shinjuro | | シンジューロー from the English visitors is the same name, spelled Shinjuro | Shinjiro |
 | 楯岡鉄舟斎 / 鉄舟斎 | Tesshusai | | his father; full name Tesshusai Tateoka | Tesshuusai |
 | 楯岡 | Tateoka | | | |
-| 琴原淑乃 | Yoshino Kotohara | | female, 19 | |
+| 琴原淑乃 | Yoshino Kotohara / Yoshino | | female, 19; the bare name only in album titles ("Yoshino the Spy") | |
 | 琴原 | Kotohara / Yoshino | | surnames in picture titles become given names | |
 | 淑乃 | Yoshino | | | |
 | 藤城小春 | Koharu Fujishiro | | female, 13 | |
@@ -107,7 +107,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 ## Terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 快刀乱麻 | Kaitou Ranma | | only as the game's title; the idiom means cutting a knotty problem clean through | |
+| 快刀乱麻 | Kaitou Ranma / Swordsmen / Demon Sword / Little Foreigner | | the game's title; the four chapter names in the album list (122) go without it; the idiom means cutting a knotty problem clean through | |
 | 活人剣 | Life-Giving Sword | | the Tateoka teaching; opposite of 殺人剣 | |
 | 殺人剣 | Death-Dealing Sword | | the Shuheijuku teaching | |
 | 巳鎚 | Mizuchi | | Nobunaga's demon sword; a name, no "the" | |
@@ -118,6 +118,10 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 御前試合 | Shogun's Tournament | | the one in the First Month, before the shogun | |
 | 美人番付 | Beauty Contest | | any case in running text; Edo's printed beauty ranking, men may enter | |
 | 道場主 | master | | "master of this dojo", "dojo master" | |
+| 道場主さん / 道場主様 | dojo master / master of | | "Mister Dojo Master" when teased; a title takes no -san | |
+| 道場主殿 | Mister Dojo Master / master of / dojo master | | | |
+| 美憐様 / 美憐さま | Miren-sama / great Miren | | of herself: "the great Miren" | |
+| 小春様 / 小春さま / 藤城小春様 | Koharu-sama / great Koharu | | of herself: "the great Koharu" | |
 | 師範代 | assistant instructor | | | |
 | 道場破り | dojo challenger | | someone who comes to beat a dojo and take its sign | |
 | 小太刀 | short sword | | Koharu's weapon | |
@@ -149,6 +153,7 @@ Binding for every translator and reviewer. Agents propose additions in reports; 
 | 李厳 | Rigan | | | |
 | 銭謙益 | Qian Qianyi | | | |
 | 新十郎先生 | Shinjuro-sensei | | Reirin | |
+| 新十郎さん | Shinjuro-san / Shinjuro-sama | | -sama only for Sana, who says 様 everywhere but two slips (077:031, 079:086) | |
 
 Names in titles and lists: 小石川一庵 Ichian Koishikawa, 花房盛充 Morimitsu Hanafusa, 藤城昌信 Masanobu Fujishiro, サテラ・ラブラドール Satella
 Labrador, アルフレッド・ロックフォード Alfred Rockford, グレッグ・マッケンジー Greg McKenzie, 蔵乃介/蔵乃助 Kuranosuke. Historical:
@@ -162,4 +167,22 @@ journey), 精進 diligence. Hours: 丑の刻 the hour of the Ox, 一刻 two hour
 ## Decisions from earlier batches
 ダミー "Dummy" (test text). シジミ clams. ギヤマン glass. イギリス / イングランド England. 南蛮 "foreign" or "Western", never "southern barbarian".
 団子 dumplings. 門弟 student(s). 仕事 job(s). 牢人/浪人 ronin. 化け物 monster. 竜閂 dragon bolt(s). 陣太鼓 war drum. 御用だ "You're under arrest!"
+火盗あらため方 Arson and Theft Patrol. 東インド会社 East India Company. 甲賀の忍 Koga ninja. 書泉屋 Shosenya. 神田 Kanda. 応仁の乱 Onin War. 鬼っ子 oni
+child. 大奥 the inner palace. 活人剣の使い手 wielder of the Life-Giving Sword. 家康公 / 義宗公 / 信長公 Lord Ieyasu / Lord Yoshimune / Lord Nobunaga.
+今回は我々の負けにしておこう "We shall call this one our loss." アルさん Al-san. 穂村屋 Homuraya. 渡辺綱 Tsuna Watanabe. 港湾奉行 harbor magistrate.
+免許皆伝 full mastery. 鬼籍 the oni's register (pun, 052:080). 赤穂の四十七士 the forty-seven ronin of Ako. 峰打ち "I hit you with the back of the blade."
+江戸っ子 Edokko. 撫子仮面 Masked Nadeshiko. 野良猫みれん Miren the Stray Cat. 生露丸 Stinkaway Pills. 根治水 Root-Rid Drops. 寺子屋 temple school.
+間違い探し "spot the mistake". 神輿 portable shrine. ガマの油 toad oil. 匁 monme. 出島 Dejima. 巴御前 Tomoe Gozen. 柳生 Yagyu. 大川 Okawa. 川開き the river
+opening. 山王祭 Sanno Festival. 盆踊り Bon dance. 十五夜 harvest moon. 深川鍋 Fukagawa hotpot. 鉄扇 iron fan. 助成金 subsidy. 師走 the Twelfth Month. 他流試合
+match with another school. 比叡山延暦寺 Enryakuji on Mt. Hiei. 石山本願寺 Ishiyama Honganji. 室町幕府 the Muromachi shogunate. 横須賀 Yokosuka. 曲者 intruder.
+卑怯 foul play (raids 065-070). 南蛮船 foreign ship. 長曽根虎徹 Kotetsu Nagasone. 黒々屋 Kuroguroya. 千両箱 Thousand-Ryo Chest. 巌武館 Genbukan.
+魔気 demonic aura. 聖気 holy aura. 鬼力 oni power. 老中 / 若年寄 the councilors, senior and junior. 本能寺の変 the Honnoji Incident. 結界 barrier.
+講義 lecture. 居合い quick draw. 座禅 zazen. 護身術 self-defense. 七輪 charcoal stove. 茶具 tea utensils. 三笠屋 Mikasaya. アルビオン号 the Albion. 小間物屋 sundries shop. 近衛小隊 Royal Guard. 不法占拠者 illegal occupant. 乾燥生首 dried head, 乾燥鬼の手 dried oni's hand.
 謝謝 "Xiexie", 不行 "Bu xing" (Reirin's Chinese stays, romanised). Speaker names inside running text follow the tables above.
+中国地方 the Middle Provinces / the middle of Japan (pun on China, 090:045-047). 中華の国 the Middle Kingdom. 本丸 the main keep. 北京 Beijing. 元凶 the root of it all. 宮本武蔵
+Musashi Miyamoto. 五輪書 The Book of Five Rings. 葉隠 Hagakure. 活人書 The Life-Giving Book. 信長公記 The Chronicle of Lord Nobunaga. 玉屋 / 鍵屋 Tamaya and Kagiya. たが屋 tagaya
+(kept for the shout "Taaagayaa!", 228:043-051). 灯籠 lantern(s). 嫦娥 Chang'e. かぐや姫 Princess Kaguya. 運命の木 the Tree of Destiny. 女狐小僧 the Vixen Kid. 義賊 noble thief.
+蝦夷 Ezo. 仕事人 avenger for hire. 風車の真壁 Makabe of the Pinwheel. 修験者 mountain ascetic. 満漢全席 Manchu-Han Imperial Feast. 山城屋 Yamashiroya. 両国橋 Ryogoku Bridge.
+深川 Fukagawa. 池袋 Ikebukuro. 指南役 sword instructor. 剣術指南 Sword Lesson (the minigame). おまけ Extras.
+Battle cards: 金剛 Adamant. 神行歩 Godspeed Step. 硬気功 Iron Body. 隠行 Stealth. 心眼 Mind's Eye. 一撃離脱 Breakaway. 迎撃 Intercept. 精神統一 Focus. 説得 Persuade.
+Lesson ranks: 八級-一級 8th-1st Kyu, 初段-七段 1st-7th Dan, 免許皆伝 Full Mastery. Album slots: 岡っ引き Thief-Taker, 隠密 紅 / 藍 / 翠 Crimson / Indigo / Jade Spy.

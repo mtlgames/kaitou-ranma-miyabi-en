@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0真壁重蔵は、/N朝顔や菊を育てて鉢植えを/N売る花屋となった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Juzo Makabe became a florist. He grows morning glories and chrysanthemums and sells them in pots.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0……というのは表の顔で、/N裏では許せぬ悪人を懲らしめる/N仕事人をしているともいう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Or so it appears. Some say that behind the scenes he is an avenger for hire who punishes unforgivable villains.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/N花を見ているとすさんだ心が/Nなごむ。/Nあなたも一鉢いかがかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Flowers soothe a troubled heart. Will you take a pot as well?",
+   "status": "done",
    "notes": ""
   }
  ]

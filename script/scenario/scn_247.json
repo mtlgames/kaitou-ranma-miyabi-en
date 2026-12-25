@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0藤城小春は、さらに小太刀の/N技を鍛えるために、/N裏の社会に/N潜り込んでしまった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To hone her skill with the short sword still further, Koharu Fujishiro slipped into the underworld.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0今では、/N「小春のアネゴ」と言えば、/N任侠の世界ではちょっとした/N有名人である。/P",
-   "en": "",
-   "status": "todo",
+   "en": "By now the name \"Big Sis Koharu\" is rather famous among the outlaws of honor.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nおひけえなすって！/Nなんてね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Allow me to introduce myself, gents! ...Just kidding.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0こういうのって/N実は前から憧れてたのよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You know, I've actually always wanted to do this.",
+   "status": "done",
    "notes": ""
   }
  ]

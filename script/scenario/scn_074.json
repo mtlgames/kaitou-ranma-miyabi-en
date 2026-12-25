@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N道場のみんなは反対するけど、/N一度引き受けた仕事をやらない/Nわけにはいかないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone at the dojo is against it, but I can't just back out of a job once I've taken it on.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "とりあえず来てみたけど、どう/Nすればいいんだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, here I am, but what am I supposed to do now?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nやあ、新十郎君。/N遅かったね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Shinjuro-kun. You're late.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N遅かったねも何も、御影君、君/Nはこの間、時間は指定していな/Nかったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you mean, late? You never gave me a time the other day, Mikage-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれどころか、塔の場所さえ聞/Nいてなかったから、探し回って/Nしまったよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You didn't even tell me where the tower was, so I had to look all over for it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nあれ、言ってなかったっけ？/Nごめん、ごめん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, didn't I say? Sorry, sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "何にせよ、君が来てくれるとは/N嬉しいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In any case, I'm happy that you've come.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "仕事は簡単だ。この塔の建設を/N邪魔する者がいたら、排除して/Nくれればそれでいい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The job is simple. If anyone tries to interfere with the building of this tower, just get rid of them.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nその前に一つ聞いていいかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Can I ask you one thing first?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N何だい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N道場のみんなは、君が将軍様を/N狙っていると言うんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Everyone at the dojo says you're after the shogun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nもしそうだと言ったら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "And if I said I was?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれは……止める。だって、/N友達が大罪を犯そうとしてたら/Nとめるのが友情だろ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then... I'd stop you. I mean, if a friend's about to commit a terrible crime, a real friend stops him.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nありがとう、新十郎君。/Nでも、僕の目的は将軍じゃない/Nよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you, Shinjuro-kun. But the shogun is not my goal.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそ、そうだよね。よかった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "R-right, of course not. That's a relief.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "じゃあ、僕は安心して警備に当/Nたることするよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then I can do my guard duty with an easy mind.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N君を騙すのは心苦しいな、新十/N郎君。もっとも、僕は嘘は言っ/Nていないよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It pains me to deceive you, Shinjuro-kun. Then again, I haven't told you a lie.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "なぜなら、僕の目的は将軍とい/Nう一個人ではないからだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "After all, my goal isn't the one individual called the shogun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、もう一つ聞き忘れてたんだ/Nけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, there's one more thing I forgot to ask...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N何だい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんでわざわざ警備をうちの道/N場に？　/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why go out of your way to have my dojo do the guarding? ",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "君の道場の門下生を使えばいい/Nのに……/P",
-   "en": "",
-   "status": "todo",
+   "en": "You could just use the students from your own dojo...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N彼らは彼らで、やらせることが/Nあってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have other work for them to do, you see.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "僕もこれからその打ち合わせな/Nんだ。その間、この塔を頼める/Nのは楯岡道場しかない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm off to a meeting about that now. Until I'm back, I can trust this tower to no one but the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそこまで信用してくれるとは感/N激だ。/N警備には全力を尽くすよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm touched that you trust us that much. I'll guard it with everything I've got.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N頼もしいな。/Nじゃあ、頼んだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's reassuring. Well then, I'm counting on you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよーし、アリの子一匹通すもの/Nか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All riiight, not even an ant is getting past me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nよく考えたら、また聞きそびれ/Nてたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now that I think about it, I forgot to ask again.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕は何時までここを警備してれ/Nばいいんだ？/Nああ、腹減った。/P",
-   "en": "",
-   "status": "todo",
+   "en": "How long am I supposed to guard this place? Ahh, I'm starving.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nむむっ、誰だ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm! Who's there?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/N見つかってしまいましたね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems we have been found.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nあんたのせいよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is your fault.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "忍者若菜",
    "box": "dlg_frame",
    "jp": "#2＜忍者若菜＞#0/Nだってだって、/N何でここに新十郎様が/Nいるのよぉ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "But, but, why is Shinjuro-sama heeere?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどこかで聞いたような声だな。/Nなぜ僕の名を知っている？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I feel like I've heard that voice somewhere. How do you know my name?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nそれは……武芸大会で見たこと/Nがあって……/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is... I once saw you at the martial arts tournament...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなるほど。僕も有名になったも/Nんだ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. So I've gotten famous, too...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nじゃなくて。この曲者め。/N塔の建設を邪魔はさせないぞ。/N覚悟！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wait, no! You intruders! I won't let you interfere with the building of the tower. Prepare yourselves!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nばーか、/N別に邪魔なんてしてない/Nよーだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Dummy, we're not getting in anyone's waaay.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "忍者若菜",
    "box": "dlg_frame",
    "jp": "#2＜忍者若菜＞#0/Nただ様子とか、構造とかを探り/Nに来ただけだもん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We only came to find out what it's like in there and how it's built and stuff.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/Nあんた、喋りすぎだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You talk too much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何だか知らないが、警備を引き/N受けている以上、そういうこと/Nは許さないぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't know what this is about, but I've taken on this guard job, so I can't allow that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そんな怪しげな扮装をしてる/Nのは正体を隠して後ろ暗い/N活動をしてるにちがいない。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If you're dressed up that suspiciously, you must be hiding who you are because you're up to something shady.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0正義はこっちにある。/Nいざ尋常に勝負！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Justice is on my side. Now, fight me fair and square!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nしかたありませんね。あなたた/Nちは下がっていて。私がお相手/Nいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It can't be helped. You two, stand back. I shall be your opponent.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N女の子でも手加減はしないぞ。/N来い！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I won't go easy on you just because you're a girl. Come on!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうだ、参ったか！/P",
-   "en": "",
-   "status": "todo",
+   "en": "How's that? Had enough?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/N……さすがですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...You are as good as they say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nくっ、僕の負けだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ngh, I lose.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nさすがに手こずらせて/Nくださったわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You gave me quite some trouble. You are as good as they say.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "忍者千尋",
    "box": "dlg_frame",
    "jp": "#2＜忍者千尋＞#0/N塔の内部、だいたい見てきまし/Nた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We've seen pretty much all of the inside of the tower.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何？　しまった。君が時間を稼/Nいで、その間に仲間に塔を探ら/Nせていたのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What? Oh no. You were buying time while your friends searched the tower!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nそういうことです。/Nこれも任務ですので/N失礼します。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is right. This, too, is our duty, so please excuse us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……逃げられた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...They got away.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N警備の交代に来たぞ。/Nん？/Nどうした、何かあったのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "I have come to relieve you. Hm? What is it? Did something happen?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、炎羅……さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, Enra... -san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nははあ、おおかた、/N曲者を見つけたが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hah. Most likely you found an intruder,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "逃げられたってところ/Nだな。図星だろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "but let him escape. Have I hit the mark?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "しょせん、活人剣など/Nその程度のものよ。/N我らの剣なら、確実に曲者を/N殺したところだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is all the Life-Giving Sword is worth. Our sword would have killed the intruder without fail.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "まあ、塔は無事なようだから、/Nよしとしようか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, the tower appears unharmed. I shall let it pass.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N……何も、殺すことは/Nないだろうに。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...There's no need to go killing people.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nまだいたのか？/Nもう帰っていいぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Still here? You may go home now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええ、帰らせていただきます。/N御影君によろしく伝えておいて/Nください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, I'll do that. Please give Mikage-kun my regards.",
+   "status": "done",
    "notes": ""
   }
  ]

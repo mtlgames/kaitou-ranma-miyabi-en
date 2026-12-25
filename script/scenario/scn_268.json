@@ -11,8 +11,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0御前試合以後、兜山大悟にも、/Nある藩から士官の話が/N持ち込まれた。/P",
-   "en": "",
-   "status": "todo",
+   "en": "After the Shogun's Tournament, Daigo Kabutoyama too was offered a place in the service of a certain domain.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0大悟は真っ先に父の墓に来て、/N悲願のお家再興がなったことを/N報告したという。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They say that Daigo went first of all to his father's grave, to report that his dearest wish had come true and his house was restored.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_low",
    "jp": "#1＜兜山大悟＞#0/N父上、お喜びください。/N兜山家の汚名は/N返上されましたぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Rejoice, Father. The Kabutoyama name is cleared.",
+   "status": "done",
    "notes": ""
   }
  ]

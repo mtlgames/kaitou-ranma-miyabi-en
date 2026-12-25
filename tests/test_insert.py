@@ -98,7 +98,8 @@ def test_patches_stay_inside_their_hooks(source, base, tmp_path):
               "mg3": {"PIXELS": entext.width_table()}}[source]
     new = insert.assemble(source, data, tmp_path, **tables)
     assert len(new) == len(data) and new != data
-    ranges = hooks((ROOT / "asm" / f"{source}.asm").read_text(encoding="utf-8"))
+    files = [source, "menu"] if source == "text" else [source]  # text.asm includes menu.asm
+    ranges = [r for f in files for r in hooks((ROOT / "asm" / f"{f}.asm").read_text(encoding="utf-8"))]
     if source == "mg2":
         ranges = [[0x80126154, 0x80126154 + 13 * 36]]
     stray = [hex(base + i) for i, (a, b) in enumerate(zip(data, new))

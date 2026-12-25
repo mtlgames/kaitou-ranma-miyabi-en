@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、上がった上がった！/Nた～まや～！　今年はまた/N一段と豪勢ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, there they go! Tamayaaa! They're even more spectacular than usual this year.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、今年はお仕事に/N来たんでしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san, you did come here to work this year, did you not?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0上を見ていたら警備に/Nなりませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You cannot stand guard if you are looking up at the sky.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nすみません、つい……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Sorry, I got carried away...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nふふっ。しょうがないわね、/N新十郎さん。まるで子供/Nみたいじゃありませんか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh. What am I to do with you, Shinjuro-san? You are just like a child.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nやだなあ、違いますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aw, come on, I am not.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0淑乃さんと一緒だと、/Nつい安心して……って、/Nあれれ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's just that when I'm with you, Yoshino-san, I feel so at ease that... Wait, huh?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0淑乃さんはどこだ？/N弱ったな、こう人が多いと……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Where's Yoshino-san? Oh no, with this many people around...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0すみません、ちょっと通して/Nください……淑乃さ～ん！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Excuse me, could you let me through, please... Yoshino-san!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nここですよ、新十郎さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am right here, Shinjuro-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_low",
    "jp": "#3＜楯岡新十郎＞#0/Nああ・・・、/N「迷子になるかと思った……」/N「はぐれたら困りますよ……」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Aah... / \"I thought I was lost...\" / \"Don't get separated like that...\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nあらあら、ずいぶん大きな迷子/Nですこと。大丈夫、お姉さんは/Nここにいますよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My, my, what a very big lost child. There now, your big sister is right here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（くっ……しまった！）いや、/Nあのですね、今のは、/Nついその、僕は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "(Argh... Me and my big mouth!) No, um, you see, that was just, I...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nべつに怒ってやしませんよ。/Nでも……ちょっと残念。/Nやっぱり、お姉さんなのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am not angry with you. But... it is a bit of a shame. So I am still the big sister.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは？　なにがです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? What's a shame?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nううん、いいの。/Nなんでもありませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, never mind. It is nothing.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nふふっ。/Nはい、以後注意しますわ、/N道場主さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh. Yes, I shall be more careful from now on, Mister Dojo Master.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0まるっきり子供ってわけでも/Nないのね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So you are not altogether a child, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0私もホッとしました。/N新十郎さんとはぐれちゃって/N少し心細かったから……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am relieved, too. When I lost sight of you, Shinjuro-san, I felt a little forlorn...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん、どうしたんです？/N私の顔になにか……？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it, Shinjuro-san? Is there something on my face...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nな、なんでもありません！/N淑乃さんの浴衣姿を見るの、/N久しぶりだなあって……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-No, it's nothing! I was just thinking it's been a while since I saw you in a yukata, Yoshino-san...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0「いつもの『お姉さん』って/N感じと、なんか雰囲気が/N違ったから……/P",
-   "en": "",
-   "status": "todo",
+   "en": "(You seemed different somehow, not like my usual 'big sister'...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0なんて、恥ずかしくてとても/N言えないよ……！」/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, I'd be way too embarrassed to ever say that...!)",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N浴衣ねえ……だったら、来月の/N山王祭もご一緒しましょうか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "My yukata... In that case, shall we go to the Sanno Festival together next month, too?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nうん……いいですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah... I'd like that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nふふっ、楽しみだわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh, I look forward to it.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさてさて、/N仕事も片づいたしっと……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, well, that's the job all done, and now...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あぁあ、もう月がでちゃってる。/Nずいぶんと/N遅くなっちゃったな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, the moon's out already. It's gotten really late.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nん、この音は……。/N近いな、こっちか？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? That sound... It's close. This way?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nき、君たちは！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-You're...!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nやばい、お姉！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Uh-oh! Sis!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nもしかして、例の盗賊団？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you that gang of thieves?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nち、ちがいますー。/N私たちはぁぁぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-No, we're nooot! We're just, ummm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N詳しいことは後で聞きますから/N……おとなしくして下さい。/N手荒なことはしたくないです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You can explain later... For now, please come quietly. I don't want to get rough.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nなんだ、やろうってのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What's this? You want a fight?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/N手強そうだな……/N#0「戦う」/N「戦いを避ける」&060",
-   "en": "",
-   "status": "todo",
+   "en": "They look tough... / #0\"Fight\" / \"Avoid a fight\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nどうやら勝負あり/Nってところですね。/Nおとなしくして下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Looks like this match is decided. Now please come quietly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nああいってるけど、/Nどうする？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You hear him. What do we do?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nそうですわねえ。/Nどういたしましょう……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me see. Whatever shall we do...?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nちょっと油断しただけだい。/Nまだまだぁ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I just let my guard down a bit, that's all! I'm not done yet...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nま、まさか。/Nこんなはずじゃあ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-No way. It wasn't supposed to go like this...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/N案外へっぽこなんだあ。/N期待して損しちゃった。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aww, he's kind of hopeless. And I had my hopes up, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nそうですわねえ。/Nちょっと時間がかかったかも/Nしれませんわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Let me see. Perhaps it did take us a little while.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nくうう、逃がさないぞおお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nngh... You're not getting awaaay!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nあ、粘るねえ。/Nでも……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ooh, he won't quit. But...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N戦いたくはありません。/Nおとなしく投降して下さい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't want to fight. Please give yourselves up quietly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nそういわれて、/Nハイそうですかって言うこと/N聞く奴がいると思うのかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You think anyone hears that and just says \"Yes, sir, right away\"?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいいえ、全然。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, not at all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nじゃあ、話が早いじゃないの。/N剣を抜きな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then that makes it simple. Draw your sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさあ、おとなしくして/Nもらいましょうか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, I'll have you come quietly now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "怪しい少女",
    "box": "dlg_frame",
    "jp": "#2＜怪しい少女＞#0/Nやなこったーいっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not a chance!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうわっ、ななななんだっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa! Wh-Wh-What's this?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nい、いない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-They're gone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あの声……どこかで……/N会ったことがあるんじゃ/Nないのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "That voice... Haven't I met her... somewhere before?",
+   "status": "done",
    "notes": ""
   }
  ]

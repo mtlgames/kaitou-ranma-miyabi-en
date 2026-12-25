@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれ、向こうに人だかりが/Nできている。/N何かあったのかな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? There's a crowd over there. I wonder if something happened...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "ごろつき",
    "box": "dlg_low",
    "jp": "#2＜ごろつき＞#0/Nへぇっへっへっ。/N大人しくしろや、お嬢ちゃん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh heh heh. Be a good girl and keep quiet, missy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "茶屋の娘",
    "box": "dlg_low",
    "jp": "#2＜茶屋の娘＞#0/Nいやぁっ！　誰か助けてぇぇ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nooo! Somebody, help me!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nなんて事だ。/N誰も助けに入らないのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is awful. Isn't anybody going to step in and help?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "茶屋の娘",
    "box": "dlg_low",
    "jp": "#2＜茶屋の娘＞#0/Nいやあ！！！/N放してぇ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Nooo!!! Let me go!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nちょ、ちょっと通して下さい。/N通して……あ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "E-Excuse me, let me through, please. Let me through... Ah!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "侍風の男",
    "box": "dlg_low",
    "jp": "#2＜侍風の男＞#0/N白昼堂々、娘に無体を働くとは、/N無粋にも程があるな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Manhandling a girl in broad daylight? There are limits to bad manners, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "ごろつき",
    "box": "dlg_low",
    "jp": "#2＜ごろつき＞#0/N誰だぁ！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who the hell are you!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_low",
    "jp": "#2＜徳山新之助＞#0/N俺は天下の風来坊、/N徳山新之助だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Just a drifter with the whole wide world for a home. The name's Shinnosuke Tokuyama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "ごろつき",
    "box": "dlg_low",
    "jp": "#2＜ごろつき＞#0/Nうぎゃああああっ。/Nてめえ、やりやがったな！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Gyaaaaah! You'll pay for that, you dog!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N徳山……何者だろう？/N立ち姿にまったく隙が無い。/Nかなりの腕前みたいだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tokuyama... Who is he? There's not one opening in his stance. He must be really good.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "ごろつき",
    "box": "dlg_low",
    "jp": "#2＜ごろつき＞#0/Nこのやろぉ、/Nぶっ殺してやるぅぅっ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Why, you... I'll kill youuu!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこれ以上の無法な狼ぜきは/N道場を預かる者として、/N見過ごせません！/P",
-   "en": "",
-   "status": "todo",
+   "en": "As one entrusted with a dojo, I cannot overlook any more of this lawless violence!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0双方とも剣を納めてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Both of you, please put away your swords.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "ごろつき",
    "box": "dlg_low",
    "jp": "#2＜ごろつき＞#0/Nちっ、/N刀持ちが二人もきやがった。/N覚えてやがれっ！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Tch, now there's two of 'em with swords. You ain't seen the last of me!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N大丈夫？　怪我はない？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you all right? You're not hurt, are you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "茶屋の娘",
    "box": "dlg_frame",
    "jp": "#2＜茶屋の娘＞#0/Nだ、大丈夫です。/Nあ、ありがとうございます。/N助けてくれて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-I'm fine. Th-Thank you so much for saving me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいや、お礼だったら/Nこちらの方に……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no, if you want to thank anyone, it's this gentleman here...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N俺のことか？/Nなぁに。/N大したことじゃないからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Who, me? Oh, it was nothing. Don't give it a thought.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0では、俺はこれで失礼させて/Nもらおう……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well then, I'll be on my way...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N待って下さい！/N僕は楯岡道場の、/N楯岡新十郎という者です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Please wait! My name is Shinjuro Tateoka, of the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N何かな？/N俺に用があるのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What is it? Is there something you want from me?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうちの道場で剣術を/N指南していただけませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Would you be willing to teach swordsmanship at our dojo?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nおやおや、/Nずいぶんと唐突な話だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, well. This is all rather sudden.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0楯岡道場といえば鬼鉄舟こと、/N楯岡鉄舟斎先生の道場では/Nなかったかな？/Nそれがどうして……？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Tateoka Dojo... Isn't that where Demon Tesshu, Tesshusai-sensei himself, teaches? So why ask me...?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N父は、修行の旅に出て/Nしまいました。/N今は僕が道場主です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My father has gone off on a training journey. I'm the master of the dojo now.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0どうでしょう。師範の件、/Nお引き受けねがえませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "What do you say? Could I ask you to be our instructor?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nふむ。そうだな。/Nもしも……法外な教授料が/N必要だと言ったら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hm, let me see. And what if I said... that I charge an outrageous fee?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそのときは……/N仕方がないですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "In that case... I guess it can't be helped.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0お金の用意ができた頃に/N改めてお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'll come and ask you again once I've got the money together.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nふふっ、はっはっはっはっ！/N正直なことで結構！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, ha ha ha ha! An honest answer. I like that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0気に入ったぞ新十郎殿。/N俺はめ組で居候してるから、/N修練のときにでも呼びに来て/Nくれ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I like you, Shinjuro-dono. I'm lodging with the Megumi, so come and fetch me when it's time to train.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそれじゃあ、/N受けてくださるんですね？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then you'll do it?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nまぁ、どの程度のことが/N教えられるかはわからんが、/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, I can't say how much I'll be able to teach you,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0できる限りやらせてもらおう。/Nよろしく頼む。/P",
-   "en": "",
-   "status": "todo",
+   "en": "but I'll do what I can. I look forward to it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこちらこそ、/Nよろしくお願いします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So do I. Thank you very much!",
+   "status": "done",
    "notes": ""
   }
  ]

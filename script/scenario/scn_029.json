@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさあ、武芸大会だ。/Nみんながんばっていこう！/P",
-   "en": "",
-   "status": "todo",
+   "en": "All right, it's time for the martial arts tournament. Let's all do our best!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nはーい。/Nさー、がんばっちゃうよー。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeees! I'm gonna give it everything I've got!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N私にできることであれば/N何なりと。/N新十郎様もがんばって下さいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If there is anything I can do, you need only ask. Do your best as well, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nがんばるのはいいけど……。/Nいつもは気合い十分のはずの/Nあの人がいないんだけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Doin' our best is all well and good, but... the fella who's always rarin' to go ain't here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあれ、兜山さんがいないや。/Nどこいったんだろう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Kabutoyama-san's not here. Where could he have gone?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nおまえたちが最近/N何をしようとしているのか/N拙者にはわからん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What you people have been trying to do of late is beyond me.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0そんなことをして本当に/N強くなれるとでも思って/Nいるのか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you truly believe such things will make you strong?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nふっ、我々の目的は剣のみの/N強さにあらず。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmph. Our goal is not strength of the sword alone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0もっと高次なものを目指して/Nいるのだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We aim at something higher.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0もっとも、「活人剣」とやらの/N教えで剣のみに生きようとする/Nお前たちには分からないだろう/Nがな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Not that you would understand, you who live by the sword alone as this \"Life-Giving Sword\" teaches.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nごちゃごちゃと。/N剣士が剣に生きずして/Nどうするというのだ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Enough prattle! What is a swordsman if he does not live by the sword?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0剣士は剣において/N評価されるものだ。/Nそして、その剣によって/N剣士は高められる。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A swordsman is judged by his sword. And it is by that sword that he is raised higher.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0……そうだろう、新十郎殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Is that not so, Shinjuro-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあららっ、ばれてたのか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oops. So you knew I was here.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nふふっ、/N楯岡道場の道場主殿か。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh. If it is not the honorable master of the Tateoka Dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕たちの腕前で/Nどこまで行けるか/N分かりませんが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I don't know how far our skills will take us, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0僕たちの剣が正しいこと。/Nこれだけはあなたたちの前に/N見せてさしあげます。/N自信はないですけど。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Our sword is right. That's the one thing we'll show you. ...Not that I'm confident about it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nこらこら、/Nそんな情けないことで/Nどうする。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come, come, you can't be so feeble about it!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N期待しているぞ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I look forward to it.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N今日はどこにいこうかなーっ/Nと……。ふらふら。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Now, where should I go today...? Dum de dum...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/N大丈夫ですかあ？/Nよそ見しながらふらふらしたら/N危ないですよお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Are you all riiight? It's dangerous to wander around without looking, you knooow!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあはっ、ごめんごめん。/Nつい、うっかりしてて……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahah, sorry, sorry. I guess my mind was somewhere else...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nああーっ、あなたは。/Nこの間のお武家様！！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aaah! It's you! The samurai from the other day!!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああーっ、このあいだの茶屋の/N娘さんじゃないかぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Aaah! You're the girl from the teahouse, from the other day!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/N奇遇ですねっ。/Nこの間はばたばたしていて/Nお礼もできずごめんなさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a coincidence! It was such a rush last time, I never got to thank you. I'm sorry!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいいんだいいんだ。/N僕はどっちかっていうと役に/N立ってなかったみたいだし。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, it's fine, it's fine. If anything, I don't think I was much help.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nそうだ、これから茶屋の方に/Nよっていただけませんかあ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I know! Won't you come by our teahouse right nowww?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "お姉ちゃん達が会いたがって/Nたんですう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My big sisters have been wanting to meet you, they haaave!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-Whaaat?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nささ、ついてきて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Come on, come on, follow me!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nわわっ、手を引っ張らないで/Nくれよお。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Whoa, hey, don't pull on my hand like thaaat!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/N……それでねそれでね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "...And then, and then, you see...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nはいはい、若菜の話は/N何度も聞いたから/N分かりましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, yes, Wakana. You have told us so many times that we quite understand.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "どうも、妹の危ういところを/N助けていただきありがとう/Nございました。/Nなんとお礼を言ったらよいか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you so very much for saving my sister when she was in danger. I hardly know how to express my gratitude.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "わたしは、この茶屋「猫目亭」/Nの雪芽（ふゆめ）と申します。/N今後とも、よろしくおねがい/Nいたします。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My name is Fuyume, and this teahouse of ours is the Cat's Eye. I do hope we shall be seeing more of you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいえいえ、僕はただその場に/N居合わせただけで、/N大したことはしていませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, no, I just happened to be there. I didn't do anything special.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "僕は、楯岡道場の楯岡新十郎。/N道場の道場主です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm Shinjuro Tateoka of the Tateoka Dojo. I'm the master there.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "ちっぽけな道場ですけど、/N何かご用があればいつでも/N訪ねてきてください。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's only a tiny little dojo, but please drop by any time if there's something we can do for you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nそうですね。/N覚えておきますわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My, thank you. I shall remember that.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_frame",
    "jp": "#2＜大河内千尋＞#0/Nあらっ、/Nそいつが噂の道場主さんかい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, is that the dojo master we've been hearin' so much about?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "新之助様が見所があるって/N言ってた……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The one Shinnosuke-sama says has promise...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nそうだよ、お姉ちゃん。/Nなかなかいい男でしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "That's right, Sis. He's pretty handsome, isn't heee?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_frame",
    "jp": "#2＜大河内千尋＞#0/Nふむふむ。そうかなあ。/Nちょっと注意力がたりなそうに/N見えるんだけどなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hmm, hmm. You think so? Looks to me like he doesn't pay enough attention.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/N二人ともっ、静かになさい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Quiet, you two!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあははは、元気があって/Nいいじゃないですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ahahaha, it's nice that they're so lively.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nこっちの二人は私の妹の/N千尋と若菜です。/P",
-   "en": "",
-   "status": "todo",
+   "en": "These two are my younger sisters, Chihiro and Wakana.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "茶屋を手伝ってもらって/Nいるんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "They help me here at the teahouse.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふうん、そうだったんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I see. So that's how it is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "こんなところに茶屋があった/Nなんて最近まで知らなかった/Nからなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I didn't even know there was a teahouse here until just recently.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "こんなに綺麗な女の子がいる/Nところならもっと早くに/N知っておくんだったなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I'd known it was a place with such pretty girls, I'd have come much sooner.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nふふっ、新十郎様、/Nお上手ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Giggle*. You do know how to flatter, Shinjuro-sama.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "大した物はお出しできませんが、/Nお団子でも召し上がって/Nいきませんか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "We have nothing grand to offer, but won't you stay and have some dumplings?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあっ、いいんですか？/Nちょうど小腹がすいていた/Nところだったんです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, may I? I was just starting to feel a little hungry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nそれはよかったですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "My, how perfect.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0千尋、若菜、新十郎様に/Nお団子とお茶をお出しして/N差し上げて。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Chihiro, Wakana, please bring Shinjuro-sama some dumplings and tea.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nはぁぁぁい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeeees!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "大河内千尋",
    "box": "dlg_frame",
    "jp": "#2＜大河内千尋＞#0/Nはあああい。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeaaah, sure!",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nねえ、真壁さん？/Nいるんでしょ、真壁さーん？！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello, Makabe-san? You are there, aren't you? Makabe-saaan?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N呼んだかな、小石川殿。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Did you call, Koishikawa-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nやっぱりいましたわね。/Nちょっとお聞きしたいことが/Nありましたの。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I thought you would be here. There is something I wanted to ask you.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nな、何かな。/N急にあらたまって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Wh-What is it? You are very formal all of a sudden.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nええ、/N真壁さんの回復具合のこと/Nですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, it's about how your recovery is coming along, Makabe-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "お体の方はもう完治されている/Nと思いますが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I believe your body has healed completely, but...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nああ、/N小石川殿の治療のおかげで、/Nもう元通りだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. Thanks to your treatment, Koishikawa-dono, I am as good as new.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nですけど、記憶の方はさっぱり/N思い出せないんですよね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "But as for your memory, I'm afraid you can't recall a thing, can you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nああ、名前以外は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No. Nothing but my name...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N本当に、思い出せないんです/Nね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "You truly cannot remember, then?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nすまん。こればかりはな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I am sorry. There is no helping it.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N別に謝る必要はありませんわ。/Nまだ頭の怪我については/N分からないことも多いのです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, there's no need to apologize. So much about head injuries is still a mystery.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "真壁さんのお力になれなくて、/N残念です。/Nでも……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm only sorry that I couldn't be of more help to you, Makabe-san. And yet...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "これはわたくしのカンなの/Nですが、最近の真壁さん、/N記憶が戻っているように/N見えることがあるのです。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is just a hunch of mine, but lately, Makabe-san, there are moments when you seem to have your memory back.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nい、いや。そんなことはない。/N小石川殿の勘違いでは/Nないのかな？/P",
-   "en": "",
-   "status": "todo",
+   "en": "N-No. Nothing of the kind. Perhaps you are imagining it, Koishikawa-dono?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nそうですかあ、/Nでも気になりますわぁ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Do you think so? Still, it does make me wonder.",
+   "status": "done",
    "notes": ""
   }
  ]

@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああ、そろそろ試合が/N始まっちゃうなあ……。/N緊張するなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh no, the match is about to start... I'm so nervous.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nやあ、こんにちわ。/N楯岡道場の新十郎君だね？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hello there. You're Shinjuro-kun of the Tateoka Dojo, aren't you?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい。そうです。/N僕は新十郎だけど。/Nあ、あなたは？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Y-Yes, that's right. I'm Shinjuro. A-And you are?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N僕は御影真幌（みかげまほろ）。/N修兵塾の道場主さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm Mahoro Mikage, master of the Shuheijuku.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、ごめんなさい、/N勉強不足で……どこかで/N聞いたような気は……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, I'm sorry, I should know these things... I feel like I've heard the name somewhere...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nいいや、いいんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "No, no, it's quite all right.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今回、僕たちの道場は/N初出場だから、知らなくても/N当然さ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's our first time entering, so of course you wouldn't know us.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0みんなの胸を借りるつもりで/Nがんばるよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We'll do our best, and hope to learn something from everyone.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0もしも僕たちが/N勝ち残っていたらどこかで/N当たることになるかも/N知れないね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If we manage to stay in, you know, we may even run into each other along the way.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん、そうだね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, I guess so...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N自信のほどは、新十郎君？/P",
-   "en": "",
-   "status": "todo",
+   "en": "How confident are you, Shinjuro-kun?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nええっと、それは……。/N「もちろんばっちりさ」/N「おてやわらかにね」&060",
-   "en": "",
-   "status": "todo",
+   "en": "Umm, well, about that... / \"Ready as can be, of course!\" / \"Go easy on me, will you?\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nもちろんばっちりさ。/N晴れの武芸大会だからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ready as can be, of course! It's the big day, the Martial Arts Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nふふっ、それはよかった。/N新十郎君と試合ができる時を/N楽しみにしているよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh, I'm glad to hear it. I look forward to the day I can have a match with you, Shinjuro-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん、がんばろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, let's both do our best.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N実際のところ、僕はまだ/N武芸大会で勝ったことが/Nないんだ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "To tell you the truth, I've never won a match at the Martial Arts Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nそうか、そうなのか……。/Nうん、新十郎君の健闘を/N期待しているよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I see. So that's how it is... Well, I'll be hoping you put up a good fight, Shinjuro-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうん、がんばるよ。/N御影君もがんばってね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yeah, I'll do my best. Good luck to you too, Mikage-kun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nああ、そうだね。/N新十郎君と試合ができる時を/N楽しみにしているよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, thank you. I look forward to the day I can have a match with you, Shinjuro-kun.",
+   "status": "done",
    "notes": ""
   }
  ]

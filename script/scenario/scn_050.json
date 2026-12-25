@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N準備はできた。/Nいよいよ討ち入りか……/P",
-   "en": "",
-   "status": "todo",
+   "en": "We're all set. So the raid is finally on...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0下手すると、/Nこっちがお上に/N捕まっちゃうね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "One wrong move and we'll be the ones who get arrested.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N将軍様に訴えられるだけの、/N確かな証拠が見つかれば/Nよいのですが。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If only we could find solid proof, enough to bring before the shogun.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N討ち入りだなんて、/Nなんだか、赤穂の四十七士/Nみたいですわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A raid! Why, it's just like the forty-seven ronin of Ako, isn't it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nね、ね、そう思うよね？/Nあたし、陣太鼓持ってきたよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I know, I know! That's what I thought! So I brought a war drum!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N遊びに行くんじゃないのに。/N塔を破壊して竜閂を抜くのが/N目的なんだからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We're not going there to play. We have to wreck the tower and pull out the dragon bolts, remember?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nめ組の連中は、/N塔が燃え始めたら/N駆けつけるってさ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Megumi say they'll come runnin' once the tower starts to burn.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0派手に壊してくれるよ、/Nきっと。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I bet they'll smash the place up good and proper.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nでは、参ろうか……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Then let us be off...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N魔由羅、どうかしたの？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Is something wrong, Mayura?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/Nなにも……。あと一息で竜閂が/N江戸城の封印を破りますゆえ、/Nここを動いてはなりませぬ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is nothing... The dragon bolts will soon break the seal on Edo Castle. You must not leave this spot.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/N魔由羅よ、塔に忍び込んだ/Nネズミに、/N気づかんお主ではあるまい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mayura. Surely you of all people have noticed the rats that crept into the tower?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nははは、ここまできて/N仏心を出す魔由羅じゃ/Nないよね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hahaha. After coming this far, Mayura isn't one to go saintly on us, you know.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0仏どころか、鬼なんだから。/P",
-   "en": "",
-   "status": "todo",
+   "en": "She's no saint. She's an oni, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nまあ、よかろう。/N出番だ。下へ行ってネズミを/N始末してこい！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Very well. It is your turn, men. Go down and dispose of the rats!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "修兵塾の門弟たち",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾の門弟たち＞#0/Nはっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, sir!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/N活人剣とは……/Nそれほどのものなのか？/N真壁……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Life-Giving Sword... Is it truly so great a thing? Makabe...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nこれが夢幻塔の内部か……/Nまだ未完成みたいだけど、/Nまるで要塞だな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So this is the inside of the Phantasm Tower... It isn't finished yet, but it's like a fortress.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N見て見て！/N柱の回りが光ってる！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Look, look! There's something glowing around the pillars!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nサテラさんが竜閂と呼んでいた/N杭よ。あんなにあるの！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Those are the stakes Satella-san called dragon bolts. There are so many!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N何本あろうと、全部抜いてしま/Nいましょう。魔剣を彼らの手に/N渡してはなりません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "However many there are, let us pull out every one. The demon sword must not fall into their hands.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nふふふっ！/N火付け盗賊の巣窟に/N放火するたぁ、痛快だよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heheheh! Settin' fire to a den of fire-settin' thieves! Now that's what I call fun!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -253,8 +253,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nみ、美憐さん、/Nマジで楽しんでますね……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "M-Miren-san, you're seriously enjoying this, aren't you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -264,8 +264,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nくるぞっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Here they come!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -275,8 +275,8 @@
    "speaker": "修兵塾の門弟たち",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾の門弟たち＞#0/N邪魔はさせん！　死ねっ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "You will not stop us! Die!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -286,8 +286,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N奴らを牽制する人と、/N塔を壊す人……/N二手に分かれましょう！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Some of us hold them off, the rest wreck the tower... Let's split into two groups!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -297,8 +297,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nハアハアハア……。/Nどうだ、参ったか！/P",
-   "en": "",
-   "status": "todo",
+   "en": "*Pant, pant, pant*... How's that? Had enough?!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -308,8 +308,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0江戸を……江戸の町を/N滅ぼさせやしないぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "We won't let you... We won't let you destroy Edo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nカッコつけてないで早く！/N塔が崩れる前に逃げるよ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Quit posin' and hurry up! We gotta run before the tower comes down!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -330,8 +330,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nちょっと、おいてかないで～！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, don't leave me behiiind!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -341,8 +341,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N魔由羅よ！/Nこれが活人剣だ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mayura! This is the Life-Giving Sword...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -352,8 +352,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/N解らぬ、わらわには解らぬ。/N真壁殿、この決着は/N御前試合でつけようぞ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do not understand. I cannot understand it! Makabe-dono, we shall settle this at the Shogun's Tournament!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -363,8 +363,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N魔由羅……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mayura...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -374,8 +374,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N真壁さん、急いで！/N出口にまで火が回っちゃうわ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe-san, hurry! The fire's going to reach the exit!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -385,8 +385,8 @@
    "speaker": "修兵塾の門弟たち",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾の門弟たち＞#0/Nそこまでだな。/N江戸が滅ぶ前に、全員まとめて/Nあの世へ送ってくれるわ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "That is far enough. Before Edo falls, we will send every last one of you to the next world!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -396,8 +396,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあーん！　悔しいよ……/Nこんな終わり方ってあり？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Waaah! It's not fair... It can't end like this, can it?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -407,8 +407,8 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/N答えはＮＯです。/N終わりはしませんよ、/N小春さん。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The answer is \"no\". This is not the end, Koharu-san.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -418,8 +418,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nげっ、あのキザな口調は！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Ugh, I know that smarmy voice!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -429,8 +429,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nアルフレッド！/Nイチバンおいしいところを。/Nずるい、ずるいデス！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Alfred! You take the very best part for yourself. That is not fair, not fair!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -440,8 +440,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nサテラさん……？/Nどうしてここに？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Satella-san...? What are you doing here?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -451,8 +451,8 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N真壁、/Nワタシたちに知らせて/N正解でしたネ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It is a good thing you let us know, Makabe, yes?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -462,8 +462,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nむ……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mm...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -473,8 +473,8 @@
    "speaker": "グレッグ",
    "box": "dlg_frame",
    "jp": "#2＜グレッグ＞#0/Nともかく、/N君らが敵と戦っている間に、/N塔の基部を破壊した。/P",
-   "en": "",
-   "status": "todo",
+   "en": "At any rate, while you were fighting the enemy, we destroyed the base of the tower.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この塔はもう終わりだよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This tower is finished.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -495,8 +495,8 @@
    "speaker": "修兵塾の門弟たち",
    "box": "dlg_frame",
    "jp": "#2＜修兵塾の門弟たち＞#0/Nば、馬鹿な！？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Th-that's absurd!?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -506,8 +506,8 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N火も広がってる、ヤバイよ。/N早いとこ逃げなきゃ！/P",
-   "en": "",
-   "status": "todo",
+   "en": "The fire's spreadin' too. This is bad. We gotta get out of here, quick!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -517,8 +517,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N魔由羅！/N活人剣だ、これが……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mayura! The Life-Giving Sword... This is it...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -528,8 +528,8 @@
    "speaker": "魔由羅",
    "box": "dlg_frame",
    "jp": "#2＜魔由羅＞#0/N解らぬ、解らぬ。/N真壁殿、この決着は御前試合で/N必ずや……！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do not understand, I do not! Makabe-dono, at the Shogun's Tournament we shall surely settle this...!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -539,8 +539,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nやはり解りあえぬか……/P",
-   "en": "",
-   "status": "todo",
+   "en": "So we cannot understand each other after all...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -550,8 +550,8 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N真壁さん、早くうう！/Nもう出口にまで/N火が回っちゃう！/P",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe-san, hurryyy! The fire's already reaching the exit!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -561,8 +561,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/N修兵塾も脱出したようね……/Nでも、あんなに燃え上がって/N大丈夫かしら？/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems the Shuheijuku have escaped as well... But look how it is blazing. Will it be all right?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -572,8 +572,8 @@
    "speaker": "辰五郎",
    "box": "dlg_low",
    "jp": "#2＜辰五郎＞#0/N安心しな。/N他に燃え移る前に/N消しちまうからよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Don't you worry. We'll have it out before it spreads to anything else.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -583,8 +583,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nすみません、辰五郎さん。/Nめ組のみんなまで/N無茶に付き合わせちゃって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I'm sorry, Tatsugoro-san. We've dragged all of the Megumi into this crazy stunt.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -594,8 +594,8 @@
    "speaker": "辰五郎",
    "box": "dlg_low",
    "jp": "#2＜辰五郎＞#0/N他ならぬ新十郎さんの頼みだ。/Nしかも、お江戸の一大事と/N言われちゃあな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It was you that asked, Shinjuro-san. And when a man hears all Edo's in danger...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -605,8 +605,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0手伝わねえわけにはいかんさ。/Nそうだろ、新之助さん？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...well, we couldn't say no to that. Right, Shinnosuke-san?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -616,8 +616,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ、徳山様まで？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Even you, Tokuyama-sama?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -627,8 +627,8 @@
    "speaker": "徳山新之助",
    "box": "dlg_low",
    "jp": "#2＜徳山新之助＞#0/Nうむ。話は聞いた。/Nおそらく修兵塾は、御前試合で/N何か仕掛けてくるだろう。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Mm. I heard the whole story. The Shuheijuku will probably try something at the Shogun's Tournament.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -638,8 +638,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N結局、/N証拠は持ち帰れなかった/Nからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We never did get to bring back any proof, after all.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0あとは御前試合を待つしか/Nないのかな……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "So all we can do now is wait for the Shogun's Tournament, huh...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -660,8 +660,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nほんとう、/N惜しいところでしたわね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "We really were so close, weren't we?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -671,8 +671,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0何か持ってこられれば/Nよかったのですが火の回りが/N早くって。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I do wish we could have brought something back, but the fire spread so quickly.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -682,8 +682,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nって、いいながら、/Nその手に持っているのは/Nなんだい？/P",
-   "en": "",
-   "status": "todo",
+   "en": "So ya say, but what's that you've got in your hand?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -693,8 +693,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nこれは……/N「乾燥生首」ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is... a \"dried head\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -704,8 +704,8 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nこれは……/N「乾燥鬼の手」ですわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "This is... a \"dried oni's hand\".",
+   "status": "done",
    "notes": ""
   },
   {
@@ -715,8 +715,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0わたくしったら/N慌ててしまって……。/N何でこんな物を持ってきて/Nしまったんでしょう？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh my, I was in such a hurry... Whatever made me bring a thing like this?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -726,8 +726,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nわわわぁ、そんなへんなもん/N近づけないでくれよおっ。/Nしっしっ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Waaah! Don't bring that creepy thing near me! Shoo, shoo!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -737,8 +737,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/N御前試合か……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "The Shogun's Tournament...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -748,8 +748,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N魔由羅さんに/N活人剣を教えるためには/N相応しい舞台ですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It's the perfect stage for teaching Mayura-san about the Life-Giving Sword.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -759,8 +759,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/Nああ。/N活人剣とは何かを、新十郎殿が/N教えてくれたからな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes. For you taught me what the Life-Giving Sword is, Shinjuro-dono.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -770,8 +770,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nえ、僕が？/Nまさか。活人剣とは何かなんて/N知りませんよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh, I did? No way. I don't know what the Life-Giving Sword is.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -781,8 +781,8 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それならとっくに免許皆伝だ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "If I did, I'd have reached full mastery ages ago.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -792,8 +792,8 @@
    "speaker": "真壁重蔵",
    "box": "dlg_low",
    "jp": "#1＜真壁重蔵＞#0/Nふっ……それもそうだな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Heh... That is true.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -803,8 +803,8 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nひょっとして、今真壁さん……/N笑わなかった？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Hey, did Makabe-san just... smile?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nええ私にも、/Nそう見えましたわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yes, it looked that way to me, too.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -825,8 +825,8 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/N何があるかわからないね。/Nこりゃ、明日はヤリでも/N降るんじゃ……/P",
-   "en": "",
-   "status": "todo",
+   "en": "Well, you never know what you'll see next. It'll be rainin' spears tomorrow...",
+   "status": "done",
    "notes": ""
   }
  ]

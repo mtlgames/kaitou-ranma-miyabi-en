@@ -11,8 +11,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん、はい、薬です。/N具合はどうですか？/P",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino-san, here's your medicine. How are you feeling?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -22,8 +22,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nええ、だいぶ良くなったけれど/N熱がぬけなくて……。/Nまだ体がだるいのよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Much better, thank you, but the fever will not go down... My body still feels heavy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -33,8 +33,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N「風邪は万病の元」です。/Nゆっくり休んでくださいね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "\"A cold is the root of all illness,\" you know. Please get plenty of rest.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -44,8 +44,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0道場のほうは/N心配いりませんからね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "And don't worry about the dojo.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -55,8 +55,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nありがとう、新十郎さん。/N今の一言……、/Nとっても嬉しいわ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Thank you, Shinjuro-san. What you said just now... It makes me very happy.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -66,8 +66,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそうですか？　/N僕、そんな大したこと言ってな/Nいけど……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Really? I don't think I said anything all that special...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -77,8 +77,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nううん。病気の時って、/N心細くなって、余計な心配を/Nしてしまうでしょ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Oh, but you did. When one is ill, one feels forlorn and worries over needless things.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -88,8 +88,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0今みたいに励まされると、/Nすうっと気持ちが楽になるもの/Nなんですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "A word of encouragement like yours just now, and the heart feels ever so much lighter.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ、淑乃さんも？/N風邪で寝込むなんて滅多にない/Nから、気づかなかったなあ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? Even you, Yoshino-san? You're hardly ever in bed with a cold, so I never noticed.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -110,8 +110,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N……新十郎さん、「鬼の霍乱」/Nって言いたいんでしょ？/P",
-   "en": "",
-   "status": "todo",
+   "en": "...Shinjuro-san, you want to call this \"a demon's ague,\" do you not?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -121,8 +121,8 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/N・・・、/N「えっ、『鬼のカクラン』？」/N「（きっぱりと）違いますよ」&060",
-   "en": "",
-   "status": "todo",
+   "en": "... / \"Huh? 'A demon's ague'?\" / \"(Firmly) No, I don't\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -132,8 +132,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nえっ、『鬼のカクラン』？/Nですか。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Huh? 'A demon's ague'?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -143,8 +143,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N困った道場主さんね……。/Nそのくらい、/N知っててくださいな。/P",
-   "en": "",
-   "status": "todo",
+   "en": "What a troublesome dojo master... You really ought to know that much.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0「鬼の霍乱」というのは……/Nふだん丈夫な人が、病気になる/Nことのたとえですよ。/P",
-   "en": "",
-   "status": "todo",
+   "en": "\"A demon's ague\" is what people say when someone who is always robust falls ill.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -165,8 +165,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nし、知らなかった！/P",
-   "en": "",
-   "status": "todo",
+   "en": "I-I didn't know that!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -176,8 +176,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nやっぱり私がいないと……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "You really cannot do without me, can you...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -187,8 +187,8 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0お薬をいただいて、/N早く治さないといけないみたい/Nですね。/P",
-   "en": "",
-   "status": "todo",
+   "en": "It seems I had better take my medicine and get well soon.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -198,8 +198,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはあ、すみません。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Right... Sorry.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -209,8 +209,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N僕は、淑乃さんは病気で心細く/Nなったりしないと思ってて。/Nだけど、やっぱり……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "I thought you weren't the type to feel forlorn when you're sick, Yoshino-san. But after all...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -220,8 +220,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nやっぱり……なんなんです？/P",
-   "en": "",
-   "status": "todo",
+   "en": "After all... what?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -231,8 +231,8 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやっぱり、/N淑乃さんも女の子なんだな、/Nなんて思っちゃって……/P",
-   "en": "",
-   "status": "todo",
+   "en": "After all, you're a girl too, Yoshino-san. That's what I caught myself thinking...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -242,8 +242,8 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん……。/P",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro-san...",
+   "status": "done",
    "notes": ""
   }
  ]
