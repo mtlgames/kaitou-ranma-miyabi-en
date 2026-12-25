@@ -5,7 +5,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py`        -> build/kaitou_ranma_miyabi_en.cue (checks the dump against `rom.sha1` first; `--marker`: every string shows its id, build/marker.cue; `--set ID=TEXT`; `--verify`: identity)
 - Boxes:    `python -X utf8 tools/check_phase5.py` (marker build, width gate, every text box proven in the emulator; `tools/box_shots.py GROUP` for one)
-- Check:    `python -X utf8 tools/check.py`  (rom hash + tests + lint; the pre-commit hook runs this)
+- Check:    `python -X utf8 tools/check.py`  (rom hash + tests + lint; the pre-commit hook runs this); the finished build: `python -X utf8 tools/check_phase7.py`
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kaitou_ranma_miyabi_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (before the first build: same on `"rom/Kaitou Ranma Miyabi (Japan).cue"`)
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kaitou_ranma_miyabi_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 4400 --sheet` (scenes: `tools/debug/scenes.tsv` or `script_<n>`; never ask the user to play to a scene)
 - Strings:  `python -X utf8 tools/debug/view.py scn:N[:K] | raw:FILE@OFF ...` (shows them in the game's dialogue box; `--rom`/`--tree` for a build)

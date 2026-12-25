@@ -55,7 +55,7 @@
    "speaker": "大河内千尋",
    "box": "dlg_frame",
    "jp": "#2＜大河内千尋＞#0/Nなにやら、怪しげな建物を/N四谷界隈に建設中です。/P",
-   "en": "They're putting up some kind of shady building over in Yotsuya.",
+   "en": "They're putting up some kind of suspicious building over in Yotsuya.",
    "status": "done",
    "notes": ""
   },
@@ -66,7 +66,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0道場でもなく、城でもなく、/Nまったく謎です。そこに/N怪しげな物を持ち込んでいる/Nのも確認済みです。/P",
-   "en": "It's no dojo and it's no castle. A total mystery. We've also confirmed they're carrying shady goods into it.",
+   "en": "It's no dojo and it's no castle. A total mystery. We've also confirmed they're carrying suspicious items into it.",
    "status": "done",
    "notes": ""
   },
@@ -77,7 +77,7 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N怪しいもの？/N爆薬や大砲のたぐいか？/P",
-   "en": "Shady goods? Explosives, cannon, that sort of thing?",
+   "en": "Suspicious items? Explosives, cannon, that sort of thing?",
    "status": "done",
    "notes": ""
   },
@@ -110,7 +110,7 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/Nなるほどな、怪しいことは/N怪しいが……/N接点にはならないな。/P",
-   "en": "I see. Shady it certainly is... but it doesn't give us our link.",
+   "en": "I see. Suspicious it certainly is... but it doesn't give us our link.",
    "status": "done",
    "notes": ""
   },

@@ -1573,7 +1573,7 @@
    "speaker": "",
    "box": "choice_scene_menu",
    "jp": "#0麗琳「思い出のできごと」/Nカルチャーショック/N射的は素敵/Nホームシック/Nシンデレラ麗琳/N満願全席/N美人番付　麗琳/N麗琳告白/N戻る",
-   "en": "Reirin: Memories / Culture Shock / Fun at the Shooting Gallery / Homesick / Cinderella Reirin / The Manchu-Han Feast / Beauty Contest Winner Reirin / Reirin's Confession / Back",
+   "en": "Reirin: Memories / Culture Shock / Fun at the Shooting Gallery / Homesick / Cinderella Reirin / The Manchu-Han Feast / Beauty Contest: Reirin Wins / Reirin's Confession / Back",
    "status": "done",
    "notes": ""
   },
@@ -1639,7 +1639,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0美人番付　麗琳/P",
-   "en": "Beauty Contest Winner Reirin",
+   "en": "Beauty Contest: Reirin Wins",
    "status": "done",
    "notes": ""
   },

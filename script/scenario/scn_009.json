@@ -440,7 +440,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nそれって、ひょっとして/Nあたしのこといってるの？/P",
-   "en": "Do you mean me, by any chance?",
+   "en": "Hey, you don't mean me, do you?",
    "status": "done",
    "notes": ""
   },
@@ -660,7 +660,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N別に、何でもありませんわ。/N修兵塾……。/N覚えがありませんわ。/P",
-   "en": "It's nothing. The Shuheijuku... No, the name means nothing to me.",
+   "en": "It is nothing. The Shuheijuku... No, the name means nothing to me.",
    "status": "done",
    "notes": ""
   },

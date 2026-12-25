@@ -11,7 +11,7 @@
    "speaker": "アルフレッド",
    "box": "dlg_frame",
    "jp": "#2＜アルフレッド＞#0/Nやあ新十郎くん。ミス小春は/Nどちらかな？/P",
-   "en": "Good evening, Shinjuro-kun. And where might Miss Koharu be?",
+   "en": "Ah, Shinjuro-kun. And where might Miss Koharu be?",
    "status": "done",
    "notes": ""
   },
@@ -253,7 +253,7 @@
    "speaker": "アルフレッド",
    "box": "dlg_low",
    "jp": "#2＜アルフレッド＞#0/Nいやはや、お熱い。/Nどうやら、私の入りこむ余地は/Nなさそうですな。/P",
-   "en": "My, my, such warmth. It would appear there is no room here for me to squeeze in.",
+   "en": "My, my, what a cozy pair. It would appear there is no room here for me to squeeze in.",
    "status": "done",
    "notes": ""
   },

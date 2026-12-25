@@ -1931,7 +1931,7 @@
    "speaker": "楯岡新十郎",
    "box": "dojo_dialogue",
    "jp": "#3＜楯岡新十郎＞#0/Nなんか調子がでないなぁ。/Nあっ、淑乃さんが怖い目で/N僕を見ている。/P",
-   "en": "I'm just not feeling it today. Uh-oh, Yoshino-san is giving me a scary look.",
+   "en": "I just can't get going today. Uh-oh, Yoshino-san is giving me a scary look.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -2141,7 +2141,7 @@
    "speaker": "楯岡新十郎",
    "box": "dojo_dialogue",
    "jp": "#3＜楯岡新十郎＞#0/N淑乃さん。/N今日は特訓を行って、気を引き/N締めませんか？/P",
-   "en": "Yoshino-san. How about some special training today, to sharpen ourselves up?",
+   "en": "Yoshino-san. How about some special training today, to sharpen our focus?",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -3023,7 +3023,7 @@
    "speaker": "楯岡新十郎",
    "box": "dojo_dialogue",
    "jp": "#3＜楯岡新十郎＞#0/Nはい。わかりました。P",
-   "en": "Yes. I'll do that.",
+   "en": "Yes, understood.",
    "status": "done",
    "notes": "",
    "pad": 3

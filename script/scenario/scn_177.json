@@ -110,7 +110,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nあのときは、十五夜のお月様が/N美しいというより、頼もしく/N見えましたね。/P",
-   "en": "That night, the harvest moon didn't look beautiful so much as reassuring, did it?",
+   "en": "That night, the harvest moon looked more reassuring than beautiful, didn't it?",
    "status": "done",
    "notes": ""
   },
@@ -308,7 +308,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0けれど、あなたは知らないうち/Nに私を真正面から見ていた/Nのね。近すぎて気づかなかった/Nのは私のほうだわ。/P",
-   "en": "But before I knew it, you had been looking at me straight on. The one who was too close to notice was me.",
+   "en": "But without my knowing it, you had been looking straight at me. The one who was too close to notice was me.",
    "status": "done",
    "notes": ""
   },

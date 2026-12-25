@@ -33,7 +33,7 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜琴原淑乃＞/Nわかりました。/P",
-   "en": "Understood.",
+   "en": "Very well.",
    "status": "done",
    "notes": ""
   },
@@ -165,7 +165,7 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜小石川紗奈＞/Nいけません、/N新十郎さまの邪魔は/Nさせませんわ。/P",
-   "en": "Oh, no. I can't let you get in Shinjuro-sama's way.",
+   "en": "I'm afraid not. I cannot let you get in Shinjuro-sama's way.",
    "status": "done",
    "notes": ""
   },
@@ -198,7 +198,7 @@
    "speaker": "",
    "box": "dlg_right",
    "jp": "＜花房美憐＞/Nおう、やってやるぜ。/P",
-   "en": "Yeah, I'm on it.",
+   "en": "Yeah, I'll take 'em on.",
    "status": "done",
    "notes": ""
   },

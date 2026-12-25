@@ -605,7 +605,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "だからこそ、僕は君にひかれる/Nものを感じたんだ。/P",
-   "en": "That must be why I felt there was something about you.",
+   "en": "That must be why I felt drawn to you.",
    "status": "done",
    "notes": ""
   },
@@ -726,7 +726,7 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nほほほほ。/Nこの塔によって我が力は/N数段上がっておるのよ。/P",
-   "en": "Oh ho ho ho. This tower has raised my power by several degrees.",
+   "en": "Oh ho ho ho! This tower has raised my power many times over.",
    "status": "done",
    "notes": ""
   },
@@ -814,7 +814,7 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nほほほほ。/Nこの塔によって我が力は/N数段上がっておるのよ。/P",
-   "en": "Oh ho ho ho. This tower has raised my power by several degrees.",
+   "en": "Oh ho ho ho! This tower has raised my power many times over.",
    "status": "done",
    "notes": ""
   },
@@ -902,7 +902,7 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nほほほほ。/Nこの塔によって我が力は/N数段上がっておるのよ。/P",
-   "en": "Oh ho ho ho. This tower has raised my power by several degrees.",
+   "en": "Oh ho ho ho! This tower has raised my power many times over.",
    "status": "done",
    "notes": ""
   },
@@ -990,7 +990,7 @@
    "speaker": "魔由羅",
    "box": "dlg_start",
    "jp": "#2＜魔由羅＞#0/Nほほほほ。/Nこの塔によって我が力は/N数段上がっておるのよ。/P",
-   "en": "Oh ho ho ho. This tower has raised my power by several degrees.",
+   "en": "Oh ho ho ho! This tower has raised my power many times over.",
    "status": "done",
    "notes": ""
   },
@@ -1100,7 +1100,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "活人の剣などでは/Nかないはしない。/P",
-   "en": "No sword of life could ever match it.",
+   "en": "The Life-Giving Sword could never match it.",
    "status": "done",
    "notes": ""
   },
@@ -1210,7 +1210,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "女を守れなかった/Nおのれの弱さを憎むんだ！/P",
-   "en": "Hate your own weakness, that couldn't protect her!",
+   "en": "Hate the weakness that kept you from protecting her!",
    "status": "done",
    "notes": ""
   },
@@ -1353,7 +1353,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "僕が剣を振るうのは、/N人々を守るためだ。/P",
-   "en": "I swing my sword to protect people.",
+   "en": "I wield my sword to protect people.",
    "status": "done",
    "notes": ""
   },
@@ -1430,7 +1430,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "活人の剣などでは/Nかないはしない。/P",
-   "en": "No sword of life could ever match it.",
+   "en": "The Life-Giving Sword could never match it.",
    "status": "done",
    "notes": ""
   },
@@ -1540,7 +1540,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "女を守れなかった/Nおのれの弱さを憎むんだ！/P",
-   "en": "Hate your own weakness, that couldn't protect her!",
+   "en": "Hate the weakness that kept you from protecting her!",
    "status": "done",
    "notes": ""
   },
@@ -1617,7 +1617,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "新十郎の剣は、/Nさっきまで聖気を放ってたわ。/Nそれが今、輝きを/N失っている。/P",
-   "en": "Your sword was giving off a holy aura until just now, Shinjuro. But now it's lost its shine.",
+   "en": "Your sword was giving off a holy aura until just now, Shinjuro. But now it's lost its light.",
    "status": "done",
    "notes": ""
   },
@@ -1683,7 +1683,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "僕が剣を振るうのは、/N人々を守るためだ。/P",
-   "en": "I swing my sword to protect people.",
+   "en": "I wield my sword to protect people.",
    "status": "done",
    "notes": ""
   },
@@ -1760,7 +1760,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "活人の剣などでは/Nかないはしない。/P",
-   "en": "No sword of life could ever match it.",
+   "en": "The Life-Giving Sword could never match it.",
    "status": "done",
    "notes": ""
   },
@@ -1870,7 +1870,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "女を守れなかった/Nおのれの弱さを憎むんだ！/P",
-   "en": "Hate your own weakness, that couldn't protect her!",
+   "en": "Hate the weakness that kept you from protecting her!",
    "status": "done",
    "notes": ""
   },
@@ -2035,7 +2035,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "僕が剣を振るうのは、/N人々を守るためだ。/P",
-   "en": "I swing my sword to protect people.",
+   "en": "I wield my sword to protect people.",
    "status": "done",
    "notes": ""
   },
@@ -2112,7 +2112,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "活人の剣などでは/Nかないはしない。/P",
-   "en": "No sword of life could ever match it.",
+   "en": "The Life-Giving Sword could never match it.",
    "status": "done",
    "notes": ""
   },
@@ -2222,7 +2222,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "女を守れなかった/Nおのれの弱さを憎むんだ！/P",
-   "en": "Hate your own weakness, that couldn't protect her!",
+   "en": "Hate the weakness that kept you from protecting her!",
    "status": "done",
    "notes": ""
   },
@@ -2376,7 +2376,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "僕が剣を振るうのは、/N人々を守るためだ。/P",
-   "en": "I swing my sword to protect people.",
+   "en": "I wield my sword to protect people.",
    "status": "done",
    "notes": ""
   },
@@ -2519,7 +2519,7 @@
    "speaker": "サテラ",
    "box": "dlg_start",
    "jp": "#2＜サテラ＞#0/Nザコのミナサーン、/Nかかって来なさーい。/N西洋剣術がお相手しまーす！/P",
-   "en": "Small fry, everyooone, come and get us! Western swordsmanship will be your opponent!",
+   "en": "All you small fryyy, come and get us! Western swordsmanship will take you ooon!",
    "status": "done",
    "notes": ""
   },
@@ -2640,7 +2640,7 @@
    "speaker": "サテラ",
    "box": "dlg_start",
    "jp": "#2＜サテラ＞#0/Nザコのミナサーン、/Nかかって来なさーい。/N西洋剣術がお相手しまーす！/P",
-   "en": "Small fry, everyooone, come and get us! Western swordsmanship will be your opponent!",
+   "en": "All you small fryyy, come and get us! Western swordsmanship will take you ooon!",
    "status": "done",
    "notes": ""
   },
@@ -2761,7 +2761,7 @@
    "speaker": "サテラ",
    "box": "dlg_start",
    "jp": "#2＜サテラ＞#0/Nザコのミナサーン、/Nかかって来なさーい。/N西洋剣術がお相手しまーす！/P",
-   "en": "Small fry, everyooone, come and get us! Western swordsmanship will be your opponent!",
+   "en": "All you small fryyy, come and get us! Western swordsmanship will take you ooon!",
    "status": "done",
    "notes": ""
   },
@@ -2882,7 +2882,7 @@
    "speaker": "サテラ",
    "box": "dlg_start",
    "jp": "#2＜サテラ＞#0/Nザコのミナサーン、/Nかかって来なさーい。/N西洋剣術がお相手しまーす！/P",
-   "en": "Small fry, everyooone, come and get us! Western swordsmanship will be your opponent!",
+   "en": "All you small fryyy, come and get us! Western swordsmanship will take you ooon!",
    "status": "done",
    "notes": ""
   }

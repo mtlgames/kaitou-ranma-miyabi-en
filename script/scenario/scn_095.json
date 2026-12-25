@@ -385,7 +385,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nどうしちゃったの、新十郎。/P",
-   "en": "What's wrong with you, Shinjuro?",
+   "en": "What's happened to you, Shinjuro?",
    "status": "done",
    "notes": ""
   },
@@ -440,7 +440,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0なんか、心細くなってきたぞ。/Nまさか本当に……。/P",
-   "en": "I'm starting to feel kind of lonely. Don't tell me I really am...",
+   "en": "I'm starting to get kind of uneasy. Don't tell me I really am...",
    "status": "done",
    "notes": ""
   },
@@ -528,7 +528,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0つまり君の父上は、/N彼女にとって父の仇。/N君はその仇の息子なんだよ。/P",
-   "en": "In other words, your father is the man who killed hers. And you are that enemy's son.",
+   "en": "In other words, your father is the enemy who killed hers. And you are that enemy's son.",
    "status": "done",
    "notes": ""
   },
@@ -539,7 +539,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0しかし一方で、/N鉄舟斎は親を亡くした彼女を/N影ながら援助してくれた/N恩人でもあったみたいだね。/P",
-   "en": "And yet it seems Tesshusai was also her benefactor. He helped her from the shadows after she lost her father.",
+   "en": "And yet it seems Tesshusai was also her benefactor. He quietly helped her after she lost her father.",
    "status": "done",
    "notes": ""
   },

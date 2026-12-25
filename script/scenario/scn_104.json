@@ -891,7 +891,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N本当に殺人剣で僕を殺す気なら/N手のうちを明かすはずはない。/N君の心は揺れているんだ。/P",
-   "en": "If you truly meant to kill me with the Death-Dealing Sword, you'd never show your hand. You're wavering.",
+   "en": "If you truly meant to kill me with the Death-Dealing Sword, you'd never show your hand. Your heart is wavering.",
    "status": "done",
    "notes": ""
   },
@@ -902,7 +902,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "君こそ、殺人剣を捨てろ。/N信長の亡霊なんかに心を/N乗っ取られるな！/P",
-   "en": "You're the one who should cast off the Death-Dealing Sword. Don't let a ghost like Nobunaga take over your heart!",
+   "en": "You're the one who should cast off the Death-Dealing Sword. Don't let Nobunaga's ghost take over your heart!",
    "status": "done",
    "notes": ""
   },
@@ -1034,7 +1034,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N本当に殺人剣で僕を殺す気なら/N手のうちを明かすはずはない。/N君の心は揺れているんだ。/P",
-   "en": "If you truly meant to kill me with the Death-Dealing Sword, you'd never show your hand. You're wavering.",
+   "en": "If you truly meant to kill me with the Death-Dealing Sword, you'd never show your hand. Your heart is wavering.",
    "status": "done",
    "notes": ""
   },
@@ -1155,7 +1155,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "魔由羅は、この江戸城を/N吹き飛ばすために、/Nそこで爆薬をしかけている/Nはずだ。/P",
-   "en": "Mayura should be setting explosives there, to blow up Edo Castle.",
+   "en": "Mayura must be setting explosives there, to blow up Edo Castle.",
    "status": "done",
    "notes": ""
   },
@@ -1342,7 +1342,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "結局、この事件は表沙汰になる/Nことなく終わった。/P",
-   "en": "In the end, the whole affair was over without ever coming to light.",
+   "en": "And so the whole affair ended without ever coming to light.",
    "status": "done",
    "notes": ""
   },
@@ -1375,7 +1375,7 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/Nふははは。今こそ俺は目覚めた。/N最強の魔剣と殺人剣の前には、/N何者も生き残れぬ。/P",
-   "en": "Fuhahaha. Now I have awakened. Before the mightiest demon sword and the Death-Dealing Sword, no one survives.",
+   "en": "Bwahahaha! Now I have awakened. Before the mightiest demon sword and the Death-Dealing Sword, no one survives.",
    "status": "done",
    "notes": ""
   },
@@ -1386,7 +1386,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "安心して成仏するがいい。/N日本は俺が立て直してやる。/P",
-   "en": "You may rest in peace. I'll rebuild Japan myself.",
+   "en": "You may rest in peace. I will rebuild Japan myself.",
    "status": "done",
    "notes": ""
   },
@@ -1397,7 +1397,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0ほんの数万人も殺せば、/Nみな俺に従い、/Nまともな国になるだろうよ。/P",
-   "en": "Kill a few tens of thousands, and they'll all obey me. It'll be a proper country then.",
+   "en": "Kill a few tens of thousands, and they will all obey me. It will be a proper country then.",
    "status": "done",
    "notes": ""
   },
@@ -1408,7 +1408,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "長島の一向宗虐殺の時に/N比べたら、楽なものだ。/P",
-   "en": "Compared with the slaughter of the Ikko sect at Nagashima, it'll be easy.",
+   "en": "Compared with the slaughter of the Ikko sect at Nagashima, it will be easy.",
    "status": "done",
    "notes": ""
   },
@@ -1441,7 +1441,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "神でも仏でも誰でもいい。/N頼む。やり直させてくれ。/Nもう一度、僕に機会を……/P",
-   "en": "God, Buddha, anyone at all. Please. Let me do it over. Give me one more chance...",
+   "en": "Any god, any Buddha, anyone at all. Please. Let me do it over. Give me one more chance...",
    "status": "done",
    "notes": ""
   },

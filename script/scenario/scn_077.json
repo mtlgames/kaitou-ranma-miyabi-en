@@ -385,7 +385,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうですね……。優勝したのは/N修兵塾……。/P",
-   "en": "Yes... The champions are the Shuheijuku, after all...",
+   "en": "Yes... It was the Shuheijuku that won, after all...",
    "status": "done",
    "notes": ""
   },
@@ -847,7 +847,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nははっ。/N来い、炎羅！/N僕が相手だ！/P",
-   "en": "Yes, sir! Come on, Enra! I'm your opponent!",
+   "en": "Yes, Your Highness! Come on, Enra! I'm your opponent!",
    "status": "done",
    "notes": ""
   },
@@ -1166,7 +1166,7 @@
    "speaker": "大河内雪芽",
    "box": "dlg_low",
    "jp": "#2＜大河内雪芽＞#0/N……上様、魔剣「巳鎚」を/N奪われてしまいました。/N申し訳ありません。/P",
-   "en": "...Your Highness, the demon sword Mizuchi has been taken. We are so sorry.",
+   "en": "...Your Highness, the demon sword Mizuchi has been taken. We beg your forgiveness.",
    "status": "done",
    "notes": ""
   },
@@ -1276,7 +1276,7 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nいいや。すべては僕も承知して/Nいることだ。/P",
-   "en": "No. I knew about everything.",
+   "en": "No. All of this was done with my knowledge and consent.",
    "status": "done",
    "notes": ""
   },
@@ -1408,7 +1408,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "命をかけて守る価値など/Nどこにもありはしない。/P",
-   "en": "Nothing there is worth staking your life to protect.",
+   "en": "There's nothing in him worth staking your life to protect.",
    "status": "done",
    "notes": ""
   },
@@ -2112,7 +2112,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0幕府の兵など恐ろしくはない。/N恐るべきは、君の剣だ。/Nよかろう。今日のところは君に/N免じて、引き下がるとしよう。/P",
-   "en": "The shogunate's troops don't frighten me. Your sword does. Very well. For your sake, I'll withdraw for today.",
+   "en": "The shogunate's troops don't frighten me. Your sword does. Very well. Out of respect for you, I'll withdraw for today.",
    "status": "done",
    "notes": ""
   },
@@ -2354,7 +2354,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0重要なのは、この剣は活人剣の/N使い手でなければ使いこなせぬ/Nということだ。/P",
-   "en": "What matters is that only one who wields the Life-Giving Sword can master it.",
+   "en": "What matters is that only a wielder of the Life-Giving Sword can master it.",
    "status": "done",
    "notes": ""
   },
@@ -2398,7 +2398,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0当時、祖国を守ろうとしたある/N無名の中国の若者が、魔剣と/N聖剣の秘密を知り、聖剣を手に/N入れて活人剣を学んだ。/P",
-   "en": "There, a nameless youth defending his homeland learned of the demon sword and the holy sword, won the holy one and studied the Life-Giving Sword.",
+   "en": "There, a nameless youth defending his homeland learned the secret of the demon sword and the holy sword, obtained the holy one and studied the Life-Giving Sword.",
    "status": "done",
    "notes": ""
   },
@@ -2475,7 +2475,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0活人剣を極めたおまえならば、/N聖剣「光輪」を使いこなせる/Nはず……ごほっ、ごほっ。/P",
-   "en": "You've mastered the Life-Giving Sword. The holy sword Korin should obey you... *Cough, cough*!",
+   "en": "Now that you've mastered the Life-Giving Sword, you should be able to wield the holy sword Korin... *Cough, cough*.",
    "status": "done",
    "notes": ""
   },
@@ -2640,7 +2640,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nしかたがない。/N僕は僕でできるだけのことを/Nするまでだ。/P",
-   "en": "It can't be helped. I'll just do everything I can.",
+   "en": "There's nothing we can do about that. I'll just do everything I can.",
    "status": "done",
    "notes": ""
   },
@@ -2695,7 +2695,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N殺人剣か……活人剣が負ける/Nわけにはいかないな。断じて。/P",
-   "en": "The Death-Dealing Sword, huh... The Life-Giving Sword can't lose to it. It just can't.",
+   "en": "The Death-Dealing Sword, huh... I can't let the Life-Giving Sword lose to it. Not ever.",
    "status": "done",
    "notes": ""
   }

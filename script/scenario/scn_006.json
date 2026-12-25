@@ -44,7 +44,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0雪芽さん、こちらの方たちに/Nお団子とお茶を下さい。/P",
-   "en": "Fuyume-san, dumplings and tea for these people, please.",
+   "en": "Fuyume-san, dumplings and tea for our guests, please.",
    "status": "done",
    "notes": ""
   },
@@ -88,7 +88,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0雪芽さんこんにちわー、/Nこちらの方たちにお団子と/Nお茶を下さい。/P",
-   "en": "Hello there, Fuyume-san! Dumplings and tea for these people, please.",
+   "en": "Hello there, Fuyume-san! Dumplings and tea for our guests, please.",
    "status": "done",
    "notes": ""
   },
@@ -143,7 +143,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0雪芽さんこんにちわー、/Nこちらの方たちにお団子と/Nお茶を下さい。/P",
-   "en": "Hello there, Fuyume-san! Dumplings and tea for these people, please.",
+   "en": "Hello there, Fuyume-san! Dumplings and tea for our guests, please.",
    "status": "done",
    "notes": ""
   },
@@ -176,7 +176,7 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/Nおいしいデス。/Nさあ、みんなも食べるデス。/P",
-   "en": "It is delicious! Come, everyone, you must eat too!",
+   "en": "They are delicious! Come, everyone, you must eat too!",
    "status": "done",
    "notes": ""
   },

@@ -132,7 +132,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nわかってないわね、/N心の傷が癒えてからよ。/N稽古は来週から。/P",
-   "en": "You just don't get it, do you? That's for after my broken heart heals. Practice starts next week.",
+   "en": "You just don't get it, do you? That's for after my wounded heart heals. Practice starts next week.",
    "status": "done",
    "notes": ""
   },
@@ -385,7 +385,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "もう、誰があんないるか/Nいないかわからない人に/N票を入れたのかしら？/P",
-   "en": "Honestly, who'd vote for somebody when you can't even tell if she's there or not?",
+   "en": "Honestly, who'd vote for somebody when you can't even tell if she exists?",
    "status": "done",
    "notes": ""
   },
@@ -572,7 +572,7 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nいやあ、残念！/N最後の最後で力及ばなかった。/P",
-   "en": "Ah, what a pity! At the very, very end, my strength fell short!",
+   "en": "Ah, what a pity! At the very last moment, my strength fell short!",
    "status": "done",
    "notes": ""
   },

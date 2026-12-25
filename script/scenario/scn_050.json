@@ -418,7 +418,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nげっ、あのキザな口調は！？/P",
-   "en": "Ugh, I know that smarmy voice!?",
+   "en": "Ugh, that smarmy way of talking... It can't be!?",
    "status": "done",
    "notes": ""
   },
@@ -429,7 +429,7 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nアルフレッド！/Nイチバンおいしいところを。/Nずるい、ずるいデス！/P",
-   "en": "Alfred! You take the very best part for yourself. That is not fair, not fair!",
+   "en": "Alfred! You took the very best part for yourself! That is not fair, not fair!",
    "status": "done",
    "notes": ""
   },
@@ -517,7 +517,7 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/N魔由羅！/N活人剣だ、これが……。/P",
-   "en": "Mayura! The Life-Giving Sword... This is it...",
+   "en": "Mayura! This... this is the Life-Giving Sword...",
    "status": "done",
    "notes": ""
   },
@@ -550,7 +550,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/N真壁さん、早くうう！/Nもう出口にまで/N火が回っちゃう！/P",
-   "en": "Makabe-san, hurryyy! The fire's already reaching the exit!",
+   "en": "Makabe-san, hurryyy! The fire's about to reach the exit!",
    "status": "done",
    "notes": ""
   },

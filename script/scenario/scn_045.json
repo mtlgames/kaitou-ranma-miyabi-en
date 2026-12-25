@@ -275,7 +275,7 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/N盗賊団を追っていたのヨ。/N我々も江戸の平和のために/Nお手伝いしたいデス。/P",
-   "en": "We were chasing the thieves. We too want to help keep the peace of Edo, yes?",
+   "en": "We were chasing the thieves. We too want to help keep the peace of Edo!",
    "status": "done",
    "notes": ""
   },
@@ -528,7 +528,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nサテラさん、やけに熱心だな。/P",
-   "en": "Satella-san sure is worked up about this.",
+   "en": "Satella-san sure is keen on this.",
    "status": "done",
    "notes": ""
   },
@@ -550,7 +550,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0信長公は大陸で聖剣に破れ、/N日本に帰国した武将たちが/N魔剣を日本に持ち帰ったと、/N書かれていますわね。/P",
-   "en": "Lord Nobunaga fell to the holy sword on the continent, and his generals brought the demon sword to Japan, it says.",
+   "en": "Lord Nobunaga fell to the holy sword on the continent, and his generals brought the demon sword back to Japan, it says.",
    "status": "done",
    "notes": ""
   },

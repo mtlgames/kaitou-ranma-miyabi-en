@@ -44,7 +44,7 @@
    "speaker": "ちんぴら",
    "box": "dlg_frame",
    "jp": "#2＜ちんぴら＞#0/Nふざけるなよ、この……/P",
-   "en": "Quit foolin' around, you little...",
+   "en": "Quit playin' games with me, you little...",
    "status": "done",
    "notes": ""
   },
@@ -55,7 +55,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nやめないか！　ふざけているの/Nはあなたでしょう！/P",
-   "en": "Stop that! You're the one who's fooling around!",
+   "en": "Stop that! You're the one playing games here!",
    "status": "done",
    "notes": ""
   },
@@ -154,7 +154,7 @@
    "speaker": "謎の男",
    "box": "dlg_frame",
    "jp": "#2＜謎の男＞#0/Nどうりで強いはずだ。あの鉄舟/N斎先生の門下生なんだね。/P",
-   "en": "No wonder you're strong. So you're a pupil of the great Tesshusai-sensei.",
+   "en": "No wonder you're strong. So you're a student of the great Tesshusai-sensei.",
    "status": "done",
    "notes": ""
   },
@@ -352,7 +352,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんだかおいしいところを持っ/Nてかれたって感じだな。/P",
-   "en": "I kind of feel like he stole the best part.",
+   "en": "I kind of feel like he stole the show.",
    "status": "done",
    "notes": ""
   },
@@ -418,7 +418,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N楯岡道場。僕は前の道場主鉄舟/N斎の子で、新十郎。/P",
-   "en": "The Tateoka Dojo. I'm Shinjuro, the son of Tesshusai, the last master.",
+   "en": "The Tateoka Dojo. I'm Shinjuro, the son of Tesshusai, the previous master.",
    "status": "done",
    "notes": ""
   },
@@ -473,7 +473,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N感じのいい人だったな。/P",
-   "en": "What a nice person.",
+   "en": "He seemed like a really nice person.",
    "status": "done",
    "notes": ""
   },

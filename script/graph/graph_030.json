@@ -466,7 +466,7 @@
    "speaker": "小石川紗奈",
    "box": "dojo_dialogue",
    "jp": "#1＜小石川紗奈＞#0/N新十郎様……。/Nもっと漢字を覚えて下さい。/Nお話になりませんわ。/P",
-   "en": "Shinjuro-sama... Please learn more characters. This simply will not do.",
+   "en": "Shinjuro-sama... Please learn more kanji. This simply will not do.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -592,7 +592,7 @@
    "speaker": "小石川紗奈",
    "box": "dojo_dialogue",
    "jp": "#1＜小石川紗奈＞#0/N今日は一度、家に戻らなければ/Nなりませんので、これで失礼/Nさせていただきます。/P",
-   "en": "I am afraid I must return home today, so if you will excuse me.",
+   "en": "I am afraid I must go home for a while today, so please excuse me.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1236,7 +1236,7 @@
    "speaker": "小石川紗奈",
    "box": "dojo_dialogue",
    "jp": "#1＜小石川紗奈＞#0/N負けてしまいましたね。/Nでは、今の戦いを振り返って/Nみましょう。/P",
-   "en": "You lost, I'm afraid. Now then, let us look back over that fight.",
+   "en": "You lost, I am afraid. Now then, let us look back over that fight.",
    "status": "done",
    "notes": "",
    "pad": 2

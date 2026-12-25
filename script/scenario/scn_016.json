@@ -396,7 +396,7 @@
    "speaker": "謎の大男",
    "box": "dlg_frame",
    "jp": "#1＜謎の大男＞#0/Nちがうちがう、/N拙者は未遂だっ！！/P",
-   "en": "No, no! I only attempted it!!",
+   "en": "No, no! Mine was a mere attempt!!",
    "status": "done",
    "notes": ""
   },
@@ -418,7 +418,7 @@
    "speaker": "謎の大男",
    "box": "dlg_frame",
    "jp": "#1＜謎の大男＞#0/N拙者の他にここに住み着いてる/N奴らがいるって事だな。/P",
-   "en": "It means that someone other than me has settled in here.",
+   "en": "It means there are others besides me who have settled in here.",
    "status": "done",
    "notes": ""
   },
@@ -484,7 +484,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、怪しい……。/Nどうしようといっても、/Nこれは依頼だからな。/P",
-   "en": "They sure look suspicious... But whatever I'd like to do, a job's a job.",
+   "en": "They sure look suspicious... You ask what I'll do, but a job's a job.",
    "status": "done",
    "notes": ""
   },
@@ -583,7 +583,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんな、僕はそんなつもりは。/P",
-   "en": "But I never meant to...",
+   "en": "But I didn't mean any harm...",
    "status": "done",
    "notes": ""
   },
@@ -737,7 +737,7 @@
    "speaker": "怪しい人影",
    "box": "dlg_frame",
    "jp": "#2＜怪しい人影＞#0/Nく、まだ仲間がいたのか！/P",
-   "en": "Ngh, there was another of them!",
+   "en": "Ngh, so there was another of them!",
    "status": "done",
    "notes": ""
   },
@@ -858,7 +858,7 @@
    "speaker": "謎の大男",
    "box": "dlg_frame",
    "jp": "#1＜謎の大男＞#0/Nそういうことだ。/N拙者はもう一度、やっても/Nいいんだがな。/P",
-   "en": "That's how it is. I don't mind having another go, you know.",
+   "en": "Just so. I would not mind going another round, myself.",
    "status": "done",
    "notes": ""
   },
@@ -935,7 +935,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nしまった、まだこの人が/Nいたんだった。/P",
-   "en": "Oh no, I forgot this one was still here.",
+   "en": "Oh no, I forgot he was still here.",
    "status": "done",
    "notes": ""
   },

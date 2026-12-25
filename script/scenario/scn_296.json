@@ -66,7 +66,7 @@
    "speaker": "文化堂",
    "box": "dlg_start",
    "jp": "#2＜文化堂＞#0/Nお客様、/N代金をいただきたく存じます。/P",
-   "en": "Honored customer, I should like to receive the payment.",
+   "en": "Honored customer, I must ask you for the payment, if you please.",
    "status": "done",
    "notes": ""
   },

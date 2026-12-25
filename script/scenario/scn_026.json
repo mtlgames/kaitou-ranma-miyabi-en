@@ -88,7 +88,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0だが、簡単に見つかると思った/Nアレの行方はようとして/N知れない……。/P",
-   "en": "And yet the thing you thought would be so easy to find is nowhere to be seen...",
+   "en": "And yet the whereabouts of the thing you thought would be so easy to find remain a mystery...",
    "status": "done",
    "notes": ""
   },
@@ -264,7 +264,7 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N風水……か。/Nそこまで知っていて、なぜ、/N自分たちで手を下さない。/P",
-   "en": "Feng shui... If you know that much, why not do the deed yourselves?",
+   "en": "Feng shui... If you know that much, why not see to it yourselves?",
    "status": "done",
    "notes": ""
   },

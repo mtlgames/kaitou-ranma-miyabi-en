@@ -594,7 +594,7 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N何って、ヤボなこと聞くなよ。/Nお江戸はな、夜でもいろいろ/Nお楽しみのある町なんだぜ。/P",
-   "en": "C'mon, don't be a square. Edo's got plenty of fun to offer after dark.",
+   "en": "What kinda question is that? Don't be a bore. Edo's got plenty of fun to offer after dark.",
    "status": "done",
    "notes": ""
   },
@@ -781,7 +781,7 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそうこなくちゃ。/Nじゃあ、よろしく頼むぜ、/N先生。/P",
-   "en": "Now you're talkin'! Then I'm in your hands, teach.",
+   "en": "Now you're talkin'! Then I'm in your hands, Sensei.",
    "status": "done",
    "notes": ""
   },
@@ -1056,7 +1056,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nなんですか、人を怪しい者呼/Nばわりなんて……/Nあ、あなたは！/P",
-   "en": "What do you mean by calling a person suspicious...? Y-you are...!",
+   "en": "What do you mean, calling me a suspicious character...? Y-you are...!",
    "status": "done",
    "notes": ""
   },
@@ -1386,7 +1386,7 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nやはりそうか。/Nだが、楯岡道場だと。/P",
-   "en": "So it is. But the Tateoka Dojo, you say...",
+   "en": "Just as I thought. But the Tateoka Dojo, you say...",
    "status": "done",
    "notes": ""
   },
@@ -1430,7 +1430,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N……隠れていることぐらい/Nお見通しだったのね。/P",
-   "en": "...So he knew all along that you were hiding.",
+   "en": "...So he knew all along that the man was hiding.",
    "status": "done",
    "notes": ""
   },
@@ -2145,7 +2145,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nああ、その人なら向こうに/N走っていったわ。/P",
-   "en": "Oh, that person? They ran off that way.",
+   "en": "Oh, that person? He ran off that way.",
    "status": "done",
    "notes": ""
   },
@@ -2277,7 +2277,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0でもあんな失礼な奴は、/N試合で会ったらこてんぱんに/Nしてやるんだから。/P",
-   "en": "But if I meet anybody that rude in a match, I'm going to beat him black and blue!",
+   "en": "But if I ever meet that rude jerk in a match, I'm gonna beat him black and blue!",
    "status": "done",
    "notes": ""
   },
@@ -2596,7 +2596,7 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nそうこなくちゃ。/N（道場主を呼び捨て？　どうい/Nう道場だ？）/P",
-   "en": "Now you're talkin'! (She calls the dojo master by his bare name? What kinda dojo is this?)",
+   "en": "Now you're talkin'! (She calls the dojo master just plain \"Shinjuro\"? What kinda dojo is this?)",
    "status": "done",
    "notes": ""
   },

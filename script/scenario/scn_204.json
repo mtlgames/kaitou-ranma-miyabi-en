@@ -33,7 +33,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N腹痛なんて、/N医者の不養生ですよ。/P",
-   "en": "A stomachache? Physician, heal thyself.",
+   "en": "A stomachache? I guess doctors really do make the worst patients.",
    "status": "done",
    "notes": ""
   },
@@ -253,7 +253,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N（紗奈さん、話してますよ！）/P",
-   "en": "(You just did tell me, Sana-san!)",
+   "en": "(You just told me, Sana-san!)",
    "status": "done",
    "notes": ""
   },

@@ -44,7 +44,7 @@
    "speaker": "女将",
    "box": "dlg_start",
    "jp": "#2＜女将＞#0/Nお客さん。/Nお代をいただかないと。/P",
-   "en": "Now, dear customer, I can't let you have it without the money.",
+   "en": "Now, dear, I can't let you have it without the money.",
    "status": "done",
    "notes": ""
   },

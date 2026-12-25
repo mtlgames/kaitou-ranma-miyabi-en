@@ -1,0 +1,4 @@
+08C3BF data in SLPS_018.25 that decodes as kana, not text
+08C3D3 same table
+08C4DF same table
+08C4F3 same table

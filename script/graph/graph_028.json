@@ -438,7 +438,7 @@
    "speaker": "琴原淑乃",
    "box": "dojo_dialogue",
    "jp": "#1＜琴原淑乃＞#0/N私よりもあなたの方が、/Nしっかり本を読むべきでは/Nないのですか？/P",
-   "en": "Should it not be you, rather than I, who reads his books properly?",
+   "en": "Should it not be you, rather than I, who does some proper reading?",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -732,7 +732,7 @@
    "speaker": "琴原淑乃",
    "box": "dojo_dialogue",
    "jp": "#1＜琴原淑乃＞#0/N鉄舟斎様がご覧になられたら、/Nさぞやお嘆きになるでしょう。/P",
-   "en": "If Tesshusai-sama had seen that, he would surely have been grieved.",
+   "en": "If Tesshusai-sama had seen that, how he would have grieved.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -760,7 +760,7 @@
    "speaker": "琴原淑乃",
    "box": "dojo_dialogue",
    "jp": "#1＜琴原淑乃＞#0/Nどこへ誘ってくださるの、/N新十郎さん？/P",
-   "en": "Where are you inviting me, Shinjuro-san?",
+   "en": "Where are you taking me, Shinjuro-san?",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1138,7 +1138,7 @@
    "speaker": "琴原淑乃",
    "box": "dojo_dialogue",
    "jp": "#1＜琴原淑乃＞#0/Nお見事でした。/Nでも、すべてを認めたわけでは/Nありませんよ。/P",
-   "en": "That was impressive. But do not think I have accepted everything about you.",
+   "en": "That was impressive. But do not think I have fully acknowledged you yet.",
    "status": "done",
    "notes": "",
    "pad": 2

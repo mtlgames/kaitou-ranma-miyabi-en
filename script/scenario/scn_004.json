@@ -242,7 +242,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nええ、そうですわよね。/N人数が多い方が/N心強いですし。/P",
-   "en": "Yes, that is quite right. The more of us there are, the safer I shall feel.",
+   "en": "Yes, that is quite right. The more of us there are, the better I shall feel.",
    "status": "done",
    "notes": ""
   },
@@ -275,7 +275,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなこと言ったって/N約束の刻限まではまだあるじゃ/Nないか。待ってみようよ。/P",
-   "en": "Don't say that. It's not even the time we agreed on yet. Let's just wait and see.",
+   "en": "Don't say that. It's not even the time we agreed on yet. Let's just wait for them.",
    "status": "done",
    "notes": ""
   },
@@ -374,7 +374,7 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nサテラでいいわ。/Nよろしくね、シンジューロー。/P",
-   "en": "Satella will do. Pleased to meet you, Shinjuro.",
+   "en": "Just call me Satella. Pleased to meet you, Shinjuro.",
    "status": "done",
    "notes": ""
   },
@@ -418,7 +418,7 @@
    "speaker": "サテラ",
    "box": "dlg_frame",
    "jp": "#2＜サテラ＞#0/Nこっちがアルフレッドで、/Nこっちがグレッグね。/Nよろしくデス。/P",
-   "en": "This one is Alfred, and this one is Greg. We are so pleased to meet you!",
+   "en": "This is Alfred, and this is Greg. We are so pleased to meet you!",
    "status": "done",
    "notes": ""
   },

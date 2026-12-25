@@ -33,7 +33,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nだってだって、/N夜にお城に行くなんて/N滅多にないことだしー。/P",
-   "en": "But, but, it's not every day you get to go to the castle at niiight!",
+   "en": "'Cause, 'cause, it's not every day you get to go to the castle at niiight!",
    "status": "done",
    "notes": ""
   },
@@ -55,7 +55,7 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N呑みに行くのもかったるいなー/Nって思ってたところだから。/N暇だしね。/P",
-   "en": "I was just thinkin' I couldn't be bothered goin' out drinkin'. Got nothin' else to do.",
+   "en": "I was just thinkin' I couldn't be bothered going out for a drink. Got nothin' else to do.",
    "status": "done",
    "notes": ""
   },
@@ -407,7 +407,7 @@
    "speaker": "怪しい人影",
    "box": "dlg_frame",
    "jp": "#2＜怪しい人影＞#0/Nふっ、通らせてもらうぞ。/P",
-   "en": "Hmph. I shall be passing through.",
+   "en": "Hmph. We are coming through.",
    "status": "done",
    "notes": ""
   },
@@ -539,7 +539,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0引くぞっ！！/P",
-   "en": "We are pulling back!!",
+   "en": "Fall back!!",
    "status": "done",
    "notes": ""
   },

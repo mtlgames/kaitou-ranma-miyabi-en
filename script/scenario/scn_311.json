@@ -22,7 +22,7 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "#0<2第一回戦/N対　馳倉道場/P",
-   "en": "Round One / vs. Hasekura Dojo",
+   "en": "Round One / versus Hasekura Dojo",
    "status": "done",
    "notes": ""
   },
@@ -33,7 +33,7 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "#0<2第二回戦/N対　巌武館/P",
-   "en": "Round Two / vs. Genbukan",
+   "en": "Round Two / versus Genbukan",
    "status": "done",
    "notes": ""
   },
@@ -44,7 +44,7 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "#0<2決勝戦/N対　修兵塾/P",
-   "en": "Final / vs. Shuheijuku",
+   "en": "Final / versus Shuheijuku",
    "status": "done",
    "notes": ""
   }

@@ -99,7 +99,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあのー、どこかでお会いした/Nことありましたっけ……？/N心当たりがないのですけど。/P",
-   "en": "Um, have we met somewhere before...? I'm afraid I can't quite place you.",
+   "en": "Um, have we met somewhere before...? Sorry, I can't quite place you.",
    "status": "done",
    "notes": ""
   },
@@ -165,7 +165,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0三年前によく道場に遊びに/N来てた旗本藤城家の/Nお嬢様の……。/P",
-   "en": "The young lady of the Fujishiro family, the hatamoto! You used to come to the dojo to play, three years ago...",
+   "en": "The young lady of the hatamoto Fujishiro family! You used to come to the dojo to play, three years ago...",
    "status": "done",
    "notes": ""
   },
@@ -220,7 +220,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nへへーん。/Nそーでしょそーでしょ。/Nきれーになったでしょ。くふふ。/P",
-   "en": "Heheeen! I know, I know. I've gotten so pretty, haven't I? Teehee.",
+   "en": "Heh-heh! Right? Right? I've gotten so pretty, haven't I? Teehee.",
    "status": "done",
    "notes": ""
   },
@@ -407,7 +407,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなるほどね。/Nうれしいよ、小春。/P",
-   "en": "So that's it. I'm happy, Koharu.",
+   "en": "So that's it. That makes me happy, Koharu.",
    "status": "done",
    "notes": ""
   },
@@ -495,7 +495,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nさあ、心境の変化かな？/P",
-   "en": "Who knows? Maybe I've had a change of heart.",
+   "en": "Who knows? Maybe I just see things differently now.",
    "status": "done",
    "notes": ""
   },

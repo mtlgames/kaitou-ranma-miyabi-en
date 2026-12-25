@@ -121,7 +121,7 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nよーし、/Nお医者さんの紗奈さんも/Nそう言ってることだしさあ。/P",
-   "en": "All riiight! That's Doctor Sana-san's own orders, so there ya go.",
+   "en": "All riiight! Sana-san says so too, and she's a doctor, so there ya go.",
    "status": "done",
    "notes": ""
   },
@@ -462,7 +462,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N『ごしゅじんさまあ。/Nお食事はいかがですかあ。/Nア・ナ・タ？』/P",
-   "en": "'Maaaster. Would you care for your dinnerrr? De-ar-est?'",
+   "en": "'Maaaster. Would you care for your dinnerrr? My-dear-est?'",
    "status": "done",
    "notes": ""
   },
@@ -627,7 +627,7 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nはいはーい、小春。/N分かったよ、麗琳。/Nがんばって作るから期待して。/P",
-   "en": "All riiight, Koharu! Reirin's got it! She'll cook her very best, so look forward to it!",
+   "en": "All riiight, Koharu! Reirin's got it! Reirin will cook her very best, so look forward to it!",
    "status": "done",
    "notes": ""
   },

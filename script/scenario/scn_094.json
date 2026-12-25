@@ -132,7 +132,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そんな剣術を使う僕のことが/N嫌いかい？/P",
-   "en": "Do you dislike me for using a sword like that?",
+   "en": "Do you dislike me for using a style like that?",
    "status": "done",
    "notes": ""
   },
@@ -319,7 +319,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N美憐さん、止めるんじゃ/Nないんですか～/P",
-   "en": "Um, Miren-san, aren't you going to stop them?",
+   "en": "Oh my, Miren-san, aren't you going to stop them...?",
    "status": "done",
    "notes": ""
   },
@@ -352,7 +352,7 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N別に喧嘩ってわけじゃないよ。/N麗琳、先に帰るね。/P",
-   "en": "We're not fighting or anything. Reirin's going home without you.",
+   "en": "We're not fighting or anything. Reirin's heading home first.",
    "status": "done",
    "notes": ""
   },

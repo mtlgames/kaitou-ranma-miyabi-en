@@ -1122,7 +1122,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "何だったのかしら。/P",
-   "en": "What was that all about, I wonder.",
+   "en": "What was that all about?",
    "status": "done",
    "notes": ""
   },
@@ -1144,7 +1144,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N何だか知らないけど、/Nこの路地に隠れなさい。/P",
-   "en": "I don't know what is going on, but hide in this alley.",
+   "en": "I do not know what is going on, but hide in this alley.",
    "status": "done",
    "notes": ""
   },
@@ -1298,7 +1298,7 @@
    "speaker": "炎羅",
    "box": "dlg_frame",
    "jp": "#2＜炎羅＞#0/Nやはりそうか。/Nだが、楯岡道場だと。/P",
-   "en": "So it is. But the Tateoka Dojo, you say...",
+   "en": "Just as I thought. But the Tateoka Dojo, you say...",
    "status": "done",
    "notes": ""
   },
@@ -1342,7 +1342,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N……隠れていることぐらい/Nお見通しだったのね。/P",
-   "en": "...So he knew all along that you were hiding.",
+   "en": "...So he knew all along that the man was hiding.",
    "status": "done",
    "notes": ""
   },
@@ -1639,7 +1639,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "住むところや仕事が必要なら、/N南町奉行所の大岡様に頼めば、/Nなんとかしてくれますよ。/P",
-   "en": "If you need a job and a place to live, ask Ooka-sama at the South Town Magistrate's office. He will do something for you.",
+   "en": "If you need a job and a place to live, ask Ooka-sama at the South Town Magistrate's office. He will find a way to help you.",
    "status": "done",
    "notes": ""
   },
@@ -1936,7 +1936,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nかくまえって言われても、こん/Nな何もないところじゃ……。/P",
-   "en": "You say hide you, but there's nothing at all around here...",
+   "en": "You can ask me to hide you, but there's nothing at all around here...",
    "status": "done",
    "notes": ""
   },
@@ -1969,7 +1969,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "何だったのかしら。/P",
-   "en": "What was that all about, I wonder.",
+   "en": "What was that all about?",
    "status": "done",
    "notes": ""
   },
@@ -2057,7 +2057,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nああ、その人なら向こうに/N走っていったわ。/P",
-   "en": "Oh, that person? They ran off that way.",
+   "en": "Oh, that person? He ran off that way.",
    "status": "done",
    "notes": ""
   },
@@ -2420,7 +2420,7 @@
    "speaker": "藤城小春",
    "box": "choice_frame",
    "jp": "#1＜藤城小春＞#0/N強引な娘ね、もう……。/N「面倒を見ましょう」/N「悪いけど、だめよ」",
-   "en": "Geez, is she ever pushy... / \"All right, we'll look after you\" / \"Sorry, but no, no, no\"",
+   "en": "Geez, is she ever pushy... / \"All right, we'll look after you\" / \"Sorry, but no way\"",
    "status": "done",
    "notes": ""
   },
@@ -2475,7 +2475,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "住むところや仕事が必要なら、/N南町奉行所の大岡様に頼めば、/Nなんとかしてくれるわ。/P",
-   "en": "If you need a job and a place to live, ask Ooka-sama at the South Town Magistrate's office. He'll do something for you.",
+   "en": "If you need a job and a place to live, ask Ooka-sama at the South Town Magistrate's office. He'll find a way to help you.",
    "status": "done",
    "notes": ""
   },
@@ -2607,7 +2607,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "新十郎さんが戻るまでに、/Nうちの道場の修行を/N教えておきましょう。/P",
-   "en": "Until Shinjuro-san gets back, we shall teach you how we train at this dojo.",
+   "en": "Before Shinjuro-san gets back, we shall teach you how we train at this dojo.",
    "status": "done",
    "notes": ""
   },

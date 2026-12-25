@@ -11,7 +11,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N何だ、何事だ？　/N表が騒がしいぞ。/P",
-   "en": "What? What's going on? It's noisy outside.",
+   "en": "What? What's going on? There's a commotion outside.",
    "status": "done",
    "notes": ""
   },
@@ -616,7 +616,7 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nえ？　……そうか、しまった！/N奴らのしわざか！/P",
-   "en": "Huh? ...That's it. Damn it! This is their doin'!",
+   "en": "Huh? ...Of course! Damn it! This is their doin'!",
    "status": "done",
    "notes": ""
   },
@@ -792,7 +792,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nそいつが逃げたのは、/Nこっちなんだね。/N……江戸城の方角だ。/P",
-   "en": "So this is the way he ran, right? ...That's toward Edo Castle.",
+   "en": "So this is the way he ran. ...That's toward Edo Castle.",
    "status": "done",
    "notes": ""
   },
@@ -935,7 +935,7 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/Nきさまの相手は俺だ！/P",
-   "en": "Your opponent is me!",
+   "en": "I am your opponent!",
    "status": "done",
    "notes": ""
   },
@@ -979,7 +979,7 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/N腐っても江戸城よな。/Nさすがに警備は厳しいわ。/P",
-   "en": "Decayed or not, it is still Edo Castle. The guard is tight indeed.",
+   "en": "Rotten or not, it is still Edo Castle. The guard is tight indeed.",
    "status": "done",
    "notes": ""
   },
@@ -1034,7 +1034,7 @@
    "speaker": "盗賊団",
    "box": "dlg_frame",
    "jp": "#2＜盗賊団＞#0/N腐っても江戸城よな。/Nさすがに警備は厳しいわ。/P",
-   "en": "Decayed or not, it is still Edo Castle. The guard is tight indeed.",
+   "en": "Rotten or not, it is still Edo Castle. The guard is tight indeed.",
    "status": "done",
    "notes": ""
   },
@@ -1111,7 +1111,7 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nしかたがないさ。奴らも/N本気だからな。/P",
-   "en": "Can't be helped. They mean business, too.",
+   "en": "Can't be helped. They're just as serious as we are.",
    "status": "done",
    "notes": ""
   },
@@ -1177,7 +1177,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0奴らの主力は、江戸城の地下を/N目指した。/P",
-   "en": "Their main force was making for the vaults beneath Edo Castle.",
+   "en": "Their main force was heading for what lies beneath Edo Castle.",
    "status": "done",
    "notes": ""
   },

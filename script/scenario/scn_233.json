@@ -110,7 +110,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあいつ？　弱点？/Nなんの話だい？/P",
-   "en": "His? Weakness? What are you talking about?",
+   "en": "Whose weakness? What are you talking about?",
    "status": "done",
    "notes": ""
   },
@@ -143,7 +143,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0学ぶところは多いね。でも、/N奇抜すぎて、うちの剣法には、/Nあまり向いてない気も/Nするけどなあ……。/P",
-   "en": "There's a lot to learn from him. But he's so unconventional that I'm not sure he's a good fit for our style...",
+   "en": "There's a lot to learn from them. But they're so unconventional that I'm not sure they suit our style...",
    "status": "done",
    "notes": ""
   },

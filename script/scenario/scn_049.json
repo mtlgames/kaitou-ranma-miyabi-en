@@ -352,7 +352,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nさすがは新十郎様ですわ。/Nそう仰ってくださると/N思っていました！/P",
-   "en": "That's our Shinjuro-sama. I just knew you would say so!",
+   "en": "I would expect no less of you, Shinjuro-sama. I just knew you would say so!",
    "status": "done",
    "notes": ""
   },
@@ -572,7 +572,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0忍びまで改心させた/N活人剣にな。/P",
-   "en": "To hope in the Life-Giving Sword, which reformed even a ninja.",
+   "en": "In the Life-Giving Sword, which reformed even a ninja.",
    "status": "done",
    "notes": ""
   },

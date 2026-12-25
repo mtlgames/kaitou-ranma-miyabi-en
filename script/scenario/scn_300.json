@@ -33,7 +33,7 @@
    "speaker": "鬼塚吾平",
    "box": "dlg_start",
    "jp": "#2＜鬼塚吾平＞#0/Nいいだろう。かかってこい/P",
-   "en": "Fine by me. Come at me!",
+   "en": "All right, then. Come at me!",
    "status": "done",
    "notes": ""
   },
@@ -44,7 +44,7 @@
    "speaker": "鬼塚吾平",
    "box": "dlg_tall",
    "jp": "#2＜鬼塚吾平＞#0/Nなかなかやるではないか。/N今日はそういうことに/Nしてやろう。/P",
-   "en": "You're pretty good. For today, I'll let you have it that way.",
+   "en": "You're pretty good. For today, I'll let you have this one.",
    "status": "done",
    "notes": ""
   },

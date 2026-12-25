@@ -44,7 +44,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N「きゅぅと」な「ごおすと」の/N恰好が似合うって、/N言われてもなあ。/P",
-   "en": "She says I suit a \"kyoot goast\" costume, but I'm not sure how to feel about that.",
+   "en": "She says a \"kyoot goast\" costume suits me, but I'm not sure how to feel about that.",
    "status": "done",
    "notes": ""
   },
@@ -165,7 +165,7 @@
    "speaker": "サテラ",
    "box": "dlg_low",
    "jp": "#2＜サテラ＞#0/Nハーイ、麗琳さん、/N楽しんでますカ？/P",
-   "en": "Hiii, Reirin-san! Are you enjoying yourself?",
+   "en": "Hi, Reirin-san! Are you enjoying yourself?",
    "status": "done",
    "notes": ""
   },
@@ -253,7 +253,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0かまどの掃除を/Nさせられてたのデース。/P",
-   "en": "They made her clean out the oven!",
+   "en": "They made her clean out the hearth!",
    "status": "done",
    "notes": ""
   },

@@ -368,7 +368,7 @@
    "speaker": "兜山大悟",
    "box": "dojo_dialogue",
    "jp": "#1＜兜山大悟＞#0/Nうむ……。/Nこれからの剣士は頭も鍛えなけ/Nれば、時代についていけんか。/P",
-   "en": "Hmm... So the swordsman of tomorrow must train his head as well, or be left behind by the times.",
+   "en": "Hmm... So the swordsman of tomorrow must train his mind as well, or be left behind by the times.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -382,7 +382,7 @@
    "speaker": "兜山大悟",
    "box": "dojo_dialogue",
    "jp": "#1＜兜山大悟＞#0/Nいや、拙者は学問というのが/N苦手でなぁ。またの機会という/Nことで……御免。/P",
-   "en": "Ah, no. Book learning was never my strength. Another time, perhaps... Farewell!",
+   "en": "Ah, no. Book learning was never my strength. Another time, perhaps... Excuse me!",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -396,7 +396,7 @@
    "speaker": "兜山大悟",
    "box": "dojo_dialogue",
    "jp": "#1＜兜山大悟＞#0/Nうむ……。/Nこれからの剣士は頭も鍛えなけ/Nれば、時代についていけんか。/P",
-   "en": "Hmm... So the swordsman of tomorrow must train his head as well, or be left behind by the times.",
+   "en": "Hmm... So the swordsman of tomorrow must train his mind as well, or be left behind by the times.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -410,7 +410,7 @@
    "speaker": "兜山大悟",
    "box": "dojo_dialogue",
    "jp": "#1＜兜山大悟＞#0/Nいや、拙者は学問というのが/N苦手でなぁ。またの機会という/Nことで……御免。/P",
-   "en": "Ah, no. Book learning was never my strength. Another time, perhaps... Farewell!",
+   "en": "Ah, no. Book learning was never my strength. Another time, perhaps... Excuse me!",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -550,7 +550,7 @@
    "speaker": "兜山大悟",
    "box": "dojo_dialogue",
    "jp": "#1＜兜山大悟＞#0/Nいらん。/N俺に構うな！！/P",
-   "en": "I don't need it. Leave me be!!",
+   "en": "No need. Leave me be!!",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -732,7 +732,7 @@
    "speaker": "兜山大悟",
    "box": "dojo_dialogue",
    "jp": "#1＜兜山大悟＞#0/Nなぜ、鷹から鳶が生まれたの/Nだろうか。/P",
-   "en": "How does a hawk father a kite?",
+   "en": "How did a hawk ever father a kite?",
    "status": "done",
    "notes": "",
    "pad": 2

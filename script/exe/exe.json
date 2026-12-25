@@ -1024,7 +1024,7 @@
    "max": 43,
    "box": "dojo_dialogue",
    "jp": "#2＜馳倉嘉代＞#0/Nまた、出直してくる。/P",
-   "en": "I'll come back another day.",
+   "en": "I will come back another day.",
    "status": "done",
    "notes": ""
   },
@@ -1120,7 +1120,7 @@
    "max": 35,
    "box": "dojo_dialogue",
    "jp": "#2＜炎羅＞#0/Nお手合わせ願おう。/P",
-   "en": "I would have a match with you.",
+   "en": "I would like a match with you.",
    "status": "done",
    "notes": ""
   },
@@ -1136,7 +1136,7 @@
    "max": 39,
    "box": "dojo_dialogue",
    "jp": "#2＜鬼塚吾平＞#0/Nお手合わせ願おう。/P",
-   "en": "I would have a match with you.",
+   "en": "I would like a match with you.",
    "status": "done",
    "notes": ""
   },
@@ -1152,7 +1152,7 @@
    "max": 39,
    "box": "dojo_dialogue",
    "jp": "#2＜馳倉嘉代＞#0/Nお手合わせ願おう。/P",
-   "en": "I'd like a match with you.",
+   "en": "I would like a match with you.",
    "status": "done",
    "notes": ""
   },
@@ -2526,7 +2526,7 @@
    "max": 19,
    "box": "ui_label",
    "jp": "絵草紙作家の/N取材",
-   "en": "Interview for a storybook",
+   "en": "Research for a storybook",
    "status": "done",
    "notes": ""
   },
@@ -2951,7 +2951,7 @@
    "max": 27,
    "box": "ui_label",
    "jp": "深川掘り割りの/N補修工事",
-   "en": "Repair the canals",
+   "en": "Repair Fukagawa canals",
    "status": "done",
    "notes": ""
   },
@@ -4275,7 +4275,7 @@
    "max": 7,
    "box": "ui_label",
    "jp": "お汁粉",
-   "en": "Bean Soup",
+   "en": "Oshiruko",
    "status": "done",
    "notes": ""
   },

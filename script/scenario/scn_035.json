@@ -110,7 +110,7 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N時に、御影真幌……。/Nここのところ江戸を騒がす/N盗賊団のこと……/P",
-   "en": "By the way, Mahoro Mikage... About the bandits who have been troubling Edo of late...",
+   "en": "Now, Mahoro Mikage... About the bandits who have been troubling Edo of late...",
    "status": "done",
    "notes": ""
   },
@@ -242,7 +242,7 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/N#0貴様の殺人剣ではこの義宗を/N斬ることなど未来永劫/Nかなうまい。/P",
-   "en": "Your Death-Dealing Sword will never cut down Yoshimune. Not in all eternity.",
+   "en": "Your Death-Dealing Sword will never fell me, Yoshimune. Not in all eternity.",
    "status": "done",
    "notes": ""
   },
@@ -264,7 +264,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この先、俺を剣で/N葬り去ろうという豪の者が、/Nまた現れることであろう。/P",
-   "en": "In time, another bold fellow will surely appear who means to bury me with his sword.",
+   "en": "In time, another formidable warrior will surely appear who means to bury me with his sword.",
    "status": "done",
    "notes": ""
   },
@@ -385,7 +385,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはいっ。/P",
-   "en": "Yes, sir!",
+   "en": "Yes, Your Highness!",
    "status": "done",
    "notes": ""
   },

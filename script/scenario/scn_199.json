@@ -77,7 +77,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそんなことより、どうして/N紗奈さんがこんなところで/N油を売ってるんです？/P",
-   "en": "Never mind that. Why are you putting on a show in a place like this, Sana-san?",
+   "en": "Never mind that. Why are you putting on an act in a place like this, Sana-san?",
    "status": "done",
    "notes": ""
   },
@@ -88,7 +88,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nべつに油を売ってなど……/Nあ、はい、そうですね、/Nガマの油を売っています。/P",
-   "en": "I am not making a show of myself at all... Oh, yes, I suppose I really am putting on a show. To sell toad oil.",
+   "en": "I am not putting on an act at all... Oh, yes, I suppose I am. I am performing a toad oil seller's act.",
    "status": "done",
    "notes": ""
   },

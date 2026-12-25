@@ -77,7 +77,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それなら、お気に入りのお団子/Nで食べ比べをしてみようって事/Nみたいですよぉ。/P",
-   "en": "So they decided to hold a tasting and compare everyone's favorite dumplings, it seeems.",
+   "en": "So they thought they'd each bring out their favorite dumplings and compare them, it seems.",
    "status": "done",
    "notes": ""
   },
@@ -506,7 +506,7 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/Nおっと、口が滑った。/Nまあいい。　どうせ貴様は/N死ぬのだからな。/P",
-   "en": "Oops, a slip of the tongue. No matter. You are about to die anyway.",
+   "en": "Ah, a slip of the tongue. No matter. You are about to die anyway.",
    "status": "done",
    "notes": ""
   },
@@ -550,7 +550,7 @@
    "speaker": "別の声",
    "box": "dlg_frame",
    "jp": "#2＜別の声＞#0/Nうえさ……/Nあ、いえ。ここは私たちに/Nお任せください！/P",
-   "en": "Your High--... Ah, no. Please leave this to us!",
+   "en": "Your High-- Ah, no. Please leave this to us!",
    "status": "done",
    "notes": ""
   },

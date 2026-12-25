@@ -438,7 +438,7 @@
    "speaker": "藤城小春",
    "box": "dojo_dialogue",
    "jp": "#1＜藤城小春＞#0/N人に薦めるより、/Nまず、自分が読んだら？/Nじゃあね。/P",
-   "en": "How about reading it yourself before you push it on other people? Bye!",
+   "en": "How about reading one yourself before you push books on other people? Bye!",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -662,7 +662,7 @@
    "speaker": "藤城小春",
    "box": "dojo_dialogue",
    "jp": "#1＜藤城小春＞#0/Nへ～っ。/N新十郎もやればできるんだね。/Nちょっと見直したかな？/P",
-   "en": "Wooow. So you can do it if you try, Shinjuro. Maybe I think a little better of you?",
+   "en": "Wooow. So you can do it if you try, Shinjuro. I might think a little better of you now.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1278,7 +1278,7 @@
    "speaker": "藤城小春",
    "box": "dojo_dialogue",
    "jp": "#1＜藤城小春＞#0/Nまぁ、新十郎は道場主なんだか/N負けられたらるんだけど…、/Nこの調子でがんばってね。/P",
-   "en": "Well, you're the dojo master, Shinjuro, so it'd be a problem if you lost, but... Keep it up.",
+   "en": "Well, you're the dojo master, Shinjuro, so it'd be a problem if you lost... Keep it up.",
    "status": "done",
    "notes": "",
    "pad": 2

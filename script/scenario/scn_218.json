@@ -44,7 +44,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0西洋堂で買い物をしよう/Nと思っているんだ。/P",
-   "en": "I'm thinkin' of doin' some shoppin' at the Seiyodo.",
+   "en": "I'm thinkin' of doin' some shoppin' at Seiyodo.",
    "status": "done",
    "notes": ""
   },
@@ -99,7 +99,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0それじゃ、明日、西洋堂の前で/N待っているからね。/P",
-   "en": "Right, I'll be waitin' in front of the Seiyodo tomorrow.",
+   "en": "Right, I'll be waitin' in front of Seiyodo tomorrow.",
    "status": "done",
    "notes": ""
   },

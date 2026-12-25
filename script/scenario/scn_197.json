@@ -429,7 +429,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nそんな事、いまさら困ってもし/Nょうが無いですよ。気にしない/N気にしない。/P",
-   "en": "It can't be helped now, so there's no use worrying. Never mind, never mind.",
+   "en": "It can't be helped now, so there's no use worrying. Don't give it another thought.",
    "status": "done",
    "notes": ""
   },
@@ -627,7 +627,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N私、面目を潰してしまった/N先生方に謝りに行ってまいり/Nます。/P",
-   "en": "I shall go and apologize to all the teachers whom I caused to lose face.",
+   "en": "I shall go and apologize to all the teachers who lost face because of me.",
    "status": "done",
    "notes": ""
   },

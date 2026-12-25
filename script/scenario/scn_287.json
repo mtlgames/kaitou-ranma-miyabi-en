@@ -264,7 +264,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_tall",
    "jp": "#1＜琴原淑乃＞#0/Nお見事でした。今、新十郎さん/Nの姿が鉄舟斎様の姿と/N重なって見えましたわ。/P",
-   "en": "Well done. Just now, Shinjuro-san, I thought I saw Tesshusai-sama standing in your place.",
+   "en": "Well done. Just now, Shinjuro-san, I could almost see Tesshusai-sama in you.",
    "status": "done",
    "notes": ""
   },
@@ -330,7 +330,7 @@
    "speaker": "",
    "box": "dlg_tall",
    "jp": "麗琳も先生ぐらい強くなれる/Nかな。/P",
-   "en": "Do you think Reirin can get as strong as you, Sensei?",
+   "en": "Will Reirin ever get as strong as you, Sensei?",
    "status": "done",
    "notes": ""
   },
@@ -374,7 +374,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_tall",
    "jp": "#1＜琴原淑乃＞#0/N新十郎さん。/N勝ったからといって調子に/N乗ってはいけませんよ。/P",
-   "en": "Shinjuro-san. You mustn't let it go to your head just because you won.",
+   "en": "Shinjuro-san. You must not let it go to your head just because you won.",
    "status": "done",
    "notes": ""
   },
@@ -594,7 +594,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_tall",
    "jp": "#1＜小石川紗奈＞#0/N名誉よりも/N私との待ち合わせを/N選んでくださったのですね。/P",
-   "en": "You chose our appointment over your honor, didn't you?",
+   "en": "You chose your promise to meet me over your honor, didn't you?",
    "status": "done",
    "notes": ""
   },

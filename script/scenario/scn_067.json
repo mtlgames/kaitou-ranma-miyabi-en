@@ -33,7 +33,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "女性だけで夜中に歩くと/N不届き者になめられるよ。/P",
-   "en": "if it's only women out walking at night, some scoundrel will take you lightly.",
+   "en": "if it's only women out walking at night, some scoundrel will think you're easy prey.",
    "status": "done",
    "notes": ""
   },
@@ -55,7 +55,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、なんだか妙な予感が/Nするな……念のために/Nさりげなくついて行こう。/P",
-   "en": "Hmm, I've got a strange feeling about this... I'll tag along on the quiet, just in case.",
+   "en": "Hmm, I've got a strange feeling about this... I'll follow along quietly, just in case.",
    "status": "done",
    "notes": ""
   },
@@ -308,7 +308,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "（今は、小春を助けることを/N考えなきゃ。）/P",
-   "en": "(right now, I have to think about saving Koharu.)",
+   "en": "(Right now, I have to think about saving Koharu.)",
    "status": "done",
    "notes": ""
   },
@@ -440,7 +440,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nあーん、こっちはまだ/N今の疲れが残ってるのに……/N卑怯よ！/P",
-   "en": "Awww, I'm still worn out from the last one... That's foul play!",
+   "en": "Waaah, I'm still worn out from the last one... That's foul play!",
    "status": "done",
    "notes": ""
   },
@@ -495,7 +495,7 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N安心しろ、二人仲良くあの世へ/N送ってやる。/P",
-   "en": "Don't worry. We will send you both to the next world together.",
+   "en": "Rest easy. We will send you both to the next world together.",
    "status": "done",
    "notes": ""
   },
@@ -649,7 +649,7 @@
    "speaker": "別の声",
    "box": "dlg_frame",
    "jp": "#2＜別の声＞#0/Nうえさ……/Nあ、いえ。ここは私たちに/Nお任せください！/P",
-   "en": "Your High--... Ah, no. Please leave this to us!",
+   "en": "Your High-- Ah, no. Please leave this to us!",
    "status": "done",
    "notes": ""
   },

@@ -22,7 +22,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nご・う・か・く……！/Nうふふっ、/N優勝してしまいました。/P",
-   "en": "I... have... passed...! Heh heh heh, I won the contest.",
+   "en": "I... passed...! Heh heh heh, I won the contest.",
    "status": "done",
    "notes": ""
   },
@@ -143,7 +143,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nでしょう？/P",
-   "en": "Would it not?",
+   "en": "Do you not think so?",
    "status": "done",
    "notes": ""
   },

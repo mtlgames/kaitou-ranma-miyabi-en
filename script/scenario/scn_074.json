@@ -231,7 +231,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nなんでわざわざ警備をうちの道/N場に？　/P",
-   "en": "Why go out of your way to have my dojo do the guarding? ",
+   "en": "Why go out of your way to ask my dojo to guard it? ",
    "status": "done",
    "notes": ""
   },
@@ -539,7 +539,7 @@
    "speaker": "忍者雪芽",
    "box": "dlg_frame",
    "jp": "#2＜忍者雪芽＞#0/Nさすがに手こずらせて/Nくださったわ。/P",
-   "en": "You gave me quite some trouble. You are as good as they say.",
+   "en": "I must say, you gave me quite some trouble.",
    "status": "done",
    "notes": ""
   },
@@ -605,7 +605,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nあ、炎羅……さん。/P",
-   "en": "Oh, Enra... -san.",
+   "en": "Oh, Enra...-san.",
    "status": "done",
    "notes": ""
   },
@@ -627,7 +627,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "逃げられたってところ/Nだな。図星だろう？/P",
-   "en": "but let him escape. Have I hit the mark?",
+   "en": "only to be given the slip. Have I hit the mark?",
    "status": "done",
    "notes": ""
   },

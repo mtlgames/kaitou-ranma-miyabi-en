@@ -154,7 +154,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それってやっぱり……。/Nきゃあきゃあ。/P",
-   "en": "Then that's gotta mean... Eeek, eeek!",
+   "en": "Then that's gotta mean... Ooooh!",
    "status": "done",
    "notes": ""
   },
@@ -209,7 +209,7 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N新十郎さんよ。/Nあんた、性格変わったんじゃ/Nねえか？/P",
-   "en": "Say, Shinjuro-san. Ain't you turned into a different person?",
+   "en": "Say, Shinjuro-san. You've changed, ain't you?",
    "status": "done",
    "notes": ""
   },

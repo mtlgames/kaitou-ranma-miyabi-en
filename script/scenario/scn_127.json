@@ -11,7 +11,7 @@
    "speaker": "狭山沖次",
    "box": "dlg_frame",
    "jp": "#2＜狭山沖次＞/N#0失礼、新十郎殿は/Nおられるか？？/P",
-   "en": "Excuse me, is Shinjuro-dono here??",
+   "en": "Excuse me, is Shinjuro-dono here?",
    "status": "done",
    "notes": ""
   },
@@ -99,7 +99,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞/N#0……そうなんですか。/Nとても助かります。/N是非、よろしくお願いします。/P",
-   "en": "...Is that so? That'd be a really big help. By all means, I look forward to working with you.",
+   "en": "...Is that so? That'd be a really big help. Please do. I look forward to working with you.",
    "status": "done",
    "notes": ""
   }

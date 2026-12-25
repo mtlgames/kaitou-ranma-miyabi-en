@@ -1859,7 +1859,7 @@
    "speaker": "御影真幌",
    "box": "dlg_start",
    "jp": "#2＜御影真幌＞#0/N御影とは、すなわち我が影。/N現世（うつしよ）に甦りし/N我の容器にすぎぬ。/P",
-   "en": "The name Mikage means my shadow. He is no more than a vessel for me, risen again in this world.",
+   "en": "The name Mikage means my shadow. He is no more than a vessel for my return to this world.",
    "status": "done",
    "notes": ""
   },
@@ -1936,7 +1936,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "まあ、そんなことを教えても/N意味はないな。/P",
-   "en": "Well, there's no point in telling you all this.",
+   "en": "Not that there is any point in telling you this.",
    "status": "done",
    "notes": ""
   },
@@ -1947,7 +1947,7 @@
    "speaker": "",
    "box": "dlg_start",
    "jp": "きさまはすぐに死ぬのだから。/N死ね。/N活人剣の使い手よ。/P",
-   "en": "You're about to die, after all. Die, wielder of the Life-Giving Sword.",
+   "en": "You are about to die, after all. Die, wielder of the Life-Giving Sword.",
    "status": "done",
    "notes": ""
   },
@@ -1980,7 +1980,7 @@
    "speaker": "織田信長",
    "box": "dlg_frame",
    "jp": "#2＜織田信長＞#0/N……ばかな。なぜだ。なぜまた/N俺は活人剣に負けるのだ！/P",
-   "en": "...Impossible. Why? Why do I lose to the Life-Giving Sword again!?",
+   "en": "...Impossible. Why? Why must I lose to the Life-Giving Sword again!?",
    "status": "done",
    "notes": ""
   },
@@ -2178,7 +2178,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nひどい傷……/Nでも急所ははずれています。/Nこれなら助かります。/P",
-   "en": "What a terrible wound... But it missed the vitals. She will live.",
+   "en": "What a terrible wound... But it missed her vitals. She will live.",
    "status": "done",
    "notes": ""
   },
@@ -2310,7 +2310,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "その御影君は、出家して、/N自分の所行の犠牲者の菩提を/N弔って生きるのだそうだ。/P",
-   "en": "As for Mikage-kun, he's become a monk. He says he'll spend his life praying for the victims of what he did.",
+   "en": "As for Mikage-kun, I hear he's become a monk, and will spend his life praying for the victims of what he did.",
    "status": "done",
    "notes": ""
   },
@@ -2332,7 +2332,7 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/N……ばかな。なぜだ。なぜまた/N俺は活人剣に負けるのだ！/P",
-   "en": "...Impossible. Why? Why do I lose to the Life-Giving Sword again!?",
+   "en": "...Impossible. Why? Why must I lose to the Life-Giving Sword again!?",
    "status": "done",
    "notes": ""
   },
@@ -2530,7 +2530,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nひどい傷……/Nでも急所ははずれています。/Nこれなら助かります。/P",
-   "en": "What a terrible wound... But it missed the vitals. She will live.",
+   "en": "What a terrible wound... But it missed her vitals. She will live.",
    "status": "done",
    "notes": ""
   },
@@ -2662,7 +2662,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "その御影君は、出家して、/N自分の所行の犠牲者の菩提を/N弔って生きるのだそうだ。/P",
-   "en": "As for Mikage-kun, he's become a monk. He says he'll spend his life praying for the victims of what he did.",
+   "en": "As for Mikage-kun, I hear he's become a monk, and will spend his life praying for the victims of what he did.",
    "status": "done",
    "notes": ""
   },
@@ -2684,7 +2684,7 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/N……ばかな。なぜだ。なぜまた/N俺は活人剣に負けるのだ！/P",
-   "en": "...Impossible. Why? Why do I lose to the Life-Giving Sword again!?",
+   "en": "...Impossible. Why? Why must I lose to the Life-Giving Sword again!?",
    "status": "done",
    "notes": ""
   },
@@ -2882,7 +2882,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nひどい傷……でも急所は/Nはずれているわ。/Nこれなら助かります。/P",
-   "en": "What a terrible wound... But it missed the vitals. She will live.",
+   "en": "What a terrible wound... But it missed her vitals. She will live.",
    "status": "done",
    "notes": ""
   },
@@ -3014,7 +3014,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "その御影君は、出家して、/N自分の所行の犠牲者の菩提を/N弔って生きるのだそうだ。/P",
-   "en": "As for Mikage-kun, he's become a monk. He says he'll spend his life praying for the victims of what he did.",
+   "en": "As for Mikage-kun, I hear he's become a monk, and will spend his life praying for the victims of what he did.",
    "status": "done",
    "notes": ""
   },
@@ -3036,7 +3036,7 @@
    "speaker": "織田信長",
    "box": "dlg_low",
    "jp": "#2＜織田信長＞#0/N……ばかな。なぜだ。なぜまた/N俺は活人剣に負けるのだ！/P",
-   "en": "...Impossible. Why? Why do I lose to the Life-Giving Sword again!?",
+   "en": "...Impossible. Why? Why must I lose to the Life-Giving Sword again!?",
    "status": "done",
    "notes": ""
   },
@@ -3234,7 +3234,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/Nひどい傷……でも急所は/Nはずれています。/Nこれなら助かりますわ。/P",
-   "en": "What a terrible wound... But it missed the vitals. She will live.",
+   "en": "What a terrible wound... But it missed her vitals. She will live.",
    "status": "done",
    "notes": ""
   },
@@ -3366,7 +3366,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "その御影君は、出家して、/N自分の所行の犠牲者の菩提を/N弔って生きるのだそうだ。/P",
-   "en": "As for Mikage-kun, he's become a monk. He says he'll spend his life praying for the victims of what he did.",
+   "en": "As for Mikage-kun, I hear he's become a monk, and will spend his life praying for the victims of what he did.",
    "status": "done",
    "notes": ""
   },
@@ -3421,7 +3421,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "安心して成仏するがいい。/N日本は俺が立て直してやる。/P",
-   "en": "You may rest in peace. I'll rebuild Japan myself.",
+   "en": "You may rest in peace. I will rebuild Japan myself.",
    "status": "done",
    "notes": ""
   },
@@ -3432,7 +3432,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "ほんの数万人も殺せば、/Nみな俺に従い、まともな国に/Nなるだろうよ。/P",
-   "en": "Kill a few tens of thousands, and they'll all obey me. It'll be a proper country then.",
+   "en": "Kill a few tens of thousands, and they will all obey me. It will be a proper country then.",
    "status": "done",
    "notes": ""
   },
@@ -3443,7 +3443,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "長島の一向宗虐殺の時に/N比べたら、楽なものだ。/P",
-   "en": "Compared with the slaughter of the Ikko sect at Nagashima, it'll be easy.",
+   "en": "Compared with the slaughter of the Ikko sect at Nagashima, it will be easy.",
    "status": "done",
    "notes": ""
   },
@@ -3476,7 +3476,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "神でも仏でも誰でもいい。/N頼む。やり直させてくれ。/Nもう一度、僕に機会を……/P",
-   "en": "God, Buddha, anyone at all. Please. Let me do it over. Give me one more chance...",
+   "en": "Any god, any Buddha, anyone at all. Please. Let me do it over. Give me one more chance...",
    "status": "done",
    "notes": ""
   }

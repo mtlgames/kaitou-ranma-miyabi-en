@@ -22,7 +22,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "もちろん麗琳の武芸は信用して/Nるけど、女性だけで夜中に歩/Nくと、不届き者になめられない/Nかな。/P",
-   "en": "Of course I trust your skills, Reirin, but if it's only women out walking at night, won't some scoundrel take you lightly?",
+   "en": "Of course I trust your skills, Reirin, but if it's only women out walking at night, won't some scoundrel think you're easy prey?",
    "status": "done",
    "notes": ""
   },
@@ -44,7 +44,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、なんだか妙な予感がす/Nるな……。念のためにさりげな/Nくついて行こう。/P",
-   "en": "Hmm, I've got a strange feeling about this... I'll tag along on the quiet, just in case.",
+   "en": "Hmm, I've got a strange feeling about this... I'll quietly follow along, just in case.",
    "status": "done",
    "notes": ""
   },
@@ -154,7 +154,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N！　麗琳の声だ！/P",
-   "en": "! That's Reirin's voice!",
+   "en": "Wait, that's Reirin's voice!",
    "status": "done",
    "notes": ""
   },
@@ -319,7 +319,7 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/N……それはそうだけど……。/Nでもそれじゃ、道場の名誉に傷/Nがついちゃう。/P",
-   "en": "...That may be true, but... But then the dojo's honor would be hurt.",
+   "en": "...That may be true... But then the dojo's honor would be tarnished.",
    "status": "done",
    "notes": ""
   },
@@ -495,7 +495,7 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N安心しろ、二人仲良くあの世へ/N送ってやる。/P",
-   "en": "Don't worry. We will send you both to the next world together.",
+   "en": "Rest easy. We will send you both to the next world together.",
    "status": "done",
    "notes": ""
   },
@@ -1078,7 +1078,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あれ？　麗琳が雪芽さんたちの/N護衛だってことをなんで新之助/Nさんが知ってるんだ？/P",
-   "en": "Huh? Why does Shinnosuke-san know that Reirin is escorting Fuyume-san and her sisters?",
+   "en": "Huh? Why does Shinnosuke-san know that Reirin was escorting Fuyume-san and her sisters?",
    "status": "done",
    "notes": ""
   },

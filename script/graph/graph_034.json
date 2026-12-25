@@ -984,7 +984,7 @@
    "speaker": "穂村武丸",
    "box": "dojo_dialogue",
    "jp": "#1＜穂村武丸＞#0/Nあ～あ、道場主がこのままだと/N楯岡道場も危ういな。/P",
-   "en": "Oh, man. With a master like this, the Tateoka Dojo's on shaky ground.",
+   "en": "Oh, boy. With a master like this, the Tateoka Dojo's on shaky ground.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1012,7 +1012,7 @@
    "speaker": "穂村武丸",
    "box": "dojo_dialogue",
    "jp": "#1＜穂村武丸＞#0/Nすまん。今日は調子が出ねえ。/Nまた今度にしてくれや。/P",
-   "en": "Sorry. I'm not on form today. Let's do it some other time.",
+   "en": "Sorry. I'm not at my best today. Let's do it some other time.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1040,7 +1040,7 @@
    "speaker": "穂村武丸",
    "box": "dojo_dialogue",
    "jp": "#1＜穂村武丸＞#0/Nすまん。今日は調子が出ねえ。/Nまた今度にしてくれや。/P",
-   "en": "Sorry. I'm not on form today. Let's do it some other time.",
+   "en": "Sorry. I'm not at my best today. Let's do it some other time.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1138,7 +1138,7 @@
    "speaker": "穂村武丸",
    "box": "dojo_dialogue",
    "jp": "#1＜穂村武丸＞#0/N思ったより、やるじゃないか。/N能ある鷹は爪隠すといった/Nところか。見直したぜ。/P",
-   "en": "You're better than I thought. A clever hawk hides its talons, huh? I take it all back.",
+   "en": "You're better than I thought. A clever hawk hides its talons, huh? Guess I had you wrong.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1152,7 +1152,7 @@
    "speaker": "穂村武丸",
    "box": "dojo_dialogue",
    "jp": "#1＜穂村武丸＞#0/Nはぁ、これが/N楯岡道場の主の姿か……。/P",
-   "en": "*Sigh*, so this is the master of the Tateoka Dojo...",
+   "en": "*Sigh*... So this is the master of the Tateoka Dojo...",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1292,7 +1292,7 @@
    "speaker": "",
    "box": "dojo_dialogue",
    "jp": "格好わりぃなぁ。/N修行が足りねぇよ。/P",
-   "en": "Man, that was ugly. You need more training.",
+   "en": "Ugh, that was ugly. You need more training.",
    "status": "done",
    "notes": "",
    "pad": 2

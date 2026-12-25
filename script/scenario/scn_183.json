@@ -11,7 +11,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nすみませんね、新十郎さん。/Nつきあわせてしまって。/P",
-   "en": "I am sorry to have you keep me company, Shinjuro-san.",
+   "en": "I am sorry to drag you along like this, Shinjuro-san.",
    "status": "done",
    "notes": ""
   },
@@ -99,7 +99,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそれに……こういうのは/N大切な人と見に行くものと/Nきまってますから……。/P",
-   "en": "And besides... a play like this is something one goes to see with a person who is dear to one...",
+   "en": "And besides... a play like this is something one goes to see with someone dear...",
    "status": "done",
    "notes": ""
   },
@@ -264,7 +264,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_low",
    "jp": "#1＜琴原淑乃＞#0/Nひっくひっく……。/P",
-   "en": "*Hic*, *hic*...",
+   "en": "*Sniff*, *sniff*...",
    "status": "done",
    "notes": ""
   },

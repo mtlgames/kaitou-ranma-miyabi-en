@@ -297,7 +297,7 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nああ、そういうことだ。/P",
-   "en": "Aye, that is the size of it.",
+   "en": "Yes, that is how it is.",
    "status": "done",
    "notes": ""
   },
@@ -385,7 +385,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はいいい。/Nが、がんばりましょう、/N兜山さん。/P",
-   "en": "Y-Yesss, sir! L-Let's do our best, Kabutoyama-san.",
+   "en": "Y-Yeees! L-Let's do our best, Kabutoyama-san.",
    "status": "done",
    "notes": ""
   }

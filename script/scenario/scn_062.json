@@ -275,7 +275,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nひどいなあ、なぜそんなことを/N言うんです？/Nあんないい人はいませんよ。/P",
-   "en": "That's mean. Why would you say that? There's nobody as nice as he is.",
+   "en": "That's not fair. Why would you say that? There's nobody as nice as he is.",
    "status": "done",
    "notes": ""
   },
@@ -308,7 +308,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N美憐さん、止めるんじゃ/Nないんですか～/P",
-   "en": "Um, Miren-san, aren't you going to stop them?",
+   "en": "Oh my, Miren-san, aren't you going to stop them...?",
    "status": "done",
    "notes": ""
   },
@@ -341,7 +341,7 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nちっ。/N別に喧嘩ってわけじゃねえ。/N何でもねえよ。/P",
-   "en": "Tch. We ain't fightin' or anything. It's nothing.",
+   "en": "Tch. We ain't fightin' or anything. It's nothin'.",
    "status": "done",
    "notes": ""
   },

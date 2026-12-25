@@ -682,7 +682,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0これ以上の無法は/N剣を教えるものとして/N見過ごすことはできません。/N手を離してあげて下さい。/P",
-   "en": "As a teacher of the sword, I can't overlook any more of this lawlessness. Please let go of his arm.",
+   "en": "As a teacher of the sword, I cannot overlook any more of this lawlessness. Please let go of his arm.",
    "status": "done",
    "notes": ""
   },
@@ -715,7 +715,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0こんなことを/N黙って見過ごす事なんて/Nできるわけ無いじゃない/Nですか。/P",
-   "en": "How could I possibly see something like this and just keep quiet about it?",
+   "en": "How could I possibly just stand by and let something like this happen?",
    "status": "done",
    "notes": ""
   },
@@ -1078,7 +1078,7 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nまあまあ、いいじゃないの。/N細かいことは/N気にしなくってもさ。/P",
-   "en": "Now, now, what's the harm? Don't sweat the little things.",
+   "en": "Now, now, what's the harm? Don't fret over the little things.",
    "status": "done",
    "notes": ""
   },

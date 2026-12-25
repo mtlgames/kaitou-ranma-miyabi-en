@@ -99,7 +99,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0藤城家にとって、是が非でも実/N現させたい政略結婚の相手がね/N……。/P",
-   "en": "A political marriage the Fujishiro family wants to bring about at any cost...",
+   "en": "A match for a political marriage the Fujishiro family wants to bring about at any cost...",
    "status": "done",
    "notes": ""
   },
@@ -198,7 +198,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0どうして、もとの『旗本の娘』/Nって立場に戻らなきゃいけない/Nの！？/P",
-   "en": "Why do I have to go back to being \"the hatamoto's daughter\" again!?",
+   "en": "Why do I have to go back to being 'the hatamoto's daughter' again!?",
    "status": "done",
    "notes": ""
   },
@@ -341,7 +341,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N身分の差なんて、乗り越えちゃ/Nえばいいさ。/P",
-   "en": "A difference in rank? We'll just have to overcome it.",
+   "en": "A difference in rank? Just overcome it.",
    "status": "done",
    "notes": ""
   },
@@ -506,7 +506,7 @@
    "speaker": "藤城小春",
    "box": "dlg_low",
    "jp": "#1＜藤城小春＞#0/Nもう少し、このままでいて……/Nいいかな……？/P",
-   "en": "Could we stay... just as we are, for a little longer...?",
+   "en": "Can we stay like this... just a little longer...?",
    "status": "done",
    "notes": ""
   },

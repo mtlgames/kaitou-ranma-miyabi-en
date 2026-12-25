@@ -1,0 +1,27 @@
+file	lo	hi	what the patch writes there (addresses as loaded: SLPS_018.25 minus 0x8000F800 = file offset)
+SLPS_018.25	80018A3C	80018A5C	glyph cache banks
+SLPS_018.25	80018BAC	80018DAC	glyph upload rewritten, hooks
+SLPS_018.25	80019178	8001917C	draw loop: letter width
+SLPS_018.25	800191DC	80019204	draw loop: letter width
+SLPS_018.25	80019470	80019478	glyph cache banks
+SLPS_018.25	800196C0	800196D8	glyph cache banks
+SLPS_018.25	80019934	80019938	label cap lifted
+SLPS_018.25	80019A80	80019B68	letter counts up to a pause
+SLPS_018.25	80019D34	80019D38	text speed
+SLPS_018.25	80019D7C	80019D80	text speed
+SLPS_018.25	8001A754	8001A7E4	big numerals
+SLPS_018.25	8001DA68	8001DCE8	date as "Month 1 Week 1"
+SLPS_018.25	8001F130	8001F134	member list column heads
+SLPS_018.25	80023874	80023878	big numerals
+SLPS_018.25	80023C94	80023CC0	news ticker
+SLPS_018.25	80024074	80024174	menu word sprites
+SLPS_018.25	80025F30	80025F3C	news ticker
+SLPS_018.25	8002CB68	8002CB6C	text speed
+SLPS_018.25	8002CC7C	8002CCFC	speaker tag letters
+SLPS_018.25	80037DD0	80037DD4	town member panel
+SLPS_018.25	80037E2C	80037E30	town member panel
+SLPS_018.25	80083C20	80083DBC	glyph code table
+MG.FAR:1	80123614	8012386C	yabusame help: longer line slots
+MG.FAR:2	80126154	80126328	kenjutsu help: glyph preload rows
+MG.FAR:3	80121D6C	80121D70	album titles
+MG.FAR:3	80124470	80124708	album title renderer

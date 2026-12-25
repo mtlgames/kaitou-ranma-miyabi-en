@@ -66,7 +66,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ？/P",
-   "en": "H-Huh?",
+   "en": "H-huh?",
    "status": "done",
    "notes": ""
   },
@@ -110,7 +110,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nははっ、美憐さんの話だから/Nそんなことだろうと思ったよ。/P",
-   "en": "Haha, it was Miren-san telling it, so I figured it was something like that.",
+   "en": "Haha, since it came from Miren-san, I figured it was something like that.",
    "status": "done",
    "notes": ""
   },
@@ -143,7 +143,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nああっ、お前たちはっ！？/P",
-   "en": "Aah! It's you people!?",
+   "en": "Aah! It's you!?",
    "status": "done",
    "notes": ""
   },
@@ -363,7 +363,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0我々が目指すものはもっと/N高次なものだ。/N俗世の価値観で/N見てほしくはない。/P",
-   "en": "What we aim at is something higher. I will not have it seen through the values of this vulgar world.",
+   "en": "What we seek is something higher. I will not have it judged by the values of this vulgar world.",
    "status": "done",
    "notes": ""
   },
@@ -528,7 +528,7 @@
    "speaker": "兜山大悟",
    "box": "dlg_frame",
    "jp": "#1＜兜山大悟＞#0/Nそうだな……。/N頼りにしているぞ、新十郎殿。/P",
-   "en": "That's so... I'm relying on you, Shinjuro-dono.",
+   "en": "Aye... I'm counting on you, Shinjuro-dono.",
    "status": "done",
    "notes": ""
   },

@@ -220,7 +220,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0（花火じゃなく/N紗奈さんにね！）。/P",
-   "en": "(Not the fireworks. Sana-san did!)",
+   "en": "(It was Sana-san who startled me, not the fireworks!)",
    "status": "done",
    "notes": ""
   },
@@ -297,7 +297,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0それに……。/Nほら、あの火の粉の形も、/N計算して火薬が配置されている/Nからできるんですよ。/P",
-   "en": "And also... Look, even the shape of those sparks is possible only because the powder is placed by calculation.",
+   "en": "And also... Look, even those sparks take their shape only because the powder is placed by careful calculation.",
    "status": "done",
    "notes": ""
   },

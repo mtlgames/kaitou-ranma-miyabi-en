@@ -33,7 +33,7 @@
    "speaker": "無尽堂主人",
    "box": "dlg_start",
    "jp": "#2＜無尽堂主人＞#0/N残念ながら、本日、/N紹介できる仕事は/Nございません。/P",
-   "en": "How unfortunate. I have no work to introduce to you today.",
+   "en": "How unfortunate. I have no work to offer you today.",
    "status": "done",
    "notes": ""
   },
@@ -55,7 +55,7 @@
    "speaker": "無尽堂主人",
    "box": "dlg_start",
    "jp": "#2＜無尽堂主人＞#0/Nよろしい。/Nご紹介いたしましょう。/P",
-   "en": "Very good. Allow me to introduce you to a job.",
+   "en": "Very good. Allow me to arrange a job for you.",
    "status": "done",
    "notes": ""
   },

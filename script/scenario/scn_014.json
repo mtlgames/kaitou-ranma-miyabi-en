@@ -220,7 +220,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nどうしちゃったの、新十郎。/P",
-   "en": "What's wrong with you, Shinjuro?",
+   "en": "What's happened to you, Shinjuro?",
    "status": "done",
    "notes": ""
   },
@@ -396,7 +396,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0夜更けになると最近は何かと/N物騒ですからね。/N盗賊団の一件もありますし。/P",
-   "en": "The streets have not been very safe late at night of late. There is that matter of the bandits, too.",
+   "en": "The streets have not been very safe late at night these days. There is that matter of the bandits, too.",
    "status": "done",
    "notes": ""
   },
@@ -462,7 +462,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はあ？/P",
-   "en": "H-Huh?",
+   "en": "H-huh?",
    "status": "done",
    "notes": ""
   },

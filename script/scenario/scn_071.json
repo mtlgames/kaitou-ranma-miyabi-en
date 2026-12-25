@@ -88,7 +88,7 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N君がたまたま、江戸城侵入の/N現場に居合わせたのは、/Nそういう運命だったのさ。/P",
-   "en": "You just happened to be there when they were breaking into Edo Castle. That was fate, you know.",
+   "en": "You just happened to be there when they tried to break into Edo Castle. That was fate, you know.",
    "status": "done",
    "notes": ""
   },
@@ -209,7 +209,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N御影君って、難しいことを/N考えているんだねえ。/P",
-   "en": "You think about some pretty difficult things, don't you, Mikage-kun?",
+   "en": "You think about some pretty deep things, don't you, Mikage-kun?",
    "status": "done",
    "notes": ""
   },
@@ -242,7 +242,7 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N……思うんだけどさぁ、/Nあの御影って奴、/Nホントは暇なんじゃないの？/P",
-   "en": "...Y'know, I reckon that Mikage's just got nothin' better to do.",
+   "en": "...Y'know, I'm thinkin' that Mikage fella's just got nothin' better to do.",
    "status": "done",
    "notes": ""
   },

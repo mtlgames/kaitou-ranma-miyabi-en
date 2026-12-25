@@ -209,7 +209,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nはわわわわっ。/Nそ、それは……。/P",
-   "en": "Eek! W-well, that is...",
+   "en": "Wa-waaah! W-well, that is...",
    "status": "done",
    "notes": ""
   },
@@ -220,7 +220,7 @@
    "speaker": "花房美憐",
    "box": "dlg_low",
    "jp": "#1＜花房美憐＞#0/Nまっ、そんなふうに言い/N寄ってくる奴はこっちから/N願い下げだね。/P",
-   "en": "Eh, if a fella came courtin' me with talk like that, I'd be the one turnin' him down.",
+   "en": "Eh, any fella who comes courtin' me on those terms, I'd be the one turnin' him down.",
    "status": "done",
    "notes": ""
   },
@@ -297,7 +297,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nでも、そんな服を着てると/N『野良猫みれん』にますます/N拍車がかかっちゃいますね。/P",
-   "en": "But dressed like that, you're even more \"Miren the Stray Cat\" than ever.",
+   "en": "But dressed like that, you're even more 'Miren the Stray Cat' than ever.",
    "status": "done",
    "notes": ""
   },

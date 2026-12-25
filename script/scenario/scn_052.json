@@ -341,7 +341,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0新十郎殿の剣を通じて巡りあい、/N皆がどうなったかを！/P",
-   "en": "Look at what became of us all, who met through Shinjuro-dono's sword!",
+   "en": "See what has become of us all, brought together by Shinjuro-dono's sword!",
    "status": "done",
    "notes": ""
   },
@@ -1056,7 +1056,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0将軍を亡き者にし/Nこの国は尾張のキングに/N治めてもらうことになる。/P",
-   "en": "We do away with the shogun, and the King of Owari gets to rule this country.",
+   "en": "We do away with the shogun, and the King of Owari will rule this country.",
    "status": "done",
    "notes": ""
   },
@@ -1419,7 +1419,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0記憶など失ってはおらぬ。/N実は拙者は尾張の……。/P",
-   "en": "I have not lost my memory. The truth is, I am Owari's...",
+   "en": "I never lost my memory. The truth is, I am Owari's...",
    "status": "done",
    "notes": ""
   },
@@ -1562,7 +1562,7 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nそうだ、サテラ達はすでに/N袋のネズミ。この江戸から/N抜け出すことはできん。/P",
-   "en": "Yes. Satella and her friends are already rats in a trap. They cannot get out of Edo.",
+   "en": "Yes. Satella and her companions are already rats in a trap. They cannot get out of Edo.",
    "status": "done",
    "notes": ""
   },
@@ -1573,7 +1573,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0この余自らが召し捕りに/N行こうと思っているのだがな。/N外国が相手となれば町奉行では/N荷が重かろう。な、忠祐。/P",
-   "en": "I intend to go and arrest them myself, you see. Against a foreign country, a town magistrate would have too much to bear. Right, Tadasuke?",
+   "en": "I intend to go and arrest them myself, you see. A foreign power is too heavy a burden for a town magistrate. Is that not so, Tadasuke?",
    "status": "done",
    "notes": ""
   },
@@ -1639,7 +1639,7 @@
    "speaker": "徳川義宗",
    "box": "dlg_frame",
    "jp": "#2＜徳川義宗＞#0/Nサテラ達にこれ以上悪事を/N働かせるには忍びないからな。/P",
-   "en": "I cannot bear to let Satella and her friends do any more wrong.",
+   "en": "I cannot bear to let Satella and her companions do any more wrong.",
    "status": "done",
    "notes": ""
   },
@@ -1650,7 +1650,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0余の馬をひけい。/Nいくぞ、新十郎。/Nいや、楯岡道場の者達！！/P",
-   "en": "Bring me my horse. Let us go, Shinjuro. No... all of you of the Tateoka Dojo!!",
+   "en": "Bring me my horse. Let us go, Shinjuro. No... everyone of the Tateoka Dojo!!",
    "status": "done",
    "notes": ""
   }

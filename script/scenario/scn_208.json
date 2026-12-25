@@ -88,7 +88,7 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N忙しいっていうか…、半分は/N商人や外人との『付き合い』と/N称したドンチャン騒ぎだろ。/P",
-   "en": "Busy, my foot... Half of it's just wild parties with merchants and foreigners that he calls \"socializin'\".",
+   "en": "Busy, my foot... Half of it's just wild parties with merchants and foreigners that he calls 'socializing'.",
    "status": "done",
    "notes": ""
   },
@@ -363,7 +363,7 @@
    "speaker": "楯岡新十郎",
    "box": "choice_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nふーん、/N「豪快ですね」/N「楽しい幼少時代ですね」&060",
-   "en": "Hmmm... / \"That was bold of you.\" / \"What a fun childhood.\"",
+   "en": "Hmmm... / \"That was wild of you.\" / \"What a fun childhood.\"",
    "status": "done",
    "notes": ""
   },
@@ -374,7 +374,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N美憐さんって、小さな頃から/N豪快な女の子だったんですね。/P",
-   "en": "So you've been a bold girl ever since you were little, Miren-san.",
+   "en": "So you've been a wild girl ever since you were little, Miren-san.",
    "status": "done",
    "notes": ""
   },
@@ -385,7 +385,7 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N豪快ねぇ……。/N随分な言い方じゃないかい？/N新の字よぉ。/P",
-   "en": "Bold, huh... That's a fine way to put it, ain't it, Shinny?",
+   "en": "Wild, huh... That's a fine way to put it, ain't it, Shinny?",
    "status": "done",
    "notes": ""
   },
@@ -440,7 +440,7 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/N今となっては完全にすれ違いに/Nなっちまった親子だけど……。/P",
-   "en": "These days, me and my old man are completely out of sync...",
+   "en": "These days, me and my old man don't see eye to eye on anythin'...",
    "status": "done",
    "notes": ""
   },
@@ -748,7 +748,7 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nさあな……。/Nあ～、やめやめ。こんな話して/Nると調子悪くなって来る。/P",
-   "en": "I wonder... Ahhh, enough, enough. Talkin' about this stuff puts me off my stride.",
+   "en": "Who knows... Ahhh, enough, enough. Talkin' about this stuff throws me off.",
    "status": "done",
    "notes": ""
   },

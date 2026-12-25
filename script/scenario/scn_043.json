@@ -44,7 +44,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nじゃ、次は書泉屋ですね。/Nやれやれ、まさか神田の本屋を/N全部回るつもりじゃ……。/P",
-   "en": "Then Shosenya is next. Good grief, they can't mean to go around every bookshop in Kanda...",
+   "en": "Then Shosenya is next. Good grief, they can't mean to visit every bookshop in Kanda...",
    "status": "done",
    "notes": ""
   },
@@ -341,7 +341,7 @@
    "speaker": "徳山新之助",
    "box": "dlg_frame",
    "jp": "#2＜徳山新之助＞#0/N江戸城に侵入しようという/Nくせ者を撃退したのだ、/N礼を言わねばな。/P",
-   "en": "You drove off villains trying to break into Edo Castle. I must thank you.",
+   "en": "You drove off intruders trying to break into Edo Castle. I must thank you.",
    "status": "done",
    "notes": ""
   },
@@ -660,7 +660,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nき、厳しいなあ。/P",
-   "en": "Y-You're strict.",
+   "en": "Th-That's harsh.",
    "status": "done",
    "notes": ""
   },

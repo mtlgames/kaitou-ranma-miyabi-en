@@ -88,7 +88,7 @@
    "speaker": "大河内若菜",
    "box": "dlg_frame",
    "jp": "#2＜大河内若菜＞#0/Nそうだ、これから茶屋の方に/Nよっていただけませんかあ？/P",
-   "en": "Oh, I know! Won't you come by our teahouse right nowww?",
+   "en": "Oh, I know! Won't you come by our teahouse right nooow?",
    "status": "done",
    "notes": ""
   },
@@ -352,7 +352,7 @@
    "speaker": "大河内雪芽",
    "box": "dlg_frame",
    "jp": "#2＜大河内雪芽＞#0/Nふふっ、新十郎様、/Nお上手ですね。/P",
-   "en": "*Giggle*. You do know how to flatter, Shinjuro-sama.",
+   "en": "Heehee. You do know how to flatter, Shinjuro-sama.",
    "status": "done",
    "notes": ""
   },

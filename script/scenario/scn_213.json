@@ -110,7 +110,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nは、はい。てり焼きと揚げ物の/N二品か……いただきます。/P",
-   "en": "A-all right. One teriyaki dish and one fried dish, huh... Let's eat.",
+   "en": "A-all right. One teriyaki dish and one fried dish, huh... I'll dig in, then.",
    "status": "done",
    "notes": ""
   },
@@ -154,7 +154,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/Nこちらこそ、ごちそうさまでし/Nた。ところで、なんて料理なん/Nです？/P",
-   "en": "I should be thanking you. That was a real feast. By the way, what are these dishes called?",
+   "en": "And thank you for the meal. It was a real feast. By the way, what are these dishes called?",
    "status": "done",
    "notes": ""
   },

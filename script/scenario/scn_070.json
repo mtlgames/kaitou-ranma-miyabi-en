@@ -33,7 +33,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nいや、武芸は信用してますけど/N武丸さんの場合、女性を送ら/Nせるのは別の意味で不安が。/P",
-   "en": "No, I trust your skills, but with you, Takemaru-san, seeing ladies home worries me in a different way.",
+   "en": "No, I trust your skills, but having you see ladies home worries me in a different way, Takemaru-san.",
    "status": "done",
    "notes": ""
   },
@@ -66,7 +66,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0念のためにさりげなくついて行/Nこう。/P",
-   "en": "I'll tag along on the quiet, just in case.",
+   "en": "I'll follow along quietly, just in case.",
    "status": "done",
    "notes": ""
   },
@@ -231,7 +231,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N！　武丸の声だ！/P",
-   "en": "! That's Takemaru's voice!",
+   "en": "Wait, that's Takemaru's voice!",
    "status": "done",
    "notes": ""
   },
@@ -561,7 +561,7 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N安心しろ、二人仲良くあの世へ/N送ってやる。/P",
-   "en": "Don't worry. We will send you both to the next world together.",
+   "en": "Rest easy. We will send you both to the next world together.",
    "status": "done",
    "notes": ""
   },
@@ -649,7 +649,7 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N……魔剣だと……？/P",
-   "en": "...A demon sword, you say...?",
+   "en": "...A demon sword...?",
    "status": "done",
    "notes": ""
   },
@@ -671,7 +671,7 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/Nおっと、口が滑った。/Nまあいい。　どうせ貴様は/N死ぬのだからな。/P",
-   "en": "Oops, a slip of the tongue. No matter. You are about to die anyway.",
+   "en": "Ah, a slip of the tongue. No matter. You are about to die anyway.",
    "status": "done",
    "notes": ""
   },
@@ -759,7 +759,7 @@
    "speaker": "別の声",
    "box": "dlg_frame",
    "jp": "#2＜別の声＞#0/Nうえさ……/Nあ、いえ。ここは私たちに/Nお任せください！/P",
-   "en": "Your High--... Ah, no. Please leave this to us!",
+   "en": "Your High-- Ah, no. Please leave this to us!",
    "status": "done",
    "notes": ""
   },

@@ -88,7 +88,7 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/Nそうだ。/Nこの楯岡道場は幕府の評定により/N取り潰されることとなった。/P",
-   "en": "It does. By the council's review, this Tateoka Dojo is to be abolished.",
+   "en": "It does. By the council's review, the Tateoka Dojo is to be abolished.",
    "status": "done",
    "notes": ""
   },
@@ -121,7 +121,7 @@
    "speaker": "城門の武士",
    "box": "dlg_frame",
    "jp": "#2＜城門の武士＞#0/N問答無用。/Nお前の不甲斐なさがこういう/N結果になったのだ。/P",
-   "en": "No arguments. Your own spinelessness has brought you to this.",
+   "en": "No arguments. Your own failings have brought you to this.",
    "status": "done",
    "notes": ""
   },
@@ -132,7 +132,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あきらめろ。/P",
-   "en": "Give it up.",
+   "en": "Resign yourself to it.",
    "status": "done",
    "notes": ""
   },

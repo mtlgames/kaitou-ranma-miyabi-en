@@ -33,7 +33,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "女性だけで夜中/Nに歩くと、不届き者になめられ/Nないかな。/P",
-   "en": "if it's only women out walking at night, won't some scoundrel take you lightly?",
+   "en": "if it's only women out walking at night, won't some scoundrel think you're easy prey?",
    "status": "done",
    "notes": ""
   },
@@ -66,7 +66,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、なんだか妙な予感がす/Nるな……念のためにさりげなく/Nついて行こう。/P",
-   "en": "Hmm, I've got a strange feeling about this... I'll tag along on the quiet, just in case.",
+   "en": "Hmm, I've got a strange feeling about this... I'll follow along quietly, just in case.",
    "status": "done",
    "notes": ""
   },
@@ -275,7 +275,7 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nまったくだ！/Nここでくい止めるよ。/P",
-   "en": "Darn right! We're stoppin' 'em here.",
+   "en": "Damn right! We're stoppin' 'em here.",
    "status": "done",
    "notes": ""
   },
@@ -319,7 +319,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N（今は、美憐さんを助けること/Nを考えなきゃ。）/P",
-   "en": "(right now, I have to think about saving Miren-san.)",
+   "en": "(Right now, I have to think about saving Miren-san.)",
    "status": "done",
    "notes": ""
   },
@@ -506,7 +506,7 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N安心しろ、二人仲良くあの世へ/N送ってやる。/P",
-   "en": "Don't worry. We will send you both to the next world together.",
+   "en": "Rest easy. We will send you both to the next world together.",
    "status": "done",
    "notes": ""
   },
@@ -605,7 +605,7 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/Nおっと、口が滑った。/Nまあいい。　どうせ貴様は/N死ぬのだからな。/P",
-   "en": "Oops, a slip of the tongue. No matter. You are about to die anyway.",
+   "en": "Ah, a slip of the tongue. No matter. You are about to die anyway.",
    "status": "done",
    "notes": ""
   },
@@ -649,7 +649,7 @@
    "speaker": "別の声",
    "box": "dlg_frame",
    "jp": "#2＜別の声＞#0/Nうえさ……/Nあ、いえ。ここは私たちに/Nお任せください！/P",
-   "en": "Your High--... Ah, no. Please leave this to us!",
+   "en": "Your High-- Ah, no. Please leave this to us!",
    "status": "done",
    "notes": ""
   },
@@ -1067,7 +1067,7 @@
    "speaker": "花房美憐",
    "box": "dlg_frame",
    "jp": "#1＜花房美憐＞#0/Nところで新の字、えらく都合よ/Nく登場したじゃないか。/P",
-   "en": "By the way, Shinny, ya sure turned up at a handy moment.",
+   "en": "By the way, Shinny, ya sure turned up at a convenient time.",
    "status": "done",
    "notes": ""
   },

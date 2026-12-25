@@ -22,7 +22,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "もちろん淑乃さんの武芸は信用/Nしてますけど、女性だけで夜中/Nに歩くと、不届き者になめられ/Nないかな。/P",
-   "en": "Of course I trust your skills, Yoshino-san, but if it's only women out walking at night, won't some scoundrel take you lightly?",
+   "en": "Of course I trust your skills, Yoshino-san, but if it's only women out walking at night, won't some scoundrel think you're easy prey?",
    "status": "done",
    "notes": ""
   },
@@ -33,7 +33,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N心配性ね。大丈夫ですよ。/Nじゃあ行ってきますね。/P",
-   "en": "You do worry. We will be fine. Well then, we're off.",
+   "en": "You do worry. I will be fine. Well then, I'm off.",
    "status": "done",
    "notes": ""
   },
@@ -55,7 +55,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "念のためにさりげなく/Nついて行こう。/P",
-   "en": "I'll tag along on the quiet, just in case.",
+   "en": "I'll follow along quietly, just in case.",
    "status": "done",
    "notes": ""
   },
@@ -165,7 +165,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N！　淑乃さんの声だ！/P",
-   "en": "! That's Yoshino-san's voice!",
+   "en": "Wait, that's Yoshino-san's voice!",
    "status": "done",
    "notes": ""
   },
@@ -308,7 +308,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "（今は、淑乃さんを/N助けることを考えなきゃ。）/P",
-   "en": "(right now, I have to think about saving Yoshino-san.)",
+   "en": "(Right now, I have to think about saving Yoshino-san.)",
    "status": "done",
    "notes": ""
   },
@@ -517,7 +517,7 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N安心しろ、二人仲良くあの世へ/N送ってやる。/P",
-   "en": "Don't worry. We will send you both to the next world together.",
+   "en": "Rest easy. We will send you both to the next world together.",
    "status": "done",
    "notes": ""
   },
@@ -726,7 +726,7 @@
    "speaker": "別の声",
    "box": "dlg_frame",
    "jp": "#2＜別の声＞#0/Nうえさ……/Nあ、いえ。ここは私たちに/Nお任せください！/P",
-   "en": "Your High--... Ah, no. Please leave this to us!",
+   "en": "Your High-- Ah, no. Please leave this to us!",
    "status": "done",
    "notes": ""
   },
@@ -803,7 +803,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "生きていたの？　でも/Nそれならなぜ……？/P",
-   "en": "You were alive? But then, why...?",
+   "en": "You were alive all this time? But then, why...?",
    "status": "done",
    "notes": ""
   },

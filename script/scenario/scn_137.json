@@ -110,7 +110,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "鉄舟斎様のご子息である若様が/N夜回りをしてくれているという/Nだけで、/Nみんな、安心しますから。/P",
-   "en": "Just knowin' that the young master, Tesshusai-sama's own son, is out there on night watch will set everybody's mind at ease.",
+   "en": "Just knowin' that you, the young master, Tesshusai-sama's own son, are out there on night watch will set everybody's mind at ease.",
    "status": "done",
    "notes": ""
   },
@@ -121,7 +121,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nはぁ。/Nでも、あんまり期待されても。/P",
-   "en": "Uh-huh. But I don't want people to expect too much of me.",
+   "en": "Oh, um... But I don't want people to expect too much of me.",
    "status": "done",
    "notes": ""
   },

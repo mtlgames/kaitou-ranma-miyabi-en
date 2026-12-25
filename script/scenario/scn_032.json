@@ -99,7 +99,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あいにくと、/N貴様らと交渉するような/N美味しいネタは持ち合わせて/Nいないつもりだが。/P",
-   "en": "I'm afraid I don't believe I have any tasty morsels to bargain over with the likes of you.",
+   "en": "I'm afraid I know of nothing tempting enough to bargain over with the likes of you.",
    "status": "done",
    "notes": ""
   },
@@ -121,7 +121,7 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nぐっ、それは……。/Nまだ、この塔が未完成ゆえ、/N場所の特定までは……。/P",
-   "en": "Ngh, that is... The tower is still unfinished, so we haven't pinpointed the place yet...",
+   "en": "Ngh, that is... The tower is still unfinished, so we haven't pinpointed its location yet...",
    "status": "done",
    "notes": ""
   },
@@ -253,7 +253,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0げせんな……。/N僕が君たち外国人と敵対して/Nいるのを知って、/N言っているのか？/P",
-   "en": "I don't understand... Are you saying this knowing that I am an enemy of you foreigners?",
+   "en": "How puzzling... Are you saying this knowing full well that I stand against you foreigners?",
    "status": "done",
    "notes": ""
   },

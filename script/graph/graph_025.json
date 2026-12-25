@@ -344,7 +344,7 @@
    "speaker": "",
    "box": "dojo_line",
    "jp": "しょうがない/Nわね。",
-   "en": "It can't be helped, I suppose.",
+   "en": "Oh, very well, then.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -736,7 +736,7 @@
    "speaker": "",
    "box": "dojo_line",
    "jp": "何でも仰って/Nくださいね！",
-   "en": "Do tell me anything!",
+   "en": "Please, ask anything of me!",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1558,7 +1558,7 @@
    "speaker": "",
    "box": "dojo_line",
    "jp": "かんたん、/Nかんたん！！",
-   "en": "Simple, simple!!",
+   "en": "Easy, easy!!",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1600,7 +1600,7 @@
    "speaker": "",
    "box": "dojo_line",
    "jp": "先生のために/Nがんばるね。",
-   "en": "Reirin will work hard for you!",
+   "en": "Reirin will try hard for Sensei!",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1720,7 +1720,7 @@
    "speaker": "",
    "box": "dojo_line",
    "jp": "あ～ぁ、疲れ/Nちゃったなぁ。",
-   "en": "Aaah... Reirin's all tired.",
+   "en": "Aaah... Reirin's worn out.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -2368,7 +2368,7 @@
    "speaker": "",
    "box": "dojo_line",
    "jp": "これで/Nいいんだな。",
-   "en": "So we're good with this?",
+   "en": "So this'll do, right?",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -2384,7 +2384,7 @@
    "speaker": "",
    "box": "dojo_line",
    "jp": "俺様に/N任せておきな！",
-   "en": "Leave it to the great Takemaru!",
+   "en": "Leave it to yours truly!",
    "status": "done",
    "notes": "",
    "pad": 2

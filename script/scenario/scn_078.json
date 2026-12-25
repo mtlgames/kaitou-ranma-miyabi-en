@@ -1166,7 +1166,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "江戸城を狙ったり、/N江戸に火を放ったこの方々は/N許せません。/N成敗させていただきます。/P",
-   "en": "These people attacked Edo Castle and set fire to Edo. I cannot forgive them. They will be punished.",
+   "en": "These people attacked Edo Castle and set fire to Edo. I cannot forgive them. Allow me to see them punished.",
    "status": "done",
    "notes": ""
   },
@@ -1331,7 +1331,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "江戸城を狙ったり、/N江戸に火を放ったこいつらは/N絶対許せないと/N思ってたんだ。/P",
-   "en": "They attacked Edo Castle and set fire to Edo. I've been sayin' all along there's no forgivin' that.",
+   "en": "They attacked Edo Castle and set fire to Edo. I've been thinkin' all along there's no forgivin' this lot.",
    "status": "done",
    "notes": ""
   },

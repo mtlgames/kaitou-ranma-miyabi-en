@@ -634,7 +634,7 @@
    "speaker": "麗琳",
    "box": "dojo_dialogue",
    "jp": "#1＜麗琳＞#0/N今、退屈しているから、/Nやってもいいよ。/P",
-   "en": "Reirin's bored right now, so Reirin doesn't mind.",
+   "en": "Reirin's bored right now, so sure, why not?",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -802,7 +802,7 @@
    "speaker": "麗琳",
    "box": "dojo_dialogue",
    "jp": "#1＜麗琳＞#0/Nわ～い、楽しみだなぁ。/N早く明日にならないかな。/P",
-   "en": "Yaaay, Reirin can't wait. Tomorrow should hurry up and come.",
+   "en": "Yaaay, Reirin can't wait. Hurry up and get here, tomorrow!",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -914,7 +914,7 @@
    "speaker": "麗琳",
    "box": "dojo_dialogue",
    "jp": "#1＜麗琳＞#0/N先生と一緒にいられるんだもん/N断るわけないじゃん。/Nさぁ、早く始めようよ。/P",
-   "en": "Reirin gets to be with you, Sensei. Why would Reirin say no? C'mon, let's hurry up and start.",
+   "en": "Reirin gets to be with you, Sensei. Why would Reirin say no? Come on, let's hurry up and start.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1012,7 +1012,7 @@
    "speaker": "麗琳",
    "box": "dojo_dialogue",
    "jp": "#1＜麗琳＞#0/Nやだ。/Nいくら先生と一緒でも、/Nいやなものはいやなの。/P",
-   "en": "Nope. Even if it's with you, Sensei, Reirin doesn't like what she doesn't like.",
+   "en": "Nope. Even with you, Sensei, no means no.",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1096,7 +1096,7 @@
    "speaker": "麗琳",
    "box": "dojo_dialogue",
    "jp": "#1＜麗琳＞#0/N先生？/N今、本当に実力を出していた？/P",
-   "en": "Sensei? Were you really doing your best just now?",
+   "en": "Sensei? Were you really giving it your all just now?",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1194,7 +1194,7 @@
    "speaker": "麗琳",
    "box": "dojo_dialogue",
    "jp": "#1＜麗琳＞#0/Nじゃ、二人の共同開発と言うこ/Nとで、この中華料理を江戸風に/N作り替えてくれる？/P",
-   "en": "Then it's our joint invention. Can you turn this Chinese dish into Edo food?",
+   "en": "Then it's our joint invention. Can you remake this Chinese dish Edo-style?",
    "status": "done",
    "notes": "",
    "pad": 2
@@ -1222,7 +1222,7 @@
    "speaker": "麗琳",
    "box": "dojo_dialogue",
    "jp": "#1＜麗琳＞#0/N先生、先生、先生！！/N麗琳、感動だよ。/N先生って本当に強いよね。/P",
-   "en": "Sensei, Sensei, Sensei!! Reirin's so moved. You really are strong, Sensei!",
+   "en": "Sensei, Sensei, Sensei!! Reirin's so impressed! You really are strong, Sensei!",
    "status": "done",
    "notes": "",
    "pad": 2

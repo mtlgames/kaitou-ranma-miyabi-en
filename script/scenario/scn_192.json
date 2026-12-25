@@ -77,7 +77,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞#0/Nうん。長さが合うと重いし、/N重さが手頃だと今度は刀身が/N短くて間合いがとりにくいの。/P",
-   "en": "Yeah. If the length's right, it's heavy. If the weight's right, the blade's too short to keep my distance.",
+   "en": "Yeah. If the length's right, it's heavy. If the weight's right, the blade's too short to get my distance right.",
    "status": "done",
    "notes": ""
   },
@@ -88,7 +88,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0色々ためしたけど、/Nどれも今一つなのよ。/P",
-   "en": "I've tried all sorts, but none of them is quite right.",
+   "en": "I've tried all sorts, but none of them are quite right.",
    "status": "done",
    "notes": ""
   },

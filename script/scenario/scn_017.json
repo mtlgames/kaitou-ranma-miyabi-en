@@ -77,7 +77,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0えええーと。/P",
-   "en": "Errr, Miss...",
+   "en": "Errr... And you are...?",
    "status": "done",
    "notes": ""
   },
@@ -99,7 +99,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0急いで食べ過ぎるとのどに/N詰まって危ないですよ。/Nね、大悟さん。/P",
-   "en": "If you eat too quickly, it may stick in your throat, and that is dangerous. Isn't it, Daigo-san?",
+   "en": "If you eat too quickly, it may stick in your throat, and that is dangerous. Is that not so, Daigo-san?",
    "status": "done",
    "notes": ""
   },

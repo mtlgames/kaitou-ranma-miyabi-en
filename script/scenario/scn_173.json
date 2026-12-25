@@ -33,7 +33,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/N少年剣術教室、/Nたった今、終わりました。/P",
-   "en": "The children's fencing class has just now finished.",
+   "en": "The children's swordsmanship class has just now finished.",
    "status": "done",
    "notes": ""
   },
@@ -704,7 +704,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0あの頃の私は、がむしゃらに/N木刀を振り回す事しか/N知らなかったから……。/P",
-   "en": "In those days, all I knew was how to swing a wooden sword about with everything I had...",
+   "en": "In those days, all I knew was how to flail about blindly with a wooden sword...",
    "status": "done",
    "notes": ""
   },

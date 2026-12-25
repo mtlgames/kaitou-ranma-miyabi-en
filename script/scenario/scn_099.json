@@ -253,7 +253,7 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nうん。文句ないよ……/N見張ってないと、最近の新十郎/N先生、なんだか不安だもの。/P",
-   "en": "Right. No complaints... Shinjuro-sensei's been worrying Reirin lately. She has to keep an eye on him.",
+   "en": "Right. No complaints... Shinjuro-sensei's been so worrying lately, Reirin has to keep an eye on him.",
    "status": "done",
    "notes": ""
   },
@@ -385,7 +385,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "徳川家康など、その尻馬に/N乗って幕府を開いたのに/Nすぎない。/P",
-   "en": "Ieyasu Tokugawa merely rode on his coattails and opened a shogunate.",
+   "en": "Ieyasu Tokugawa merely rode on his coattails and founded a shogunate.",
    "status": "done",
    "notes": ""
   },
@@ -748,7 +748,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "僕はそれを憂える。/Nそれを嘆く。/N……織田信長も、同じ気持ちの/Nはずだ。/P",
-   "en": "That troubles me. It grieves me. ...Nobunaga Oda surely feels the same.",
+   "en": "That troubles me. It grieves me. ...Nobunaga Oda would surely feel the same.",
    "status": "done",
    "notes": ""
   },
@@ -792,7 +792,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だが……時代をこんなふうに/Nねじまげた元凶を除かねば/Nそれも意味はないんだ。/P",
-   "en": "But... unless we remove the one who warped this age, the root of it all, even that is meaningless.",
+   "en": "But... unless we remove the root of it all, the very thing that warped this age, even that is meaningless.",
    "status": "done",
    "notes": ""
   },
@@ -924,7 +924,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "日本をこんな風にねじまげた/N元凶こそ、風水の力で/N守られている。/P",
-   "en": "The root of it all, the very one who warped Japan like this, is protected by the power of feng shui.",
+   "en": "It is the root of it all, what warped Japan like this, that is protected by the power of feng shui.",
    "status": "done",
    "notes": ""
   },
@@ -957,7 +957,7 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N麗琳、君はどうやら気づいて/Nいるようだね。/P",
-   "en": "Reirin, it seems that you have noticed.",
+   "en": "Reirin, it seems you've caught on.",
    "status": "done",
    "notes": ""
   },

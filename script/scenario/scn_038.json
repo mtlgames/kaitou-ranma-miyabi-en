@@ -22,7 +22,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N真壁さん？！/N起きていいんですか？/P",
-   "en": "Makabe-san?! Are you all right to be up?",
+   "en": "Makabe-san?! Are you sure you should be up?",
    "status": "done",
    "notes": ""
   },
@@ -132,7 +132,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0活人剣を学ぶことで、/N過去を清算できればと……。/P",
-   "en": "If learning the Life-Giving Sword would let me settle my past...",
+   "en": "If learning the Life-Giving Sword would let me put my past to rest...",
    "status": "done",
    "notes": ""
   },

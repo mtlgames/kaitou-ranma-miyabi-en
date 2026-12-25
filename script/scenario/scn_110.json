@@ -363,7 +363,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "また、茶屋にもよってよ。/N美味しい白玉ごちそうして/Nあげるからさ。/P",
-   "en": "Drop by the teahouse again, will ya? I'll treat you to some yummy rice-flour dumplings.",
+   "en": "Drop by the teahouse again, will ya? I'll treat you to some tasty rice-flour dumplings.",
    "status": "done",
    "notes": ""
   },
@@ -803,7 +803,7 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/Nあららっ。/Nまったく、身持ちが/N固いんだから……。/P",
-   "en": "Aw, man. Honestly, there's just no temptin' that lady...",
+   "en": "Aw, too bad. Honestly, there's just no temptin' that lady...",
    "status": "done",
    "notes": ""
   },
@@ -979,7 +979,7 @@
    "speaker": "真壁重蔵",
    "box": "dlg_frame",
    "jp": "#1＜真壁重蔵＞#0/Nふむ、異常なし。/N予定の刻限だな……任務完了。/Nなにっ？！/P",
-   "en": "Hm. Nothing to report. The appointed hour... Mission complete. What?!",
+   "en": "Hm. Nothing to report. The appointed hour... Mission complete. What?",
    "status": "done",
    "notes": ""
   },
@@ -1672,7 +1672,7 @@
    "speaker": "忍者Ａ",
    "box": "dlg_frame",
    "jp": "#2＜忍者Ａ＞#0/Nふう、まあ仕方がないわね。/N一つ一つつぶしていくほか/Nないですもの。/P",
-   "en": "*Sigh*... Oh, well. All we can do is go through the places one by one.",
+   "en": "*Sigh*... Oh, well. All we can do is rule them out one by one.",
    "status": "done",
    "notes": ""
   },

@@ -341,7 +341,7 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N比叡山延暦寺、室町幕府、/N石山本願寺……信長は、/N旧秩序をことごとく破壊した。/P",
-   "en": "Enryakuji on Mt. Hiei, the Muromachi shogunate, Ishiyama Honganji... Nobunaga destroyed the whole old order.",
+   "en": "Enryakuji on Mt. Hiei, the Muromachi shogunate, Ishiyama Honganji... Nobunaga destroyed the old order, root and branch.",
    "status": "done",
    "notes": ""
   },
@@ -385,7 +385,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "徳川家康など、その尻馬に/N乗って幕府を開いたのに/Nすぎない。/P",
-   "en": "Ieyasu Tokugawa merely rode on his coattails and opened a shogunate.",
+   "en": "Ieyasu Tokugawa merely rode on his coattails and founded a shogunate.",
    "status": "done",
    "notes": ""
   },
@@ -693,7 +693,7 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/N明が滅びた時、彼の愛人が共に/N入水自殺しようと彼を誘った。/P",
-   "en": "When the Ming fell, his mistress asked him to drown himself together with her.",
+   "en": "When the Ming fell, his mistress asked him to drown himself with her.",
    "status": "done",
    "notes": ""
   },
@@ -737,7 +737,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "銭謙益は武人ではなく/N文人だから、それもしかたが/Nないが……/P",
-   "en": "Qian Qianyi was a man of letters, not a man of arms, so perhaps it can't be helped...",
+   "en": "Qian Qianyi was a man of letters, not a man of arms, so perhaps one can't blame him...",
    "status": "done",
    "notes": ""
   },
@@ -759,7 +759,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "僕はそれを憂える。/Nそれを嘆く。/N……織田信長も、同じ気持ちの/Nはずだ。/P",
-   "en": "That troubles me. It grieves me. ...Nobunaga Oda surely feels the same.",
+   "en": "That troubles me. It grieves me. ...Nobunaga Oda would surely feel the same.",
    "status": "done",
    "notes": ""
   },
@@ -803,7 +803,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "だが……時代をこんなふうに/Nねじまげた元凶を除かねば/Nそれも意味はないんだ。/P",
-   "en": "But... unless we remove the one who warped this age, the root of it all, even that is meaningless.",
+   "en": "But... unless we remove the root of it all, the very thing that warped this age, even that is meaningless.",
    "status": "done",
    "notes": ""
   },
@@ -847,7 +847,7 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nさしあたっては、/N我々が建設している夢幻塔の/N警備だな。/P",
-   "en": "For now, to guard the Phantasm Tower, which we are building.",
+   "en": "For now, help guard the Phantasm Tower we are building.",
    "status": "done",
    "notes": ""
   },
@@ -935,7 +935,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "日本をこんな風にねじまげた/N元凶こそ、風水の力で/N守られている。/P",
-   "en": "The root of it all, the very one who warped Japan like this, is protected by the power of feng shui.",
+   "en": "It is the root of it all, what warped Japan like this, that is protected by the power of feng shui.",
    "status": "done",
    "notes": ""
   },
@@ -1155,7 +1155,7 @@
    "speaker": "穂村武丸",
    "box": "dlg_frame",
    "jp": "#1＜穂村武丸＞#0/N新十郎よ。/N奴の言う「元凶」が/N何のことだかわかってんのか？/P",
-   "en": "Shinjuro. D'you even get who he means by \"the root of it all\"?",
+   "en": "Shinjuro. D'you even get what he means by \"the root of it all\"?",
    "status": "done",
    "notes": ""
   },

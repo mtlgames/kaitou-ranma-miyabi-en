@@ -374,7 +374,7 @@
    "speaker": "琴原淑乃",
    "box": "dlg_frame",
    "jp": "#1＜琴原淑乃＞#0/Nそうですね……。優勝したのは/N修兵塾……。/P",
-   "en": "Yes... The champions are the Shuheijuku, after all...",
+   "en": "Yes... It was the Shuheijuku that won, after all...",
    "status": "done",
    "notes": ""
   },
@@ -803,7 +803,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nははっ。/N来い、炎羅！/N僕が相手だ！/P",
-   "en": "Yes, sir! Come on, Enra! I'm your opponent!",
+   "en": "Yes, Your Highness! Come on, Enra! I'm your opponent!",
    "status": "done",
    "notes": ""
   },
@@ -1210,7 +1210,7 @@
    "speaker": "御影真幌",
    "box": "dlg_frame",
    "jp": "#2＜御影真幌＞#0/Nいいや。すべては僕も承知して/Nいることだ。/P",
-   "en": "No. I knew about everything.",
+   "en": "No. All of this was done with my knowledge and consent.",
    "status": "done",
    "notes": ""
   },
@@ -1276,7 +1276,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "たとえば……。/N羽柴秀吉のように農民から一国/N一城の主に出世するのは、/Nもはや夢のまた夢だ。/P",
-   "en": "To rise from farmer to lord of a castle, say, like Hideyoshi Hashiba, is now a dream within a dream.",
+   "en": "To rise, say, from farmer to lord of a province and its castle, like Hideyoshi Hashiba, is now a dream within a dream.",
    "status": "done",
    "notes": ""
   },
@@ -1287,7 +1287,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それなのに、武士はその制度に/Nあぐらをかいて、戦いを忘れ、/N剣を質に入れて竹光を刺してい/Nる始末だ。/P",
-   "en": "And yet the samurai sit at ease on that system, forget how to fight, pawn their swords and wear bamboo blades.",
+   "en": "And yet the samurai have grown complacent under that system. They forget how to fight, pawn their swords and wear bamboo blades.",
    "status": "done",
    "notes": ""
   },
@@ -1342,7 +1342,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "命をかけて守る価値など/Nどこにもありはしない。/P",
-   "en": "Nothing there is worth staking your life to protect.",
+   "en": "There's nothing in him worth staking your life to protect.",
    "status": "done",
    "notes": ""
   },
@@ -1562,7 +1562,7 @@
    "speaker": "麗琳",
    "box": "dlg_frame",
    "jp": "#1＜麗琳＞#0/Nまるで金縛りね。/P",
-   "en": "It's like we're under a spell.",
+   "en": "It's like we're bound by a spell.",
    "status": "done",
    "notes": ""
   },
@@ -2123,7 +2123,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "戦うのは君と僕だけだ。/Nうちの道場の他の者たちには/N手出しをさせない。/P",
-   "en": "Only you and I will fight. I won't let the others from my dojo raise a hand.",
+   "en": "Only you and I will fight. I won't let the others from my dojo interfere.",
    "status": "done",
    "notes": ""
   },
@@ -2134,7 +2134,7 @@
    "speaker": "魔由羅",
    "box": "dlg_low",
    "jp": "#2＜魔由羅＞#0/N御影殿、/Nそれでは計画と違うでは/Nないかえ？/P",
-   "en": "Mikage-dono, that is not what we planned, is it?",
+   "en": "Mikage-dono, does that not differ from our plan?",
    "status": "done",
    "notes": ""
   },
@@ -2464,7 +2464,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0重要なのは、この剣は活人剣の/N使い手でなければ使いこなせぬ/Nということだ。/P",
-   "en": "What matters is that only one who wields the Life-Giving Sword can master it.",
+   "en": "What matters is that only a wielder of the Life-Giving Sword can master it.",
    "status": "done",
    "notes": ""
   },
@@ -2508,7 +2508,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0当時、祖国を守ろうとしたある/N無名の中国の若者が、魔剣と/N聖剣の秘密を知り、聖剣を手に/N入れて活人剣を学んだ。/P",
-   "en": "There, a nameless youth defending his homeland learned of the demon sword and the holy sword, won the holy one and studied the Life-Giving Sword.",
+   "en": "There, a nameless youth defending his homeland learned the secret of the demon sword and the holy sword, obtained the holy one and studied the Life-Giving Sword.",
    "status": "done",
    "notes": ""
   },
@@ -2530,7 +2530,7 @@
    "speaker": "楯岡鉄舟斎",
    "box": "dlg_low",
    "jp": "#2＜楯岡鉄舟斎＞#0/Nそう、その李厳は日本で/N活人剣を学んだ。/P",
-   "en": "Yes. That Rigan learned the Life-Giving Sword in Japan.",
+   "en": "Yes. And this Rigan learned the Life-Giving Sword in Japan.",
    "status": "done",
    "notes": ""
   },
@@ -2750,7 +2750,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nしかたがない。僕は僕でできる/Nだけのことをするまでだ。/P",
-   "en": "It can't be helped. I'll just do everything I can.",
+   "en": "There's nothing we can do about that. I'll just do everything I can.",
    "status": "done",
    "notes": ""
   },
@@ -2805,7 +2805,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/N殺人剣か……活人剣が負けるわ/Nけにはいかないな。断じて。/P",
-   "en": "The Death-Dealing Sword, huh... The Life-Giving Sword can't lose to it. It just can't.",
+   "en": "The Death-Dealing Sword, huh... I can't let the Life-Giving Sword lose to it. Not ever.",
    "status": "done",
    "notes": ""
   }

@@ -66,7 +66,7 @@
    "speaker": "藤城小春",
    "box": "dlg_frame",
    "jp": "#1＜藤城小春＞/N#0そんなこと、ない、ない。/N新十郎も/N結構頑張ってるみたいだし。/P",
-   "en": "No, it doesn't, it doesn't! I mean, you do seem to be trying pretty hard, Shinjuro.",
+   "en": "No, no, not at all! I mean, you do seem to be trying pretty hard, Shinjuro.",
    "status": "done",
    "notes": ""
   },
@@ -198,7 +198,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "#0やったじゃない、新十郎。/Nゲーム化されるなんて、/Nこれであんたも立派な道場主の/N仲間入りよ！！/P",
-   "en": "You did it, Shinjuro! They're making it into a game! Now you're a real dojo master, just like the rest of them!!",
+   "en": "You did it, Shinjuro! They're making us into a game! Now you're a real dojo master, just like the rest of them!!",
    "status": "done",
    "notes": ""
   },
@@ -385,7 +385,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あ……、皆様お初にお初にお目に/Nかかります。/N私、小石川紗奈と申します……。/P",
-   "en": "Ah... How do you do, everyone? It's a pleasure to meet you. My name is Sana Koishikawa...",
+   "en": "Ah... It's a pleasure, a pleasure to meet you all. My name is Sana Koishikawa...",
    "status": "done",
    "notes": ""
   },
@@ -539,7 +539,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "皆様にお買い上げ頂ければ、/N私の申し上げたかった事は、/N全て御理解いただけるはず/Nですし……。/P",
-   "en": "If everyone would only buy it, I'm sure they would understand everything I wanted to say...",
+   "en": "If you would all only buy it, I'm sure you would understand everything I wanted to say...",
    "status": "done",
    "notes": ""
   },
@@ -605,7 +605,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それでは、皆様、私たち共々、/N「快刀乱麻・雅」を/Nよろしくお願いいたしますね。/P",
-   "en": "Well then, everyone, we hope you will be kind to 'Kaitou Ranma Miyabi', and to all of us as well.",
+   "en": "Well then, everyone, we hope you will give your support to 'Kaitou Ranma Miyabi', and to all of us as well.",
    "status": "done",
    "notes": ""
   },
@@ -649,7 +649,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "この「快刀乱麻・雅」/N要は門弟七人を育てる/N「道場育成ゲーム」だ。/P",
-   "en": "This 'Kaitou Ranma Miyabi' is, in short, a 'dojo training game' where ya raise seven students.",
+   "en": "This 'Kaitou Ranma Miyabi' is, in short, a 'dojo training game' where you raise seven students.",
    "status": "done",
    "notes": ""
   },
@@ -660,7 +660,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "俺らを鍛えて、江戸の事件や/Nいろんな仕事、そして、/N道場破りなんかをやっつけながら/N評判を高めて、/P",
-   "en": "Ya train us up, handle Edo's troubles and all kinds of jobs, beat dojo challengers and whatnot, build up a reputation,",
+   "en": "You train us up, handle Edo's troubles and all kinds of jobs, beat dojo challengers and whatnot, build up a reputation,",
    "status": "done",
    "notes": ""
   },
@@ -682,7 +682,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "それでもって、ゲーム中には、綺/N麗なＣＧのビジュアルシーンや、/N声優さん熱演のイベントシーンが/N……。/P",
-   "en": "And on top of that, durin' the game ya get scenes with beautiful computer graphics, event scenes with passionate voice actin'...",
+   "en": "And on top of that, during the game you get scenes with beautiful computer graphics, event scenes with passionate voice acting...",
    "status": "done",
    "notes": ""
   },
@@ -748,7 +748,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "そう言うことははじめに/N言ってくれよ。/P",
-   "en": "Ya coulda told me that in the first place!",
+   "en": "You could've told me that in the first place!",
    "status": "done",
    "notes": ""
   },
@@ -781,7 +781,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "同じく、兜山大悟だ。/P",
-   "en": "And I am Daigo Kabutoyama, of the same!",
+   "en": "And I am Daigo Kabutoyama, also of the Tateoka Dojo!",
    "status": "done",
    "notes": ""
   },
@@ -792,7 +792,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "このゲームは、私たちを含めた/N剣術家を道場主の立場となって/N育てるゲーム……/P",
-   "en": "In this game, you take the place of the dojo master and train swordsmen, ourselves included...",
+   "en": "In this game, you take the role of the dojo master and train swordsmen, ourselves included...",
    "status": "done",
    "notes": ""
   },
@@ -1034,7 +1034,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "いや～、これも凄いセールス/Nポイントだったよねぇ。/P",
-   "en": "Maaan, that's one heck of a sellin' point too, ain't it?",
+   "en": "Whew, that's one heck of a sellin' point too, ain't it?",
    "status": "done",
    "notes": ""
   },

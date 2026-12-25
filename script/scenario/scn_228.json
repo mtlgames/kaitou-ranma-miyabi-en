@@ -231,7 +231,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_low",
    "jp": "#3＜楯岡新十郎＞#0/N（え？　ええと……そんなこと/N聞かれても僕には見分けつかな/Nいな。適当に答えちゃえ。）/P",
-   "en": "(Huh? Um... I can't tell them apart, even if you ask me. I'll just say something.)",
+   "en": "(Huh? Um... How should I know? I can't tell them apart. I'll just take a guess.)",
    "status": "done",
    "notes": ""
   },
@@ -462,7 +462,7 @@
    "speaker": "近くにいた人",
    "box": "dlg_low",
    "jp": "#2＜近くにいた人＞#0/N兄ちゃんよ、/N適当なこと言うんじゃねえ。/P",
-   "en": "Oi, young fella. Don't go talkin' rubbish.",
+   "en": "Hey, young fella. Don't go talkin' nonsense.",
    "status": "done",
    "notes": ""
   },

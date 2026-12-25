@@ -33,7 +33,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "女性だけで夜中に歩くと、/N不届き者になめられないかな。/P",
-   "en": "if it's only women out walking at night, won't some scoundrel take you lightly?",
+   "en": "if it's only women out walking at night, won't some scoundrel think you're easy prey?",
    "status": "done",
    "notes": ""
   },
@@ -55,7 +55,7 @@
    "speaker": "楯岡新十郎",
    "box": "dlg_frame",
    "jp": "#3＜楯岡新十郎＞#0/Nうーん、なんだか妙な予感が/Nするな……念のために/Nさりげなくついて行こう。/P",
-   "en": "Hmm, I've got a strange feeling about this... I'll tag along on the quiet, just in case.",
+   "en": "Hmm, I've got a strange feeling about this... I'll follow along quietly, just in case.",
    "status": "done",
    "notes": ""
   },
@@ -77,7 +77,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/Nいえいえ。どういたしまして。/Nあ、着きましたわ。/P",
-   "en": "Oh, not at all. You're very welcome. Ah, here we are.",
+   "en": "Oh, not at all. Think nothing of it. Ah, here we are.",
    "status": "done",
    "notes": ""
   },
@@ -341,7 +341,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "（今は、紗奈さんを/N助けることを考えなきゃ。）/P",
-   "en": "(right now, I have to think about saving Sana-san.)",
+   "en": "(Right now, I have to think about saving Sana-san.)",
    "status": "done",
    "notes": ""
   },
@@ -550,7 +550,7 @@
    "speaker": "カゲ",
    "box": "dlg_frame",
    "jp": "#2＜カゲ＞#0/N安心しろ、/N二人仲良くあの世へ/N送ってやる。/P",
-   "en": "Don't worry. We will send you both to the next world together.",
+   "en": "Rest easy. We will send you both to the next world together.",
    "status": "done",
    "notes": ""
   },
@@ -693,7 +693,7 @@
    "speaker": "別の声",
    "box": "dlg_frame",
    "jp": "#2＜別の声＞#0/Nうえさ……/Nあ、いえ。ここは私たちに/Nお任せください！/P",
-   "en": "Your High--... Ah, no. Please leave this to us!",
+   "en": "Your High-- Ah, no. Please leave this to us!",
    "status": "done",
    "notes": ""
   },
@@ -770,7 +770,7 @@
    "speaker": "",
    "box": "dlg_frame",
    "jp": "あっ、そうか、わたくし、/N曲者さんに敗れたんでした。/P",
-   "en": "Ah, of course. I was defeated by those intruders.",
+   "en": "Ah, of course. I was defeated by those intruder gentlemen.",
    "status": "done",
    "notes": ""
   },
