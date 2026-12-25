@@ -6,7 +6,9 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 build.py`        -> build/kaitou_ranma_miyabi_en.cue (checks the dump against `rom.sha1` first; build.py arrives in phase 3)
 - Check:    `python -X utf8 tools/check.py`  (rom hash + tests + lint; the pre-commit hook runs this)
 - Smoke:    `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kaitou_ranma_miyabi_en.cue --out work/qa/smoke --route tools/routes/boot.txt --smoke` (before the first build: same on `"rom/Kaitou Ranma Miyabi (Japan).cue"`)
-- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kaitou_ranma_miyabi_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.tsv`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kaitou_ranma_miyabi_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 4400 --sheet` (scenes: `tools/debug/scenes.tsv` or `script_<n>`; never ask the user to play to a scene)
+- Strings:  `python -X utf8 tools/debug/view.py scn:N[:K] | raw:FILE@OFF ...` (shows them in the game's dialogue box; `--rom`/`--tree` for a build)
+- All scenes: `python -X utf8 tools/check_phase2.py --rom <cue> --tree <tree>` (states and proof shots in `work/states/`)
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
