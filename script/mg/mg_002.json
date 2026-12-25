@@ -23,8 +23,8 @@
    "max": 27,
    "box": "mg_help",
    "jp": "　　　「剣術指南の遊び方」",
-   "en": "",
-   "status": "todo",
+   "en": "      How to Play Sword Lesson",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "　吹き出しに表示される指示を覚え、",
-   "en": "",
-   "status": "todo",
+   "en": "  Memorize the orders shown in the speech",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,8 +61,8 @@
    "max": 39,
    "box": "mg_help",
    "jp": "「#2はじめ#4」の号令の後、ボタン操作",
-   "en": "",
-   "status": "todo",
+   "en": "balloons. At the call of \"#2Begin!#4\", press the",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,8 +80,8 @@
    "max": 31,
    "box": "mg_help",
    "jp": "で指示の動作を行って下さい。",
-   "en": "",
-   "status": "todo",
+   "en": "buttons to carry out those orders.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "指示と違う行動をしてしまった場合",
-   "en": "",
-   "status": "todo",
+   "en": "Making a move that wasn't ordered, or not",
+   "status": "done",
    "notes": ""
   },
   {
@@ -118,8 +118,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "もしくは、時間内に入力を完了しな",
-   "en": "",
-   "status": "todo",
+   "en": "finishing your moves within the time limit,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -137,8 +137,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "かった場合、#6ミス#4となります。",
-   "en": "",
-   "status": "todo",
+   "en": "counts as a #6miss#4.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -156,8 +156,8 @@
    "max": 15,
    "box": "mg_help",
    "jp": "　＜操作方法＞",
-   "en": "",
-   "status": "todo",
+   "en": "  <Controls>",
+   "status": "done",
    "notes": ""
   },
   {
@@ -175,8 +175,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "　　　#2△#4ボタン　→　「#2上#4」",
-   "en": "",
-   "status": "todo",
+   "en": "      #2△#4 button  →  \"#2High#4\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -194,8 +194,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "　　　#6○#4ボタン　→　「#6中#4」",
-   "en": "",
-   "status": "todo",
+   "en": "      #6○#4 button  →  \"#6Middle#4\"",
+   "status": "done",
    "notes": ""
   },
   {
@@ -213,8 +213,8 @@
    "max": 34,
    "box": "mg_help",
    "jp": "　　　#7×#4ボタン　→　「#7下#4」",
-   "en": "",
-   "status": "todo",
+   "en": "      #7×#4 button  →  \"#7Low#4\"",
+   "status": "done",
    "notes": ""
   }
  ]

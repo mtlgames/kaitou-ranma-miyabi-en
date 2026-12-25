@@ -19,8 +19,8 @@
    "max": 15,
    "box": "mg_menu",
    "jp": "タイトル画面へ",
-   "en": "",
-   "status": "todo",
+   "en": "To Title Screen",
+   "status": "done",
    "notes": ""
   },
   {
@@ -34,8 +34,8 @@
    "max": 15,
    "box": "mg_menu",
    "jp": "アルバムモード",
-   "en": "",
-   "status": "todo",
+   "en": "Album Mode",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "max": 23,
    "box": "mg_menu",
    "jp": "ミニゲーム：剣術指南",
-   "en": "",
-   "status": "todo",
+   "en": "Minigame: Sword Lesson",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,8 +64,8 @@
    "max": 31,
    "box": "mg_menu",
    "jp": "ミニゲーム：やぶさめシュート",
-   "en": "",
-   "status": "todo",
+   "en": "Minigame: Yabusame Shoot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -79,8 +79,8 @@
    "max": 11,
    "box": "mg_menu",
    "jp": "ミニゲーム",
-   "en": "",
-   "status": "todo",
+   "en": "Minigames",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,8 +94,8 @@
    "max": 11,
    "box": "mg_menu",
    "jp": "ストーリー",
-   "en": "",
-   "status": "todo",
+   "en": "Story",
+   "status": "done",
    "notes": ""
   },
   {
@@ -109,8 +109,8 @@
    "max": 7,
    "box": "mg_menu",
    "jp": "麗琳",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "max": 11,
    "box": "mg_menu",
    "jp": "楯岡新十郎",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro Tateoka",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "max": 11,
    "box": "mg_menu",
    "jp": "真壁重蔵",
-   "en": "",
-   "status": "todo",
+   "en": "Juzo Makabe",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "max": 11,
    "box": "mg_menu",
    "jp": "兜山大悟",
-   "en": "",
-   "status": "todo",
+   "en": "Daigo Kabutoyama",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "max": 11,
    "box": "mg_menu",
    "jp": "穂村武丸",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru Homura",
+   "status": "done",
    "notes": ""
   },
   {
@@ -184,8 +184,8 @@
    "max": 11,
    "box": "mg_menu",
    "jp": "花房美憐",
-   "en": "",
-   "status": "todo",
+   "en": "Miren Hanafusa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -199,8 +199,8 @@
    "max": 11,
    "box": "mg_menu",
    "jp": "小石川紗奈",
-   "en": "",
-   "status": "todo",
+   "en": "Sana Koishikawa",
+   "status": "done",
    "notes": ""
   },
   {
@@ -214,8 +214,8 @@
    "max": 11,
    "box": "mg_menu",
    "jp": "藤城小春",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu Fujishiro",
+   "status": "done",
    "notes": ""
   },
   {
@@ -229,8 +229,8 @@
    "max": 11,
    "box": "mg_menu",
    "jp": "琴原淑乃",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino Kotohara",
+   "status": "done",
    "notes": ""
   },
   {
@@ -267,8 +267,8 @@
    "max": 19,
    "box": "mg_menu",
    "jp": "%sのアルバムです。",
-   "en": "",
-   "status": "todo",
+   "en": "%s's album.",
+   "status": "done",
    "notes": ""
   },
   {

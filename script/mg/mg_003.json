@@ -19,8 +19,8 @@
    "max": 7,
    "box": "album_title",
    "jp": "ぴ～す",
-   "en": "",
-   "status": "todo",
+   "en": "Peeeace!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -34,8 +34,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "今日もがんばろう",
-   "en": "",
-   "status": "todo",
+   "en": "Let's Do Our Best Today",
+   "status": "done",
    "notes": ""
   },
   {
@@ -49,8 +49,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "いった～",
-   "en": "",
-   "status": "todo",
+   "en": "Owww!",
+   "status": "done",
    "notes": ""
   },
   {
@@ -64,8 +64,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "ねむい…",
-   "en": "",
-   "status": "todo",
+   "en": "So Sleepy...",
+   "status": "done",
    "notes": ""
   },
   {
@@ -79,8 +79,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "おやすみなさい",
-   "en": "",
-   "status": "todo",
+   "en": "Good Night",
+   "status": "done",
    "notes": ""
   },
   {
@@ -94,8 +94,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "お疲れさまでした",
-   "en": "",
-   "status": "todo",
+   "en": "Good Work Today",
+   "status": "done",
    "notes": ""
   },
   {
@@ -109,8 +109,8 @@
    "max": 7,
    "box": "album_title",
    "jp": "ちゃお",
-   "en": "",
-   "status": "todo",
+   "en": "Ciao",
+   "status": "done",
    "notes": ""
   },
   {
@@ -124,8 +124,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "あと一息かな",
-   "en": "",
-   "status": "todo",
+   "en": "Just a Little More",
+   "status": "done",
    "notes": ""
   },
   {
@@ -139,8 +139,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "どうでしたか",
-   "en": "",
-   "status": "todo",
+   "en": "How Was It?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -154,8 +154,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "エピローグ",
-   "en": "",
-   "status": "todo",
+   "en": "Epilogue",
+   "status": "done",
    "notes": ""
   },
   {
@@ -169,8 +169,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "小鳥と魔由羅",
-   "en": "",
-   "status": "todo",
+   "en": "The Little Birds and Mayura",
+   "status": "done",
    "notes": ""
   },
   {
@@ -184,8 +184,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "魔王信長の復活・二",
-   "en": "",
-   "status": "todo",
+   "en": "The Demon King Returns 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -199,8 +199,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "魔王信長の復活・一",
-   "en": "",
-   "status": "todo",
+   "en": "The Demon King Returns 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -214,8 +214,8 @@
    "max": 7,
    "box": "album_title",
    "jp": "活人剣",
-   "en": "",
-   "status": "todo",
+   "en": "The Life-Giving Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -229,8 +229,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "聖剣・魔剣の起源",
-   "en": "",
-   "status": "todo",
+   "en": "Holy Sword, Demon Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -244,8 +244,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "御影の勝利",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage's Victory",
+   "status": "done",
    "notes": ""
   },
   {
@@ -259,8 +259,8 @@
    "max": 7,
    "box": "album_title",
    "jp": "大団円",
-   "en": "",
-   "status": "todo",
+   "en": "Happy Ending",
+   "status": "done",
    "notes": ""
   },
   {
@@ -274,8 +274,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "新十郎と御影",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro and Mikage",
+   "status": "done",
    "notes": ""
   },
   {
@@ -289,8 +289,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "みんなで温泉・二",
-   "en": "",
-   "status": "todo",
+   "en": "Hot Springs for All 2",
+   "status": "done",
    "notes": ""
   },
   {
@@ -304,8 +304,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "華麗なる追撃",
-   "en": "",
-   "status": "todo",
+   "en": "A Splendid Pursuit",
+   "status": "done",
    "notes": ""
   },
   {
@@ -319,8 +319,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "傷ついた三忍者",
-   "en": "",
-   "status": "todo",
+   "en": "Three Wounded Ninja",
+   "status": "done",
    "notes": ""
   },
   {
@@ -334,8 +334,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "夢幻塔からの脱出",
-   "en": "",
-   "status": "todo",
+   "en": "Escape from Phantasm Tower",
+   "status": "done",
    "notes": ""
   },
   {
@@ -349,8 +349,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "魔剣の威力",
-   "en": "",
-   "status": "todo",
+   "en": "Power of the Demon Sword",
+   "status": "done",
    "notes": ""
   },
   {
@@ -364,8 +364,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "義宗危機一髪",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshimune in Peril",
+   "status": "done",
    "notes": ""
   },
   {
@@ -379,8 +379,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "炎羅対鉄舟斎",
-   "en": "",
-   "status": "todo",
+   "en": "Enra vs. Tesshusai",
+   "status": "done",
    "notes": ""
   },
   {
@@ -394,8 +394,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "魔王御影真幌",
-   "en": "",
-   "status": "todo",
+   "en": "Demon King Mahoro Mikage",
+   "status": "done",
    "notes": ""
   },
   {
@@ -409,8 +409,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "大逆転の一発",
-   "en": "",
-   "status": "todo",
+   "en": "A Shot to Turn the Tables",
+   "status": "done",
    "notes": ""
   },
   {
@@ -424,8 +424,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "サテラたちの真意",
-   "en": "",
-   "status": "todo",
+   "en": "What Satella Really Wants",
+   "status": "done",
    "notes": ""
   },
   {
@@ -439,8 +439,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "真壁の叫び",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe's Cry",
+   "status": "done",
    "notes": ""
   },
   {
@@ -454,8 +454,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "やり投げ小石川",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Javelin Thrower",
+   "status": "done",
    "notes": ""
   },
   {
@@ -469,8 +469,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "火消しの美憐",
-   "en": "",
-   "status": "todo",
+   "en": "Miren the Firefighter",
+   "status": "done",
    "notes": ""
   },
   {
@@ -484,8 +484,8 @@
    "max": 23,
    "box": "album_title",
    "jp": "盗み聞き　ばれちゃった",
-   "en": "",
-   "status": "todo",
+   "en": "Caught Eavesdropping",
+   "status": "done",
    "notes": ""
   },
   {
@@ -499,8 +499,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "瀕死の忍者",
-   "en": "",
-   "status": "todo",
+   "en": "The Dying Ninja",
+   "status": "done",
    "notes": ""
   },
   {
@@ -514,8 +514,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "みんなで温泉・一",
-   "en": "",
-   "status": "todo",
+   "en": "Hot Springs for All 1",
+   "status": "done",
    "notes": ""
   },
   {
@@ -529,8 +529,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "御前試合優勝",
-   "en": "",
-   "status": "todo",
+   "en": "Shogun's Tournament Champion",
+   "status": "done",
    "notes": ""
   },
   {
@@ -544,8 +544,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "御影の一撃",
-   "en": "",
-   "status": "todo",
+   "en": "Mikage Strikes",
+   "status": "done",
    "notes": ""
   },
   {
@@ -559,8 +559,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "兜山の入門",
-   "en": "",
-   "status": "todo",
+   "en": "Kabutoyama Joins the Dojo",
+   "status": "done",
    "notes": ""
   },
   {
@@ -574,8 +574,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "ナース小石川",
-   "en": "",
-   "status": "todo",
+   "en": "Nurse Sana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -589,8 +589,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "美憐登場",
-   "en": "",
-   "status": "todo",
+   "en": "Enter Miren",
+   "status": "done",
    "notes": ""
   },
   {
@@ -604,8 +604,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "どきどき小春",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu's Heart Races",
+   "status": "done",
    "notes": ""
   },
   {
@@ -619,8 +619,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "団子のお味は？",
-   "en": "",
-   "status": "todo",
+   "en": "How Are the Dumplings?",
+   "status": "done",
    "notes": ""
   },
   {
@@ -634,8 +634,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "品定めをする外国人",
-   "en": "",
-   "status": "todo",
+   "en": "Foreigners Sizing Things Up",
+   "status": "done",
    "notes": ""
   },
   {
@@ -649,8 +649,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "徳山新之助登場",
-   "en": "",
-   "status": "todo",
+   "en": "Enter Shinnosuke Tokuyama",
+   "status": "done",
    "notes": ""
   },
   {
@@ -664,8 +664,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "麗琳同行",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling with Reirin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -679,8 +679,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "麗琳結婚",
-   "en": "",
-   "status": "todo",
+   "en": "Married to Reirin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -694,8 +694,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "軽業師麗琳",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin the Acrobat",
+   "status": "done",
    "notes": ""
   },
   {
@@ -709,8 +709,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "革命家麗琳",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin the Revolutionary",
+   "status": "done",
    "notes": ""
   },
   {
@@ -724,8 +724,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "教師麗琳",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin the Teacher",
+   "status": "done",
    "notes": ""
   },
   {
@@ -739,8 +739,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "通詞麗琳",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin the Interpreter",
+   "status": "done",
    "notes": ""
   },
   {
@@ -754,8 +754,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "麗琳告白",
-   "en": "",
-   "status": "todo",
+   "en": "Reirin's Confession",
+   "status": "done",
    "notes": ""
   },
   {
@@ -769,8 +769,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "麗琳美人番付優勝",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest Winner Reirin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -784,8 +784,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "満願全席",
-   "en": "",
-   "status": "todo",
+   "en": "The Manchu-Han Feast",
+   "status": "done",
    "notes": ""
   },
   {
@@ -799,8 +799,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "シンデレラ麗琳",
-   "en": "",
-   "status": "todo",
+   "en": "Cinderella Reirin",
+   "status": "done",
    "notes": ""
   },
   {
@@ -814,8 +814,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "ホームシック",
-   "en": "",
-   "status": "todo",
+   "en": "Homesick",
+   "status": "done",
    "notes": ""
   },
   {
@@ -829,8 +829,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "射的は素敵",
-   "en": "",
-   "status": "todo",
+   "en": "Fun at the Shooting Gallery",
+   "status": "done",
    "notes": ""
   },
   {
@@ -844,8 +844,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "カルチャーショック",
-   "en": "",
-   "status": "todo",
+   "en": "Culture Shock",
+   "status": "done",
    "notes": ""
   },
   {
@@ -859,8 +859,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "放浪新十郎",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro the Wanderer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -874,8 +874,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "道場主新十郎",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro the Dojo Master",
+   "status": "done",
    "notes": ""
   },
   {
@@ -889,8 +889,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "長者新十郎",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro the Millionaire",
+   "status": "done",
    "notes": ""
   },
   {
@@ -904,8 +904,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "将軍指南役新十郎",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro, Shogun's Instructor",
+   "status": "done",
    "notes": ""
   },
   {
@@ -919,8 +919,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "剣豪新十郎",
-   "en": "",
-   "status": "todo",
+   "en": "Shinjuro the Great Swordsman",
+   "status": "done",
    "notes": ""
   },
   {
@@ -934,8 +934,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "新十郎美人番付優勝",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Shinjuro Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -949,8 +949,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "風車の真壁",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe of the Pinwheel",
+   "status": "done",
    "notes": ""
   },
   {
@@ -964,8 +964,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "俳人真壁",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe the Haiku Poet",
+   "status": "done",
    "notes": ""
   },
   {
@@ -979,8 +979,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "花屋真壁",
-   "en": "",
-   "status": "todo",
+   "en": "Makabe the Florist",
+   "status": "done",
    "notes": ""
   },
   {
@@ -994,8 +994,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "真壁美人番付優勝",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Makabe Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1009,8 +1009,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "仕官兜山",
-   "en": "",
-   "status": "todo",
+   "en": "Kabutoyama the Retainer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1024,8 +1024,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "探検家兜山",
-   "en": "",
-   "status": "todo",
+   "en": "Kabutoyama the Explorer",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1039,8 +1039,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "傘職人兜山",
-   "en": "",
-   "status": "todo",
+   "en": "Kabutoyama, Umbrella Maker",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1054,8 +1054,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "兜山美人番付優勝",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Daigo Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1069,8 +1069,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "顔役武丸",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru the Local Boss",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1084,8 +1084,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "講釈師武丸",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru the Storyteller",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1099,8 +1099,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "若旦那武丸",
-   "en": "",
-   "status": "todo",
+   "en": "Takemaru the Young Master",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1114,8 +1114,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "武丸美人番付優勝",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Takemaru Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1129,8 +1129,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "花房同行",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling with Miren",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1144,8 +1144,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "花房結婚",
-   "en": "",
-   "status": "todo",
+   "en": "Married to Miren",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1159,8 +1159,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "ロッカー花房",
-   "en": "",
-   "status": "todo",
+   "en": "Miren the Rocker",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1174,8 +1174,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "海賊花房",
-   "en": "",
-   "status": "todo",
+   "en": "Miren the Pirate",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1189,8 +1189,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "飛行士花房",
-   "en": "",
-   "status": "todo",
+   "en": "Miren the Aviator",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1204,8 +1204,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "大親分花房",
-   "en": "",
-   "status": "todo",
+   "en": "Miren the Big Boss",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1219,8 +1219,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "ウェディングドレス",
-   "en": "",
-   "status": "todo",
+   "en": "Wedding Dress",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1234,8 +1234,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "花房美人番付優勝",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Miren Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1249,8 +1249,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "テキにカツ",
-   "en": "",
-   "status": "todo",
+   "en": "A Winning Steak",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1264,8 +1264,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "カウボーイ美憐",
-   "en": "",
-   "status": "todo",
+   "en": "Cowgirl Miren",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1279,8 +1279,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "男は狼なのよ",
-   "en": "",
-   "status": "todo",
+   "en": "Men Are Wolves",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1294,8 +1294,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "御輿と美憐",
-   "en": "",
-   "status": "todo",
+   "en": "Miren and the Portable Shrine",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1309,8 +1309,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "花火の美憐",
-   "en": "",
-   "status": "todo",
+   "en": "Miren and the Fireworks",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1324,8 +1324,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "花房のいたずら",
-   "en": "",
-   "status": "todo",
+   "en": "Miren's Mischief",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1339,8 +1339,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "小石川同行",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling with Sana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1354,8 +1354,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "小石川結婚",
-   "en": "",
-   "status": "todo",
+   "en": "Married to Sana",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1369,8 +1369,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "アイドル小石川",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Idol",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1384,8 +1384,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "師範小石川",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Instructor",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1399,8 +1399,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "研究者小石川",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Researcher",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1414,8 +1414,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "看護婦小石川",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Field Nurse",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1429,8 +1429,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "小石川の招待",
-   "en": "",
-   "status": "todo",
+   "en": "Sana's Invitation",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1444,8 +1444,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "小石川美人番付優勝",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Sana Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1459,8 +1459,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "計算と愛情",
-   "en": "",
-   "status": "todo",
+   "en": "Calculation and Love",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1474,8 +1474,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "撫子仮面",
-   "en": "",
-   "status": "todo",
+   "en": "Masked Nadeshiko",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1489,8 +1489,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "月世界旅行",
-   "en": "",
-   "status": "todo",
+   "en": "A Trip to the Moon",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1504,8 +1504,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "ガマの油売り",
-   "en": "",
-   "status": "todo",
+   "en": "The Toad Oil Seller",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1519,8 +1519,8 @@
    "max": 7,
    "box": "album_title",
    "jp": "花火学",
-   "en": "",
-   "status": "todo",
+   "en": "The Science of Fireworks",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1534,8 +1534,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "神童小石川",
-   "en": "",
-   "status": "todo",
+   "en": "Sana the Child Prodigy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1549,8 +1549,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "小春同行",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling with Koharu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1564,8 +1564,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "小春結婚",
-   "en": "",
-   "status": "todo",
+   "en": "Married to Koharu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1579,8 +1579,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "美容師小春",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu the Hairdresser",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1594,8 +1594,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "姐さん小春",
-   "en": "",
-   "status": "todo",
+   "en": "Big Sis Koharu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1609,8 +1609,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "学者小春",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu the Scholar",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1624,8 +1624,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "世直し小春",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu Rights the World",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1639,8 +1639,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "小春のお見合い",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu's Marriage Meeting",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1654,8 +1654,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "小春美人番付優勝",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Koharu Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1669,8 +1669,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "失敗作と出前",
-   "en": "",
-   "status": "todo",
+   "en": "Failed Dish and Takeout",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1684,8 +1684,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "小悪魔小春",
-   "en": "",
-   "status": "todo",
+   "en": "Little Devil Koharu",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1699,8 +1699,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "月より団子より",
-   "en": "",
-   "status": "todo",
+   "en": "Better than Moon or Dumplings",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1714,8 +1714,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "駄菓子と小春",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu and the Sweets",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1729,8 +1729,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "はしゃぐ小春",
-   "en": "",
-   "status": "todo",
+   "en": "Koharu in High Spirits",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1744,8 +1744,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "馬とお姫様",
-   "en": "",
-   "status": "todo",
+   "en": "The Horse and the Princess",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1759,8 +1759,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "疑似恋愛",
-   "en": "",
-   "status": "todo",
+   "en": "Puppy Love",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1774,8 +1774,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "琴原同行",
-   "en": "",
-   "status": "todo",
+   "en": "Traveling with Yoshino",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1789,8 +1789,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "琴原結婚",
-   "en": "",
-   "status": "todo",
+   "en": "Married to Yoshino",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1804,8 +1804,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "義母琴原",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino the Stepmother",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1819,8 +1819,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "隠密琴原",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino the Spy",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1834,8 +1834,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "教師琴原",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino the Teacher",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1849,8 +1849,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "義賊琴原",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino the Noble Thief",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1864,8 +1864,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "琴原と芝居見物",
-   "en": "",
-   "status": "todo",
+   "en": "At the Theater with Yoshino",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1879,8 +1879,8 @@
    "max": 19,
    "box": "album_title",
    "jp": "琴原美人番付優勝",
-   "en": "",
-   "status": "todo",
+   "en": "Beauty Contest: Yoshino Wins",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1894,8 +1894,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "懐かしい味",
-   "en": "",
-   "status": "todo",
+   "en": "A Taste of Home",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1909,8 +1909,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "闘牛士琴原",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino the Matador",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1924,8 +1924,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "月夜の思い出",
-   "en": "",
-   "status": "todo",
+   "en": "Moonlit Memories",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1939,8 +1939,8 @@
    "max": 15,
    "box": "album_title",
    "jp": "一緒に盆踊り",
-   "en": "",
-   "status": "todo",
+   "en": "Bon Dancing Together",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1954,8 +1954,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "琴原と花火",
-   "en": "",
-   "status": "todo",
+   "en": "Yoshino and the Fireworks",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1969,8 +1969,8 @@
    "max": 11,
    "box": "album_title",
    "jp": "ひざまくら",
-   "en": "",
-   "status": "todo",
+   "en": "Lap Pillow",
+   "status": "done",
    "notes": ""
   },
   {
@@ -1984,8 +1984,8 @@
    "max": 16,
    "box": "album_title",
    "jp": "少女時代の思い出",
-   "en": "",
-   "status": "todo",
+   "en": "Memories of Girlhood",
+   "status": "done",
    "notes": ""
   }
  ]

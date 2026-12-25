@@ -23,8 +23,8 @@
    "max": 19,
    "box": "mg_help",
    "jp": "「流鏑馬しゅうと」",
-   "en": "",
-   "status": "todo",
+   "en": "Yabusame Shoot",
+   "status": "done",
    "notes": ""
   },
   {
@@ -42,8 +42,8 @@
    "max": 31,
    "box": "mg_help",
    "jp": "このゲームは、画面左から流れて",
-   "en": "",
-   "status": "todo",
+   "en": "Targets come flying in from the left side of",
+   "status": "done",
    "notes": ""
   },
   {
@@ -61,8 +61,8 @@
    "max": 31,
    "box": "mg_help",
    "jp": "くる的を弓で射るゲームです。",
-   "en": "",
-   "status": "todo",
+   "en": "the screen. Shoot them with your bow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -80,8 +80,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "方向キーの上下で照準を移動させて",
-   "en": "",
-   "status": "todo",
+   "en": "Press Up and Down on the directional buttons",
+   "status": "done",
    "notes": ""
   },
   {
@@ -99,8 +99,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "矢を打ち込む高さを決めて下さい。",
-   "en": "",
-   "status": "todo",
+   "en": "to move your sights and set the height.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -118,8 +118,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "○ボタンを押すと、矢をうちます。",
-   "en": "",
-   "status": "todo",
+   "en": "Press the ○ button to loose an arrow.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -137,8 +137,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "タイミングよく押して的に当ててく",
-   "en": "",
-   "status": "todo",
+   "en": "Time your shots well and hit as many",
+   "status": "done",
    "notes": ""
   },
   {
@@ -156,8 +156,8 @@
    "max": 11,
    "box": "mg_help",
    "jp": "ださい。",
-   "en": "",
-   "status": "todo",
+   "en": "targets as you can.",
+   "status": "done",
    "notes": ""
   },
   {
@@ -175,8 +175,8 @@
    "max": 35,
    "box": "mg_help",
    "jp": "的の中心に近いほど獲得点数は高く",
-   "en": "",
-   "status": "todo",
+   "en": "The closer you hit to the center of a target,",
+   "status": "done",
    "notes": ""
   },
   {
@@ -194,8 +194,8 @@
    "max": 14,
    "box": "mg_help",
    "jp": "なっています。",
-   "en": "",
-   "status": "todo",
+   "en": "the more points you score.",
+   "status": "done",
    "notes": ""
   }
  ]

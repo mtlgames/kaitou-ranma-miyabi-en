@@ -17,6 +17,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.append(str(ROOT / "tools"))
 
+import boxgroups  # noqa: E402
+import compose  # noqa: E402
 import entext  # noqa: E402
 import extract  # noqa: E402
 import far  # noqa: E402
@@ -36,8 +38,13 @@ def load_docs():
     return [json.loads(p.read_text(encoding="utf-8")) for p in sorted((ROOT / "script").glob("*/*.json"))]
 
 
+def full_width(text):
+    """ASCII as full-width Shift-JIS, for the memory card's block title: the console's card screen draws it."""
+    return "".join("　" if c == " " else chr(ord(c) + 0xFEE0) for c in text).encode("cp932")
+
+
 class Text:
-    """Bytes for each entry: a build's override (marker build), else the English, else the Japanese."""
+    """Bytes for each entry: a build's override (marker build), else the composed English, else the Japanese."""
 
     def __init__(self, override=None):
         self.codec = tbl.Table.load(ROOT / "tbl" / "jp.tbl")
@@ -45,7 +52,10 @@ class Text:
         self.changed = 0
 
     def bytes(self, entry):
-        text = self.override(entry) if self.override else entry["en"]
+        if boxgroups.group(entry) == "save_title" and entry["en"] and not self.override:
+            self.changed += 1
+            return full_width(entry["en"])
+        text = self.override(entry) if self.override else compose.compose(entry)
         if not text:
             return None
         self.changed += 1

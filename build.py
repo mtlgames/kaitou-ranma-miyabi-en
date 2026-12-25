@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.append(str(ROOT / "tools"))
 
 import check_rom  # noqa: E402
+import compose  # noqa: E402
 import insert  # noqa: E402
 import marker  # noqa: E402
 
@@ -166,9 +167,9 @@ def build(out_bin=None, out_cue=None, fresh=False, verify=False, text=None):
 
 
 def override_text(spec):
-    """--set ID=TEXT (repeatable): show single strings with other text; the rest keeps its English."""
+    """--set ID=TEXT (repeatable): show single strings with other text, codes included; the rest keeps its English."""
     pairs = dict(s.split("=", 1) for s in spec)
-    return lambda entry: pairs.get(entry["id"], entry["en"])
+    return lambda entry: pairs.get(entry["id"]) or compose.compose(entry)
 
 
 def main():
