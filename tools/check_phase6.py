@@ -5,7 +5,8 @@ usage: python -X utf8 tools/check_phase6.py
 1. `batches.py lint`: every Japanese string has English that passes every check (width, glossary, bytes)
 2. every batch in work/tl has a review report, and each Critical or Important finding in it was followed (the string
    changed since the review) or has a line in docs/review-rulings.tsv
-3. every chapter has a current story-pass verdict ok/fixed, and no story finding is open
+3. every chapter's story-pass report was made from the script as it is now and ends in "ok", with no Critical or
+   Important finding, and its verdict (qa_gate.py) is current
 4. every row of docs/re/graphics.tsv is drawn by a gfx/*.tsv group, a copy of such an image, or listed in
    gfx/keep.tsv with a reason; tests/test_gfx.py passes
 """
@@ -44,10 +45,9 @@ def reviews():
 
 
 def story():
-    now, ruled = story_pass.english(), story_pass.rulings()
-    stems = [c.stem for c in sorted(story_pass.CHAPTERS.glob("*.txt"))]
-    bad = [f"{s} {line}" for s in stems for line in story_pass.chapter_open(s, now, ruled)]
     story_pass.refresh()  # the chapter files as the script is now: a line edited after its verdict makes the verdict old
+    chapters = sorted(story_pass.CHAPTERS.glob("*.txt"))
+    bad = [f"{c.stem} {line}" for c in chapters for line in story_pass.chapter_open(c)]
     return bad + run(Path(SKILL) / "scripts/qa_gate.py", "check", story_pass.MANIFEST, story_pass.VERDICTS)
 
 

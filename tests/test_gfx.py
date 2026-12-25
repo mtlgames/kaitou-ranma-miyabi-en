@@ -13,6 +13,10 @@ import far  # noqa: E402
 import gfx  # noqa: E402
 import gfxdump  # noqa: E402
 import lz  # noqa: E402
+from skill import SKILL  # noqa: E402
+
+sys.path.append(str(Path(SKILL) / "scripts"))
+import rectcover  # noqa: E402
 
 TREE = ROOT / "work" / "disc" / "tree"
 
@@ -52,6 +56,28 @@ def test_every_row_draws_and_nothing_else_changes():
             stray = [(x, y) for y in range(a.h) for x in range(a.w)
                      if a.get(x, y) != b.get(x, y) and not any(u <= x < u + w and v <= y < v + h for u, v, w, h in rects)]
             assert not stray, (group, name, stray[:5])
+
+
+def test_clear_rectangles_cover_the_japanese():
+    """rectcover.py on every rectangle, on the original image: no stroke runs past it. Where the strokes touch other art
+    the tool can't tell; those rectangles were compared by eye and stand in gfx/cover.tsv, by exact coordinates, so an
+    edited rectangle has to be looked at again."""
+    seen = {(name, rect) for r in gfx.rows(gfx.GFX / "cover.tsv") for name in [r["image"]] if r["reason"] for rect in gfx.rects(r["clear"])}
+    disc, bad, joined = gfx.Disc(TREE), [], set()
+    for group in gfx.groups():
+        for r in gfx.rows(gfx.GFX / f"{group}.tsv"):
+            for name in r["image"].split() if r["clear"] != "-" else []:
+                tim = disc.tim(name)
+                px = [[tim.get(x, y) for x in range(tim.w)] for y in range(tim.h)]
+                for rect in gfx.rects(r["clear"]):
+                    *past, art = rectcover.spill(px, rect)
+                    if art:
+                        joined.add((name, rect))
+                    elif any(past):
+                        bad.append((group, name, rect, "text past left, right, top, bottom", past))
+    assert not bad
+    assert not joined - seen, "joins art: compare by eye (gfx.py preview), then add to gfx/cover.tsv"
+    assert not seen - joined, "gfx/cover.tsv lists rectangles that are gone or don't need it"
 
 
 def test_menu_sprites_do_not_overlap():

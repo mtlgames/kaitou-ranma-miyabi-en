@@ -26,8 +26,10 @@ gfx/styles.tsv:
   leading pixels from line to line
 gfx/same.tsv: pictures that are on the disc several times; a row for the first draws all of them.
 gfx/keep.tsv: surveyed pictures left as they are, with the reason.
+gfx/cover.tsv: clear rectangles whose strokes touch other art, compared by eye (tests/test_gfx.py runs rectcover.py on all).
 gfx/sprites.tsv: the menu words (docs/re/graphics.md, "Menu sprites"): id, width, sheets, style, text. A centred word
-  wider than the Japanese keeps its middle; a left-aligned one starts where the Japanese did, or 2 px before (style stat).
+  wider than the Japanese keeps its middle; a left-aligned one starts where the Japanese did, or, in
+  style stat, 1 px before (up to 17 px wide: the inside of the badge) or 2 px (wider: over its frame).
 """
 import struct
 import sys
@@ -47,6 +49,7 @@ GFX = ROOT / "gfx"
 SPRITE_TABLE = 4  # GRAPH.FAR entry, loaded to 0x800E0000: 460 records of 8 halfwords: w, h, 1, page, u, v, clut row, 0
 FIRST_PAGED = 324  # records before it are on sheet 0000 and hold a palette row where the others hold the page
 TABLE_ROOM = 8192  # the four sectors the original file takes; the game loads whole sectors
+OUTLINE = 170  # brightness under which a pixel beside a healed area counts as an outline
 PAGE = {"0000": 15, "0001": 26, "0002": 14, "0003": 14}  # texture page each sheet is loaded to
 
 
@@ -248,16 +251,17 @@ def heal_rows(tim, rect, ink):
                 tim.put(x0 + i, y, row[min(good, key=lambda g: (abs(g - i), g))])
 
 
-def heal_photo(tim, rect, dark, grow):
-    """Painted backgrounds: pixels darker than `dark`, and `grow` around them, are filled from their surroundings."""
-    x0, y0, w, h = rect
-    pic = {(x, y): tim.rgb(tim.get(x, y)) for x in range(max(0, x0 - 1), min(tim.w, x0 + w + 1))
-           for y in range(max(0, y0 - 1), min(tim.h, y0 + h + 1))}
-    spot = Image.new("L", (w, h))
-    spot.putdata([255 if sum(pic[x, y]) < 3 * dark else 0 for y in range(y0, y0 + h) for x in range(x0, x0 + w)])
-    data = spot.filter(ImageFilter.MaxFilter(2 * grow + 1)).tobytes()
-    hole = {(x0 + i % w, y0 + i // w) for i, v in enumerate(data) if v}
+def heal_photo(tim, areas, dark, grow):
+    """Painted backgrounds: in the rectangles, taken as one shape, pixels darker than `dark` and `grow` around them are
+    filled from their surroundings; a dark pixel just outside (an outline) is no source to fill from."""
+    shape = {(x, y) for x0, y0, w, h in areas for x in range(x0, x0 + w) for y in range(y0, y0 + h)}
     near = [(i, j) for i in (-1, 0, 1) for j in (-1, 0, 1) if i or j]
+    window = shape | {(x + i, y + j) for x, y in shape for i, j in near if 0 <= x + i < tim.w and 0 <= y + j < tim.h}
+    pic = {(x, y): tim.rgb(tim.get(x, y)) for x, y in window}
+    ink = {p for p in shape if sum(pic[p]) < 3 * dark}
+    reach = range(-grow, grow + 1)
+    hole = {(x + i, y + j) for x, y in ink for i in reach for j in reach} & shape
+    pic = {p: c for p, c in pic.items() if p in hole or sum(c) >= 3 * min(dark, OUTLINE)}
     todo = set(hole)
     while todo:  # from the rim inwards
         rim = {}
@@ -266,7 +270,7 @@ def heal_photo(tim, rect, dark, grow):
             if around:
                 rim[x, y] = tuple(sum(c) / len(around) for c in zip(*around))
         if not rim:
-            sys.exit(f"heal: nothing around {rect} to fill it from")
+            sys.exit(f"heal: nothing around {areas} to fill it from")
         pic.update(rim)
         todo -= set(rim)
     for _ in range(40):  # then even it out
@@ -277,12 +281,19 @@ def heal_photo(tim, rect, dark, grow):
         tim.put(x, y, tim.nearest(tuple(round(c) for c in pic[x, y])))
 
 
+def clear_all(tim, areas, paper):
+    if paper.startswith("dark:"):
+        if areas:
+            heal_photo(tim, areas, *map(int, paper[5:].split(":")))
+        return
+    for rect in areas:
+        clear(tim, rect, paper)
+
+
 def clear(tim, rect, paper):
     x0, y0, w, h = rect
     if paper.startswith("rows:"):
         return heal_rows(tim, rect, set(map(int, paper[5:].split(","))))
-    if paper.startswith("dark:"):
-        return heal_photo(tim, rect, *map(int, paper[5:].split(":")))
     for y in range(y0, y0 + h):
         if paper == "around":
             value = tim.get(max(0, x0 - 1), y)
@@ -341,7 +352,7 @@ def paint(tim, x0, y0, cover, style):
 
 
 def groups():
-    return sorted(p.stem for p in GFX.glob("*.tsv") if p.stem not in ("styles", "sprites", "same", "keep", "staff"))
+    return sorted(p.stem for p in GFX.glob("*.tsv") if p.stem not in ("styles", "sprites", "same", "keep", "staff", "cover"))
 
 
 @lru_cache(None)
@@ -357,8 +368,7 @@ def apply(disc, group):
     for r in todo:
         for name in r["image"].split():
             tim = disc.tim(name)
-            for rect in rects(r["clear"]):
-                clear(tim, rect, styles()[r["style"]]["paper"])
+            clear_all(tim, rects(r["clear"]), styles()[r["style"]]["paper"])
             names += [name] if name not in names else []
     for r in todo:
         if r["text"]:
@@ -409,7 +419,7 @@ def pack_sprites(disc):
         cover = cover.point(lambda v: v if v > 12 else 0)
         box = cover.getbbox()
         wider = int(r["width"]) - (record(old, int(r["id"]))[0] or int(r["width"]))
-        shift = -2 if r["style"] == "stat" else -(wider // 2) if wider > 0 and "center" in styles()[r["style"]]["align"] else 0
+        shift = (-1 if int(r["width"]) <= 17 else -2) if r["style"] == "stat" else-(wider // 2) if wider > 0 and "center" in styles()[r["style"]]["align"] else 0
         words.append((r, cover.crop(box), box[0] + shift, box[1]))
     for r, cover, dx, dy in sorted(words, key=lambda t: (-len(t[0]["sheets"].split()), -t[1].height, -t[1].width)):
         i, mine, (w, h) = int(r["id"]), r["sheets"].split(), cover.size
@@ -491,6 +501,24 @@ def staff_roll(disc):
     return names
 
 
+MASTERY = 21  # MG2.FAR entry 0, sub 6 + rank: how the Sword Lesson lays a rank card out; 15 is Full Mastery
+FLUSH = {(0, 0): (-4, -56), (0, 96): (92, -56), (96, 0): (-4, 40), (96, 96): (92, 40)}  # v, u of a quarter: its x, y
+
+
+def mastery_card(disc):
+    """The last rank card shows four 96x96 quarters one by one, set for the kanji in two columns, far apart. Put them edge
+    to edge, so that "Full / Mastery" reads across them. A quarter: halfword kind, halfword y / 4 (bits 0-6) and x (bits
+    7-15), bytes h, w, v, u, then its scale."""
+    blob, moved = disc.node("MG2", 0).sub(MASTERY).blob, 0
+    for at in range(0, len(blob) - 15, 4):
+        if blob[at + 1] == 0 and blob[at + 4:at + 6] == b"\x60\x60" and tuple(blob[at + 6:at + 8]) in FLUSH:
+            x, y = FLUSH[tuple(blob[at + 6:at + 8])]
+            struct.pack_into("<H", blob, at + 2, (x & 511) << 7 | y // 4 & 127)
+            moved += 1
+    if moved != 30:
+        sys.exit(f"MG2/0000.{MASTERY:03d}: {moved} quarters of the Full Mastery card found, expected 30")
+
+
 def patch_tree(tree):
     """Redraw everything in gfx/ inside the tree; returns the number of images."""
     disc = Disc(tree)
@@ -498,6 +526,7 @@ def patch_tree(tree):
     for group in groups():
         names += apply(disc, group)
     names += staff_roll(disc)
+    mastery_card(disc)
     names += pack_sprites(disc)  # last: it fills the room the other rows leave on the sheets
     for archive, new in disc.changed().items():
         path = Path(tree) / f"{archive}.FAR"

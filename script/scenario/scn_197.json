@@ -154,7 +154,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N私……何故か、/N寺子屋の先生方から自宅での/N勉強を命じられる事が多くて。/P",
-   "en": "For some reason... the teachers very often ordered me to study at home.",
+   "en": "For some reason... the teachers at my temple school very often ordered me to study at home.",
    "status": "done",
    "notes": ""
   },
@@ -220,7 +220,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_low",
    "jp": "#1＜小石川紗奈＞#0/N寺子屋の先生のおっしゃられる/N事の間違いを見つけて、/Nそれを教えてあげる事です。/P",
-   "en": "One finds the mistakes in what the teacher says, and then one kindly points them out.",
+   "en": "One finds the mistakes in what the temple school teacher says, and then one kindly points them out.",
    "status": "done",
    "notes": ""
   },
@@ -627,7 +627,7 @@
    "speaker": "小石川紗奈",
    "box": "dlg_frame",
    "jp": "#1＜小石川紗奈＞#0/N私、面目を潰してしまった/N先生方に謝りに行ってまいり/Nます。/P",
-   "en": "I shall go and apologize to all the teachers whom I made to lose face.",
+   "en": "I shall go and apologize to all the teachers whom I caused to lose face.",
    "status": "done",
    "notes": ""
   },

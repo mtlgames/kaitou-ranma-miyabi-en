@@ -1,14 +1,14 @@
 """Story pass: the review agent reads whole chapters in story order (docs/story-reviewer-brief.md), several at a time.
 
     python -X utf8 tools/story_pass.py run [01 02 ...] [--agent antigravity:gemini-4-neon-high] [--jobs 4] [--redo]
-    python -X utf8 tools/story_pass.py list               Critical and Important lines of every report
-    python -X utf8 tools/story_pass.py fixed 01 02 ...    after their findings are fixed or ruled: refresh the chapter
-                                                          files and the manifest, then record the verdict "fixed"
+    python -X utf8 tools/story_pass.py list               chapters without a current "ok", and what their reviewer said
 
-run: writes the chapter files and work/qa/story/manifest.tsv, sends brief + synopsis + style reference + glossary +
-chapter, saves work/qa/story/reports/<chapter>.md and records its verdict in work/qa/story/verdicts/. A chapter whose
-report was made from the same text is skipped. Findings we don't follow need a line in docs/review-rulings.tsv:
-`fixed` refuses a chapter with an open one.
+run: writes the chapter files and work/qa/story/manifest.tsv, sends brief + synopsis + style reference + glossary + the
+rulings on this chapter's lines + chapter, saves work/qa/story/reports/<chapter>.md, and lets qa_gate.py turn the report
+into work/qa/story/verdicts/<chapter>.tsv. That is the only way to a verdict: after a line is edited the chapter's report
+is of an old text, and `run` has the chapter read again. A chapter whose report was made from the same text is skipped
+(--redo: read it anyway). A finding we don't follow gets a line in docs/review-rulings.tsv, which the reviewer is shown;
+then run the chapter with --redo.
 """
 import argparse
 import hashlib
@@ -59,13 +59,9 @@ def english():
     return {key: digest(compose.words(e)) for key, e in batches.index().items()}
 
 
-def chapter_english(text):
-    """{id: digest of the English} as the reviewer saw it."""
-    return {i: digest(en) for i, en in re.findall(r"^>> (\S+) \|.*\n   (.*)$", text, re.M)}
-
-
 def open_findings(report, seen, now, ruled):
-    """Critical/Important lines of a report: none of the strings they name first changed since the review, none is ruled."""
+    """Batch reviews: Critical/Important lines of a report: none of the strings they name first changed since the review,
+    none is ruled."""
     out = []
     for kind in ("Critical", "Important"):
         for line in findings(report)[kind]:
@@ -75,22 +71,41 @@ def open_findings(report, seen, now, ruled):
     return out
 
 
-def chapter_open(stem, now, ruled):
-    report, chapter = REPORTS / f"{stem}.md", REPORTS / f"{stem}.chapter"
+def sha(text):
+    return hashlib.sha1(text.encode()).hexdigest()[:12]
+
+
+def record(report, stem):
+    """The verdict qa_gate.py reads out of a report, written to the verdict file; returns its error text."""
+    v = run(Path(SKILL) / "scripts/qa_gate.py", "verdict", report, VERDICTS / f"{stem}.tsv")
+    return v.stdout + v.stderr if v.returncode else ""
+
+
+def chapter_open(chapter):
+    """Why a chapter does not pass: no report of its present text, or what the reviewer found in it."""
+    report = REPORTS / f"{chapter.stem}.md"
     if not report.exists():
         return ["no report: run it"]
-    return open_findings(report.read_text(encoding="utf-8"), chapter_english(chapter.read_text(encoding="utf-8")), now, ruled)
+    got = report.read_text(encoding="utf-8")
+    if not got.startswith(f"<!-- chapter {sha(chapter.read_text(encoding='utf-8'))} "):
+        return ["edited since its review: run it again"]
+    found = [f"{kind}: {line}" for kind in ("Critical", "Important") for line in findings(got)[kind]]
+    if not found and not re.search(r"#+\s*Assessment\s*\W*ok\b", got):
+        found = ["the reviewer's assessment is not ok"]
+    return found
 
 
 def review(chapter, args):
     text = chapter.read_text(encoding="utf-8")
-    stamp = f"<!-- chapter {hashlib.sha1(text.encode()).hexdigest()[:12]} {args.agent} -->"
+    stamp = f"<!-- chapter {sha(text)} {args.agent} -->"
     report = REPORTS / f"{chapter.stem}.md"
     if report.exists() and not args.redo and stamp in report.read_text(encoding="utf-8"):
-        return f"{chapter.stem}: up to date"
+        return f"{chapter.stem}: up to date" + record(report, chapter.stem)
     parts = ["Review the chapter at the end of this message, following the brief. Everything you need is in this message: do not open "
              "files, do not run commands. Answer with the report only, in the brief's format, ending with the Assessment."]
     parts += [f"===== {name} =====\n" + (ROOT / name).read_text(encoding="utf-8") for name in DOCS]
+    if mine := [f"{i} | {why}" for i, why in rulings().items() if f">> {i} |" in text]:
+        parts.append("===== RULINGS on lines of this chapter (id | why the line stands) =====\n" + "\n".join(mine))
     parts.append("===== CHAPTER FILE =====\n" + text)
     raw = REPORTS / f"{chapter.stem}.raw.md"
     for _ in range(2):
@@ -98,15 +113,13 @@ def review(chapter, args):
         got = raw.read_text(encoding="utf-8") if raw.exists() else ""
         if r.returncode == 0 and re.search(r"#+\s*Assessment\s*\W*(ok|issue)", got):
             report.write_text(f"{stamp}\n{got}", encoding="utf-8", newline="\n")
-            (REPORTS / f"{chapter.stem}.chapter").write_text(text, encoding="utf-8", newline="\n")
-            v = run(Path(SKILL) / "scripts/qa_gate.py", "verdict", report, VERDICTS / f"{chapter.stem}.tsv")
-            return f"{chapter.stem}: " + ", ".join(f"{k} {len(f)}" for k, f in findings(got).items()) + (v.stderr if v.returncode else "")
+            return f"{chapter.stem}: " + ", ".join(f"{k} {len(f)}" for k, f in findings(got).items()) + record(report, chapter.stem)
     return f"{chapter.stem}: FAILED, exit {r.returncode}: {(r.stderr or got)[-300:]}"
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["run", "list", "fixed"])
+    ap.add_argument("command", choices=["run", "list"])
     ap.add_argument("chapters", nargs="*")
     ap.add_argument("--agent", default="antigravity:gemini-4-neon-high")
     ap.add_argument("--jobs", type=int, default=4)
@@ -114,31 +127,19 @@ def main():
     args = ap.parse_args()
     for d in (REPORTS, VERDICTS):
         d.mkdir(parents=True, exist_ok=True)
-    if args.command == "list":
-        now, ruled = english(), rulings()
-        for p in sorted(REPORTS.glob("*.chapter")):
-            for line in chapter_open(p.stem, now, ruled):
-                print(p.name[:2], line)
-        return
     refresh()
     picked = [c for c in sorted(CHAPTERS.glob("*.txt")) if not args.chapters or c.name[:2] in args.chapters]
-    if args.command == "run":
-        failed = False
-        with ThreadPoolExecutor(args.jobs) as pool:
-            for line in pool.map(lambda c: review(c, args), picked):
-                print(line, flush=True)
-                failed |= "FAILED" in line
-        sys.exit(failed)
-    now, ruled, bad = english(), rulings(), False
-    for c in picked:
-        left = chapter_open(c.stem, now, ruled)
-        if left:
-            print(f"{c.stem}: {len(left)} open", *left, sep="\n  ")
-            bad = True
-        else:
-            (VERDICTS / f"{c.stem}.tsv").write_text(f"{c.stem}\tfixed\tfindings fixed or ruled in docs/review-rulings.tsv\n",
-                                                    encoding="utf-8", newline="\n")
-    sys.exit(bad)
+    if args.command == "list":
+        for c in picked:
+            for line in chapter_open(c):
+                print(c.name[:2], line)
+        return
+    failed = False
+    with ThreadPoolExecutor(args.jobs) as pool:
+        for line in pool.map(lambda c: review(c, args), picked):
+            print(line, flush=True)
+            failed |= "FAILED" in line
+    sys.exit(failed)
 
 
 if __name__ == "__main__":

@@ -115,6 +115,21 @@ def scale_of(head):
     return max([int(n) for n in re.findall(r"<(\d)", head)], default=1)
 
 
+def head_for(entry, en):
+    """The codes before the text; enlarged letters (<2) go back to normal size where the English needs more rows than
+    the box has at that size (the tournament's title page)."""
+    head, jp, _ = parts(entry)
+    scale = scale_of(head)
+    if scale == 1 or linewise(entry):
+        return head
+    full, last = limits(entry)
+    pieces = en.replace("--", "—").split(BREAK)
+    n = sum(len(wrap(p, full, last if k == len(pieces) - 1 else full, scale)) for k, p in enumerate(pieces))
+    above = head.count("/N")
+    room = max(rows_of(boxgroups.group(entry)), above + len(jp) * scale)
+    return head if above + n * scale <= room else re.sub(r"<\d", "<1", head)
+
+
 def limits(entry):
     """(px of a line, px of the last line)."""
     group = boxgroups.group(entry)
@@ -142,11 +157,11 @@ def body_lines(entry, en):
         pieces[-1] = "Yes" + " " * round((48 - entext.width("Yes")) / entext.width(" ")) + "No"
     if linewise(entry):
         return pieces
-    head, _, _ = parts(entry)
+    scale = scale_of(head_for(entry, en))
     full, last = limits(entry)
     out = []
     for k, piece in enumerate(pieces):
-        out += wrap(piece, full, last if k == len(pieces) - 1 else full, scale_of(head))
+        out += wrap(piece, full, last if k == len(pieces) - 1 else full, scale)
     return out
 
 
@@ -162,29 +177,29 @@ def compose(entry):
         return head + tail  # a speaker tag and nothing said
     if not en:
         return ""
-    return head + "/N".join(body_lines(entry, en)) + tail
+    return head_for(entry, en) + "/N".join(body_lines(entry, en)) + tail
 
 
 def problems(entry, en):
     """Why this English can't be drawn in its box: too wide, too many lines, too long, wrong line count."""
     if boxgroups.group(entry) == "save_title":
         return [] if len(en) <= 32 else ["over 32 characters"]
-    head, jp, tail = parts(entry)
-    got = body_lines(entry, en)
+    _, jp, tail = parts(entry)
+    head, got = head_for(entry, en), body_lines(entry, en)
     full, last = limits(entry)
-    out = []
+    out, scale = [], scale_of(head)
     if linewise(entry) and len(got) != len(jp):
         return [f"has {len(got)} lines, the Japanese {len(jp)} (one per answer or menu row)"]
     for k, line in enumerate(got):
         room = last if k == len(got) - 1 and not linewise(entry) else full
-        px = measure(line.replace("%s", "Shinjuro Tateoka"), scale_of(head))
+        px = measure(line.replace("%s", "Shinjuro Tateoka"), scale)
         if px > room:
             out.append(f"line {line!r} is {px} px, over {room}")
     above = head.count("/N")
-    room = max(rows_of(boxgroups.group(entry)), above + len(jp))
-    if above + len(got) > room:
-        out.append(f"{len(got)} lines, the box holds {room - above}: shorten by about "
-                   f"{sum(len(x) for x in got[room - above:])} characters")
+    room = max(rows_of(boxgroups.group(entry)), above + len(jp) * scale)
+    if above + len(got) * scale > room:
+        out.append(f"{len(got)} lines, the box holds {(room - above) // scale}: shorten by about "
+                   f"{sum(len(x) for x in got[(room - above) // scale:])} characters")
     try:
         size = len(entext.encode(head + "/N".join(got) + tail))
         if size > MESSAGE_BYTES and entry["id"].startswith("scn"):

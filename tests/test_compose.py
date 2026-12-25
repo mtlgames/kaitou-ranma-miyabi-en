@@ -27,6 +27,15 @@ def test_a_silent_speaker_gets_an_english_name():
     assert compose.compose(entry("#1＜真壁重蔵＞#0/N…………。/P")) == "#1＜Juzo Makabe＞#0/N....../P"
 
 
+@pytest.mark.parametrize("en, size", [("Final / vs. Genbukan", 2), ("Martial Arts Tournament / Fourth Month", 1)])
+def test_enlarged_letters_shrink_when_they_need_too_many_rows(en, size):
+    """dlg_tall holds five rows, so two lines of double size."""
+    title = {**entry("#0<2武芸大会　卯月/P", en), "id": "scn:308:000", "box": "dlg_tall"}
+    assert compose.compose(title).startswith(f"#0<{size}")
+    assert not compose.problems(title, en)
+    assert compose.problems(title, en + " / One / More / Line / And / Another")
+
+
 def test_nothing_japanese_is_left_out_of_the_build():
     """An entry that composes to nothing keeps its original bytes, so it must hold no words, names or dots."""
     left = []

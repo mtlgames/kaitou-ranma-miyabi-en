@@ -176,7 +176,7 @@
    "speaker": "",
    "box": "dlg_low",
    "jp": "#0そんなことあるわけ/Nないじゃないか。/N大好きだよ、麗琳。/P",
-   "en": "Of course I'm not. I like you very much, Reirin.",
+   "en": "Of course I'd never say that. I like you very much, Reirin.",
    "status": "done",
    "notes": ""
   },
@@ -187,7 +187,7 @@
    "speaker": "麗琳",
    "box": "dlg_low",
    "jp": "#1＜麗琳＞#0/N違う違う、麗琳もだったよ。/Nけど、ちょっと新十郎先生の/Nこと信じられなかったね。/P",
-   "en": "No, no, Reirin likes you, too. It's just that she couldn't quite believe you, Shinjuro-sensei.",
+   "en": "No, no, it isn't that. Reirin likes you, too. It's just that she couldn't quite trust you, Shinjuro-sensei.",
    "status": "done",
    "notes": ""
   },

@@ -4,7 +4,7 @@ id	width	sheets	style	text
 325	32	0001	label	Reading
 326	32	0001	label	Rest
 327	32	0001	label	End
-328	32	0001	label	OK
+328	32	0001	label	Confirm
 329	34	0001	label	Cancel
 330	34	0001	label	Support
 331	64	0001	label	Text Speed
@@ -18,7 +18,7 @@ id	width	sheets	style	text
 339	64	0000	label	Mono
 340	32	0000	label	On
 341	32	0000	label	Off
-342	32	0000	label	Recall
+342	32	0000	label	Load
 343	36	0000	label	Settings
 344	32	0000	label	Save
 346	64	0002 0003	label	Yorozuya
@@ -63,12 +63,12 @@ id	width	sheets	style	text
 385	80	0002 0003	label_left	Juzo Makabe
 386	80	0002 0003	label_left	Daigo Kabutoyama
 387	32	0002 0003	label	Reward
-388	18	0002 0003	stat	Vigor
+388	17	0002 0003	stat	Vigor
 389	17	0002 0003	stat	Wits
-390	18	0002 0003	stat	Charm
-391	18	0002 0003	stat	Health
+390	17	0002 0003	stat	Charm
+391	17	0002 0003	stat	Health
 392	19	0002 0003	stat	Muscle
-393	18	0002 0003	stat	Speed
+393	17	0002 0003	stat	Speed
 394	22	0002 0003	stat	Respect
 395	48	0002	label	Tokuyama
 396	48	0002	label	Hashima
@@ -86,7 +86,7 @@ id	width	sheets	style	text
 408	36	0002	label	Success
 409	62	0002	label	Great Success
 410	32	0002	label	Failure
-411	54	0002	label	Great Failure
+411	54	0002	label	Total Failure
 412	38	0002	label	Overwork
 413	32	0002	label	Result
 414	32	0002	label	Income
@@ -135,18 +135,18 @@ id	width	sheets	style	text
 457	50	0003	label	Underground
 458	48	0003	label	Tea Room
 459	48	0003	label	Funds
-460	40	0002 0003	date	January
-461	42	0002 0003	date	February
-462	34	0002 0003	date	March
-463	28	0002 0003	date	April
-464	24	0002 0003	date	May
-465	28	0002 0003	date	June
-466	26	0002 0003	date	July
-467	36	0002 0003	date	August
-468	50	0002 0003	date	September
-469	42	0002 0003	date	October
-470	50	0002 0003	date	November
-471	50	0002 0003	date	December
+460	42	0002 0003	date	Month 1
+461	42	0002 0003	date	Month 2
+462	42	0002 0003	date	Month 3
+463	42	0002 0003	date	Month 4
+464	42	0002 0003	date	Month 5
+465	42	0002 0003	date	Month 6
+466	42	0002 0003	date	Month 7
+467	42	0002 0003	date	Month 8
+468	42	0002 0003	date	Month 9
+469	42	0002 0003	date	Month 10
+470	42	0002 0003	date	Month 11
+471	42	0002 0003	date	Month 12
 472	38	0002 0003	date	Week 1
 473	38	0002 0003	date	Week 2
 474	38	0002 0003	date	Week 3

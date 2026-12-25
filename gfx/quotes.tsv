@@ -8,7 +8,7 @@ GRAPH/0717	-	154,42,100,42	quote	You win.
 GRAPH/0717	-	4,84,146,42	quote	There go my students / again...
 GRAPH/0717	-	154,84,100,13	art	Life-Giving Sword
 GRAPH/0717	-	154,97,100,29	artname	Advent of the / Divine Sword
-GRAPH/0718	0,0,256,128	4,0,146,42	quote	Come at me. I'll show / you the Tateoka sword.
+GRAPH/0718	0,0,256,128	4,0,146,42	quote	Come, then. I will show / you the Tateoka sword.
 GRAPH/0718	-	154,0,100,42	quote	Hone your / skills further.
 GRAPH/0718	-	4,42,146,42	quote	There is no shame / in losing.
 GRAPH/0718	-	154,42,100,42	quote	I concede.
@@ -17,7 +17,7 @@ GRAPH/0718	-	154,84,100,13	art	Life-Giving Sword
 GRAPH/0718	-	154,97,100,29	artbig	Spiral Clash
 GRAPH/0719	0,0,256,128	4,0,146,42	quote	My sword isn't like / anybody else's!
 GRAPH/0719	-	154,0,100,42	quote	Heh heh! You / picked the wrong / opponent.
-GRAPH/0719	-	4,42,146,42	quote	Okay, I forgive you.
+GRAPH/0719	-	4,42,146,42	quote	All right, I forgive you.
 GRAPH/0719	-	154,42,100,42	quote	I give, I give!
 GRAPH/0719	-	4,84,146,42	quote	Aww, no! / I lost.
 GRAPH/0719	-	154,84,100,13	art	Life-Giving Sword
@@ -29,18 +29,18 @@ GRAPH/0720	-	154,42,100,42	quote	I concede.
 GRAPH/0720	-	4,84,146,42	quote	Oh my, did I lose?
 GRAPH/0720	-	154,84,100,13	art	Life-Giving Sword
 GRAPH/0720	-	154,97,100,29	artbig	Moonlight Rondo
-GRAPH/0721	0,0,256,128	4,0,146,42	quote	You've got some nerve, / picking a fight with me.
-GRAPH/0721	-	154,0,100,42	quote	Heh, you're ten / years too early. / Try again.
-GRAPH/0721	-	4,42,146,42	quote	All right, I'll let you / off with that.
+GRAPH/0721	0,0,256,128	4,0,146,42	quote	Ya got some nerve, / pickin' a fight with me.
+GRAPH/0721	-	154,0,100,42	quote	Heh, you're ten / years too early. / Come back later.
+GRAPH/0721	-	4,42,146,42	quote	I'll let ya off / easy this time.
 GRAPH/0721	-	154,42,100,42	quote	I give!
-GRAPH/0721	-	4,84,146,42	quote	No way! / I lost a fight...
+GRAPH/0721	-	4,84,146,42	quote	No way... / Me, losin' a fight!?
 GRAPH/0721	-	154,84,100,13	art	Life-Giving Sword
 GRAPH/0721	-	154,97,100,29	artbig	Soul Crusher
 GRAPH/0722	0,0,256,128	4,0,146,42	quote	Don't blame Reirin if you / never swing a sword again.
 GRAPH/0722	-	154,0,100,42	quote	You're weak. / You should quit.
 GRAPH/0722	-	4,42,146,42	quote	Hmph. Coward.
-GRAPH/0722	-	154,42,100,42	quote	I give uuup! / I'm sorryyy!
-GRAPH/0722	-	4,84,146,42	quote	Hmph! / My foot slipped, that's all.
+GRAPH/0722	-	154,42,100,42	quote	Reirin gives uuup! / Reirin's sorryyy!
+GRAPH/0722	-	4,84,146,42	quote	Hmph! Reirin's foot / slipped, that's all.
 GRAPH/0722	-	154,84,100,13	art	Life-Giving Sword
 GRAPH/0722	-	154,97,100,29	artname	Thunder Dragon / Summoning
 GRAPH/0723	0,0,256,128	4,0,146,42	quote	Have you ever weighed / the worth of a life?
@@ -65,7 +65,7 @@ GRAPH/0725	-	4,84,146,42	quote	So there's always / someone better...
 GRAPH/0725	-	154,84,100,13	art	Life-Giving Sword
 GRAPH/0725	-	154,97,100,29	artname	Sacred Mountain / Quake
 GRAPH/0726	0,0,256,128	4,0,146,42	quote	I wield the Life-Giving / Sword. I will not lose.
-GRAPH/0726	-	154,0,100,42	quote	Phew. That was / nothing special...
+GRAPH/0726	-	154,0,100,42	quote	Phew... Nothing / to brag about...
 GRAPH/0726	-	4,42,146,42	quote	Let's put an end / to all this.
 GRAPH/0726	-	154,42,100,42	quote	I can't go on.
 GRAPH/0726	-	4,84,146,42	quote	Am I... still too weak / to master the holy sword?
@@ -137,17 +137,17 @@ GRAPH/0739	-	4,42,146,42	quote	Had you done that from / the start, you would not
 GRAPH/0739	-	154,42,100,42	quote	I yield.
 GRAPH/0739	-	4,84,146,42	quote	I-Impossible!
 GRAPH/0741	0,0,256,128	4,0,146,42	quote	Die.
-GRAPH/0741	-	154,0,100,42	quote	............
-GRAPH/0741	-	4,42,146,42	quote	............
-GRAPH/0741	-	154,42,100,42	quote	............
-GRAPH/0741	-	4,84,146,42	quote	............
+GRAPH/0741	-	154,0,100,42	quote	......
+GRAPH/0741	-	4,42,146,42	quote	......
+GRAPH/0741	-	154,42,100,42	quote	......
+GRAPH/0741	-	4,84,146,42	quote	......
 GRAPH/0744	0,0,256,128	4,0,146,42	quote	I'll be taking / your signboard.
 GRAPH/0744	-	154,0,100,42	quote	No fight in you. / Is there no one / stronger here?
-GRAPH/0744	-	4,42,146,42	quote	Heh. You're not / worth talking about.
-GRAPH/0744	-	154,42,100,42	quote	I will let you / off with this / for today.
+GRAPH/0744	-	4,42,146,42	quote	Heh. You're not even / worth my time.
+GRAPH/0744	-	154,42,100,42	quote	I'll let you off / easy today.
 GRAPH/0744	-	4,84,146,42	quote	You're strong. But remember / this. Someday, / I'll get you...
 GRAPH/0745	0,0,256,128	4,0,146,42	quote	You cheeky brat!
 GRAPH/0745	-	154,0,100,42	quote	You wouldn't be / hurt if you'd just / behaved.
 GRAPH/0745	-	4,42,146,42	quote	That's it. Now behave.
-GRAPH/0745	-	154,42,100,42	quote	I give! It was just / an impulse. / Forgive me!
+GRAPH/0745	-	154,42,100,42	quote	I give! I just got / carried away. / Forgive me!
 GRAPH/0745	-	4,84,146,42	quote	Damn it!

@@ -12,7 +12,10 @@ The row-by-row list is `graphics.tsv` (180 images: name, Japanese text, kind, no
 
 No picture is stored in the repo. `tools/gfx.py` (its head explains every column) clears rectangles in the player's own
 images and draws the English of `gfx/<group>.tsv` with the fonts in `fonts/` (`docs/fonts.md`); `build.py` calls it.
-Look at a group without a build: `python -X utf8 tools/gfx.py preview GROUP`, then `work/gfx/en/<image>_cmp.png`.
+Look at a group without a build: `python -X utf8 tools/gfx.py preview GROUP`, then `work/gfx/en/<image>_cmp.png` (only that
+group's edits: a sheet in two groups still shows the other's Japanese). `tests/test_gfx.py` fails when a cleared rectangle cuts
+through Japanese ink; rectangles that touch the drawing were compared by eye and are listed in `gfx/cover.tsv`.
+`python -X utf8 tools/review_gfx.py`: the review agent on every word in the pictures.
 
 | Group | Images |
 |---|---|
@@ -51,7 +54,9 @@ rewrites the pieces' u, v, w and x. Page 10 (a copyright card) is on the disc bu
 - MG1 (Yabusame Shoot) and MG2 (Sword Lesson) print numbers one cell per digit, so Western digits fit the kanji cells.
 - MG2/0001.002 holds the instructor's calls as 24 px cells; the game shows a call by joining cells.
 - MG2/0003-0018 are the rank cards (8th to 1st Kyu, 1st to 7th Dan, Full Mastery), each shown as two halves, 112x112,
-  one after the other.
+  one after the other. The last one (0018) is four 96x96 quarters; the layouts are MG2/0000 subs 6-21, one per rank. A piece there:
+  halfword kind, halfword `x << 7 | y / 4 & 127` (signed), bytes h, w, v, u, scale. The original sets 0018 in two columns far apart;
+  `gfx.py` mastery_card puts the quarters edge to edge. Any rank on the screen: `tools/debug/rank.lua`.
 
 ## Not covered
 

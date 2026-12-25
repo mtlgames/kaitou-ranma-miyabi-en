@@ -5,7 +5,7 @@
 
 SPRITES     equ 0x800E0000
 draw_sprite equ 0x80023F5C	; id, palette row, x, y, w, h (both ignored), brightness, order
-MONTHS      equ 460		; first new record: January..December, then Week 1..4
+MONTHS      equ 460		; first new record: Month 1..12, then Week 1..4
 WEEKS       equ MONTHS+12
 
 ; ---- draw_sprite, from the corner positions to the texture corners. s0 = record, s1 = packet, s2, s3 = x, y,
@@ -51,7 +51,7 @@ WEEKS       equ MONTHS+12
 	sb	v0,0x1D(s1)
 .endarea
 
-; ---- The date: "January Week 1", centred in the 80 px the original's five kanji tiles took. ----
+; ---- The date: "Month 1 Week 1", centred in the 80 px the original's five kanji tiles took. ----
 ; a0 = record (month at 2, week at 4), a1 = x, a2 = y, a3 = order, 0x10(sp) = show the week
 .org 0x8001DA68
 .area 0x8001DCE8-0x8001DA68, 0

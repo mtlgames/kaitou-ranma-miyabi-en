@@ -2,7 +2,8 @@
 
 Minor findings of the reviewers whose line hasn't changed since. Tick each `[x]` when it is fixed or waived ("waived: reason"). After
 ` | ` stands the reviewer's English; check it against glossary.md and docs/style-reference.md before you take it, and apply with
-`python -X utf8 tools/batches.py fix FILE --since none` (id<TAB>English). Afterwards run `python -X utf8 tools/story_pass.py fixed`.
+`python -X utf8 tools/batches.py fix FILE --since none` (id<TAB>English). Afterwards run `python -X utf8 tools/story_pass.py run`: the review agent
+reads every chapter with a changed line again; its new Critical and Important findings are fixed or ruled, and that chapter run once more.
 
 - [ ] graph:025:022 - Yoshino's exasperated-indulgent `しょうがない/わね。` ("Oh, very well") reads a bit stiffly as `It can't be helped, I suppose.` and repeats `026:019`. (b001) | Oh, very well, then.
 - [ ] graph:025:049 - "Do tell me anything!" reads stiffly for Sana's warm offer of help (story 19) | Please, ask anything of me!
@@ -121,7 +122,7 @@ Minor findings of the reviewers whose line hasn't changed since. Tick each `[x]`
 - [ ] scn:046:030 - "KEKEKE!" leaves Japanese `ケケケッ` in romaji. (b013) | AHAHA! DEMON SWORD! THERE IS A DEMON SWORD! HEE HEE HEE! THIS CITY IS FATED TO FALL!
 - [ ] scn:046:037 - "The mummy of some kind of arm...?" is literal for `なにかの腕のミイラ……？`; "mummified arm" reads more naturally. (b013) | A mummified arm of some kind...? Is it the famous "Monkey's Paw"?
 - [ ] scn:048:018 - "the evil oni did long ago" briefly misreads as the noun phrase "the evil oni" before "did". (b013) | I know nothing of the evil that oni did long ago.
-- [ ] scn:049:010 - "Wawah" leaves Japanese `わわっ` in romaji. (b013) | Whoa, what the--?!
+- [x] scn:049:010 - "Wawah" leaves Japanese `わわっ` in romaji. (b013) | Whoa, what the--?! (fixed: "Whoa, what the--?!")
 - [ ] scn:049:031 - "That's our Shinjuro-sama." is slightly too colloquial for well-bred Sana (story 03) | That is just like you, Shinjuro-sama. I just knew you would say so!
 - [ ] scn:049:051 - "To hope in the Life-Giving Sword..." reads stiffly after 049:050 ("...has begun to hope."). (b013) | Hope in the Life-Giving Sword, which reformed even a ninja.
 - [ ] scn:050:037 - Declarative "I know that smarmy voice!?" clashes with the "!?" punctuation (story 03) | Ugh, that smarmy voice... It can't be!?
@@ -253,7 +254,7 @@ Minor findings of the reviewers whose line hasn't changed since. Tick each `[x]`
 - [ ] scn:080:209 - `……のだそうだ` is hearsay ("I hear..."), whereas "He says" implies Mikage told Shinjuro directly. (b024) | As for Mikage-kun, I hear he's become a monk to spend his life praying for the victims of his deeds.
 - [ ] scn:080:261 - `急所ははずれているわ` ("it missed her vitals"); "missed the vitals" is slightly stiff in English. (b024) | What a terrible wound... But it missed her vitals. She will live.
 - [ ] scn:080:293 - `急所ははずれています` ("it missed her vitals"); "missed the vitals" is slightly stiff in English. (b024) | What a terrible wound... But it missed her vitals. She will live.
-- [ ] scn:080:309 - `ふはは` is left as untranslated romanization "Fuhaha." rather than a natural English laugh. (b024) | Ha ha ha! Now I have awakened. Before the mightiest demon sword and the Death-Dealing Sword, no one survives.
+- [x] scn:080:309 - `ふはは` is left as untranslated romanization "Fuhaha." rather than a natural English laugh. (b024) | Ha ha ha! Now I have awakened. Before the mightiest demon sword and the Death-Dealing Sword, no one survives. (fixed: "Bwahaha. ...")
 - [ ] scn:080:315 - `神でも仏でも` means "Gods, Buddha" (plural kami), whereas singular "God" feels anachronistic for 1727 Edo. (b024) | Gods, Buddha, anyone at all. Please. Let me do it over. Give me one more chance...
 - [ ] scn:081:002 - Curt "Understood." reads closer to Makabe than Yoshino's composed voice (story 07) | Very well.
 - [ ] scn:081:014 - "Oh, no." sounds dismayed rather than Sana's primly forbidding いけません (story 07) | That will not do. I cannot let you get in Shinjuro-sama's way.
@@ -277,7 +278,7 @@ Minor findings of the reviewers whose line hasn't changed since. Tick each `[x]`
 - [ ] scn:089:069 - "someone with the Life-Giving Sword" can read as carrying a physical blade rather than practicing the Tateoka teaching (story 07) | Tch, this is all backwards. The wounded savin' a wielder of the Life-Giving Sword.
 - [ ] scn:089:077 - First sentence matches Koharu and Sana verbatim and feels slightly stiff for Miren (story 07) | Couldn't handle all that power and did herself in. ...What a fool...
 - [ ] scn:090:028 - Epistemic 来たはずだ means "must have come", whereas "should have come" sounds like an expected visit (b025) | Someone must have come this way. Where did they go?
-- [ ] scn:090:085 - "calling a person suspicious" is a literal calque of 人を怪しい者よばわり (where 人 means "me") (b025) | What do you mean, calling me suspicious...? Y-you are...!
+- [x] scn:090:085 - "calling a person suspicious" is a literal calque of 人を怪しい者よばわり (where 人 means "me") (b025) | What do you mean, calling me suspicious...? Y-you are...! (fixed)
 - [ ] scn:090:126 - "You there" for あなた sounds like hailing a stranger from afar, though Yoshino just hid her and heard her name (b025) | Tell me, why was that man after you? Explain yourself.
 - [ ] scn:090:148 - Literal phrasing: "He will do something for you." is stiff for JP "なんとかしてくれますよ。". (b026) | If you need a job and a place to live, ask Ooka-sama at the South Town Magistrate's office. He will help you out.
 - [ ] scn:090:175 - Clunky phrasing: "You say hide you" reads awkwardly for JP "かくまえって言われても、こんな何もないところじゃ……。" (b026) | Hide you? There's nothing at all around here...
@@ -293,7 +294,7 @@ Minor findings of the reviewers whose line hasn't changed since. Tick each `[x]`
 - [ ] scn:096:001 - Literal phrasing: "take you lightly" is slightly stiff for JP "なめられないかな". (b026) | Of course I trust your skills, Reirin, but with only women out at night, won't scoundrels think you're easy prey?
 - [ ] scn:096:003 - Slightly awkward phrasing: "tag along on the quiet" for JP "さりげなくついて行こう". (b026) | Hmm, I've got a strange feeling about this... I'll follow quietly behind, just in case.
 - [ ] scn:096:013 - Raw JP punctuation at line start: "! That's Reirin's voice!" for JP "！　麗琳の声だ！". (b026) | Wait--that's Reirin's voice!
-- [ ] scn:096:026 - Lowercase letter at the start of Shinjuro's unspoken thought (story 08) | (Right now, I have to think about saving Reirin.)
+- [x] scn:096:026 - Lowercase letter at the start of Shinjuro's unspoken thought (story 08) | (Right now, I have to think about saving Reirin.) (fixed)
 - [ ] scn:096:028 - Repeated "but... But" and unidiomatic "honor would be hurt" for JP "道場の名誉に傷がついちゃう。". (b026) | ...That may be true, but... Then the dojo's honor would be tarnished.
 - [ ] scn:096:046 - Raw JP punctuation at line start and reversed "?!" (glossary maps to "!?" for JP "？！"). (b026) | Wha--!? Reirin? Answer me, Reirin!!
 - [ ] scn:096:097 - Present tense "is escorting" refers to an escort mission that already happened earlier that night (story 08) | Huh? Why does Shinnosuke-san know that Reirin was escorting Fuyume-san and her sisters?
@@ -305,7 +306,7 @@ Minor findings of the reviewers whose line hasn't changed since. Tick each `[x]`
 - [ ] scn:103:018 - Uses `?!` instead of `!?`, inconsistent with the house punctuation style (`！？ -> !?`). (b027) | Wha... Huh!? Shin-san?
 - [ ] scn:103:115 - `一国一城の主` ("lord of a province and castle") is trimmed to "lord of a castle", underselling Hideyoshi's rise. (b027) | To rise from farmer to lord of a province and castle, like Hideyoshi Hashiba, is now a dream within a dream.
 - [ ] scn:103:116 - "sit at ease on that system" is a slightly literal rendering of `その制度にあぐらをかいて`. (b027) | And yet the samurai rest easy on that system, forget how to fight, pawn their swords and wear bamboo blades.
-- [ ] scn:103:125 - Clipped and unnatural wording for Mikage's smooth, courteous voice (story 08) | ...What is it?
+- [x] scn:103:125 - Clipped and unnatural wording for Mikage's smooth, courteous voice (story 08) | ...What is it? (fixed)
 - [ ] scn:103:141 - `金縛り` specifically means paralysis or a binding spell; "under a spell" is slightly vague. (b027) | It's like a binding spell.
 - [ ] scn:103:192 - `手出しをさせない` means "won't let them interfere"; "raise a hand" is slightly off idiomatically here. (b028) | Only you and I will fight. I won't let the others from my dojo interfere.
 - [ ] scn:103:193 - Mayura's antique tag `ではないかえ？` is flattened to plain "is it?" instead of her characteristic "does it not?" phrasing. (b028) | Mikage-dono, that differs from our plan, does it not?
@@ -432,14 +433,14 @@ Minor findings of the reviewers whose line hasn't changed since. Tick each `[x]`
 - [ ] scn:198:026 - "placed by calculation" is stiff/literal for `計算して火薬が配置されている`. (b039) | And also... Look, even the shape of those sparks comes from carefully calculating where the powder is placed.
 - [ ] scn:199:029 - "some of this, which I was given as thanks," reads a bit stiffly for `お礼にもらったこれを`. (b039) | It must still be treated, though. I'll put on some of this that I received as thanks, and bandage it.
 - [ ] scn:200:011 - "Heh" sounds gruff/roguish for Sana's gentle, dreamy chuckle (story 13) | Sometimes I catch myself dreaming of going to the moon. Hehe, isn't that strange?
-- [ ] scn:202:013 - `モグモグ……` is a chewing sound effect; glossary specifies `*Slam!*` style with asterisks for sound effects. (b039) | Then (it's a little scary, but) I'll dig in. *Munch, munch...*
-- [ ] scn:203:000 - "take up your naginata distance" is slightly literal and stiff for a dojo master (story 13) | Sana-san, could you step back to naginata range for a moment?
+- [x] scn:202:013 - `モグモグ……` is a chewing sound effect; glossary specifies `*Slam!*` style with asterisks for sound effects. (b039) | Then (it's a little scary, but) I'll dig in. *Munch, munch...* (fixed)
+- [x] scn:203:000 - "take up your naginata distance" is slightly literal and stiff for a dojo master (story 13) | Sana-san, could you step back to naginata range for a moment? (fixed)
 - [ ] scn:203:002 - "holding up from there" is slightly ambiguous in placement for `そこから僕が指を何本立ててるか`. (b039) | From there, can you see how many fingers I'm holding up, Sana-san?
 - [ ] scn:204:002 - `医者の不養生` means a doctor neglecting their own health; "Physician, heal thyself" sounds stiff and Biblical for a 15-year-old in Edo. (b040) | A stomachache? Talk about a doctor neglecting her own health.
-- [ ] scn:204:018 - "No, of course not..." reads slightly awkwardly after Shinjuro's "N-no, I'd rather not ask." in 204:017 (story 13) | Of course... I have only myself to blame, after all.
+- [x] scn:204:018 - "No, of course not..." reads slightly awkwardly after Shinjuro's "N-no, I'd rather not ask." in 204:017 (story 13) | Of course... I have only myself to blame, after all. (fixed)
 - [ ] scn:204:022 - "You just did tell me" is slightly clunky for `話してますよ！`. (b040) | (You just told me, Sana-san!)
 - [ ] scn:205:003 - "Heh" sounds gruff/roguish for Sana's well-bred chuckle (story 13) | Hehe, if you come along with me, you will see why.
-- [ ] scn:205:013 - "Is that how it works, I wonder..." sounds slightly casual for Sana's `そんなものでしょうか……`. (b040) | Is that really so, I wonder...
+- [x] scn:205:013 - "Is that how it works, I wonder..." sounds slightly casual for Sana's `そんなものでしょうか……`. (b040) | Is that really so, I wonder... (fixed)
 - [ ] scn:206:020 - Unspoken thought uses single quotes instead of parentheses as in the rest of the chapter (story 13) | (I did have a bad feeling about this from the moment she asked me.
 - [ ] scn:206:021 - Unspoken thought uses single quotes instead of parentheses as in the rest of the chapter (story 13) | But I never dreamed it'd come to this... Wh-what do I do?)
 - [ ] scn:206:038 - Unspoken thought uses single quotes instead of parentheses as in the rest of the chapter (story 13) | (I think that just took ten years off my life...)
@@ -468,7 +469,7 @@ Minor findings of the reviewers whose line hasn't changed since. Tick each `[x]`
 - [ ] scn:222:010 - "they are a method" has a slight category mismatch (clogs are a tool, whereas `鍛練法` is the training method). (b042) | Iron clogs are a training tool as old as the hills. It is a training method to my liking, true, but...
 - [ ] scn:222:015 - "with it" disagrees with plural "iron clogs" / "two pairs", and `ついてくる` is clearer as "throw in". (b042) | Of course not. It's their Great Giveaway Season or something, so they throw in a second pair of the same clogs.
 - [ ] scn:224:004 - "Hm." sounds like Makabe's clipped tic rather than Kabutoyama's bluff, hearty voice (story 15) | Indeed. I did.
-- [ ] scn:228:015 - Stretched vowels and the stray hyphen in "Kagiii-ya!" break the rhythmic setup for Reirin's "Taaagayaa!" punchline in scn:228:051 (story 15) | Hey, Sensei, why is everybody shouting "Taaamayaa!" and "Kaaagiyaa!"?
+- [x] scn:228:015 - Stretched vowels and the stray hyphen in "Kagiii-ya!" break the rhythmic setup for Reirin's "Taaagayaa!" punchline in scn:228:051 (story 15) | Hey, Sensei, why is everybody shouting "Taaamayaa!" and "Kaaagiyaa!"? (fixed)
 - [ ] scn:228:020 - `そんなこと聞かれても` ("even if you ask me") and `適当に答えちゃえ` ("I'll just say something") read stiffly (b043) | (Huh? Um... Don't ask me, I can't tell them apart. I'll just take a guess.)
 - [ ] scn:228:041 - "Oi" and "rubbish" sound British, clashing with the same Edo bystander's voice in the other branch (scn:228:023-026) (story 15) | Hey, young fella. Don't go talkin' nonsense.
 - [ ] scn:229:031 - `ねっ、ねぇ。` is eager and chirpy, not a nervous stutter ("H-hey") (b043) | Hey, hey! Let's go to that stall over there next!
@@ -529,3 +530,40 @@ Minor findings of the reviewers whose line hasn't changed since. Tick each `[x]`
 - [ ] exe:800144AC - Drops the glossary place name Fukagawa (深川) (story 21) | Repair the Fukagawa canals
 - [ ] exe:80014550 - "File" sounds anachronistically modern for an Edo-period text (竹内文献) (story 21) | Takeuchi Text
 - [ ] exe:8009C344 - "Bean Soup" sounds savory rather than sweet red bean soup (お汁粉) (story 21) | Red Bean Soup
+- [x] scn:185:030 - missing from this list until the phase 6 review (the line changed after its batch review)
+- [x] scn:049:023 - missing from this list until the phase 6 review (fixed: "Whoa, what the--?!")
+- [ ] scn:009:054 - Lowercase stammer "Y-yes..." is inconsistent with capitalized stammers elsewhere in the chapter (story 01) | Y-Yes...
+- [ ] scn:028:002 - Koharu uses Wakana's signature "But, but" right before Wakana enters and uses it twice in the same scene (story 02) | 'Cause, 'cause, it's not every day you get to go to the castle at niiight!
+- [ ] scn:035:028 - Lowercase stutter breaks the chapter's capitalization pattern for stutters (story 02) | Y-Yes!
+- [ ] scn:057:013 - Uses "pupil" where the rest of the script and glossary consistently use "student" for dojo trainees (story 04) | No wonder you're strong. So you're a student of the great Tesshusai-sensei.
+- [ ] scn:063:072 - Capitalizes after the stammer hyphen, unlike the rest of the chapter ("Wh-what", "Th-thanks", "Y-you") (story 04) | H-huh?
+- [ ] scn:065:045 - "Oops" sounds slightly goofy for a clipped, menacing Shadow (compare 066:055 and 070:064) (story 05) | Ah, a slip of the tongue. No matter. You are about to die anyway.`
+- [ ] scn:068:049 - Same Shadow contraction as 066:046 (story 05) | Do not worry. We will send you both to the next world together.`
+- [ ] scn:071:021 - "I reckon" sounds rustic rather than Edo street-tough Miren (story 05) | ...Y'know, I think that Mikage's just got nothin' better to do.`
+- [ ] scn:073:072 - Combines two glossary renderings of 元凶 redundantly and personalizes it ("the one who"), slightly narrowing the ambiguity before 074:016-017 (story 05) | But... unless we remove the root of it all--what warped this age--even that is meaningless.`
+- [ ] scn:080:310 - Casual contraction sits unevenly next to Nobunaga's grand phrasing in 080:309 (story 06) | You may rest in peace. I will rebuild Japan myself.
+- [ ] scn:080:311 - Casual contractions soften Nobunaga's cold warlord cadence (story 06) | Kill a few tens of thousands, and they will all obey me. It will be a proper country then.
+- [ ] scn:080:312 - Casual contraction softens Nobunaga's cold warlord cadence (story 06) | Compared with the slaughter of the Ikko sect at Nagashima, it will be easy.
+- [ ] scn:090:103 - Yoshino mixes a contraction and an uncontracted verb ("don't" / "what is") in the same clause (story 08) | I do not know what is going on, but hide in this alley.
+- [ ] scn:104:080 - Repeats "You're wavering." verbatim two lines after scn:104:078, missing the shift to `心` that links into scn:104:081 (story 08) | If you truly meant to kill me with the Death-Dealing Sword, you'd never show your hand. Your heart is wavering.
+- [ ] scn:113:002 - "my dear kunoichi" sounds a touch flirtatious for measured, businesslike Greg (story 09) | Won't you go and put it out for them, young kunoichi?
+- [ ] scn:113:006 - "It means that..." has no clear antecedent after Chihiro's question in `scn:113:005` (story 09) | Only that we share the same goal. I have been following them, too.
+- [ ] scn:120:056 - switching from "Reirin" to "She'll" in a new sentence makes Reirin sound like she is referring to someone else (story 09) | All riiight, Koharu! Reirin's got it! Reirin will cook her very best, so look forward to it!
+- [ ] scn:127:000 - Stray double question mark from the Japanese punctuation in a polite samurai greeting (story 10) | Excuse me, is Shinjuro-dono here?
+- [ ] scn:163:045 - Lowercase after the stammer hyphen, unlike the rest of the chapter (story 10) | Y-Yes...
+- [ ] scn:189:030 - "dumplings over the moon" briefly collides with the English idiom "over the moon" instead of clearly playing on `月より団子`. (story 12) | Munch, munch... Honestly, where's the moon-viewing? It's all dumplings and no moon here... Munch, munch...
+- [ ] scn:195:045 - "just as we are" sounds abstract and slightly softens the shy, immediate intimacy of `もう少し、このままでいて……いいかな……？`. (story 12) | Can I stay like this... a little longer...?
+- [ ] scn:198:019 - Slight number mismatch between plural "the fireworks" and singular "It startled me" in 198:018 (story 13) | (Not the firework--Sana-san did!)
+- [ ] scn:208:039 - "out of sync" feels slightly modern for Miren compared to her "get in step" phrasing in 208:042 (story 14) | These days, me and my old man are always talkin' past each other...
+- [ ] scn:209:003 - "don't hang about" leans British against Miren's otherwise consistent American-inflected Edo tough voice (story 14) | They're flashy and go out clean, and still they're kinda delicate... Just my style, all of it. Booom! Pow! Y'know?
+- [ ] scn:212:022 - "I'm stumped" sounds a bit too lighthearted for Miren's serious identity worry right before 212:024 (story 14) | So you think so too, Shinny... What a mess. What am I, anyway?
+- [ ] scn:213:013 - "I should be thanking you" reads slightly oddly since Miren did not thank him in 213:012 (story 14) | Thank you! That was a real feast. By the way, what are these dishes called?
+- [ ] scn:216:001 - "Now then" is Yoshino's signature marker in the style reference (story 14) | Don't ask what ya already know. I won, of course! Well, I gotta get goin'.
+- [ ] graph:029:029 - "reading it yourself before you push it on other people" uses a dangling "it" after Shinjuro's general suggestion to read in `graph:027:002`. (story 19) | How about doing some reading yourself before telling others to? Bye!
+- [ ] graph:032:085 - "Reirin's so moved." sounds stiff and literal for an 11-year-old reacting to a match win (story 20) | Sensei, Sensei, Sensei!! Reirin's so impressed! You really are strong, Sensei!
+- [ ] graph:034:080 - A comma immediately after the italicized SFX "*Sigh*" reads awkwardly (story 20) | *Sigh*... So this is the master of the Tateoka Dojo...
+- [ ] scn:199:006 - "putting on a show" does not match the negative idiom Sana denies in the next line, blunting the figure-of-speech pun; using "putting on an act" lets both lines share the exact phrase (story 13) | Never mind that. Why are you putting on an act in a place like this, Sana-san?
+- [ ] scn:199:007 - switches from Shinjuro's "putting on a show" to "making a show of myself" so the literal-vs-idiom wordplay stumbles; matching "putting on an act" keeps the pun crisp (story 13) | I am not putting on an act at all... Oh, yes, I suppose I really am putting on an act, to sell toad oil.
+- [ ] scn:207:010 - "most awkward" implies social embarrassment rather than being troubled over rescheduling her father's check-up (story 13) | Oh... Whatever shall I do? This is most troubling...
+- [ ] GRAPH/0196 - "The dojo is yours." sounds like a gift for good; お前に任せた leaves it in his care (gfx/screens.tsv) | I leave the / dojo to you.
+- [ ] GRAPH/0725 - Kabutoyama's "You picked the wrong opponent." repeats Koharu's line in GRAPH/0719 (gfx/quotes.tsv) | You chose the / wrong opponent.

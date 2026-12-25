@@ -12,6 +12,8 @@ Return the report as your final message.
 Scripts hold several versions of a scene one after the other (won / lost, one per character on duty, one per answer). Alternatives that contradict
 each other are not continuity errors. An empty speaker is narration or the last speaker going on.
 
+RULINGS, where the dispatch has them, are earlier findings the project decided not to follow, with the reason: don't report those points again.
+
 ## Judge, across the whole chapter
 - Continuity: each line follows from the one before; setups, callbacks and references back are kept; nothing gives a later reveal away early.
 - Voice: each character sounds like the same person all chapter and matches their style-reference row. Name the line where a voice drifts.

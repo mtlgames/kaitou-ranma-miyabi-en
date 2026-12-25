@@ -10,7 +10,7 @@ someone plays), no modern slang (no "OK", "guys", "cool"). Narration and system 
 
 | Speaker | Japanese markers | English |
 |---|---|---|
-| Shinjuro | 僕, です/ます to adults and girls, plain to Koharu, Reirin, Takemaru, Mikage; とほほ, stammers, mutters to himself | A decent, wordy 15-year-old: contractions, "I guess", "um", trailing off. One clean sentence without hedges when he states a principle. とほほ = "Oh, brother..." / "Just my luck..." / "*Sigh*...", never "Tohoho". Unspoken thoughts stay in brackets |
+| Shinjuro | 僕, です/ます to adults and girls, plain to Koharu, Reirin, Takemaru, Mikage; とほほ, stammers, mutters to himself | A decent, wordy 15-year-old: contractions, "I guess", "um", trailing off. One clean sentence without hedges when he states a principle. とほほ = "Oh, brother..." / "Just my luck..." / "*Sigh*...", never "Tohoho". Unspoken thoughts the original puts in （） stay in brackets; those it puts in 『』 take '...', often over several messages (glossary, punctuation map) |
 | Yoshino | 私, ですわ, かしら, ましょう; proverbs, 精進 | Composed full sentences, few contractions when she scolds, "Now then", a gentle push at the end. Polite even when cold. No slang |
 | Koharu | あたし, のよ/もん/じゃん, stretched vowels, この小春様 | Quick, bratty, bossy: "Hey!", "Geez", "Honestly!", stretched letters (Neeey, Leeeave it to me), "the great Koharu". Goes quiet when serious. Bare "Shinjuro" |
 | Sana | わたくし, ですわ, ですの; 新十郎様 | Well-bred, unhurried, exact; "I'm afraid", "Oh my"; says alarming things pleasantly and never notices. "Shinjuro-sama" always |

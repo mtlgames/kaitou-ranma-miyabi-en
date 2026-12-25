@@ -2,7 +2,7 @@ style	font	ink	edge	paper	leading	squeeze	align
 label	PTSansNarrow-Bold.ttf 12	14,12,10,8,6,4,2,1	-	0	0	86	center middle
 label_left	PTSansNarrow-Bold.ttf 12	14,12,10,8,6,4,2,1	-	0	0	84	left middle
 small	PTSansNarrow-Bold.ttf 10	14,12,10,8,6,4,2,1	-	0	0	84	center middle
-stat	PTSansNarrow-Bold.ttf 10	12,9,6,3,2,1	-	0	0	74	left middle
+stat	PTSansNarrow-Bold.ttf 10	12,9,6,3,2,1	-	0	0	73	left middle
 date	PTSansNarrow-Bold.ttf 13	14,12,10,8,6,4,2,1	-	0	0	88	center middle
 digit	PTSansNarrow-Bold.ttf 15	14,12,10,8,6,4,2,1	-	0	0	100	center middle
 plaque	PTSansNarrow-Bold.ttf 13	11,10,8,7,5,3,1	-	14	0	90	center middle turn
@@ -27,7 +27,7 @@ loading	KaushanScript-Regular.ttf 22	14,12,10,8,6,4,2,1	-	0	0	75	left middle
 gameover	Anton-Regular.ttf 62	#f62008	-	32768	0	80	center middle
 gameover_sub	PTSansNarrow-Bold.ttf 26	#f6f6f6	-	32768	0	70	center middle
 theend	KaushanScript-Regular.ttf 22	#7b5a31	-	#eee6cd	0	75	center middle
-letter	PTSansNarrow-Regular.ttf 11	#3a2a2a	-	dark:165:1	12	70	left middle
+letter	PTSansNarrow-Regular.ttf 11	#3a2a2a	-	dark:236:1	0	80	left middle
 caption	PTSansNarrow-Bold.ttf 13	#202020	-	#ffffff	14	80	center top
 rank	KaushanScript-Regular.ttf 66	14	3 15	0	0	80	center middle
 digit_y	Anton-Regular.ttf 11	11,9,7,5,3,1	1 14	0	0	100	center middle

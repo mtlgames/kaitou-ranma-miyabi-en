@@ -41,9 +41,9 @@ page	piece	style	text
 2	0,16,80,16	job	Director
 2	160,16,80,16	person	Hideki Kagasaki
 2	0,32,80,16	job	Staging & Structure
-2	160,32,96,16	person	Hiranari Izuno No. 1
+2	160,32,96,16	person	Izu Heisei No. 1
 2	0,48,32,16	job	Scenario
-2	160,48,96,16	person	Hiranari Izuno No. 2
+2	160,48,96,16	person	Izu Heisei No. 2
 2	0,64,64,16	job	Script
 2	160,64,64,16	person	Yuji Naruse
 2	0,80,120,16	job	Character Design
@@ -116,7 +116,7 @@ page	piece	style	text
 5	0,128,80,16	person	"Kaitou Ranma"
 5	160,128,48,16	person	Hiroshi Isokawa
 5	0,144,168,16	person	Lyrics: Don Makkou
-5	0,160,112,16	person	Music: Makoto Asai
+5	0,160,112,16	person	Music & Arrangement: Makoto Asai
 5	160,160,64,16	person	Yoshiharu Ota
 5	0,176,144,16	person	Vocals: Machiko Toyoshima
 5	0,192,144,16	job	Voice Direction

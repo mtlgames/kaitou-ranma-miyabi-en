@@ -4,13 +4,16 @@ GRAPH/0933	0,168,64,64	0,168,64,16	titlemenu	New Game
 GRAPH/0933	-	0,184,64,16	titlemenu	Continue
 GRAPH/0933	-	0,200,64,16	titlemenu	Settings
 GRAPH/0933	-	0,216,64,16	titlemenu	Extras
-GRAPH/0948@c24	0,86,128,26	2,86,124,26	loading	Now Loading
+GRAPH/0948@c24	0,88,128,24	2,88,124,24	loading	Now Loading
 GRAPH/0374	0,60,320,130	10,62,300,66	gameover	GAME OVER
-GRAPH/0374	-	10,140,300,36	gameover_sub	Please play responsibly.
+GRAPH/0374	-	10,140,300,36	gameover_sub	Please borrow responsibly.
 GRAPH/0375	0,60,320,130	10,62,300,66	gameover	GAME OVER
 GRAPH/0375	-	10,140,300,36	gameover_sub	What goes around comes around.
 GRAPH/0934.029	112,68,42,46	88,68,68,46	theend	The End
-GRAPH/0196	44,20,58,16 46,36,56,6 48,42,53,6 51,48,48,6 55,54,45,6 59,60,40,6 66,66,36,6	60,23,52,46	letter	I'm off on a / journey. Back / in a year. The / dojo is yours.
+GRAPH/0196	80,18,10,3 68,21,22,3 43,24,48,6 44,30,49,6 45,36,49,3 46,39,49,3 47,42,48,6 48,48,48,3 49,50,50,4 51,54,50,3 53,57,48,3 54,60,48,3 55,63,32,2 57,65,20,1 59,66,18,5	45,23,46,12	letter	I'm off on a
+GRAPH/0196	-	49,35,45,12	letter	journey. Back
+GRAPH/0196	-	53,47,44,12	letter	in a year. The
+GRAPH/0196	-	61,59,42,12	letter	dojo is yours.
 GRAPH/0538	0,0,64,72	2,6,60,40	caption	Shrunken / Head
 GRAPH/0539	0,0,64,72	2,6,60,40	caption	Thief-Taker
 GRAPH/0540	0,0,64,72	2,6,60,40	caption	Shuheijuku / Student

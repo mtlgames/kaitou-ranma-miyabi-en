@@ -1,0 +1,23 @@
+# Clear rectangles that rectcover.py reports as "joins art": original and redraw compared by eye, no Japanese stroke left, no art lost.
+image	clear	reason
+GRAPH/0542	72,112,176,64 152,176,96,64 8,112,64,32 24,176,128,32 152,56,96,32	command cards on a shared yellow ground; the banners' outlines touch the next cell
+GRAPH/0000	80,80,16,16 80,96,16,16 96,96,16,16 160,96,16,16 176,96,16,16 160,112,16,16 176,112,16,16	numeral cells side by side, each cleared by its own row
+GRAPH/0000	146,5,12,14 146,29,12,14 146,53,12,14 146,77,12,14 146,101,12,14 146,125,12,14 146,149,12,14	weekday letters inside the painted ring of the calendar strip
+GRAPH/0000	136,24,8,16	the counter for people beside the calendar strip
+GRAPH/0001	3,98,18,60	the dojo's name plate, up to its painted frame
+MG1/0000.000	0,0,160,16 0,16,160,16	numeral rows one above the other, next to the targets
+MG1/0000.000	192,38,16,17	the "points" cell under a target
+MG1/0000.006	80,192,80,32 160,192,80,32	buttons on a shared green ground
+MG2/0001.000	80,192,80,32 160,192,80,32	buttons on a shared green ground
+MG2/0001.000	0,0,192,16	numerals above the bushes
+MG1/0000.010	16,14,290,116	title over a painted meadow, healed
+MG2/0001.007	0,120,144,72	numerals beside an arrow
+MG2/0001.012	10,54,300,72	title over a painted sky, healed
+MG9/0000@10a20	0,64,160,16	numerals beside a frame
+MG0/0000@23a60	8,6,136,28	wooden sign, grain healed
+MG0/0000@2bc80	3,2,58,20 67,2,58,20 131,2,58,20 3,26,58,20 67,26,58,20 131,26,58,20 3,50,58,20 67,50,58,20 131,50,58,20 3,74,58,20 67,74,58,20 131,74,58,20 3,98,58,20 67,98,58,20	wooden planks, grain healed
+MG0/0000@2bc80	71,126,66,18	the sign's frame around the word
+MG0/0000@800	67,59,72,12 67,83,64,12 67,107,53,12 139,107,41,12	speech bubbles, up to their outline
+MG0/0000@8a20	162,145,90,20 215,177,17,5	wooden sign in two pieces, grain healed
+GRAPH/0933	0,168,64,64	title menu words beside the next cell's frame
+GRAPH/0196	80,18,10,3 68,21,22,3 43,24,48,6 44,30,49,6 45,36,49,3 46,39,49,3 47,42,48,6 48,48,48,3 49,50,50,4 51,54,50,3 53,57,48,3 54,60,48,3 55,63,32,2 57,65,20,1 59,66,18,5	the letter's paper, healed; its folds and shading touch the rectangles

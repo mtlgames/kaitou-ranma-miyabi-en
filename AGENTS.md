@@ -13,7 +13,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Pictures: `python -X utf8 tools/gfx.py preview GROUP` (redraws in `gfx/<group>.tsv`, `docs/re/graphics.md`); `python -X utf8 tools/scene_shots.py SCENE ... --jobs 6` (debug scenes of the English build -> `work/qa/look/sheet.png`)
-- Reviews:  `python -X utf8 tools/review_batches.py bNNN ...` (batches), `python -X utf8 tools/story_pass.py run|list|fixed` (chapters); findings we don't follow: `docs/review-rulings.tsv`
+- Reviews:  `python -X utf8 tools/review_batches.py bNNN ...` (batches), `python -X utf8 tools/story_pass.py run|list` (chapters; an edited line sends its chapter back to the reviewer), `python -X utf8 tools/review_gfx.py` (words in pictures); findings we don't follow: `docs/review-rulings.tsv`
 
 ## Paths
 - Original disc: `rom/Kaitou Ranma Miyabi (Japan).cue` + Track 1 (MODE2/2352 data) + Track 2 (audio) .bin (gitignored; SHA-1s in `rom.sha1`, checked by `tools/check_rom.py`). Emulator: this repo's own PCSX-Redux in `tools/pcsx/` (nightly build 1047, URL in `tools/pcsx/SOURCE.txt`; gitignored), BIOS `tools/bios/scph5500.bin`; disc tools `tools/mkpsxiso/` (v2.30), `tools/armips/` (v0.11.0), `tools/xdelta3/` (v3.1.0). Savestates: `work/states/`. Proof shots: `work/qa/shots/`; `docs/screenshots/` holds only the 4 project-page images.
