@@ -67,7 +67,7 @@ def unpack_disc(cue, dest_dir):
         shutil.rmtree(dest_dir)
     dest_dir.mkdir(parents=True, exist_ok=True)
     cmd = [str(dumpsxiso), "-x", "tree", "-s", "layout.xml", str(Path(cue).resolve())]
-    r = subprocess.run(cmd, cwd=dest_dir, capture_output=True, text=True)
+    r = subprocess.run(cmd, cwd=dest_dir, stdin=subprocess.DEVNULL, capture_output=True, text=True)
     if r.returncode:
         sys.exit(f"dumpsxiso failed (exit {r.returncode}):\n{r.stdout}{r.stderr}")
     return dest_dir / "layout.xml"
@@ -103,7 +103,7 @@ def pack_disc(layout_xml, out_bin, out_cue):
     out_cue = Path(out_cue).resolve()
     out_bin.parent.mkdir(parents=True, exist_ok=True)
     cmd = [str(mkpsxiso), "-y", "-o", str(out_bin), "-c", str(out_cue), str(Path(layout_xml).resolve())]
-    r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
+    r = subprocess.run(cmd, cwd=ROOT, stdin=subprocess.DEVNULL, capture_output=True, text=True)
     if r.returncode:
         sys.exit(f"mkpsxiso failed (exit {r.returncode}):\n{r.stdout}{r.stderr}")
 
