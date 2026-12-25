@@ -66,12 +66,13 @@ class Text:
 
 
 def jump_fields(data, pos):
-    """Where the instruction at pos keeps its jumps (s16, relative to pos): 0x12 always jumps, 0x18 and 0x1C
-    if a variable matches; 0x1C with mode 0x10 is a switch of (value, jump) pairs."""
+    """Where the instruction at pos keeps its jumps (s16, relative to pos): 0x12 always jumps, 0x18, 0x1A (a flag
+    test) and 0x1C on a condition; 0x1C with mode 0x10 is a switch of (value, jump) pairs. These are the handlers
+    that add an argument to the instruction pointer (0x8002E700, 0x8002E930, 0x8002E9C4, 0x8002D32C)."""
     op, length = data[pos], data[pos + 1]
     if op == 0x12:
         return [2]
-    if op == 0x18 and length == 6:
+    if op in (0x18, 0x1A) and length == 6:
         return [4]
     if op == 0x1C:
         return range(6, length, 4) if data[pos + 3] == 0x10 else [6]

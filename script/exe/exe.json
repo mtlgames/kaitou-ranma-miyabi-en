@@ -864,7 +864,7 @@
    "max": 11,
    "box": "dojo_dialogue",
    "jp": "どこへ？",
-   "en": "Where to?",
+   "en": "  Where to?",
    "status": "done",
    "notes": ""
   },
@@ -1773,7 +1773,7 @@
    "max": 23,
    "box": "ui_label",
    "jp": "アイテムはありません。",
-   "en": "You have no items.",
+   "en": "     You have no items.",
    "status": "done",
    "notes": ""
   },
@@ -3426,7 +3426,7 @@
    "max": 7,
    "box": "ui_label",
    "jp": "何　を",
-   "en": "Give what?",
+   "en": "What order?",
    "status": "done",
    "notes": ""
   },

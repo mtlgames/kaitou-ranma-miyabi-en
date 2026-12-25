@@ -118,8 +118,8 @@ MG0/0000@2bc80	131,74,58,20	-	plank	Story
 MG0/0000@2bc80	3,98,58,20	-	plank	Scenario 2
 MG0/0000@2bc80	67,98,58,20	-	plank	Scenario 3
 MG0/0000@2bc80	71,126,66,18	-	select	Select
-MG0/0000@800	67,59,72,12	66,57,74,15	bubble	Shooting Gallery
-MG0/0000@800	67,83,64,12	66,81,66,15	bubble	Photo Studio
-MG0/0000@800	67,107,53,12	66,105,55,15	bubble	Dojo
-MG0/0000@800	139,107,41,12	138,105,43,15	bubble	Exit
+MG0/0000@800	67,59,72,12	66,58,74,15	bubble	Shooting Gallery
+MG0/0000@800	67,83,64,12	66,82,66,15	bubble	Photo Studio
+MG0/0000@800	67,107,53,12	66,106,55,15	bubble	Dojo
+MG0/0000@800	139,107,41,12	138,106,43,15	bubble	Exit
 MG0/0000@8a20	162,145,90,20 215,177,17,5	166,143,90,22	plank_dark	Extras Menu

@@ -8,6 +8,9 @@ from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
 
+# Glyphs drawn by hand instead of the font's: its × is 5 px wide, far smaller than the ○ and △ beside it in the
+# minigame help, where it names the cross button.
+HAND = {"×": ["".join("#" if x != 11 and x in (y, 10 - y) else "." for x in range(12)) for y in range(11)] + ["." * 12]}
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "fonts/ark12.txt"
 SIZE, ROWS = 12, 12
@@ -19,6 +22,9 @@ def main():
     top = font.getbbox("(")[1]
     out = []
     for c in CHARS:
+        if c in HAND:
+            out += [f"= {c} {len(HAND[c][0])}", *HAND[c]]
+            continue
         adv = round(font.getlength(c))
         im = Image.new("1", (adv + 8, 40))
         d = ImageDraw.Draw(im)

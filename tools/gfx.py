@@ -218,9 +218,18 @@ def mask(text, style, w, h, where=""):
     for n, line in enumerate(lines):
         if not line:
             continue
-        x0, _, x1, _ = f.getbbox(line, anchor="ls")
+        face, crisp = f, False
+        if style == "stat":  # two inks: a word that fits one size up is drawn hinted and one-bit, so its letters stay apart
+            name, size = st["font"].split()
+            big = font(f"{name} {int(size) + 1}")
+            if big.getlength(line) <= w:
+                face, crisp = big, True
+        x0, _, x1, _ = face.getbbox(line, anchor="ls")
         im = Image.new("L", (x1 - x0 + 2, up + down + 2))
-        ImageDraw.Draw(im).text((1 - x0, up + 1), line, font=f, fill=255, anchor="ls")
+        draw = ImageDraw.Draw(im)
+        if crisp:
+            draw.fontmode = "1"
+        draw.text((1 - x0, up + 1), line, font=face, fill=255, anchor="ls")
         room = w - 2 * edge
         got = im.getbbox()
         im = im.crop((got[0], 0, got[2], im.height))
@@ -383,6 +392,11 @@ def record(table, i):
     return struct.unpack_from("<8H", table, 16 * i)
 
 
+# Words moved sideways (pixels) off the Japanese word's place. 422 "Training": the dojo menu's left button shows 34 px
+# between two frames, and the neighbouring frame covers whatever starts where the narrower Japanese did.
+NUDGE = {422: -1, 423: 1}
+
+
 def pack_sprites(disc):
     """Draw every row of sprites.tsv into the room the Japanese words leave, and point the sprite table at it."""
     table, todo = disc.node("GRAPH", SPRITE_TABLE).blob, list(rows(GFX / "sprites.tsv"))
@@ -420,6 +434,7 @@ def pack_sprites(disc):
         box = cover.getbbox()
         wider = int(r["width"]) - (record(old, int(r["id"]))[0] or int(r["width"]))
         shift = (-1 if int(r["width"]) <= 17 else -2) if r["style"] == "stat" else-(wider // 2) if wider > 0 and "center" in styles()[r["style"]]["align"] else 0
+        shift += NUDGE.get(int(r["id"]), 0)
         words.append((r, cover.crop(box), box[0] + shift, box[1]))
     for r, cover, dx, dy in sorted(words, key=lambda t: (-len(t[0]["sheets"].split()), -t[1].height, -t[1].width)):
         i, mine, (w, h) = int(r["id"]), r["sheets"].split(), cover.size

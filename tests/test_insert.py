@@ -69,7 +69,16 @@ def test_script_jumps_follow_grown_messages():
                 got = moved[p] + struct.unpack_from("<h", grown, moved[p] + field)[0]
                 assert got == moved[target], (n, hex(p))
                 jumps += 1
-    assert jumps == 4712  # 2672 of 0x12, 133 of 0x18, 1907 of 0x1C
+    assert jumps == 6798  # 2672 of 0x12, 133 of 0x18, 2086 of 0x1A, 1907 of 0x1C
+
+
+def test_flag_branch_is_a_jump():
+    """0x1A (handler 0x8002E978) adds the s16 at +4 when a flag is set. Left out, script 90 froze the game on its way
+    to script 9: the branch landed in the middle of a message."""
+    data = bytes((0x1A, 6, 1, 0x60, 10, 0, 0xFF, 4, 0x41, 0, 0x00, 2))
+    grown = insert.build_script(data, {6: b"A much longer line."})
+    assert list(insert.jump_fields(data, 0)) == [4]
+    assert grown[struct.unpack_from("<h", grown, 4)[0]] == 0x00
 
 
 def hooks(source):

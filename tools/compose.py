@@ -87,6 +87,7 @@ def wrap(text, full, last, scale=1):
     words = text.split()
     if not words:
         return [""]
+    words[0] = " " * (len(text) - len(text.lstrip(" "))) + words[0]  # spaces that centre a line stay
     best = {len(words): (0, 0, None)}
     for i in range(len(words) - 1, -1, -1):
         options = []

@@ -66,7 +66,7 @@ id	width	sheets	style	text
 388	17	0002 0003	stat	Vigor
 389	17	0002 0003	stat	Wits
 390	17	0002 0003	stat	Charm
-391	17	0002 0003	stat	Health
+391	17	0002 0003	stat	Body
 392	19	0002 0003	stat	Muscle
 393	17	0002 0003	stat	Speed
 394	22	0002 0003	stat	Respect
@@ -82,7 +82,7 @@ id	width	sheets	style	text
 404	32	0002	label	Charm
 405	32	0002	label	Muscle
 406	32	0002	label	Speed
-407	32	0002	label	Health
+407	32	0002	label	Body
 408	36	0002	label	Success
 409	62	0002	label	Great Success
 410	32	0002	label	Failure
@@ -97,23 +97,23 @@ id	width	sheets	style	text
 419	16	0002	label	B
 420	16	0002	label	C
 421	16	0002	label	D
-422	40	0002	label	Training
-423	38	0002	label	Requests
+422	32	0002	label	Training
+423	30	0002	label	Requests
 424	32	0002	label	Move
 425	32	0002	label	Items
-426	38	0002	label	Practice
-427	34	0002	label	Journey
+426	32	0002	label	Practice
+427	32	0002	label	Journey
 428	48	0002	label	Instructor
-429	21	0002	small	Teach
-430	21	0002	small	Train
-431	21	0002	small	Drill
-432	21	0002	small	Trip
-433	21	0002	small	Read
-434	21	0002	small	Rest
-435	21	0002	small	Hurt
-436	21	0002	small	Jail
-437	21	0002	small	Duty
-438	21	0002	small	Gone
+429	16	0002	small	Teach
+430	16	0002	small	Train
+431	16	0002	small	Drill
+432	16	0002	small	Trip
+433	16	0002	small	Read
+434	16	0002	small	Rest
+435	16	0002	small	Hurt
+436	16	0002	small	Jail
+437	16	0002	small	Duty
+438	16	0002	small	Gone
 439	42	0003	label	Tea Party
 440	38	0003	label	Special
 441	36	0003	label	Cooking

@@ -10,7 +10,8 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Warp:     `python -X utf8 "$(python tools/skill.py)/scripts/emu.py" build/kaitou_ranma_miyabi_en.cue --out work/qa/warp --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 4400 --sheet` (scenes: `tools/debug/scenes.tsv` or `script_<n>`; never ask the user to play to a scene)
 - Strings:  `python -X utf8 tools/debug/view.py scn:N[:K] | raw:FILE@OFF ...` (shows them in the game's dialogue box; `--rom`/`--tree` for a build)
 - All scenes: `python -X utf8 tools/check_phase2.py --rom <cue> --tree <tree>` (states and proof shots in `work/states/`)
-- Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user)
+- Release:  `python -X utf8 tools/release.py --version X.Y` (patch + verify; never publish without the user; `--force` rebuilds an existing version)
+- Freezes:  `python -X utf8 tools/script_sweep.py [--down]` (every script from a warp, mashed through; run after any change to the inserter or asm; about 20 minutes)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 - Pictures: `python -X utf8 tools/gfx.py preview GROUP` (redraws in `gfx/<group>.tsv`, `docs/re/graphics.md`); `python -X utf8 tools/scene_shots.py SCENE ... --jobs 6` (debug scenes of the English build -> `work/qa/look/sheet.png`)
 - Reviews:  `python -X utf8 tools/review_batches.py bNNN ...` (batches), `python -X utf8 tools/story_pass.py run|list` (chapters; an edited line sends its chapter back to the reviewer), `python -X utf8 tools/review_gfx.py` (words in pictures); findings we don't follow: `docs/review-rulings.tsv`

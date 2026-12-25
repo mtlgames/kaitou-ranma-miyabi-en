@@ -119,6 +119,10 @@ if mash then
     if L.route_done() then
       presses = presses + 1
       L.press("-", mash + presses % 4)
+      if WDOWN then -- --var WDOWN=1: move down first, so choices take another answer
+        L.press("down", 6)
+        L.press("-", 6)
+      end
       L.press("circle", 6)
     end
   end)

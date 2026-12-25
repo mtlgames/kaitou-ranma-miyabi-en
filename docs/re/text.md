@@ -27,10 +27,12 @@ A choice is one message: prompt, then `/N`-separated options, ended by `&060`.
 - Opcodes 0x00-0x23: dispatch table at 0x80084408. 0xFF: message text (handler 0x8002CB80),
   NUL-terminated, NUL-padded to even. 11,257 non-empty messages, 685 KB, about 283,000 full-width characters.
 - Instruction pointer at `gp+0xE24`, opcode `gp+0xE2C`, length `gp+0xE2D` (fetch 0x8002EC8C).
-- Three opcodes jump, each by an s16 relative to the start of its instruction: **0x12** always (at +2; 2,672 jumps),
-  **0x18** (at +4; 133) and **0x1C** (at +6; 1,907) if a variable matches. A 0x1C with 0x10 at +3 is a switch of
-  (value, jump) pairs from +4. All 4,712 targets are instruction boundaries; `tools/insert.py` recomputes them when
-  text changes length (`tests/test_insert.py` checks every one). Every other handler advances by `length`.
+- Four opcodes jump, each by an s16 relative to the start of its instruction: **0x12** always (at +2; 2,672 jumps),
+  **0x18** (at +4; 133), **0x1A** (at +4; 2,086, taken when the flag named at +2 is set) and **0x1C** (at +6; 1,907).
+  A 0x1C with 0x10 at +3 is a switch of (value, jump) pairs from +4. All 6,798 targets are instruction boundaries;
+  `tools/insert.py` recomputes them when text changes length (`tests/test_insert.py` checks every one). Every other
+  handler advances by `length`. Found from the handlers: each store to `gp+0xE24` that adds something other than
+  `length`. 0x1A was missed until the release playtest (a freeze), and the checks shared the list, so none saw it.
 - 0x14 opens a window, 0x15 empties the backlog, 0x16 after a message makes it a choice, 0x1B sets a variable
   (0x8009D970 + 2n), 0x23 calls the item, money and place menus (sub-operations at 0x800129E4).
 - An instruction is at most 255 bytes, so one message is at most 251 bytes of text and a NUL.
