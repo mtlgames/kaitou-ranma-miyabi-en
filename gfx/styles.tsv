@@ -22,7 +22,7 @@ turn	PTSansNarrow-Bold.ttf 14	15	-	0	0	100	center middle
 job	PTSansNarrow-Regular.ttf 14	2,4,6,8,10,12,14,15	-	0	0	100	left middle
 person	PTSansNarrow-Bold.ttf 14	2,4,6,8,10,12,14,15	-	0	0	100	left middle
 firm	PTSansNarrow-Regular.ttf 12	2,4,6,8,10,12,14,15	-	0	0	100	left top
-titlemenu	PTSansNarrow-Bold.ttf 15	15,13,11,9,7,5,3,2	-	0	0	85	center middle
+titlemenu	PTSansNarrow-Bold.ttf 15	9,10,14,15	-	0	0	85	center middle
 loading	KaushanScript-Regular.ttf 22	14,12,10,8,6,4,2,1	-	0	0	75	left middle
 gameover	Anton-Regular.ttf 62	#f62008	-	32768	0	80	center middle
 gameover_sub	PTSansNarrow-Bold.ttf 26	#f6f6f6	-	32768	0	70	center middle
